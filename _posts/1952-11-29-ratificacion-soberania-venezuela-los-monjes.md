@@ -31,7 +31,7 @@ image: 1952-11-29-ratificacion-soberania-venezuela-los-monjes.webp
 - **Lugar:** archipiélago de Los Monjes, mar Caribe, unos 35 kilómetros al este de la península de La Guajira y al norte del golfo de Venezuela.
 - **Protagonistas:** la Junta de Gobierno de Venezuela, presidida por Germán Suárez Flamerich, con Marcos Pérez Jiménez como Ministro de Defensa; en Colombia, el presidente encargado Roberto Urdaneta Arbeláez y su canciller Juan Uribe Holguín.
 - **Documento:** nota diplomática GM-542, suscrita el 22 de noviembre de 1952 por Uribe Holguín y por el embajador venezolano Luis Gerónimo Pietri.
-- **Aeronaves:** aparatos de la Fuerza Aérea Venezolana —Vampire FB.Mk.52 desde diciembre de 1949 y Gloster Meteor— en misiones de reconocimiento y cobertura sobre el golfo; los Venom y los Canberra llegaron después de 1952.
+- **Aeronaves:** Fuerza Aérea Venezolana —Vampire FB.Mk.52 (desde diciembre de 1949) y B-25J Mitchell— en reconocimiento y cobertura sobre el golfo; los Canberra y Venom llegaron después de 1952.
 - **Resultado inmediato:** izado de la bandera, ocupación efectiva del archipiélago e instalación de un puesto de observación científico-militar y de un faro.
 - **Efecto posterior:** la nota fue anulada por el Consejo de Estado colombiano el 22 de octubre de 1992, sin consecuencias reconocidas en el plano internacional.
 
@@ -43,11 +43,11 @@ Los Monjes son tres grupos de rocas deshabitadas, sin vegetación y blancas por 
 
 ### Entorno social
 
-El país vivía el último tramo de la Junta de Gobierno y se había modernizado con rapidez, el Estado repartía la renta del petróleo y las Fuerzas Armadas eran la institución mejor dotada del país. En ese clima, la defensa de un archipiélago diminuto se convirtió en asunto de orgullo nacional, y los periódicos de Caracas siguieron el episodio como una afrenta que exigía respuesta. Del lado colombiano, el gobierno de Urdaneta Arbeláez era un interinato sin respaldo popular, en vísperas de unas elecciones que ganaría el General Gustavo Rojas Pinilla, y no estaba en condiciones de sostener un pulso militar por unos islotes que la propia cancillería había calificado de formaciones rocosas «sin valor económico aparente».
+El país vivía el último tramo de la Junta de Gobierno y se había modernizado con rapidez, el Estado repartía la renta del petróleo y las Fuerzas Armadas eran la institución mejor dotada del país. En ese clima, la defensa de un archipiélago diminuto se convirtió en asunto de orgullo nacional, y los periódicos de Caracas siguieron el episodio como una afrenta que exigía respuesta. Del lado colombiano, el gobierno de Urdaneta Arbeláez era un interinato sin respaldo popular, meses antes del golpe de Estado del 13 de junio de 1953 que llevó al poder al General Gustavo Rojas Pinilla, y no estaba en condiciones de sostener un pulso militar por unos islotes que la propia cancillería había calificado de formaciones rocosas «sin valor económico aparente».
 
 ### Entorno tecnológico
 
-La Fuerza Aérea Venezolana se había separado del Ejército pocos años antes, y en 1952 acababa de entrar en la era del reactor: en marzo de 1949 un piloto venezolano, el Capitán Roberto Mora Contreras, había volado solo <a href="https://www.efemeridesdeaviacion.com/evento/1949/03/20/primer-vuelo-roberto-mora-globster-meteor.html" style="color: #315fea; text-decoration: none;">un Gloster Meteor en Inglaterra</a>, durante las evaluaciones previas a la compra, cerrada en julio. En diciembre de ese mismo año empezaron a llegar veinticuatro cazabombarderos británicos de Havilland DH.100 Vampire FB.Mk.52, de ala recta y turborreactor Goblin, que sustituyeron a los pesados cazas de hélice Republic P-47D Thunderbolt. Los Venom, los bombarderos English Electric Canberra y los cazas estadounidenses de ala en flecha se incorporaron a partir de 1955. Así, la fuerza que cubrió el golfo era pequeña y todavía en rodaje operativo, pero disponía de velocidad y alcance muy superiores a los de la aviación colombiana, que seguía volando aparatos de hélice: esa asimetría explica el papel disuasorio que el Gobierno asignó a los sobrevuelos, un recurso habitual de su política exterior, que empleaba la aviación como demostración de presencia antes que como arma de combate.
+La Fuerza Aérea Venezolana se había separado del Ejército pocos años antes, y en 1952 combinaba sus primeros reactores con bombarderos de hélice: en marzo de 1949 el Capitán Roberto Mora Contreras había volado solo <a href="https://www.efemeridesdeaviacion.com/evento/1949/03/20/primer-vuelo-roberto-mora-globster-meteor.html" style="color: #315fea; text-decoration: none;">un Gloster Meteor en Inglaterra</a> durante las evaluaciones, pero la institución nunca adquirió ese modelo y optó por veinticuatro de Havilland DH.100 Vampire FB.Mk.52, entregados desde diciembre de 1949 para relevar a los P-47D Thunderbolt. Junto a ellos operaban los bombarderos North American B-25J Mitchell recibidos desde 1947; los English Electric Canberra (encargados en octubre de 1952) llegaron desde 1953, y los Venom y cazas estadounidenses de ala en flecha desde 1955. Así, la aviación venezolana superaba en velocidad y alcance a la colombiana, aún de hélice, lo que explica el papel disuasorio que el Gobierno asignó a los sobrevuelos como demostración de presencia.
 
 ### Entorno cultural
 
@@ -88,6 +88,8 @@ La presencia venezolana en Los Monjes no se interrumpió. La estación de guarda
     <li><a href="https://es.wikipedia.org/wiki/Archipi%C3%A9lago_Los_Monjes" style="color: #315fea; text-decoration: none;">Wikipedia (ES) — Archipiélago Los Monjes (geografía, decreto de 1951, izado de la bandera, sentencia del Consejo de Estado de 1992, base de la Armada y tratado de 1978 con los Países Bajos)</a></li>
     <li><a href="https://es.wikipedia.org/wiki/Anexo:Venezuela_en_1952" style="color: #315fea; text-decoration: none;">Wikipedia (ES) — Anexo: Venezuela en 1952 (cronología del año: expedición de la nota GM-542, entrega a las once de la mañana en la embajada venezolana e izado del 29 de noviembre)</a></li>
     <li><a href="https://esdegrevistas.edu.co/index.php/resd/article/view/4845" style="color: #315fea; text-decoration: none;">Revista de las Fuerzas Armadas de Colombia, ESDEG — «Acuerdos de cooperación de Venezuela con Rusia, Irán, China y España» (contexto del contencioso por Los Monjes y cita de la sentencia de 1992)</a></li>
+    <li><a href="https://dn720004.ca.archive.org/0/items/l_202109/Vampire_text.pdf#page=17" style="color: #315fea; text-decoration: none;">W. A. Harrison — «de Havilland Vampire», Warpaint Series n.º 27, vía Internet Archive (pág. 17: entrega de los Vampire FB.Mk.52 a la Fuerza Aérea Venezolana)</a></li>
+    <li><a href="https://aeroflight.co.uk/waf/americas/venezuela/AirForce/Venezuela-af-Esc7.htm" style="color: #315fea; text-decoration: none;">Aeroflight, World Air Forces — Fuerza Aérea Venezolana, Escuadrón de Bombardeo N.º 7 (servicio de los North American B-25J Mitchell desde 1947 y fusión en el Escuadrón 40 en 1952)</a></li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Crisis_del_Archipi%C3%A9lago_Los_Monjes.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — ficha de la fotografía del izado de la bandera en Los Monjes (Victor Da Silva, dominio público)</a></li>
   </ul>
 </div>
@@ -103,9 +105,9 @@ La presencia venezolana en Los Monjes no se interrumpió. La estación de guarda
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-28 10:31:00 CST
-- **Fuentes primarias/institucionales consultadas:** Banco de la República de Colombia (artículo de Credencial Historia con el texto de la nota GM-542); Wikimedia Commons (fotografía y licencia)
-- **Fuentes secundarias de contraste:** Wikipedia en español (Crisis del archipiélago Los Monjes, Archipiélago Los Monjes y Anexo Venezuela en 1952); Revista de las Fuerzas Armadas de Colombia (ESDEG)
-- **Discrepancias resueltas:** la nota es del 22 de noviembre y el izado del 29; el número de islotes y la superficie varían según se cuenten grupos o rocas; la ficha de la fotografía data la imagen en 1943, año incompatible con el hecho; se fecha en 1952 y se conserva por ser la única del izado
+- **Timestamp de verificación:** 2026-11-29 13:22:43 CST
+- **Fuentes primarias/institucionales consultadas:** Banco de la República de Colombia (Credencial Historia con el texto de la nota GM-542); Wikimedia Commons (fotografía y licencia); W. A. Harrison (Warpaint Series n.º 27, vía Internet Archive); Aeroflight (World Air Forces, Escuadrón de Bombardeo N.º 7)
+- **Fuentes secundarias de contraste:** Wikipedia en español; Revista de las Fuerzas Armadas de Colombia (ESDEG)
+- **Discrepancias resueltas:** nota del 22 de noviembre e izado del 29; variación en número de islotes y superficie; ficha fotográfica fechada en 1943 (corresponde a 1952); aclaración de que la FAV nunca operó Gloster Meteor y volaba en 1952 Vampire FB.Mk.52 y B-25J Mitchell
 - **Nivel de confianza:** Medio
-- **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
+- **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como dato no confirmado".
