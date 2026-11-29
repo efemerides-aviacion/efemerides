@@ -29,7 +29,7 @@ image: 1956-10-30-primer-cruce-andes-planeador-scheidhauer-dori.webp
 - **Fecha:** Martes 30 de octubre de 1956.
 - **Ruta cubierta:** Desde el aeródromo del Aeroclub San Carlos de Bariloche (provincia de Río Negro, Argentina) hasta el paraje rural de Ensenada, a orillas del lago Llanquihue (comuna de Puerto Varas, provincia de Llanquihue, Chile), sobre unos 110 kilómetros de relieve andino.
 - **Planeadores y pilotos:** Ala volante biplaza lado a lado I.Ae. 41 *Urubú* (designación Horten Ho XVc, 18,00 metros de envergadura), tripulada en solitario por Heinz Scheidhauer; y velero monoplaza de competición Slingsby T.34 *Sky* matrícula LV-EEN (número de construcción 939, 18,00 metros de envergadura), conducido por Juan Claudio Dori.
-- **Aviones remolcadores:** Monoplano Morane-Saulnier MS.502 *Criquet* matrícula R-1, a cargo de Carlos White, y biplano Boeing Stearman PT-17 matrícula LV-ZKW, pilotado por Guido Rizzi.
+- **Aviones remolcadores:** Monoplano Morane-Saulnier MS.502 *Criquet* matrícula R-1, a cargo de Carlos White, y <a href="https://www.efemeridesdeaviacion.com/evento/1934/11/26/primer-vuelo-boeing-stearman-kaydet.html" style="color: #315fea; text-decoration: none;">biplano Boeing Stearman PT-17</a> matrícula LV-ZKW, pilotado por Guido Rizzi.
 - **Entidades organizadoras:** Instituto Aerotécnico de Córdoba —integrado en Industrias Aeronáuticas y Mecánicas del Estado (IAME)—, bajo jefatura del ingeniero aeronáutico Alfonso Suárez, y Dirección General de Fomento de la Aviación Civil.
 - **Llegada a Chile:** Aterrizaje de Scheidhauer a las 16:45 horas y de Dori a las 17:10 horas.
 
