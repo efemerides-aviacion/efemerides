@@ -57,19 +57,19 @@ La elección del **12 de diciembre** no fue casual: al hacer coincidir su despeg
 
 ## Desarrollo Cronológico
 
-- **Mañana del 12 de diciembre de 1964:** Alejo Williamson alista en secreto el **Blaník L-13 CC-K7W** en el aeródromo de Lo Castillo (Vitacura), declarando una salida local hacia Colina y Chacabuco.
-- **12:09 horas:** despega remolcado por el Piper Super Cub de **Jorge Kunze** y suelta el cable a **820 metros** sobre el terreno en los contrafuertes orientales de la capital.
-- **12:30–14:30 horas:** gana altura en térmicas sobre Chicureo y Chacabuco, penetra en el valle del río Aconcagua y asciende sobre Río Blanco, Juncal y la laguna del Inca (Portillo), siguiendo el trazado del ferrocarril trasandino como única referencia de aterrizaje de emergencia.
-- **Cruce de la divisoria continental:** pese a sufrir temperaturas glaciales en cabina y dificultades intermitentes en su suministro de oxígeno por encima de los **5 000 metros**, supera el paso del **Cristo Redentor** y los contrafuertes del Aconcagua rozando los **6 000 metros** de altitud absoluta.
-- **Descenso hacia Cuyo:** sortea las fuertes descendencias del sotavento oriental argentino sobre Las Cuevas, Puente del Inca, Punta de Vacas y Uspallata, apoyándose en las térmicas de la precordillera mendocina.
-- **18:04 horas:** tras **5 horas y 55 minutos** de permanencia en el aire, toma tierra en la pista del aeropuerto de **El Plumerillo** (Mendoza), donde es recibido con júbilo por los aviadores argentinos antes de emprender días después el regreso en planeador hacia Chile.
+- **Mañana del 12 de diciembre de 1964:** Alejo Williamson acondiciona con sigilo el **Blaník L-13 CC-K7W** en el aeródromo de Lo Castillo (Vitacura), verifica el barógrafo precintado y el cilindro de oxígeno instalados en el asiento posterior, y registra ante el control una práctica rutinaria hacia Colina y Chacabuco para evitar una prohibición preventiva.
+- **12:09 horas:** inicia el despegue remolcado por el monomotor Piper PA-18 Super Cub de **Jorge Kunze**, asciende hasta situarse frente a los contrafuertes orientales de la capital y suelta el cable a **820 metros** sobre el nivel del valle para iniciar la navegación autónoma.
+- **12:30 – 14:30 horas:** enlaza térmicas estivales sobre Chicureo y Chacabuco, se interna progresivamente en el cajón del río Aconcagua y trepa sobre Río Blanco, Juncal y la laguna del Inca en Portillo, manteniendo el trazado del ferrocarril trasandino como única referencia visual y posible corredor de emergencia.
+- **Cruce de la divisoria continental:** enfrentando frío extremo en una cabina sin presurización e irregularidades en el suministro de oxígeno por encima de los **5 000 metros**, aprovecha las ascendencias de ladera y los giros ascendentes de los cóndores para remontar el paso del **Cristo Redentor** y flanquear las estribaciones nevadas del Aconcagua rozando los **6 000 metros** de altitud barométrica.
+- **Descenso hacia Cuyo:** una vez sobre territorio argentino, atraviesa las fuertes corrientes descendentes y los rotores turbulentos de sotavento sobre Las Cuevas, Puente del Inca, Punta de Vacas y el valle de Uspallata, apoyándose luego en las térmicas cálidas de la precordillera mendocina para sostener el planeo final hacia la llanura.
+- **18:04 horas:** tras **5 horas y 55 minutos** de navegación autónoma, aterriza limpiamente en la pista del aeropuerto de **El Plumerillo** (Mendoza), donde recibe el abrazo de los pilotos argentinos y certifica el barógrafo sellado antes de emprender cinco días después el regreso aéreo en planeador hacia Santiago.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
 
-- **Apertura de la ruta andina central:** la travesía demostró que la combinación de convección térmica estival y onda de montaña permitía cruzar el sector más elevado de los Andes en veleros de serie sin cabina presurizada, convirtiendo a Vitacura y Cuyo en escenarios predilectos para marcas mundiales de distancia y altura, y antecediendo a proezas posteriores en otras disciplinas como <a href="https://www.efemeridesdeaviacion.com/evento/1988/03/13/cruce-andes-ala-delta.html" style="color: #315fea; text-decoration: none;">la travesía cordillerana en ala delta de marzo de 1988</a>.
-- **Consagración mundial en la FAI:** en 1969, la Federación Aeronáutica Internacional confirió a Alejo Williamson la **Medalla Otto Lilienthal**, máxima distinción planetaria del vuelo a vela, convirtiéndolo en el primer piloto chileno e hispanoamericano de la especialidad en recibirla.
+- **Apertura de la ruta andina central:** la travesía demostró que la combinación de convección térmica estival y onda de montaña permitía cruzar el sector más elevado de los Andes en veleros metálicos de serie sin cabina presurizada, convirtiendo a los cielos entre Vitacura y Cuyo en escenarios predilectos para marcas mundiales de distancia y altitud en vuelo a vela, y anticipando gestas posteriores en otras disciplinas sin motor como <a href="https://www.efemeridesdeaviacion.com/evento/1988/03/13/cruce-andes-ala-delta.html" style="color: #315fea; text-decoration: none;">la travesía cordillerana en ala delta de marzo de 1988</a>.
+- **Reconocimiento nacional e internacional:** tras el recibimiento oficial en La Moneda y la imposición de la Cruz al Mérito Aeronáutico por parte de la Fuerza Aérea de Chile, el logro impulsó el crecimiento de los clubes de planeadores a ambos lados de la frontera y culminó en 1969 con la concesión a Williamson de la **Medalla Otto Lilienthal** de la Federación Aeronáutica Internacional, máxima distinción mundial del volovelismo y primera otorgada a un piloto hispanoamericano.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -93,15 +93,15 @@ Instructor de generaciones de pilotos civiles y cadetes de la Escuela de Aviaci�
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-<p><strong>Nota aclaratoria:</strong> El tiempo total de la travesía entre el despegue en Lo Castillo (`12:09` h) y el aterrizaje en El Plumerillo (`18:04` h) presenta leves variaciones en las fuentes secundarias (`5 h 52 min`, `5 h 55 min` o `6 h 15 min` según se compute desde el inicio de carrera en pista o desde la suelta del remolque a 820 metros de altura). Asimismo, los `3 300 metros` citados en algunas reseñas corresponden a la ganancia vertical mínima indispensable sobre el nivel de desenganche para franquear el paso cordillerano, mientras que la altitud barométrica máxima sobre el nivel del mar superó los `5 900 metros`.</p>
+<p><strong>Nota aclaratoria:</strong> El tiempo total de la travesía entre el despegue en Lo Castillo (12:09 h) y el aterrizaje en El Plumerillo (18:04 h) presenta leves variaciones en las fuentes secundarias (5 h 52 min, 5 h 55 min o 6 h 15 min según se compute desde el inicio de carrera en pista o desde la suelta del remolque a 820 metros de altura). Asimismo, los 3 300 metros citados en algunas reseñas corresponden a la ganancia vertical mínima indispensable sobre el nivel de desenganche para franquear el paso cordillerano, mientras que la altitud barométrica máxima sobre el nivel del mar superó los 5 900 metros.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 15:16:00 CST
+- **Timestamp de verificación:** 2026-11-29 13:47:15 CST
 - **Fuentes primarias/institucionales consultadas:** Museo Nacional Aeronáutico y del Espacio de Chile (DGAC), Casa Museo Eduardo Frei, Club de Planeadores de Vitacura.
 - **Discrepancias resueltas:** Precisión sobre la duración del recorrido (`5 h 55 min` entre las 12:09 y las 18:04 h) y distinción entre ganancia de altura y altitud sobre el nivel del mar.
 - **Nivel de confianza:** Alto
-- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
+- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como dato no confirmado”.

@@ -6,20 +6,20 @@ categories: [fundacion]
 author: Enrique Pomares
 pais: Estados Unidos
 operator: National Aeronautics and Space Administration (NASA)
-excerpt: "En San Clemente, California, el presidente Richard M. Nixon ordena desarrollar el Space Transportation System (STS), programa del transbordador espacial reutilizable concebido para suceder a las misiones Apolo."
+excerpt: "En San Clemente, California, el Presidente Richard M. Nixon ordena desarrollar el Space Transportation System (STS), programa del transbordador espacial reutilizable concebido para suceder a las misiones Apolo."
 image: 1972-01-05-aprobacion-programa-transbordador-espacial-sts.webp
 ---
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1972-01-05-aprobacion-programa-transbordador-espacial-sts.webp" alt="James C. Fletcher y Richard M. Nixon examinan una maqueta del transbordador espacial en San Clemente">
-  <figcaption class="post-caption">Doctor James C. Fletcher y el presidente Richard Nixon examinan una maqueta del transbordador en San Clemente, 5 de enero de 1972. Fotografía NASA, vía <a href="https://commons.wikimedia.org/wiki/File:President_Nixon_and_James_Fletcher_Discuss_the_Space_Shuttle_-_GPN-2002-000109.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
+  <figcaption class="post-caption">Doctor James C. Fletcher y el Presidente Richard Nixon examinan una maqueta del transbordador en San Clemente, 5 de enero de 1972. Fotografía NASA, vía <a href="https://commons.wikimedia.org/wiki/File:President_Nixon_and_James_Fletcher_Discuss_the_Space_Shuttle_-_GPN-2002-000109.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 5 de enero de 1972, desde la residencia ejecutiva de San Clemente, California, el presidente Richard M. Nixon ordenó que la National Aeronautics and Space Administration (NASA) (Administración Nacional de Aeronáutica y el Espacio) iniciara de inmediato el desarrollo del Space Transportation System (STS) (Sistema de Transporte Espacial), conocido públicamente como transbordador espacial.</p>
+<p>El 5 de enero de 1972, desde la residencia ejecutiva de San Clemente, California, el Presidente Richard M. Nixon ordenó que la National Aeronautics and Space Administration (NASA) (Administración Nacional de Aeronáutica y el Espacio) iniciara de inmediato el desarrollo del Space Transportation System (STS) (Sistema de Transporte Espacial), conocido públicamente como transbordador espacial.</p>
 <p>Adoptada tras una reunión con el administrador de la agencia, Doctor James C. Fletcher, y su adjunto George M. Low, la directiva definió el rumbo tripulado estadounidense al concluir la era lunar: sustituir los cohetes desechables por un vehículo alado parcialmente reutilizable capaz de transportar tripulaciones y satélites a la órbita terrestre baja y regresar planeando hasta una pista convencional.</p>
 </div>
 
@@ -29,7 +29,7 @@ image: 1972-01-05-aprobacion-programa-transbordador-espacial-sts.webp
 
 - **Fecha y lugar:** miércoles 5 de enero de 1972, en las oficinas de la Casa Blanca Occidental (*La Casa Pacifica*), San Clemente, California, Estados Unidos.
 - **Naturaleza del acto:** declaración ejecutiva presidencial (*Statement Announcing Decision To Proceed With Development of the Space Shuttle*) que autorizó pasar de los estudios preliminares a la fase de desarrollo industrial.
-- **Participantes en la reunión:** el presidente Richard M. Nixon; el administrador de la NASA, Doctor James C. Fletcher; el administrador adjunto George M. Low; y el asesor presidencial de asuntos internos John D. Ehrlichman.
+- **Participantes en la reunión:** el Presidente Richard M. Nixon; el administrador de la NASA, Doctor James C. Fletcher; el administrador adjunto George M. Low; y el asesor presidencial de asuntos internos John D. Ehrlichman.
 - **Programa instituido:** *Space Transportation System* (`STS`), cuarto programa de vuelos espaciales tripulados de los Estados Unidos tras Mercury, Gemini y Apolo.
 - **Reparto institucional inicial:** dirección general e ingeniería del orbitador en Houston; motores principales y etapa aceleradora en el Centro Marshall de Huntsville, Alabama; e infraestructura de lanzamiento y aterrizaje en el Centro Espacial Kennedy, Florida.
 - **Metas anunciadas en San Clemente:** inversión de desarrollo estimada en 5.500 millones de dólares a lo largo de seis años, primer vuelo tripulado en 1978 y entrada en servicio operativo hacia 1980.
@@ -100,7 +100,7 @@ Entre 1981 y 2011, la flota de cinco orbitadores operativos —*Columbia*, *Chal
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-07 05:48:15 CST
+- **Timestamp de verificación:** 2026-11-29 13:36:07 CST
 - **Fuentes primarias/institucionales consultadas:** NASA History Office; The American Presidency Project (*Public Papers of the Presidents*); Richard Nixon Presidential Library and Museum; U.S. Statutes at Large.
 - **Fuentes secundarias de contraste:** T. A. Heppenheimer (*NASA SP-4221*); The Planetary Society (síntesis de John M. Logsdon).
 - **Discrepancias resueltas:** Distinción entre directiva ejecutiva del 5 de enero y Ley Pública 92-304 del 19 de mayo; ajuste del presupuesto estimado de 5.500 a 5.150 millones en marzo de 1972.

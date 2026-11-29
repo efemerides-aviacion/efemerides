@@ -12,7 +12,7 @@ image: 1944-08-21-primer-vuelo-grumman-f8f-bearcat.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1944-08-21-primer-vuelo-grumman-f8f-bearcat.webp" alt="Prototipo del Grumman XF8F-1 Bearcat en vuelo, visto de frente y ligeramente desde abajo, sobre un cielo claro">
-  <figcaption class="post-caption">El prototipo Grumman XF8F-1 Bearcat en vuelo hacia 1944, muy probablemente el Bu. No. 90460 que realizó el primer vuelo el 21 de agosto de 1944. Fotografía de la U.S. Navy, dominio público, vía Wikimedia Commons.</figcaption>
+  <figcaption class="post-caption">El prototipo Grumman XF8F-1 Bearcat (probable Bu. No. 90460) en vuelo hacia 1944. Fotografía: U.S. Navy, dominio público, vía Wikimedia Commons.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 <!-- ## Resumen Ejecutivo -->
@@ -60,7 +60,7 @@ El Bearcat se convirtió en una de las últimas expresiones del caza naval de pi
 
 - **27 de noviembre de 1943:** la Marina encargó dos prototipos XF8F-1. El requisito era obtener un interceptor de gran rendimiento que no dependiera de operar únicamente desde los portaaviones de mayor tamaño. La orden inicial refleja que la Marina aceleró el programa antes de terminar el diseño de detalle, apoyándose en la experiencia de Grumman con cazas navales.
 - **Primera mitad de 1944:** Grumman completó el primer prototipo y preparó las pruebas en Bethpage. El diseño incorporaba el motor R-2800 y una célula más compacta que la del Hellcat; las prestaciones previstas todavía debían comprobarse en vuelo.
-- **21 de agosto de 1944:** el Museo Nacional de Aviación Naval y This Day in Aviation sitúan ese día el vuelo inaugural de Hall. Este es el día adoptado por la efeméride y por el registro canónico de la tanda. El primer vuelo inauguró una fase de evaluación; no significa que el prototipo hubiese completado de inmediato las pruebas de servicio embarcado ni que todas las variantes compartieran su configuración.
+- **21 de agosto de 1944:** el archivo aeronaval de Pensacola y la crónica aeronáutica de Bryan R. Swopes fijan en esa jornada el vuelo inaugural de Hall. Este es el día adoptado por la efeméride y por el registro canónico de la tanda. El primer vuelo inauguró una fase de evaluación; no significa que el prototipo hubiese completado de inmediato las pruebas de servicio embarcado ni que todas las variantes compartieran su configuración.
 - **31 de agosto de 1944:** CAF Southern California publica esta fecha alternativa. La discrepancia no queda aclarada por las páginas institucionales y secundarias consultadas, de modo que no se presenta como resuelta por una mera mayoría de referencias.
 - **6 de octubre de 1944:** la Marina contrató 2.023 F8F de producción. Los ensayos y las decisiones de configuración continuaron mientras Grumman preparaba la fabricación en serie. El contrato nominal no equivale al número de aparatos finalmente aceptados ni a los ejemplares civiles que algunas fuentes contabilizan aparte.
 - **Mayo–agosto de 1945:** el primer escuadrón de flota recibió Bearcat en mayo. La guerra terminó antes de que el avión entrara en combate con la Marina estadounidense; la cancelación de pedidos redujo la cantidad que se construiría. La fecha de primer vuelo publicada también varía entre fuentes, por lo que se conserva con atribución y no como consenso unánime.
@@ -71,7 +71,7 @@ El Bearcat se convirtió en una de las últimas expresiones del caza naval de pi
 
 El primer vuelo abrió la etapa de pruebas de un caza que respondió a una necesidad concreta: subir con rapidez, maniobrar bien y ocupar menos espacio que los modelos navales anteriores. Las cifras promocionales sobre velocidad y trepada deben leerse como resultados de una variante, una condición de ensayo y un punto de comparación determinados; no como una única medida aplicable a todos los Bearcat.
 
-La guerra terminó antes de que el F8F combatiera con la Marina de los Estados Unidos. En la posguerra equipó escuadrones navales y fue utilizado por los Blue Angels durante varios años. En el mercado civil, ejemplares modificados pasaron a competir en carreras aéreas. La producción, por su parte, exige distinguir entre el pedido contractual, el total de F8F construidos y los dos aparatos civiles que algunas fuentes contabilizan aparte.
+El conflicto en el Pacífico concluyó antes de que el F8F entrara en acción con la Armada estadounidense. En la posguerra equipó escuadrones navales y fue utilizado por los Blue Angels durante varios años. En el mercado civil, ejemplares modificados pasaron a competir en carreras aéreas. La producción, por su parte, exige distinguir entre el pedido contractual, el total de F8F construidos y los dos aparatos civiles que algunas fuentes contabilizan aparte.
 
 Los recuentos contractuales y de construcción deben mantenerse separados al evaluar la escala real del programa.
 
@@ -106,7 +106,7 @@ La diferencia entre las fechas de primer vuelo y entre los totales de producció
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-06 05:47:33 CST
+- **Timestamp de verificación:** 2026-11-29 13:36:07 CST
 - **Fuentes primarias/institucionales consultadas:** Museo Nacional de Aviación Naval; Smithsonian National Air and Space Museum.
 - **Fuentes de contraste:** This Day in Aviation; CAF Southern California.
 - **Discrepancias:** 21/31 de agosto y total contractual frente a unidades construidas; quedan atribuidas.
