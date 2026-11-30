@@ -26,6 +26,7 @@ image: 1906-10-23-primer-vuelo-publico-14-bis.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
+
 - **Fecha:** 23 de octubre de 1906, a media tarde.
 - **Lugar:** Campo de Bagatelle, en el Bois de Boulogne, por entonces en el término de Neuilly-sur-Seine, al oeste de París, Francia.
 - **Protagonista:** Alberto Santos-Dumont (1873-1932), ingeniero y aeronauta nacido en Brasil y residente en París desde 1892.
@@ -39,11 +40,11 @@ image: 1906-10-23-primer-vuelo-publico-14-bis.webp
 
 ## Contexto Histórico
 
-El 17 de diciembre de 1903, los hermanos Orville y Wilbur Wright lograron en Kitty Hawk el primer vuelo sostenido de un aparato motorizado y controlable. Durante los años siguientes, el alcance de aquel logro se conoció en Europa de forma indirecta, a través de cartas y reportes fragmentarios, y no había tenido lugar ante testigos oficiales. El 14-bis no compitió contra el Wright Flyer, sino contra la idea, extendida en Francia, de que el vuelo motorizado seguía siendo una promesa incumplida. El <a href="https://www.efemeridesdeaviacion.com/evento/1903/12/17/wright-flyer-primer-vuelo.html" style="color: #315fea; text-decoration: none;">vuelo de Kitty Hawk</a> había marcado una frontera técnica, pero su ratificación pública llegaría años más tarde.
+El 17 de diciembre de 1903, los hermanos Orville y Wilbur Wright lograron en Kitty Hawk el primer vuelo sostenido de un aparato motorizado y controlable. Durante los años siguientes, el alcance de aquel logro se conoció en Europa de forma indirecta, a través de cartas y reportes fragmentarios, y no había tenido lugar ante testigos oficiales. El 14-bis no compitió contra el Wright Flyer, sino contra la idea, extendida en Francia, de que el vuelo motorizado seguía siendo una promesa incumplida. El vuelo de Kitty Hawk había marcado una frontera técnica, pero su ratificación pública llegaría años más tarde.
 
 ### Entorno social
 
-Alberto Santos-Dumont llegó a París en 1892, con veinte años, una parte de la herencia familiar y la intención de estudiar. En 1897 descubrió la aerostación de la mano de los constructores Lachambre y Machuron y desde entonces consagró su fortuna a la experimentación. En 1901 ganó el premio Deutsch de la Meurthe al rodear la Torre Eiffel con el dirigible número 6, y en los años siguientes se convirtió en una figura popular de la vida parisina. No fue un aeronauta aislado: trabajaba con un taller propio, se sometía él mismo a cada ensayo y mantenía un trato directo con el público que seguía sus ascensiones como un acontecimiento social. Su <a href="https://www.efemeridesdeaviacion.com/nacimiento/1873/07/20/nacimiento-alberto-santos-dumont.html" style="color: #315fea; text-decoration: none;">trayectoria completa</a> sitúa aquella etapa dirigible, decisiva para financiar la siguiente.
+Alberto Santos-Dumont llegó a París en 1892, con veinte años, una parte de la herencia familiar y la intención de estudiar. En 1897 descubrió la aerostación de la mano de los constructores Lachambre y Machuron y desde entonces consagró su fortuna a la experimentación. En 1901 ganó el premio Deutsch de la Meurthe al rodear la Torre Eiffel con el dirigible número 6, y en los años siguientes se convirtió en una figura popular de la vida parisina. No fue un aeronauta aislado: trabajaba con un taller propio, se sometía él mismo a cada ensayo y mantenía un trato directo con el público que seguía sus ascensiones como un acontecimiento social. Su trayectoria completa sitúa aquella etapa dirigible, decisiva para financiar la siguiente.
 
 ### Entorno tecnológico
 
@@ -51,14 +52,14 @@ El 14-bis nacía de una tradición y de un cálculo. Su ala procedía de las com
 
 ### Entorno cultural
 
-Los premios fueron la forma que tomó en Francia la competencia técnica. A finales de 1905, el Aéro-Club de France ofreció 1.500 francos al primer aeroplano que recorriera 100 metros, y el mecenas Ernest Archdeacon añadió 3.000 francos para el primero que alcanzara 25 metros, siempre que despegara por sus propios medios. La prensa cubría cada tentativa y la aviación naciente empezaba a ocupar el espacio que hasta entonces habían tenido los globos. La <a href="https://www.efemeridesdeaviacion.com/evento/1906/09/30/primera-copa-aeronautica-gordon-bennett-paris.html" style="color: #315fea; text-decoration: none;">primera Copa Gordon Bennett</a>, disputada semanas antes, había mostrado el apetito de los parisinos por los espectáculos aéreos; el 14-bis ofrecía una versión motorizada de esa expectación.
+Los premios fueron la forma que tomó en Francia la competencia técnica. A finales de 1905, el Aéro-Club de France ofreció 1.500 francos al primer aeroplano que recorriera 100 metros, y el mecenas Ernest Archdeacon añadió 3.000 francos para el primero que alcanzara 25 metros, siempre que despegara por sus propios medios. La prensa cubría cada tentativa y la aviación naciente empezaba a ocupar el espacio que hasta entonces habían tenido los globos. La primera Copa Gordon Bennett, disputada semanas antes, había mostrado el apetito de los parisinos por los espectáculos aéreos; el 14-bis ofrecía una versión motorizada de esa expectación.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
-- **Julio de 1906:** en el terreno de Neuilly-Saint-James, Santos-Dumont suspende el 14-bis del dirigible número 14 para estudiar su estabilidad en el aire; de ahí procede el nombre del aparato, que conservaría incluso después de volar por sus propios medios.
-- **Agosto de 1906:** traslada el biplano a Bagatelle, donde dispone de más espacio, y sustituye el motor original de 24 caballos por un Antoinette más potente. También eleva el depósito de combustible y suprime la rueda trasera.
+- **julio de 1906:** en el terreno de Neuilly-Saint-James, Santos-Dumont suspende el 14-bis del dirigible número 14 para estudiar su estabilidad en el aire; de ahí procede el nombre del aparato, que conservaría incluso después de volar por sus propios medios.
+- **agosto de 1906:** traslada el biplano a Bagatelle, donde dispone de más espacio, y sustituye el motor original de 24 caballos por un Antoinette más potente. También eleva el depósito de combustible y suprime la rueda trasera.
 - **7 de septiembre de 1906:** en los ensayos privados, el aparato se separa brevemente del suelo. La máquina empieza a comportarse como aeroplano y no como planeador remolcado.
 - **13 de septiembre de 1906:** primera tentativa ante la comisión del Aéro-Club. Tras un salto de pocos metros, el aterrizaje es duro, la hélice se rompe y el aparato regresa al taller de los hermanos Voisin en Billancourt para ser reparado.
 - **23 de octubre de 1906, tarde:** ante los comisarios y el público, el 14-bis rueda sobre la hierba, se eleva con suavidad y se mantiene en el aire a dos o tres metros, con una ligera guiñada, antes de tomar tierra. La distancia recorrida supera con holgura el umbral de los 25 metros exigidos; en el momento de tomar tierra, una de las ruedas y el timón de morro quedan dañados.
@@ -81,11 +82,12 @@ Para Santos-Dumont, la Copa Archdeacon fue el primero de los reconocimientos for
 
 Más allá de aquel otoño parisiense, el 14-bis sigue siendo el emblema del nacimiento de la aviación europea. En Brasil, Santos-Dumont es tratado como héroe nacional, su nombre figura en el Panteón de la Patria y la Libertad, y llevan su nombre tanto la ciudad natal del aviador como el aeródromo Santos Dumont, en el centro de Río de Janeiro. En Francia, la Federación Aeronáutica Internacional conserva la marca de noviembre en su registro y el Museo del Aire y del Espacio del Bourget ha exhibido réplicas del aparato.
 
-La historiografía reciente ha matizado la primacía: los Wright volaron antes, pero el 14-bis ofreció el modelo del vuelo público y verificado que la aviación deportiva adoptaría como norma. El <a href="https://www.efemeridesdeaviacion.com/evento/1909/07/25/louis-bleriot-cruce-canal-mancha.html" style="color: #315fea; text-decoration: none;">cruce del canal de la Mancha por Louis Blériot</a> y los <a href="https://www.efemeridesdeaviacion.com/evento/1908/09/09/tres-records-mundiales-duracion-orville-wright-fort-myer.html" style="color: #315fea; text-decoration: none;">récords de duración de Orville Wright en 1908</a> se entienden mejor como la continuidad de aquella lógica de marcas medidas y presenciadas que como episodios aislados.
+La historiografía reciente ha matizado la primacía: los Wright volaron antes, pero el 14-bis ofreció el modelo del vuelo público y verificado que la aviación deportiva adoptaría como norma. El cruce del canal de la Mancha por Louis Blériot y los récords de duración de Orville Wright en 1908 se entienden mejor como la continuidad de aquella lógica de marcas medidas y presenciadas que como episodios aislados.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://francearchives.gouv.fr/fr/pages_histoire/39261" style="color: #315fea; text-decoration: none;">FranceArchives, Christian Tilatti (Musée de l'air et de l'espace) — «Premier vol soutenu en Europe»</a></li>
@@ -107,9 +109,10 @@ La historiografía reciente ha matizado la primacía: los Wright volaron antes, 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-28 08:07:37 CST  
+
+- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** FranceArchives; Aéro-Club de France; Archives de la ville de Puteaux; Fédération Aéronautique Internationale; OACI.
 - **Fuentes secundarias de contraste:** Encyclopaedia Britannica; Greco y Catalano (USP, CEAS 2007).
 - **Discrepancias resueltas:** Distancia medida (60–70 m) frente al mínimo homologado de 25 m, altura de uno a tres metros y salto del 13 de septiembre de 7 a 13 m; se detallan en la nota aclaratoria.
 - **Nivel de confianza:** Alto.
-- **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
+- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO].”

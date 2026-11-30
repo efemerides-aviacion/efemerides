@@ -6,7 +6,7 @@ categories: [evento]
 author: Enrique Pomares
 pais: Francia
 operator: N/A
-excerpt: "El 25 de julio de 1909, Louis Blériot llevó su monoplano XI desde la costa francesa hasta Dover. El cruce del canal de la Mancha le dio el premio del Daily Mail y una proyección internacional decisiva."
+excerpt: "El 25 de julio de 1909, Louis Blériot llevó su monoplano XI desde la costa francesa hasta Dover. El cruce del canal de la Mancha le dio el premio de mil libras del Daily Mail y una proyección internacional decisiva."
 image: 1909-07-25-louis-bleriot-cruce-canal-mancha.webp
 ---
 
@@ -63,11 +63,11 @@ El desafío hizo del estrecho un escenario reconocible para lectores de ambos pa
 
 La secuencia permite comprender el cruce sin imponer un huso horario o un cronometraje que las noticias no establecen de forma uniforme.
 
-- **Preparación:** el piloto instala su equipo en la costa francesa mientras otros aviadores aspiran al mismo premio. Latham ya ha mostrado las dificultades de la empresa con su descenso forzoso al mar.
-- **Madrugada del día señalado:** tras comprobar las condiciones, Blériot despega en dirección a la costa inglesa.
-- **Travesía:** debe mantener rumbo sobre el agua y corregir la aproximación. El Smithsonian resume el recorrido en unos **40 km y 36 minutos 30 segundos**; son las cifras de esa institución, no una conciliación de todos los relatos.
-- **Aproximación a Dover:** encuentra el sector de llegada y toma tierra en un terreno irregular. El aparato sufre daños en el aterrizaje, sin impedir el reconocimiento del éxito.
-- **Recepción:** la noticia se difunde a ambos lados del estrecho y el constructor pasa a ocupar un lugar central en la atención periodística.
+- **25 de julio de 1909, preparación:** el piloto instala su equipo en la costa francesa mientras otros aviadores aspiran al mismo premio. Latham ya ha mostrado las dificultades de la empresa con su descenso forzoso al mar.
+- **25 de julio de 1909, madrugada:** tras comprobar las condiciones, Blériot despega en dirección a la costa inglesa.
+- **25 de julio de 1909, travesía:** debe mantener rumbo sobre el agua y corregir la aproximación. El Smithsonian resume el recorrido en unos 40 km y 36 minutos 30 segundos; son las cifras de esa institución, no una conciliación de todos los relatos.
+- **25 de julio de 1909, aproximación a Dover:** encuentra el sector de llegada y toma tierra en un terreno irregular. El aparato sufre daños en el aterrizaje, sin impedir el reconocimiento del éxito.
+- **25 de julio de 1909, recepción:** la noticia se difunde a ambos lados del estrecho y el constructor pasa a ocupar un lugar central en la atención periodística.
 - **13 de octubre de 1909:** la máquina original entra en las colecciones del Musée des Arts et Métiers, según el propio museo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -113,9 +113,9 @@ El centenario organizado por el museo en 2009 vinculó esos objetos con fotograf
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-02 14:43:30 CST
+- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** Arts et Métiers; Smithsonian NASM; Library of Congress.
 - **Fuentes secundarias de contraste:** This Day in Aviation; Flight por reproducción.
 - **Discrepancias resueltas:** Distancia y cronometraje: variantes atribuidas, sin resolución artificial.
-- **Nivel de confianza:** Alto
+- **Nivel de confianza:** Alto.
 - **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».

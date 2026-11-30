@@ -5,7 +5,7 @@ date: 1885-09-04
 categories: [nacimiento]
 author: Enrique Pomares
 pais: España
-operator: N/A
+operator: Aeronáutica civil española
 excerpt: "Nace en Biarritz (Francia) Benito Loygorri Pimentel, ingeniero y pionero de la aviación española que el 30 de agosto de 1910 recibió el título de piloto aviador número 1 de España, reconocido en el marco de la Federación Aeronáutica Internacional."
 image: 1885-09-04-nacimiento-benito-loygorri-primer-espanol-licencia-piloto.webp
 ---
@@ -26,6 +26,7 @@ image: 1885-09-04-nacimiento-benito-loygorri-primer-espanol-licencia-piloto.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Datos verificados del evento
+
 - **Nacimiento:** 4 de septiembre de 1885 en Biarritz, Francia.
 - **Nombre completo:** Benito Loygorri Pimentel.
 - **Fallecimiento:** 1 de febrero de 1976, Madrid.
@@ -35,57 +36,52 @@ image: 1885-09-04-nacimiento-benito-loygorri-primer-espanol-licencia-piloto.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
+
 La formación de Loygorri coincidió con la rápida expansión del aeroplano por Europa y con los primeros intentos de implantarlo en España. Francia concentraba constructores, escuelas y campos de vuelo que atraían a los pioneros de otros países; España apenas comenzaba a organizar sus aeroclubes, concursos y servicios militares de aviación.
 
 ### Entorno social
+
 En los años previos a la Primera Guerra Mundial, las demostraciones aéreas reunían a una multitud y convertían a los aviadores en figuras públicas. Asociaciones locales, aeroclubes y ayuntamientos contrataban pilotos para las fiestas de las ciudades, mientras la prensa ilustrada difundía un espectáculo que para buena parte del público era todavía desconocido.
 
 ### Entorno tecnológico
+
 Los biplanos Farman, de configuración propulsora y estructura ligera, figuraban entre las aeronaves características del primer decenio de la aviación. En Mourmelon, Loygorri se formó con uno de ellos, equipado con un motor rotativo Gnôme de 50 CV. El margen técnico era reducido: los campos improvisados, el viento y la fiabilidad de los motores condicionaban cada demostración.
 
 ### Entorno cultural
+
 La aviación se asociaba entonces con el progreso técnico, el deporte y el prestigio nacional. Obtener una licencia y exhibirse ante el público no solo acreditaba una habilidad individual: ayudaba a normalizar la presencia del aeroplano en ciudades que aún no habían visto volar a un piloto español.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
-La trayectoria de Loygorri enlazó el aprendizaje francés de 1909 con una intensa actividad de exhibición y representación aeronáutica en España durante los años iniciales del vuelo.
 
 - **4 de septiembre de 1885:** Nace Benito Loygorri Pimentel en Biarritz, Francia.
-- **Primeros años del siglo XX:** Realiza ascensiones en globo libre, antecedente de su interés por la aeronáutica.
-- **1908-1909:** <a href="https://www.efemeridesdeaviacion.com/nacimiento/1867/04/16/nacimiento-wilbur-wright.html" style="color: #315fea; text-decoration: none;">Wilbur Wright</a> realiza sus demostraciones en Le Mans y los hermanos Wright —Wilbur y <a href="https://www.efemeridesdeaviacion.com/nacimiento/1871/08/19/nacimiento-orville-wright.html" style="color: #315fea; text-decoration: none;">Orville</a>— abren su escuela de vuelo en Pau; ambos hitos transforman la aviación europea.
-- **1909:** Se traslada a Francia para formarse en la escuela Voisin de Mourmelon, donde vuela un biplano Henri Farman con motor Gnôme de 50 CV, el mismo año en que <a href="https://www.efemeridesdeaviacion.com/evento/1909/09/05/juan-olivert-primer-vuelo-motorizado-espana.html" style="color: #315fea; text-decoration: none;">Juan Olivert realizaba en Paterna el primer vuelo motorizado de España</a>.
+- **1909:** Se traslada a Francia para formarse en la escuela Voisin de Mourmelon, donde vuela un biplano Henri Farman con motor Gnôme de 50 CV, el mismo año en que Juan Olivert realizaba en Paterna el primer vuelo motorizado de España.
 - **30 de agosto de 1910:** Recibe el título de piloto aviador número 1 de España, asociado a la FAI y confirmado por el Real Aero Club de España.
-- **Septiembre y octubre de 1910:** Participa en el concurso de aviación de San Sebastián junto a Maurice Tabuteau y Léon Morane. Los vuelos realizados allí por Loygorri fueron los primeros efectuados en España por un piloto español.
-- **1 de octubre de 1910:** Tras el concurso, realiza un vuelo con María Minondo; un fallo de motor obliga al Farman a tomar tierra junto a la playa de Ondarreta, donde piloto y pasajera terminan en el agua sin sufrir lesiones graves.
-- **5 de marzo de 1911:** Obtiene el premio de precisión en el aterrizaje en el concurso de Getafe.
+- **septiembre de 1910:** Participa en el concurso de aviación de San Sebastián junto a Maurice Tabuteau y Léon Morane; los vuelos realizados allí por Loygorri fueron los primeros efectuados en España por un piloto español.
 - **12 de marzo de 1911:** Despega de la Ciudad Lineal y llega a Cuatro Vientos con su Farman, atravesando Madrid.
-- **13 de marzo de 1911:** Realiza la primera prueba de recepción de Cuatro Vientos junto a Emilio Herrera Linares, Teniente: rodea la torre de la iglesia de Alcorcón a 200 metros de altura y a unos 80 km/h.
-- **Mayo de 1911:** Participa en las fiestas de aviación de Badajoz.
-- **17 de junio de 1911:** Contratado por la Liga de Amigos de Lugo para las fiestas del Corpus, participa en la exhibición de Montirón, en la que Galicia vio elevarse por primera vez una aeronave más pesada que el aire. El vuelo terminó con daños leves en el aparato y heridas menores para el piloto.
-- **1911:** Adquiere un biplano Sommer, un monoplano Morane y, con la llegada de los hidroaviones, un Artois. Como integrante de una sociedad representante de Farman, suministra al Ejército español dos Henri Farman y un Maurice Farman.
-- **Septiembre de 1913:** Emprende un viaje de turismo aéreo desde Peñaranda de Bracamonte a Medina del Campo; al día siguiente continúa a Valladolid con intención de seguir hacia Burgos, aunque el mal tiempo interrumpe el recorrido.
-- **Primera Guerra Mundial:** La dificultad para obtener material aeronáutico pone fin a su etapa de vuelo en Europa.
-- **Años posteriores:** Pasa una larga temporada en México dedicado a volar y probar aeroplanos, y posteriormente desarrolla su actividad profesional en representaciones industriales y en General Motors Peninsular.
 - **1 de febrero de 1976:** Fallece en Madrid.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Consecuencias e Impacto
+
 La credencial de 1910 situó a Loygorri al comienzo de la aviación titulada en España. Sus exhibiciones mostraron al público que un piloto formado en el extranjero podía volar en campos peninsulares y participar en actos civiles y militares.
 
-Como representante de Farman, facilitó la llegada de aeronaves que sirvieron para formar a los primeros pilotos del Ejército. Su actividad en Cuatro Vientos quedó vinculada a la instalación de la aviación militar en España, antes del <a href="https://www.efemeridesdeaviacion.com/evento/1913/12/17/primer-bombardeo-aereo-espana-marruecos.html" style="color: #315fea; text-decoration: none;">primer bombardeo aéreo militar español en Marruecos (1913)</a>. La secuencia ilustra la rapidez con que el aeroplano pasó de las exhibiciones a tareas oficiales.
+Como representante de Farman, facilitó la llegada de aeronaves que sirvieron para formar a los primeros pilotos del Ejército. Su actividad en Cuatro Vientos quedó vinculada a la instalación de la aviación militar en España, antes del primer bombardeo aéreo militar español en Marruecos (1913). La secuencia ilustra la rapidez con que el aeroplano pasó de las exhibiciones a tareas oficiales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
+
 Benito Loygorri representa la transición entre la afición aeronáutica y el pilotaje acreditado en España. La Real Academia de la Historia lo identifica como «ingeniero industrial y primer título español de piloto de aeroplano», una síntesis de una carrera que reunió formación técnica, vuelo de exhibición e intermediación industrial.
 
-Su trayectoria recuerda el carácter internacional de aquel pionerismo: se formó en Francia, llevó el Farman a las exhibiciones españolas y prolongó su relación con el vuelo en México. El camino abierto por los primeros pilotos titulados forma parte del trasfondo de figuras y hitos posteriores de la aviación española, como <a href="https://www.efemeridesdeaviacion.com/nacimiento/1904/05/04/nacimiento-joaquin-garcia-morato.html" style="color: #315fea; text-decoration: none;">Joaquín García-Morato</a>, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1913/03/31/nacimiento-maria-josep-colomer.html" style="color: #315fea; text-decoration: none;">Maria Josep Colomer</a> y el <a href="https://www.efemeridesdeaviacion.com/evento/1926/02/10/vuelo-historico-plus-ultra.html" style="color: #315fea; text-decoration: none;">vuelo del Plus Ultra (1926)</a>. La fecha de su nacimiento evoca la trayectoria fundacional de quien encabezó la primera lista oficial española de pilotos de aeroplano.
+Su trayectoria recuerda el carácter internacional de aquel pionerismo: se formó en Francia, llevó el Farman a las exhibiciones españolas y prolongó su relación con el vuelo en México. El camino abierto por los primeros pilotos titulados forma parte del trasfondo de figuras y hitos posteriores de la aviación española, como Joaquín García-Morato, Maria Josep Colomer y el vuelo del Plus Ultra (1926). La fecha de su nacimiento evoca la trayectoria fundacional de quien encabezó la primera lista oficial española de pilotos de aeroplano.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://dbe.rah.es/biografias/45322/benito-loygorri-y-pimentel" style="color: #315fea; text-decoration: none;">Real Academia de la Historia: «Benito Loygorri y Pimentel»</a>.</li>
@@ -100,16 +96,11 @@ Su trayectoria recuerda el carácter internacional de aquel pionerismo: se form�
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
-<div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> Las fuentes sitúan en septiembre y octubre de 1910 el concurso de San Sebastián, donde Loygorri realizó los primeros vuelos de un piloto español en territorio nacional. Las actividades de Getafe, Ciudad Lineal, Cuatro Vientos, Badajoz y Lugo corresponden, en cambio, a 1911. También difieren en la descripción administrativa de la credencial: la Real Academia de la Historia la presenta como expedida por la FAI, mientras que <em>La Conquista del Aire</em> señala que el Real Aero Club de España, autorizado por aquella federación, otorgó el brevet. Todas coinciden en la fecha —30 de agosto de 1910— y en su condición de título número 1 de España.</p>
-</div>
-
-<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
-
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-29 16:35:10 CST
-- **Fuentes primarias/institucionales consultadas:** Real Academia de la Historia, Biblioteca Nacional de España, Museo ABC / Aena / Iberia, Fundación ENAIRE y Biblioteca Municipal de San Sebastián.  
-- **Fuentes secundarias de contraste:** El Correo Gallego y La Conquista del Aire.  
-- **Discrepancias resueltas:** Se separó la cronología del concurso de San Sebastián (septiembre-octubre de 1910) de los eventos españoles documentados para 1911; se explicitó la diferencia entre las formulaciones publicadas sobre la expedición y la confirmación de la licencia.  
-- **Nivel de confianza:** Alto.  
-- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
+
+- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
+- **Fuentes primarias/institucionales consultadas:** Real Academia de la Historia, Biblioteca Nacional de España, Museo ABC / Aena / Iberia, Fundación ENAIRE y Biblioteca Municipal de San Sebastián.
+- **Fuentes secundarias de contraste:** El Correo Gallego y La Conquista del Aire.
+- **Discrepancias resueltas:** Se separó la cronología del concurso de San Sebastián (septiembre-octubre de 1910) de los eventos españoles documentados para 1911; se explicitó la diferencia entre las formulaciones publicadas sobre la expedición y la confirmación de la licencia. Todas coinciden en la fecha —30 de agosto de 1910— y en su condición de título número 1 de España.
+- **Nivel de confianza:** Alto.
+- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO].”

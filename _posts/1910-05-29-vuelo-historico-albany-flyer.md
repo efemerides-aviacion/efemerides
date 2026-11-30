@@ -8,7 +8,6 @@ pais: Estados Unidos
 operator: Glenn H. Curtiss
 excerpt: "Glenn Curtiss enlazó Albany y Nueva York el 29 de mayo de 1910 con su Albany Flyer y ganó el premio del New York World. La crónica contemporánea distingue 2 horas 32 minutos de vuelo de una hora de parada; las distancias publicadas varían."
 image: 1910-05-29-vuelo-historico-albany-flyer.webp
-
 ---
 
 <figure>
@@ -63,14 +62,13 @@ La prensa comparó la aeronave con trenes y barcos del Hudson, convirtiendo el d
 
 El siguiente orden sigue el despacho del San Francisco Call del 30 de mayo. Sus horas forman un cómputo coherente si se separan vuelo e interrupción.
 
-- **Preparativos al amanecer:** en Rensselaer Island se revisa el aparato. Curtiss utiliza prendas de protección y un chaleco de corcho, descritos por el museo.
-- **7:03:** parte hacia el sur.
-- **8:26 aproximadamente:** llega al área de Poughkeepsie tras 1 hora 23 minutos en el aire.
-- **Parada intermedia:** permanece alrededor de una hora en tierra.
-- **9:26:** vuelve a despegar. Storm King y West Point corresponden a este tramo posterior, no al recorrido inicial hasta la escala.
-- **Paso por Storm King:** una ráfaga provoca una pérdida brusca de altura y una inclinación peligrosa, que el aviador consigue corregir.
-- **10:35:** toma tierra dentro de los límites de Manhattan, después de cruzar Spuyten Duyvil. La suma arroja **3 horas 32 minutos transcurridos**, de los cuales **2 horas 32 minutos** corresponden a vuelo.
-- **Continuación:** el traslado a Governors Island es presentado por el periódico como un tramo posterior, con el premio ya ganado; no como una vuelta completa de celebración alrededor de Manhattan.
+- **29 de mayo de 1910, amanecer:** en Rensselaer Island se revisa el aparato. Curtiss utiliza prendas de protección y un chaleco de corcho, descritos por el museo.
+- **29 de mayo de 1910, 7:03:** parte hacia el sur.
+- **29 de mayo de 1910, 8:26 aproximadamente:** llega al área de Poughkeepsie tras 1 hora 23 minutos en el aire.
+- **29 de mayo de 1910, parada intermedia:** permanece alrededor de una hora en tierra.
+- **29 de mayo de 1910, 9:26:** vuelve a despegar. Storm King y West Point corresponden a este tramo posterior, no al recorrido inicial hasta la escala.
+- **29 de mayo de 1910, paso por Storm King:** una ráfaga provoca una pérdida brusca de altura y una inclinación peligrosa, que el aviador consigue corregir.
+- **29 de mayo de 1910, 10:35:** toma tierra dentro de los límites de Manhattan, después de cruzar Spuyten Duyvil. La suma arroja 3 horas 32 minutos transcurridos, de los cuales 2 horas 32 minutos corresponden a vuelo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -90,7 +88,7 @@ La hazaña no demostró una superioridad universal de los alerones ni inauguró 
 
 La exhibición dedicada al Albany Flyer en Hammondsport conserva el episodio dentro de la trayectoria del constructor. Las fotografías y la prensa permiten examinar decisiones prácticas, como prever un amerizaje, sin atribuir al aparato capacidades que no poseía.
 
-La <a href="https://www.efemeridesdeaviacion.com/evento/1911/01/30/amerizaje-rescate-de-mccurdy-y-aeronave.html" style="color: #315fea; text-decoration: none;">tentativa de McCurdy entre Florida y Cuba y su rescate</a> ofrece otro episodio para estudiar ese problema. La semejanza entre biplanos y dispositivos de flotación no demuestra que se tratara del mismo ejemplar ni permite reconstruir el destino final del original sin documentación adicional.
+La tentativa de McCurdy entre Florida y Cuba y su rescate ofrece otro episodio para estudiar ese problema. La semejanza entre biplanos y dispositivos de flotación no demuestra que se tratara del mismo ejemplar ni permite reconstruir el destino final del original sin documentación adicional.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -116,9 +114,9 @@ La <a href="https://www.efemeridesdeaviacion.com/evento/1911/01/30/amerizaje-res
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-02 14:43:30 CST
+- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** San Francisco Call (1910); Curtiss Museum; Library of Congress.
 - **Fuentes secundarias de contraste:** No necesarias para el núcleo del relato.
 - **Discrepancias resueltas:** Distancia y horas publicadas: variantes atribuidas; separación entre tiempo de vuelo y transcurrido.
-- **Nivel de confianza:** Alto
+- **Nivel de confianza:** Alto.
 - **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».
