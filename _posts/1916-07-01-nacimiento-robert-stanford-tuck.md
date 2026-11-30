@@ -12,7 +12,7 @@ image: 1916-07-01-nacimiento-robert-stanford-tuck.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1916-07-01-nacimiento-robert-stanford-tuck.webp" alt="Robert Stanford Tuck en la cabina de un Hurricane del Escuadrón 257, Coltishall, enero de 1941">
-  <figcaption class="post-caption">Robert Stanford Tuck en la cabina de un Hurricane I del Escuadrón 257, Coltishall, enero de 1941. Fuente: Commons, fotografía IWM CH 1934 (dominio público).</figcaption>
+  <figcaption class="post-caption">Robert Stanford Tuck en la cabina de un Hurricane I del Escuadrón 257, Coltishall, enero de 1941. Detalle de la fotografía IWM CH 1934, reproducida en <a href="https://commons.wikimedia.org/wiki/File:Robert_Stanford_Tuck,_Royal_Air_Force_(RAF)_fighter_pilot_in_a_Hawker_Hurricane_of_No._257_Squadron_RAF,_circa_1941.jpg" style="color: #315fea; text-decoration: none;">Commons</a> con indicación de dominio público por expiración del copyright de la Corona.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">

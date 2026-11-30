@@ -12,7 +12,7 @@ image: 1918-05-15-servicio-regular-correo-aereo-usa.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1918-05-15-servicio-regular-correo-aereo-usa.webp" alt="Teniente George Boyle en Curtiss JN-4HM S.C. 38262, vuelo inaugural del correo aéreo, 15 de mayo de 1918">
-  <figcaption class="post-caption">El Segundo Teniente George Leroy Boyle despega en el Curtiss JN-4HM S.C. 38262 el 15 de mayo de 1918. Fuente: Smithsonian Institution / This Day in Aviation.</figcaption>
+  <figcaption class="post-caption">El Segundo Teniente George Leroy Boyle despega en el Curtiss JN-4HM S.C. 38262 el 15 de mayo de 1918. Fuente: <a href="https://www.thisdayinaviation.com/15-may-1918-2/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

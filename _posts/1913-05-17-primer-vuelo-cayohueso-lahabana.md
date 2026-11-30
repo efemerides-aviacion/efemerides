@@ -12,7 +12,7 @@ image: 1913-05-17-primer-vuelo-cayohueso-lahabana.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1913-05-17-primer-vuelo-cayohueso-lahabana.webp" alt="Retrato de Domingo Rosillo, aviador cubano que cruzó el estrecho de Florida en 1913">
-  <figcaption class="post-caption">Domingo Rosillo del Toro, retrato del aviador cubano que cruzó el estrecho de Florida en 1913. Fuente: Fotos de La Habana.</figcaption>
+  <figcaption class="post-caption">Domingo Rosillo del Toro, retrato del aviador cubano que cruzó el estrecho de Florida en 1913. Fuente: <a href="https://filateliadecuba.com/los-sobres-de-primeros-vuelos-perdidos-de-cuba-el-vuelo-de-key-west-a-la-habana-de-1913/" style="color: #315fea; text-decoration: none;">Filatelia de Cuba</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

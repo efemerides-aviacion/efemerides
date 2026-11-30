@@ -12,7 +12,7 @@ image: 1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp" alt="Capitán Diego Aracena en la carlinga de su biplano DH-9 durante el raid Santiago-Río de Janeiro, 1922">
-  <figcaption class="post-caption">El Capitán Diego Aracena Aguilar en la carlinga de su DH-9, tarjeta postal de 1922 con autógrafo del piloto. Fuente: Biblioteca Nacional Digital de Chile.</figcaption>
+  <figcaption class="post-caption">El Capitán Diego Aracena Aguilar en la carlinga de su DH-9, tarjeta postal de 1922 con autógrafo del piloto. Fuente: <a href="https://www.bibliotecanacionaldigital.gob.cl/bnd/629/w3-article-614135.html" style="color: #315fea; text-decoration: none;">Biblioteca Nacional Digital de Chile</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

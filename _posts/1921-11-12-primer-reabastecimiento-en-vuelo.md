@@ -12,7 +12,7 @@ image: 1921-11-12-primer-reabastecimiento-en-vuelo.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1921-11-12-primer-reabastecimiento-en-vuelo.webp" alt="Wesley May pasando de un biplano a otro con un recipiente de gasolina, Long Beach, 1921">
-  <figcaption class="post-caption">Wesley May, acróbata que participó en la demostración de reabastecimiento manual en vuelo, Long Beach, noviembre de 1921. Fuente: archivo histórico de aviación.</figcaption>
+  <figcaption class="post-caption">Wesley May, acróbata que participó en la demostración de reabastecimiento manual en vuelo, Long Beach, noviembre de 1921. Detalle de la fotografía IWM CH 1934, reproducida en <a href="https://commons.wikimedia.org/wiki/File:AL77A-052_Frank_Hawks_(14521005115).jpg" style="color: #315fea; text-decoration: none;">Archivo del San Diego Air & Space Museum</a>; sin restricciones conocidas.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
