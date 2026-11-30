@@ -27,7 +27,7 @@ image: 1913-05-17-primer-vuelo-cayohueso-lahabana.webp
 ## Datos verificados del evento
 
 - **Fecha:** 17 de mayo de 1913.
-- **Aviador:** Domingo Rosillo del Toro.
+- **Aviador:** <a href="https://www.efemeridesdeaviacion.com/nacimiento/1878/12/08/nacimiento-domingo-rosillo-del-toro.html" style="color: #315fea; text-decoration: none;">Domingo Rosillo del Toro</a>.
 - **Origen:** Cayo Hueso, Florida, Estados Unidos.
 - **Destino:** La Habana, Cuba; aterrizaje en Camp Columbia según la crónica contemporánea.
 - **Distancia publicada:** unas 90 millas, aproximadamente 145 km.
