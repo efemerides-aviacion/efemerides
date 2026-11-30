@@ -12,7 +12,7 @@ image: 1949-09-30-culminacion-oficial-del-puente-aereo-de-berlin.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1949-09-30-culminacion-oficial-del-puente-aereo-de-berlin.webp" alt="Ciudadanos berlineses y niños sobre escombros observan la aproximación de un avión de transporte C-54 en Tempelhof durante el Puente Aéreo de Berlín">
-  <figcaption class="post-caption">Pobladores berlineses congregados junto al cartel de señalamiento del aeródromo de Berlín-Tempelhof mientras contemplan el vuelo a baja altura antes del aterrizaje de un cuatrimotor Douglas C-54 Skymaster cargado de víveres durante las operaciones del histórico puente aéreo. Registro gráfico aerotáctico estadounidense (USAF) / <a href="https://commons.wikimedia.org/wiki/File:Germans-airlift-1948.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a> / Fondo documental custodiado en Washington por la Biblioteca del Congreso (acervo federal libre de derechos).</figcaption>
+  <figcaption class="post-caption">Berlineses en Tempelhof observan un Douglas C-54 Skymaster del Puente Aéreo de Berlín, 1948-1949. Foto: USAF / <a href="https://commons.wikimedia.org/wiki/File:Germans-airlift-1948.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -66,7 +66,7 @@ La iniciativa personal del Teniente Gail Halvorsen, quien comenzó en julio de 1
 - **15 de octubre de 1948:** se constituye la Combined Airlift Task Force (CALTF) al mando del Mayor General William H. Tunner, veterano del puente aéreo del Himalaya («la Joroba»), quien implanta la regla de una única aproximación por aparato: todo piloto que frustrara el aterrizaje en Berlín debía regresar con su carga a Alemania Occidental para no interrumpir la cadena.
 - **15–16 de abril de 1949:** durante el llamado «Desfile de Pascua» (*Easter Parade*), los transportes aliados baten el récord diario al entregar 12.941 toneladas de carbón en 1.398 vuelos a lo largo de veinticuatro horas sin un solo accidente.
 - **12 de mayo de 1949:** a las 00:01 horas la Unión Soviética levanta el bloqueo terrestre al comprobar que el puente aéreo superaba ya el tonelaje previo por ferrocarril, pero las potencias occidentales mantienen los vuelos para acumular existencias de seguridad.
-- **30 de septiembre de 1949:** a las 20:30 horas toma tierra en Berlín-Tempelhof el último C-54 de la Operación Vittles con diez toneladas de carbón, cerrando oficialmente quince meses de puente aéreo.
+- **30 de septiembre de 1949:** a las 20:30 horas aterriza en Berlín-Tempelhof el último C-54 de la Operación Vittles con diez toneladas de carbón, cerrando oficialmente quince meses de puente aéreo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 

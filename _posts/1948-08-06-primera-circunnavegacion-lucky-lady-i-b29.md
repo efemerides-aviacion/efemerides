@@ -12,7 +12,7 @@ image: 1948-08-06-primera-circunnavegacion-lucky-lady-i-b29.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1948-08-06-primera-circunnavegacion-lucky-lady-i-b29.webp" alt="La tripulación completa del bombardero Boeing B-29 Lucky Lady posa en dos filas ante el morro del aparato, con el nombre pintado en grandes letras sobre el fuselaje">
-  <figcaption class="post-caption">La tripulación al completo del Boeing B-29A-75-BN <em>Lucky Lady</em>, número de serie 44-62314, del 63.º Escuadrón de Bombardeo, 43.º Grupo de Bombardeo, ante el morro del aparato en 1948. El Teniente Arthur M. Neal fue su piloto durante la vuelta al mundo. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Lucky_Lady_I_crew.jpg" style="color: #315fea; text-decoration: none;">U.S. Air Force, dominio público</a>.</figcaption>
+  <figcaption class="post-caption">B-29A «Lucky Lady» (44-62314), Boeing Superfortress de la primera circunnavegación aérea, 1948. Fotografía histórica del avión y su tripulación. Fuente: <a href="https://wingnet.org/rtw/RTW003L.HTM" style="color: #315fea; text-decoration: none;">wingnet.org, dominio público</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -66,7 +66,7 @@ El viaje se desarrolló en sentido oeste-este y sufrió dos retrasos imprevistos
 - **27 de julio de 1948 (19:00 hora local):** poco después de despegar de Khormaksar rumbo a Ceilán, el *Pride of Tucson* penetra en una célula tormentosa nocturna, pierde el control y se estrella en aguas del golfo de Adén; un pescador árabe rescata al único superviviente, el Sargento Primero Gustafson, mientras perece el resto de la dotación incluido el Teniente Coronel Pulliam.
 - **28–29 de julio de 1948:** enterados de la desaparición del tercer aparato, los otros dos bombarderos suspenden la etapa durante veinticuatro horas y el día 29 reanudan el itinerario hacia Negombo (Ceilán) y Clark Field (Filipinas).
 - **Principios de agosto de 1948:** la formación completa los saltos del Pacífico septentrional a través de Yokota (Japón) y Elmendorf (Alaska).
-- **6 de agosto de 1948:** ambos aviones toman tierra en Davis-Monthan tras quince días de viaje.
+- **6 de agosto de 1948:** ambos aviones aterrizan en Davis-Monthan tras quince días de viaje.
 - **19 de enero y 2 de marzo de 1949:** el jefe del Estado Mayor de la USAF, General Hoyt S. Vandenberg, ordena repetir la circunnavegación sin tocar tierra; seis semanas después, el Boeing B-50A *Lucky Lady II* del mismo 43.º Grupo culmina en 94 horas y 1 minuto <a href="https://www.efemeridesdeaviacion.com/evento/1949/03/02/primera-circunnavegacion-alrededor-del-mundo.html" style="color: #315fea; text-decoration: none;">la primera circunnavegación aérea sin escalas de la historia</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

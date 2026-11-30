@@ -12,7 +12,7 @@ image: 1947-06-18-accidente-vuelo-121-pan-american-desierto-sirio.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1947-06-18-accidente-vuelo-121-pan-american-desierto-sirio.webp" alt="Lockheed L-049 Constellation de Pan American">
-  <figcaption class="post-caption">Un Lockheed L-049 Constellation, similar al NC88845 "Clipper Eclipse" de Pan American World Airways. El avión se estrelló en el desierto sirio el 18 de junio de 1947. Fuente: dominio público / Pan Am historical archives.</figcaption>
+  <figcaption class="post-caption">Lockheed L-049 Constellation similar al NC88845 «Clipper Eclipse» de Pan Am, estrellado en el desierto sirio el 18 de junio de 1947. Foto: <a href="https://www.thisdayinaviation.com/3-february-1946/" style="color: #315fea; text-decoration: none;">dominio público / Pan Am archives</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
@@ -62,7 +62,7 @@ La secuencia del accidente y del rescate se desarrolló entre la tarde del 18 y 
 - **Principios de junio de 1947:** durante las etapas iniciales del servicio desde Nueva York, el motor n.º 2 del *Clipper Eclipse* requiere el cambio del cilindro n.º 18 en Gander (Terranova) y la corrección de una pérdida hidráulica en Roma.
 - **18 de junio de 1947, 15:37 UTC:** el vuelo 121 despega de Karachi rumbo a Estambul con veintiséis pasajeros y diez tripulantes.
 - **Unas cinco horas después del despegue:** falla el balancín de escape del cilindro n.º 18 del motor n.º 1 por fatiga del metal; Roddenberry, que había subido a conversar con la tripulación de cabina, colabora en la parada del propulsor y en el abanderamiento (*feathering*) de su hélice.
-- **Tramo sobre Irak y Siria:** el Capitán Hart decide proseguir hacia Estambul con tres motores en lugar de regresar o tomar tierra en un aeródromo británico intermedio, lo que obliga a exigir potencia elevada a los tres Wright R-3350 restantes y eleva su temperatura.
+- **Tramo sobre Irak y Siria:** el Capitán Hart decide proseguir hacia Estambul con tres motores en lugar de regresar o aterrizar en un aeródromo británico intermedio, lo que obliga a exigir potencia elevada a los tres Wright R-3350 restantes y eleva su temperatura.
 - **23:30–23:37 UTC:** salta la alarma de incendio en el motor n.º 2 al fallar su cojinete de empuje e intentarse el abanderamiento de la hélice; los extintores no logran apagar el magnesio en ignición y, unos siete minutos más tarde, el motor ardiente se desprende del ala izquierda, dañando los conductos eléctricos e hidráulicos.
 - **23:40 UTC:** sin potencia suficiente para mantener el vuelo hasta la pista militar de Deir ez-Zor, Hart intenta un aterrizaje nocturno con el tren recogido sobre el desierto a 6,4 km de Mayadin; la semiala izquierda toca el terreno, el aparato gira 180 grados, se parte e incendia de inmediato.
 - **Madrugada y mañana del 19 de junio de 1947:** pese a sufrir la fractura de dos costillas en el choque, Roddenberry —junto al sobrecargo Anthony Volpe y la azafata Jane Bray— penetra repetidamente en el fuselaje en llamas para extraer pasajeros (entre ellos la maharaní de Phaltan), organiza los primeros auxilios, contiene a saqueadores locales y al amanecer camina siguiendo el tendido telegráfico hasta Mayadin para dar aviso telefónico; al mediodía, efectivos del ejército sirio y aeronaves de socorro evacúan a los supervivientes al hospital de Deir ez-Zor y luego a Beirut.

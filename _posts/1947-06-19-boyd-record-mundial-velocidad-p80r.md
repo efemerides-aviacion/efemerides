@@ -12,7 +12,7 @@ image: 1947-06-19-boyd-record-mundial-velocidad-p80r.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1947-06-19-boyd-record-mundial-velocidad-p80r.webp" alt="Lockheed P-80R Shooting Star en vuelo">
-  <figcaption class="post-caption">El Lockheed P‑80R Shooting Star sobrevolando una estación de cronometraje en Muroc Army Air Field (California), donde el 19 de junio de 1947 el Coronel Albert Boyd estableció un nuevo récord mundial de velocidad de 623,753 mph; fuente: U.S. Air Force.</figcaption>
+  <figcaption class="post-caption">Lockheed P‑80R Shooting Star (único construido), National Museum of the USAF. Récord mundial de velocidad de Albert Boyd en 1947. Fuente: <a href="https://davidpride.com/Air_WP/WP7_256.htm" style="color: #315fea; text-decoration: none;">U.S. Air Force</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -62,7 +62,7 @@ La consecución del récord de junio de 1947 culminó tres años de perfeccionam
 - **8 de enero de 1944:** Milo Burcham realiza en Muroc el <a href="https://www.efemeridesdeaviacion.com/evento/1944/01/08/primer-vuelo-lockheed-p80.html" style="color: #315fea; text-decoration: none;">primer vuelo del prototipo XP-80 *Lulu-Belle*</a>, punto de partida de la familia Shooting Star.
 - **26 de enero de 1946:** el Coronel William H. Councill <a href="https://www.efemeridesdeaviacion.com/evento/1946/01/26/primer-record-transcontinental-p80-councill.html" style="color: #315fea; text-decoration: none;">cruza sin escalas Estados Unidos en un P-80A</a> entre Long Beach y Nueva York invirtiendo cuatro horas y trece minutos de vuelo continuo.
 - **Septiembre–octubre de 1946:** tras la marca británica de 615,78 mph del Gloster Meteor F.4, la célula 44-85200 se modifica por primera vez como avión de récord, pero las turbulencias y la falta de empuje adicional impiden batir el registro por el margen reglamentario.
-- **Invierno de 1946–primavera de 1947:** Lockheed instala el motor Allison J33 mejorado con inyección de agua-metanol y el nuevo perfil alar de cuerda extendida bajo la designación P-80R; antes de la tentativa oficial, la rotura de un conducto de refrigeración en un vuelo previo llena la cabina de humo denso y obliga a Boyd a tomar tierra a ciegas en el lago seco.
+- **Invierno de 1946–primavera de 1947:** Lockheed instala el motor Allison J33 mejorado con inyección de agua-metanol y el nuevo perfil alar de cuerda extendida bajo la designación P-80R; antes de la tentativa oficial, la rotura de un conducto de refrigeración en un vuelo previo llena la cabina de humo denso y obliga a Boyd a aterrizar a ciegas en el lago seco.
 - **19 de junio de 1947:** aprovechando las temperaturas superiores a 35 °C a ras del desierto —que elevan la velocidad del sonido y retrasan la aparición de ondas de choque—, Boyd ejecuta a menos de 75 pies sobre el suelo las cuatro pasadas cronometradas sobre el tramo de tres kilómetros y fija una media oficial de 623,73 mph (superando por primera vez los 1.000 km/h).
 - **20 de agosto de 1947 y septiembre de 1948:** el reactor naval Douglas D-558-1 Skystreak rebasa la marca de Muroc dos meses después (640,66 mph), y en septiembre de 1948 el propio Boyd alcanza 670,98 mph (1.079,8 km/h) a los mandos de un North American F-86A Sabre de ala en flecha.
 
