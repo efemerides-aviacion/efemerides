@@ -12,7 +12,7 @@ image: 1922-10-17-primer-despegue-portaviones-langley-ve-7-griffin.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1922-10-17-primer-despegue-portaviones-langley-ve-7-griffin.webp" alt="Un Vought VE-7 se aproxima a la cubierta de vuelo del portaviones USS Langley en 1922, con el oficial de señales de apontaje a la vista">
-  <figcaption class="post-caption">Un Vought VE-7 se aproxima a la cubierta de vuelo del USS Langley (CV-1) en 1922; abajo, en el extremo de la cubierta, el oficial de señales que guiaba las tomas. Fotografía de la Armada de los Estados Unidos, en dominio público, vía <a href="https://commons.wikimedia.org/wiki/File:Vought_VE-7_approaching_USS_Langley_(CV-1),_in_1922.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
+  <figcaption class="post-caption">Un Vought VE-7 se aproxima a la cubierta del USS Langley en 1922, con el oficial de señales de apontaje a la vista. Foto: Armada de EE.UU., vía <a href="https://commons.wikimedia.org/wiki/File:Vought_VE-7_approaching_USS_Langley_(CV-1),_in_1922.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -42,7 +42,7 @@ image: 1922-10-17-primer-despegue-portaviones-langley-ve-7-griffin.webp
 
 ### Entorno social
 
-<p>La aviación naval británica había convertido cruceros de batalla en buques con cubierta de vuelo durante la Primera Guerra Mundial, y el 2 de agosto de 1917 el Capitán de Corbeta Edwin Dunning tomó cubierta con un Sopwith Pup en el HMS Furious, que navegaba: <a href="https://www.efemeridesdeaviacion.com/evento/1917/08/02/primer-apontaje-buque-movimiento.html" style="color: #315fea; text-decoration: none;">el primer apontaje de la historia sobre un buque en movimiento</a>. Murió días después, en su tercer intento.</p>
+<p>La aviación naval británica había convertido cruceros de batalla en buques con cubierta de vuelo durante la Primera Guerra Mundial, y el 2 de agosto de 1917 el Capitán de Corbeta Edwin Dunning aterrizó con un Sopwith Pup en el HMS Furious, que navegaba: <a href="https://www.efemeridesdeaviacion.com/evento/1917/08/02/primer-apontaje-buque-movimiento.html" style="color: #315fea; text-decoration: none;">el primer apontaje de la historia sobre un buque en movimiento</a>. Murió días después, en su tercer intento.</p>
 <p>La Armada estadounidense se había limitado a plataformas provisionales sobre cruceros y acorazados. La conversión del carbonero <em>Jupiter</em> respondió a esa presión: el Tratado Naval de Washington dejó libres los cascos del <em>Lexington</em> y del <em>Saratoga</em>, y el <em>Langley</em> quedó como banco de pruebas de los procedimientos que aquellos estrenarían.</p>
 
 ### Entorno tecnológico
@@ -59,7 +59,7 @@ image: 1922-10-17-primer-despegue-portaviones-langley-ve-7-griffin.webp
 
 ## Desarrollo Cronológico
 
-- **14 de noviembre de 1910:** Eugene Ely despega desde una plataforma de madera instalada en el crucero USS Birmingham, en Hampton Roads; dos meses después toma cubierta sobre el USS Pennsylvania, fondeado en la bahía de San Francisco.
+- **14 de noviembre de 1910:** Eugene Ely despega desde una plataforma de madera instalada en el crucero USS Birmingham, en Hampton Roads; dos meses después apontó sobre el USS Pennsylvania, fondeado en la bahía de San Francisco.
 - **2 de agosto de 1917:** el británico Edwin Dunning consigue posarse sobre la cubierta del HMS Furious mientras el buque navegaba, el primero que lo logra así; morirá días más tarde, al intentarlo por tercera vez.
 - **Marzo de 1920 — 20 de marzo de 1922:** el carbonero USS Jupiter entra en el astillero de Norfolk; se le retiran las tolvas, se le instalan la cubierta corrida, el ascensor y la catapulta, y en la primavera de 1920 es rebautizado USS Langley y clasificado CV-1. El 20 de marzo de 1922 es rearmado con el Comandante Kenneth Whiting al mando.
 - **Primavera y verano de 1922:** en Hampton Roads y a bordo se prueban los cables de detención lastrados de través; la configuración que queda instalada combina cables transversales con pesas y cables longitudinales para mantener el avión en línea.

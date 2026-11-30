@@ -12,7 +12,7 @@ image: 1935-07-30-frank-akers-apontaje-ciego-langley.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1935-07-30-frank-akers-apontaje-ciego-langley.webp" alt="Berliner-Joyce OJ-2 con capota retráctil sobre la cabina trasera">
-  <figcaption class="post-caption">El Berliner-Joyce OJ-2 con matrícula BuNo. 9204 y capota retráctil sobre la cabina trasera, configuración empleada por el Teniente Frank Peak Akers en el experimento de apontaje por instrumentos de 1935. La imagen no muestra el instante del apontaje sobre el USS Langley. Fuente: <a href="https://www.thisdayinaviation.com/30-july-1935/screen-shot-2019-07-29-at-21-56-12/" style="color: #315fea; text-decoration: none;">This Day in Aviation / U.S. Navy</a>.</figcaption>
+  <figcaption class="post-caption">Berliner-Joyce OJ-2 BuNo. 9204 con capota retráctil, configuración del apontaje a ciegas de Akers (1935). Fuente: <a href="https://www.thisdayinaviation.com/30-july-1935/screen-shot-2019-07-29-at-21-56-12/" style="color: #315fea; text-decoration: none;">This Day in Aviation / U.S. Navy</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -20,7 +20,7 @@ image: 1935-07-30-frank-akers-apontaje-ciego-langley.webp
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
 <p>El 30 de julio de 1935, el Teniente Frank Peak Akers de la Armada de los Estados Unidos realizó el primer apontaje «a ciegas» de la historia sobre un portaaviones. A bordo de un Berliner-Joyce OJ-2 con la cabina cubierta por una capota, despegó de la Estación Aeronaval de San Diego, localizó al USS Langley en el Pacífico y aterrizó sobre su cubierta sin referencias visuales exteriores.</p>
-<p>El experimento demostró que un avión podía aproximarse y tomar cubierta mediante instrumentos, radioayudas y cables de detención incluso cuando el piloto no podía ver el portaaviones. El logro abrió el camino a las operaciones aeronavales en condiciones de niebla, noche o visibilidad reducida.</p>
+<p>El experimento demostró que un avión podía aproximarse y aterrizar mediante instrumentos, radioayudas y cables de detención incluso cuando el piloto no podía ver el portaaviones. El logro abrió el camino a las operaciones aeronavales en condiciones de niebla, noche o visibilidad reducida.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

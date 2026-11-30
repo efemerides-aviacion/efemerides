@@ -12,7 +12,7 @@ image: 1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp" alt="La tripulación de Iberia y el Douglas DC-4 en el aeropuerto de Madrid-Barajas antes del despegue inaugural hacia Buenos Aires, septiembre de 1946">
-  <figcaption class="post-caption">La tripulación del primer vuelo trasatlántico de Iberia ante el Douglas DC-4 en el aeropuerto de Madrid-Barajas, septiembre de 1946; el grupo incluye a las cuatro primeras azafatas en la historia de la aviación comercial española. Fotografía: <a href="https://www.clarin.com/viajes/madrid-buenos-aires-36-horas-4-escalas-primer-vuelo-transatlantico-iberia-hace-75-anos_0_3YAtmfaBp.html" style="color: #315fea; text-decoration: none;">Iberia Líneas Aéreas de España, vía Clarín</a> (colección histórica de Iberia / dominio público).</figcaption>
+  <figcaption class="post-caption">Tripulación del primer vuelo transatlántico de Iberia ante el DC-4 en Madrid-Barajas, septiembre de 1946, con las cuatro primeras azafatas. Foto: <a href="https://www.clarin.com/viajes/madrid-buenos-aires-36-horas-4-escalas-primer-vuelo-transatlantico-iberia-hace-75-anos_0_3YAtmfaBp.html" style="color: #315fea; text-decoration: none;">Iberia, vía Clarín</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -64,7 +64,7 @@ La travesía de septiembre de 1946 introdujo en España la profesión de azafata
 - **Enero de 1945:** la compañía firma en Estados Unidos la compra de cuatro cuatrimotores Douglas DC-4 destinados a las rutas transoceánicas.
 - **Julio de 1946:** aterriza en Barajas el primer DC-4 de la serie, matriculado inicialmente EC-DAB (posteriormente rematriculado EC-ACD).
 - **22 de septiembre de 1946:** despega de Madrid el vuelo inaugural hacia Sudamérica bajo el mando de Ansaldo y Rein Loring, con pasaje oficial, técnicos de vuelo y el nuevo cuerpo de auxiliares de cabina.
-- **22–24 de septiembre de 1946:** el aparato realiza escala y pernocte en Villa Cisneros, cruza el Atlántico Sur hasta Natal, prosigue a Río de Janeiro y toma tierra en Morón (Buenos Aires) tras 36 horas de itinerario total.
+- **22–24 de septiembre de 1946:** el aparato realiza escala y pernocte en Villa Cisneros, cruza el Atlántico Sur hasta Natal, prosigue a Río de Janeiro y aterriza en Morón (Buenos Aires) tras 36 horas de itinerario total.
 - **15 de octubre de 1946:** entra en vigor el calendario comercial regular de pasaje y correo con frecuencia decenal (línea 1215), incorporando la escala de Montevideo antes de rendir viaje en la capital argentina.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

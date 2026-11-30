@@ -12,14 +12,14 @@ image: 1930-09-02-primer-vuelo-sin-escalas-paris-nueva-york.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1930-09-02-primer-vuelo-sin-escalas-paris-nueva-york.webp" alt="Dieudonné Costes junto al fuselaje rojo del Breguet 19 Super Bidon Point d'Interrogation">
-  <figcaption class="post-caption">El aviador Dieudonné Costes ante el fuselaje del Breguet 19 Super Bidon «Point d'Interrogation» (matrícula F-AIRR) el 23 de agosto de 1930, pocos días antes de iniciar el raid París–Nueva York. Fotografía original en color (procedimiento de los hermanos Gorsky), colección particular. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Costes_devant_le_Point_d%27Interrogation.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, dominio público (CC0).</figcaption>
+  <figcaption class="post-caption">Dieudonné Costes ante el fuselaje del Breguet 19 «Point d'Interrogation» (F-AIRR), 23 de agosto de 1930, víspera del raid París–Nueva York. Foto: <a href="https://commons.wikimedia.org/wiki/File:Dieudonn%C3%A9_Costes_devant_le_Point_d%27Interrogation.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, CC0.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 2 de septiembre de 1930, el biplano Breguet 19 Super Bidon «Point d'Interrogation» tomó tierra en Curtiss Field (Valley Stream, Long Island) a las 19:12 hora local de Nueva York (23:12 GMT), pilotado por Dieudonné Costes y navegado por Maurice Bellonte. Habían despegado de París-Le Bourget a las 09:58 GMT del 1 de septiembre y completaron en 37 horas y 18 minutos la primera travesía transatlántica directa y sin escalas, de este a oeste, entre París y Nueva York.</p>
+<p>El 2 de septiembre de 1930, el biplano Breguet 19 Super Bidon «Point d'Interrogation» aterrizó en Curtiss Field (Valley Stream, Long Island) a las 19:12 hora local de Nueva York (23:12 GMT), pilotado por Dieudonné Costes y navegado por Maurice Bellonte. Habían despegado de París-Le Bourget a las 09:58 GMT del 1 de septiembre y completaron en 37 horas y 18 minutos la primera travesía transatlántica directa y sin escalas, de este a oeste, entre París y Nueva York.</p>
 <p>La tripulación francesa venció el desafío más exigente de la aviación intercontinental de entreguerras: volar contra los vientos dominantes del Atlántico Norte, barrera que en mayo de 1927 se había cobrado la vida de Charles Nungesser y François Coli a bordo de <em>L'Oiseau Blanc</em>. Más de 25.000 personas, con Charles Lindbergh a la cabeza en la pista, recibieron a los aviadores galos tras unos 6.200 km de nieblas sobre Terranova y tormentas en Nueva Escocia.</p>
 </div>
 
