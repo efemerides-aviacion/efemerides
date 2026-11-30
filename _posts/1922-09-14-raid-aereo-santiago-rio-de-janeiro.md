@@ -11,21 +11,22 @@ image: 1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp" alt="El Capitán Diego Aracena en la carlinga de su biplano DH-9 durante el raid Santiago-Río de Janeiro, en una tarjeta postal de 1922 con su autógrafo">
-  <figcaption class="post-caption">El Capitán Diego Aracena Aguilar en la carlinga de su biplano DH-9, en una tarjeta postal de época con la leyenda «Raid aéreo Santiago-Rio-Janeiro, Setiembre de 1922» y el autógrafo del piloto. La imagen corresponde al protagonista y su aparato durante la campaña del raid, no al instante del aterrizaje en Ubatuba. Fuente: <a href="https://www.bibliotecanacionaldigital.gob.cl/bnd/629/w3-article-614135.html" style="color: #315fea; text-decoration: none;">Biblioteca Nacional Digital de Chile</a>.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp" alt="Capitán Diego Aracena en la carlinga de su biplano DH-9 durante el raid Santiago-Río de Janeiro, 1922">
+  <figcaption class="post-caption">El Capitán Diego Aracena Aguilar en la carlinga de su DH-9, tarjeta postal de 1922 con autógrafo del piloto. Fuente: Biblioteca Nacional Digital de Chile.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 14 de septiembre de 1922, el DH-9 «Ferroviario» salió de Santos hacia Río de Janeiro, última etapa en avión chileno del raid iniciado el 29 de agosto. La bruma y el viento contrario obligaron al Capitán Diego Aracena a aterrizar en Ubatuba; una rueda se hundió en la arena y el aparato capotó, sin heridos. Era el primer avión que tomaba tierra allí.</p>
+<p>El 14 de septiembre de 1922, el DH-9 «Ferroviario» salió de Santos hacia Río de Janeiro, última etapa en avión chileno del raid iniciado el 29 de agosto. La bruma y el viento contrario obligaron al Capitán Diego Aracena a aterrizar en Ubatuba; una rueda se hundió en la arena y el aparato capotó, sin heridos. Era el primer avión que aterrizaba allí.</p>
 <p>Aracena y Arturo Ricardo Seabrook llegaron a Río por mar, entregaron el saludo presidencial de Chile y el 25 de septiembre cerraron el itinerario con un hidroavión brasileño. El viaje por cuatro países quedó como el primer raid militar chileno de largo alcance.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
+
 - **Fechas:** salida de Santiago el 29 de agosto; incidente de Ubatuba el 14 de septiembre; cierre en Río de Janeiro el día 25.
 - **Tripulación:** Capitán Diego Aracena Aguilar y el ingeniero mecánico Arturo Ricardo Seabrook. El segundo DH-9, «Talca», llevaba al Capitán Federico Barahona Walton y al Sargento Manuel Barahona.
 - **Aeronaves:** «Ferroviario» y «Talca», del servicio militar chileno; para el cierre se empleó el Curtiss HS-2L n.º 11 de la Marina brasileña.
@@ -39,11 +40,11 @@ image: 1922-09-14-raid-aereo-santiago-rio-de-janeiro.webp
 
 ## Contexto Histórico
 
-El ingeniero Ernesto Ried estudió la ruta y propuso dos máquinas de El Bosque para llevar al presidente Epitácio Pessoa una carta de Arturo Alessandri Palma por el centenario de la independencia de Brasil. El proyecto exigía cruzar los Andes y enlazar aeródromos precarios mediante apoyo telegráfico durante casi un mes de viaje por cuatro países.
+El ingeniero Ernesto Ried estudió la ruta y propuso dos máquinas de El Bosque para llevar al Presidente Epitácio Pessoa una carta de Arturo Alessandri Palma por el centenario de la independencia de Brasil. El proyecto exigía cruzar los Andes y enlazar aeródromos precarios mediante apoyo telegráfico durante casi un mes de viaje por cuatro países.
 
 ### Entorno social
 
-Río de Janeiro concentraba las celebraciones de 1922 y acababa de recibir a Gago Coutinho y Sacadura Cabral tras su <a href="https://www.efemeridesdeaviacion.com/evento/1922/06/17/primera-travesia-aerea-atlantico-sur.html" style="color: #315fea; text-decoration: none;">cruce aéreo del Atlántico meridional</a>. Chile quiso presentar su joven aviación en esa escena; las despedidas y recepciones en Santiago, Buenos Aires, Montevideo y Porto Alegre, seguidas por la prensa ilustrada, convirtieron el raid en espectáculo público.
+Río de Janeiro concentraba las celebraciones de 1922 y acababa de recibir a Gago Coutinho y Sacadura Cabral tras su cruce aéreo del Atlántico meridional. Chile quiso presentar su joven aviación en esa escena; las despedidas y recepciones en Santiago, Buenos Aires, Montevideo y Porto Alegre, seguidas por la prensa ilustrada, convirtieron el raid en espectáculo público.
 
 ### Entorno tecnológico
 
@@ -51,20 +52,18 @@ Los DH-9 eran biplanos abiertos de madera y tela, sin protección contra el frí
 
 ### Entorno cultural
 
-La misión prolongaba los cruces andinos de <a href="https://www.efemeridesdeaviacion.com/evento/1919/04/05/primera-doble-travesia-cordillera-andes.html" style="color: #315fea; text-decoration: none;">Armando Cortínez</a> y <a href="https://www.efemeridesdeaviacion.com/evento/1921/04/01/adrienne-bolland-cruza-los-andes.html" style="color: #315fea; text-decoration: none;">Adrienne Bolland</a>, posteriores al vuelo de Dagoberto Godoy de 1918. Postales autografiadas, los reportajes de Los Sports y el documental de Esteban Artuffo, filmado durante el trayecto, fijaron de inmediato su imagen pública.
+La misión prolongaba los cruces andinos de Armando Cortínez y Adrienne Bolland, posteriores al vuelo de Dagoberto Godoy de 1918. Postales autografiadas, los reportajes de Los Sports y el documental de Esteban Artuffo, filmado durante el trayecto, fijaron de inmediato su imagen pública.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
-- **26-29 de agosto:** Alessandri entrega la carta para Pessoa. El día 29, el «Ferroviario» despega a las 08:25 y el «Talca» cinco minutos después, escoltados por dos Avro 504. Cruzan por Las Cuevas; Aracena llega a Mendoza con congelación y principio de gangrena en un pie, mientras Barahona baja cerca de San Juan.
-- **1-2 de septiembre:** reanudan el viaje por Villa Mercedes. La niebla obliga a bajar en Castellanos, donde el «Talca» pierde el tren y daña fuselaje, alerón y hélice; sus ocupantes salen ilesos, pero solo continúa el «Ferroviario».
-- **3-8 de septiembre:** el «Ferroviario» alcanza El Palomar con Aracena todavía de muletas. Seabrook y Ried lo reparan; escoltas argentinas y uruguayas acompañan después el avance por Montevideo, Vergara y Pelotas hasta la recepción de Porto Alegre.
-- **9-13 de septiembre:** temporales y fallos imponen escalas en Domingo das Torres y Florianópolis. El día 13, una avería en la bomba de gasolina obliga a tomar tierra en Iguape y la falta de combustible provoca otra parada en el fuerte Duque de Caxias; llegan a Santos a las 17:20.
-- **14 de septiembre:** el viento frena el avance hacia Río. Aracena regresa, localiza la playa de Ubatuba y capota al hundirse una rueda. El «Ferroviario» queda fuera de servicio.
-- **16 de septiembre:** el «Amazonas» lleva a la tripulación a Río, donde entrega la carta y es recibida por Epitácio Pessoa y <a href="https://www.efemeridesdeaviacion.com/nacimiento/1873/07/20/nacimiento-alberto-santos-dumont.html" style="color: #315fea; text-decoration: none;">Alberto Santos-Dumont</a>.
-- **25 de septiembre:** una tripulación brasileña conduce el Curtiss HS-2L hasta Ubatuba; Aracena toma allí los mandos y ameriza en Río a las 17:56, 28 días después de salir de Chile.
-- **7 de noviembre:** se estrena en la Sala Imperio de Santiago el documental mudo de sesenta minutos dirigido por Esteban Artuffo; hoy se considera perdido y solo subsiste en crónicas y avisos.
+- **29 de agosto de 1922:** el «Ferroviario» despega de Santiago a las 08:25 y el «Talca» cinco minutos después, escoltados por dos Avro 504; cruzan por Las Cuevas y Aracena llega a Mendoza con congelación en un pie.
+- **1 de septiembre de 1922:** reanudan el viaje por Villa Mercedes; la niebla obliga a bajar en Castellanos, donde el «Talca» sufre daños y solo continúa el «Ferroviario».
+- **3 al 8 de septiembre de 1922:** el «Ferroviario» alcanza El Palomar con Aracena de muletas; Seabrook y Ried lo reparan y escoltas argentinas y uruguayas acompañan el avance hasta Porto Alegre.
+- **14 de septiembre de 1922:** el viento frena el avance hacia Río; Aracena regresa, localiza la playa de Ubatuba y el avión capota al hundirse una rueda en la arena. El «Ferroviario» queda fuera de servicio.
+- **16 de septiembre de 1922:** el «Amazonas» lleva a la tripulación a Río, donde entrega la carta al Presidente Epitácio Pessoa y es recibida por Alberto Santos-Dumont.
+- **25 de septiembre de 1922:** una tripulación brasileña conduce el Curtiss HS-2L hasta Ubatuba; Aracena toma los mandos y ameriza en Río a las 17:56, 28 días después de salir de Chile.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -80,11 +79,12 @@ En Chile, la travesía dio prestigio al servicio aéreo militar, convirtió a Ar
 
 La FACh registra la travesía como su primer raid internacional de largo alcance; el museo aeronáutico chileno la presenta como la primera misión internacional de sus aviadores militares. Ubatuba recuerda cada 14 de septiembre la llegada del primer avión a la localidad.
 
-Aracena pasó a la Subsecretaría de Aviación en 1930, fue Comandante en Jefe de la Fuerza Aérea de Chile entre 1932 y 1938 y primer General del Aire; murió en 1972. El edificio principal de El Bosque lleva su nombre. Postales conservadas por la Biblioteca Nacional, «28 Días», de José Núñez Rosseau, y los reportajes de época preservan una gesta vinculada a los grandes raids iberoamericanos, entre ellos el posterior <a href="https://www.efemeridesdeaviacion.com/evento/1926/02/10/vuelo-historico-plus-ultra.html" style="color: #315fea; text-decoration: none;">vuelo del Plus Ultra</a>.
+Aracena pasó a la Subsecretaría de Aviación en 1930, fue Comandante en Jefe de la Fuerza Aérea de Chile entre 1932 y 1938 y primer General del Aire; murió en 1972. El edificio principal de El Bosque lleva su nombre. Postales conservadas por la Biblioteca Nacional, «28 Días», de José Núñez Rosseau, y los reportajes de época preservan una gesta vinculada a los grandes raids iberoamericanos, entre ellos el posterior vuelo del Plus Ultra (1926).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://fach.mil.cl/hitos-historicos" style="color: #315fea; text-decoration: none;">Fuerza Aérea de Chile – Hitos históricos: «Raid del Capitán Aracena a Brasil» (1922)</a></li>
@@ -109,9 +109,10 @@ Aracena pasó a la Subsecretaría de Aviación en 1930, fue Comandante en Jefe d
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-03 15:30:14 CST  
+
+- **Timestamp de verificación:** 2026-11-30 11:55:22 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** FACh; DGAC; Biblioteca Nacional Digital; museo aeronáutico chileno; Prefeitura de Ubatuba; archivo naval brasileño.
 - **Fuentes secundarias de contraste:** TallyHo; Cinechile; Wikipedia en español.
 - **Discrepancias resueltas:** Se conservan los rangos publicados de distancia, aterrizajes y duración; se armoniza «Arturo Ricardo Seabrook» y se adopta «Barahona» frente a «Baraona».
-- **Nivel de confianza:** Alto  
-- **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
+- **Nivel de confianza:** Alto.
+- **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.

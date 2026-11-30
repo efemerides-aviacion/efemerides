@@ -11,8 +11,8 @@ image: 1921-11-12-primer-reabastecimiento-en-vuelo.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1921-11-12-primer-reabastecimiento-en-vuelo.webp" alt="Frank Hawks ante el avión Texaco 5, distinto del biplano empleado en 1921">
-  <figcaption class="post-caption">Frank Hawks, piloto participante en la demostración de 1921, junto a un avión posterior. <a href="https://commons.wikimedia.org/wiki/File:AL77A-052_Frank_Hawks_(14521005115).jpg" style="color: #315fea; text-decoration: none;">Archivo del San Diego Air &amp; Space Museum</a>; sin restricciones conocidas.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1921-11-12-primer-reabastecimiento-en-vuelo.webp" alt="Wesley May pasando de un biplano a otro con un recipiente de gasolina, Long Beach, 1921">
+  <figcaption class="post-caption">Wesley May, acróbata que participó en la demostración de reabastecimiento manual en vuelo, Long Beach, noviembre de 1921. Fuente: archivo histórico de aviación.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -39,7 +39,7 @@ image: 1921-11-12-primer-reabastecimiento-en-vuelo.webp
 
 ## Contexto Histórico
 
-La autonomía de un avión dependía de la cantidad de combustible que podía transportar y del consumo de su motor. Cuando se agotaba la reserva, la tripulación tenía que aterrizar para reponerla. Esta limitación condicionaba tanto los vuelos de larga distancia como las exhibiciones de resistencia. La posibilidad de recibir combustible sin tomar tierra ofrecía otra manera de prolongar una misión, aunque todavía faltaban procedimientos seguros y equipos apropiados para hacerlo con regularidad.
+La autonomía de un avión dependía de la cantidad de combustible que podía transportar y del consumo de su motor. Cuando se agotaba la reserva, la tripulación tenía que aterrizar para reponerla. Esta limitación condicionaba tanto los vuelos de larga distancia como las exhibiciones de resistencia. La posibilidad de recibir combustible sin aterrizar ofreció otra manera de prolongar una misión, aunque todavía faltaban procedimientos seguros y equipos apropiados para hacerlo con regularidad.
 
 ### Entorno social
 
@@ -63,12 +63,12 @@ Antes de la demostración, el aviador Alexander de Seversky había planteado la 
 
 ## Desarrollo Cronológico
 
-- **1917:** Alexander de Seversky propuso el abastecimiento en vuelo como medio para aumentar el alcance de los aviones. La propuesta antecedió a los ensayos de transferencia y mostró que la autonomía podía abordarse como un problema de suministro, además de capacidad del depósito. La formulación de la idea no demuestra por sí misma que existiera ya un sistema operativo.
+- **1917:** Alexander de Seversky propuso el abastecimiento en vuelo como medio para aumentar el alcance de los aviones. La propuesta antecedió a los ensayos de transferencia y mostró que la autonomía podía abordarse como un problema de suministro, además de capacidad del depósito.
 - **1918:** El Teniente de la reserva naval Godfrey L. Cabot ensayó la recogida de cargas desde flotadores mediante un gancho y una cuerda. La cronología del Air Mobility Command describe las pruebas como exploración de un método para elevar suministros a una aeronave; las distingue de la transferencia posterior entre dos aviones en vuelo.
 - **2 de octubre de 1921:** Según esa cronología, Cabot y el Teniente Harris recogieron un recipiente de gasolina desde un flotador en el río Potomac. El ensayo utilizó una aeronave Huff-Daland HD-4. Aunque representó una forma rudimentaria de obtener combustible sin aterrizar, el origen de la carga estaba en la superficie, no en otra aeronave.
-- **Noviembre de 1921:** La Comisión del Centenario del Vuelo y una nota de la Fuerza Aérea sitúan el vuelo de May el día 12; la cronología histórica del Air Mobility Command lo fecha el 21. Durante la demostración, Hawks acercó su Lincoln Standard al Jenny de Daugherty. May cruzó con el combustible sujeto a su cuerpo y lo entregó en el segundo aparato. Las fuentes no concuerdan en el día; aquí no se ha podido verificar la bitácora original.
+- **noviembre de 1921:** La Comisión del Centenario del Vuelo y una nota de la Fuerza Aérea sitúan el vuelo de May el día 12; la cronología histórica del Air Mobility Command lo fecha el 21. Durante la demostración, Hawks acercó su Lincoln Standard al Jenny de Daugherty. May cruzó con el combustible sujeto a su cuerpo y lo entregó en el segundo aparato. Las fuentes no concuerdan en el día; aquí no se ha podido verificar la bitácora original.
 - **20 de abril de 1923:** Dos DH-4B del Servicio Aéreo del Ejército estadounidense probaron en San Diego un contacto mediante manguera. Los aviones permanecieron conectados durante unos 40 minutos, pero deliberadamente no transfirieron combustible. Fue una prueba del enlace y no debe confundirse con un abastecimiento completado.
-- **27 de junio de 1923:** El Servicio Aéreo realizó dos transferencias mediante manguera entre DH-4B durante un vuelo sobre San Diego. El <a href="https://www.efemeridesdeaviacion.com/evento/1923/06/27/primer-reabastecimiento-en-vuelo.html" style="color: #315fea; text-decoration: none;">ensayo de reabastecimiento entre los DH-4B</a> empleó un método distinto del traslado personal de 1921 y abrió la posibilidad de repetir el suministro sin que nadie cruzara de una aeronave a otra.
+- **27 de junio de 1923:** El Servicio Aéreo realizó dos transferencias mediante manguera entre DH-4B durante un vuelo sobre San Diego. El ensayo de reabastecimiento entre los DH-4B empleó un método distinto del traslado personal de 1921 y abrió la posibilidad de repetir el suministro sin que nadie cruzara de una aeronave a otra.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -86,11 +86,12 @@ Durante las décadas siguientes, los sistemas evolucionaron hacia conexiones má
 
 La historia de May, Hawks y Daugherty recuerda una etapa en la que la experimentación aérea podía mezclar espectáculo, habilidad individual y exploración técnica. La maniobra se cita como precedente del reabastecimiento entre aviones, con la precisión de que el combustible viajó en un recipiente llevado por una persona y no por una conducción que uniera ambas aeronaves.
 
-Los hitos posteriores se describen mejor al distinguir el traslado manual, el primer contacto con manguera y la transferencia efectiva por ese sistema. Por ejemplo, el <a href="https://www.efemeridesdeaviacion.com/evento/1949/03/02/primera-circunnavegacion-alrededor-del-mundo.html" style="color: #315fea; text-decoration: none;">vuelo mundial sin escalas del Lucky Lady II</a> utilizó reabastecimientos en vuelo como parte de una operación de alcance mucho mayor. En 1959, el <a href="https://www.efemeridesdeaviacion.com/evento/1959/02/07/timm-cook-record-cessna172.html" style="color: #315fea; text-decoration: none;">vuelo de resistencia de Timm y Cook en una Cessna 172</a> empleó otro método: recibir combustible desde una camioneta en movimiento.
+Los hitos posteriores se describen mejor al distinguir el traslado manual, el primer contacto con manguera y la transferencia efectiva por ese sistema. Por ejemplo, el vuelo mundial sin escalas del Lucky Lady II utilizó reabastecimientos en vuelo como parte de una operación de alcance mucho mayor. En 1959, el vuelo de resistencia de Timm y Cook en una Cessna 172 empleó otro método: recibir combustible desde una camioneta en movimiento.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://afhistory.org/november-12-1921-4/" style="color: #315fea; text-decoration: none;">Air Force Historical Foundation – Demostración de Wesley May</a></li>
@@ -103,8 +104,9 @@ Los hitos posteriores se describen mejor al distinguir el traslado manual, el pr
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-08 10:59:54 CST  
-- **Fuentes primarias/institucionales consultadas:** U.S. Air Force, Air Mobility Command y U.S. Centennial of Flight Commission  
-- **Discrepancias resueltas:** Fecha adoptada con reserva: 12 de noviembre según la Comisión del Centenario del Vuelo; cronología del Air Mobility Command indica 21.  
-- **Nivel de confianza:** Medio  
+
+- **Timestamp de verificación:** 2026-11-30 11:55:22 CST (TZ=America/Mexico_City)
+- **Fuentes primarias/institucionales consultadas:** U.S. Air Force, Air Mobility Command y U.S. Centennial of Flight Commission.
+- **Discrepancias resueltas:** Fecha adoptada con reserva: 12 de noviembre según la Comisión del Centenario del Vuelo; cronología del Air Mobility Command indica 21.
+- **Nivel de confianza:** Medio.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO].”

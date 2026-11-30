@@ -8,12 +8,11 @@ pais: Reino Unido
 operator: RAF
 excerpt: "Tuck combatió sobre Dunkerque y durante la Batalla de Inglaterra. Su carrera incluyó el mando de unidades, el cautiverio y una posterior participación en la memoria pública de la RAF."
 image: 1916-07-01-nacimiento-robert-stanford-tuck.webp
-
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1916-07-01-nacimiento-robert-stanford-tuck.webp" alt="Robert Stanford Tuck sentado en un Hurricane con la inscripción Burma">
-  <figcaption class="post-caption">Tuck en la cabina de un Hurricane I del Escuadrón 257, Coltishall, enero de 1941. Detalle de la fotografía IWM CH 1934, reproducido en <a href="https://commons.wikimedia.org/wiki/File:Robert_Stanford_Tuck,_Royal_Air_Force_(RAF)_fighter_pilot_in_a_Hawker_Hurricane_of_No._257_Squadron_RAF,_circa_1941.jpg" style="color: #315fea; text-decoration: none;">Commons</a> con indicación de dominio público por expiración del copyright de la Corona.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1916-07-01-nacimiento-robert-stanford-tuck.webp" alt="Robert Stanford Tuck en la cabina de un Hurricane del Escuadrón 257, Coltishall, enero de 1941">
+  <figcaption class="post-caption">Robert Stanford Tuck en la cabina de un Hurricane I del Escuadrón 257, Coltishall, enero de 1941. Fuente: Commons, fotografía IWM CH 1934 (dominio público).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -57,14 +56,13 @@ La publicidad bélica buscaba figuras reconocibles y Tuck reunía las condicione
 
 ## Desarrollo Cronológico
 
-- **1932:** dejó la escuela y se incorporó a la marina mercante; navegó a bordo del Marconi.
-- **1936:** terminó su preparación inicial y fue destinado a Hornchurch. Durante los años siguientes participó en la transición hacia el Spitfire.
-- **Mayo de 1940:** trasladado al Escuadrón 92, entró en combate sobre la zona de Dunkerque.
-- **Septiembre:** asumió el mando del 257, equipado con Hurricanes, durante la Batalla de Inglaterra.
-- **1941–1942:** intervino en operaciones ofensivas sobre Francia. En enero del último año, el fuego antiaéreo lo obligó a tomar tierra en territorio ocupado y cayó prisionero.
-- **Cautiverio:** estuvo en Stalag Luft III y colaboró en preparativos de fuga. Su traslado a Belaria precedió a la evasión colectiva de marzo de 1944, en la que no participó.
+- **1932:** Tuck dejó la escuela y se incorporó a la marina mercante; navegó a bordo del Marconi.
+- **1936:** terminó su preparación inicial y fue destinado a Hornchurch; durante los años siguientes participó en la transición hacia el Spitfire.
+- **mayo de 1940:** trasladado al Escuadrón 92, entró en combate sobre la zona de Dunkerque.
+- **septiembre de 1940:** asumió el mando del Escuadrón 257, equipado con Hurricanes, durante la Batalla de Inglaterra.
+- **enero de 1942:** el fuego antiaéreo lo obligó a aterrizar en territorio ocupado y cayó prisionero.
 - **1945:** escapó durante la evacuación de los prisioneros y llegó a las líneas soviéticas antes de regresar a su país.
-- **Posguerra:** mantuvo amistad con <a href="https://www.efemeridesdeaviacion.com/nacimiento/1912/03/19/nacimiento-adolf-galland.html" style="color: #315fea; text-decoration: none;">Adolf Galland</a>; ambos asesoraron la película Battle of Britain, estrenada en 1969.
+- **1949:** se retiró de la RAF el 13 de mayo y desarrolló su actividad posterior como cultivador de setas en Kent.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -105,9 +103,10 @@ Su colaboración con el cine contribuyó a transmitir al público una imagen de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-02 18:18:21 CST  
-- **Fuentes primarias/institucionales consultadas:** RAF Museum; IWM.  
-- **Fuentes secundarias de contraste:** HistoryNet; Wikipedia; Commons.  
-- **Discrepancias resueltas:** Variantes del nombre y categorías de resultados de combate delimitadas.  
-- **Nivel de confianza:** Alto  
+
+- **Timestamp de verificación:** 2026-11-30 11:55:22 CST (TZ=America/Mexico_City)
+- **Fuentes primarias/institucionales consultadas:** RAF Museum; IWM.
+- **Fuentes secundarias de contraste:** HistoryNet; Wikipedia; Commons.
+- **Discrepancias resueltas:** Variantes del nombre y categorías de resultados de combate delimitadas.
+- **Nivel de confianza:** Alto.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.

@@ -11,8 +11,8 @@ image: 1913-05-17-primer-vuelo-cayohueso-lahabana.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1913-05-17-primer-vuelo-cayohueso-lahabana.webp" alt="Tarjeta conmemorativa del vuelo de Rosillo, con retrato, avión y vistas de ambos puertos">
-  <figcaption class="post-caption">Tarjeta conmemorativa de Domingo Rosillo y la travesía Key West–Habana. Reproducción en <a href="https://filateliadecuba.com/los-sobres-de-primeros-vuelos-perdidos-de-cuba-el-vuelo-de-key-west-a-la-habana-de-1913/" style="color: #315fea; text-decoration: none;">Filatelia de Cuba</a>. Es una composición gráfica, no una fotografía del aviador pilotando; autor y derechos de reproducción no establecidos.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1913-05-17-primer-vuelo-cayohueso-lahabana.webp" alt="Retrato de Domingo Rosillo, aviador cubano que cruzó el estrecho de Florida en 1913">
+  <figcaption class="post-caption">Domingo Rosillo del Toro, retrato del aviador cubano que cruzó el estrecho de Florida en 1913. Fuente: Fotos de La Habana.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -27,7 +27,7 @@ image: 1913-05-17-primer-vuelo-cayohueso-lahabana.webp
 ## Datos verificados del evento
 
 - **Fecha:** 17 de mayo de 1913.
-- **Aviador:** <a href="https://www.efemeridesdeaviacion.com/nacimiento/1878/12/08/nacimiento-domingo-rosillo-del-toro.html" style="color: #315fea; text-decoration: none;">Domingo Rosillo del Toro</a>.
+- **Aviador:** Domingo Rosillo del Toro.
 - **Origen:** Cayo Hueso, Florida, Estados Unidos.
 - **Destino:** La Habana, Cuba; aterrizaje en Camp Columbia según la crónica contemporánea.
 - **Distancia publicada:** unas 90 millas, aproximadamente 145 km.
@@ -56,13 +56,12 @@ Las tarjetas y las noticias transformaron el vuelo en una imagen de modernidad. 
 
 ## Desarrollo Cronológico
 
-El antecedente inmediato más conocido es <a href="https://www.efemeridesdeaviacion.com/evento/1911/01/30/amerizaje-rescate-de-mccurdy-y-aeronave.html" style="color: #315fea; text-decoration: none;">la tentativa de McCurdy</a>, que terminó con un descenso al agua antes de llegar a La Habana. Ese desenlace explica por qué la llegada completa adquirió un valor especial.
-
-Rosillo salió de madrugada. La noticia difundida al día siguiente por el periódico de Salt Lake City informa de vientos ligeros y poca bruma durante su recorrido. No respalda presentar toda la travesía como una lucha continuada contra un temporal. Al aproximarse a la ciudad, el piloto viró hacia el oeste y tomó tierra.
-
-Parlá intentó partir aquella misma mañana, pero regresó. La crónica menciona daños en los cables de su hidroavión y condiciones desfavorables para su tentativa; no es correcto transferir esos percances al otro aparato.
-
-El Smithsonian fecha el cruce de Parlá dos días después. La proximidad de ambos acontecimientos contribuyó a que sus relatos se confundieran, especialmente cuando se emplean expresiones generales como «primer aviador cubano».
+- **17 de mayo de 1913, madrugada:** Rosillo despega de Cayo Hueso con rumbo a La Habana; el Salt Lake Tribune reporta vientos ligeros y poca bruma durante el recorrido.
+- **17 de mayo de 1913, aproximadamente 08:10:** Rosillo aterriza en Camp Columbia, La Habana, tras unas 2 horas y 25 minutos de vuelo según el despacho contemporáneo.
+- **17 de mayo de 1913, misma jornada:** Agustín Parlá intenta partir pero regresa por daños en los cables de su hidroavión y condiciones desfavorables.
+- **19 de mayo de 1913:** el Smithsonian fecha el cruce de Agustín Parlá dos días después del vuelo de Rosillo.
+- **17 de mayo de 1913:** la llegada de Rosillo se convierte en el primer cruce aéreo del estrecho de Florida con aterrizaje en tierra firme cubana.
+- **17 de mayo de 1913:** la multitud aguarda al aviador en La Habana y la crónica reporta disparos desde La Cabaña para anunciar la salida y la llegada.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -102,9 +101,10 @@ La imagen conmemorativa sigue siendo valiosa para estudiar la recepción del aco
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-02 16:55:10 CST  
-- **Fuentes primarias/institucionales consultadas:** Salt Lake Tribune; Florida Historical Society; Smithsonian Institution.  
-- **Fuentes secundarias de contraste:** Filatelia de Cuba; Utah Digital Newspapers como repositorio hemerográfico.  
-- **Discrepancias resueltas:** Horarios y modelo sin consenso; tentativas y prioridades de Rosillo y Parlá separadas.  
-- **Nivel de confianza:** Alto para fecha y resultado; medio para duración y aeronave.  
+
+- **Timestamp de verificación:** 2026-11-30 11:55:22 CST (TZ=America/Mexico_City)
+- **Fuentes primarias/institucionales consultadas:** Salt Lake Tribune; Florida Historical Society; Smithsonian Institution.
+- **Fuentes secundarias de contraste:** Filatelia de Cuba; Utah Digital Newspapers como repositorio hemerográfico.
+- **Discrepancias resueltas:** Horarios y modelo sin consenso; tentativas y prioridades de Rosillo y Parlá separadas.
+- **Nivel de confianza:** Alto para fecha y resultado; medio para duración y aeronave.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
