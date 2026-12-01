@@ -22,6 +22,7 @@ image: 1976-07-20-viking1-sonda-espacial-en-marte.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Datos verificados del evento
+
 - **Fecha del aterrizaje:** 20 de julio de 1976 (11:53:06 UTC).
 - **Lugar de aterrizaje:** Chryse Planitia (Llanura Dorada), Marte (coordenadas 22,48° N, 47,97° O), en la llanura baja del hemisferio norte.
 - **Misión / Sonda:** Viking 1 (integrada por un orbitador y un módulo de aterrizaje), sucesora de la soviética Mars 3 como primer posado operativo en Marte.
@@ -35,20 +36,25 @@ image: 1976-07-20-viking1-sonda-espacial-en-marte.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Contexto Histórico
+
 El éxito de la misión Viking 1 se desplegó en el escenario de la Guerra Fría, enmarcado en la intensa competencia espacial entre los Estados Unidos y la Unión Soviética por el dominio científico y tecnológico del sistema solar. A mediados de los setenta, la <a href="https://www.efemeridesdeaviacion.com/fundacion/1958/07/29/fundacion-nasa.html" style="color: #315fea; text-decoration: none;">NASA</a> buscaba justificar el gasto de un programa planetario de casi mil millones de dólares ante un Congreso que acababa de recortar el programa Apolo, mientras el programa soviético de sondas marcianas enlazaba fracasos que no se publicitaban.
 
 ### Entorno social
+
 Tras la conclusión del programa Apolo y los alunizajes tripulados en la Luna, el interés público y gubernamental estadounidense viró hacia el estudio científico continuo de los planetas vecinos. El lanzamiento y llegada de la Viking 1 formaron parte integral de los festejos por el Bicentenario de los Estados Unidos (1776–1976). Aunque el aterrizaje previsto originalmente para el 4 de julio tuvo que posponerse para evaluar minuciosamente el relieve rocoso de la zona de descenso, la confirmación del éxito el 20 de julio —coincidiendo exactamente con el séptimo aniversario del <a href="https://www.efemeridesdeaviacion.com/espacial/1969/07/20/alunizaje-apolo11.html" style="color: #315fea; text-decoration: none;">alunizaje del Apolo 11</a>— causó un profundo impacto patriótico y científico en la sociedad norteamericana.
 
 ### Entorno tecnológico
+
 A mediados de la década de 1970, el descenso atmosférico en Marte representaba uno de los desafíos de ingeniería más complejos jamás afrontados. La delgada atmósfera marciana (menos del 1 % de la presión terrestre) resultaba insuficiente para frenar únicamente con paracaídas, pero lo bastante densa como para generar un calentamiento por fricción que superaba los 1.500 grados en el escudo térmico. La Viking 1 incorporó un escudo térmico de protección, un paracaídas desacelerador supersónico y un sistema de tres retrocohetes de empuje variable impulsados por hidracina monopropulsante, guiados por un radar altímetro de alta precisión y computadoras de a bordo capaces de tomar decisiones de descenso en tiempo real.
 
 ### Entorno cultural
+
 La fascinación popular por Marte, alimentada durante décadas por la ciencia ficción y las teorías decimonónicas sobre canales marcianos, alcanzó su punto de inflexión científico con las primeras imágenes nítidas enviadas por la Viking 1. La visión en alta resolución de un paisaje desértico, rojizo y rocoso desmintió las fantasías sobre vegetación o civilizaciones marcianas, pero inauguró una era de fascinación científica realista orientada a la búsqueda de microorganismos y al estudio de la geología comparada planetaria.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Desarrollo Cronológico
+
 La secuencia operativa de la Viking 1 combinó un extenso viaje interplanetario con una compleja maniobra de entrada, descenso y aterrizaje (EDL) ejecutada de forma autónoma a más de 300 millones de kilómetros de la Tierra.
 
 - **20 de agosto de 1975:** lanzamiento de la sonda a bordo de un cohete Titan IIIE-Centaur desde el Complejo de Lanzamiento 41 de Cabo Cañaveral, con el orbitador y el módulo de aterrizaje acoplados hasta la llegada.
@@ -62,6 +68,7 @@ La secuencia operativa de la Viking 1 combinó un extenso viaje interplanetario 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Consecuencias e Impacto
+
 El éxito de la Viking 1 transformó las ciencias planetarias al proporcionar la primera serie de datos *in situ* sobre la superficie y la atmósfera marcianas. El laboratorio biológico a bordo analizó muestras de suelo mediante tres experimentos distintos diseñados para detectar metabolismo o fotosíntesis microbiana, mientras que un espectrómetro de masa por cromatografía de gases (GCMS) analizó compuestos orgánicos.
 
 Aunque los análisis biológicos no hallaron evidencias concluyentes de moléculas orgánicas complejas —atribuyéndose las reacciones observadas a la química fuertemente oxidante del perclorato en el suelo marciano—, la misión demostró la viabilidad operacional de laboratorios robóticos autónomos en otros planetas. El veredicto sobre la vida marciana tardaría décadas en matizarse: el perclorato, capaz de destruir la materia orgánica al calentarla en los hornos del GCMS, había podido enmascarar cualquier rastro anterior.
@@ -71,6 +78,7 @@ La estación meteorológica de ambos módulos, con sus sensores de presión, tem
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Legado
+
 La Viking 1 se mantiene como un referente fundamental de la ingeniería de exploración espacial. Sus más de seis años de operación continua en Marte sentaron las bases para las posteriores misiones de la NASA, como los astromóviles *Pathfinder*, *Spirit*, *Opportunity*, *Curiosity* y *Perseverance*, y sus dos módulos siguieron siendo, durante veinte años, los únicos laboratorios que habían funcionado en otro planeta.
 
 Las miles de fotografías en alta resolución transmitidas por el orbitador y el módulo de superficie redefinieron la cartografía de Marte, revelando antiguos lechos fluviales, cañones gigantescos como Valles Marineris y volcanes masivos como Olympus Mons, consolidando la imagen de Marte como un planeta geológicamente complejo con un pasado dinámico e hídrico.
@@ -78,6 +86,7 @@ Las miles de fotografías en alta resolución transmitidas por el orbitador y el
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://science.nasa.gov/mission/viking/" style="color: #315fea; text-decoration: none;">NASA Science: Misión Oficial del Programa Viking</a></li>
@@ -95,6 +104,7 @@ Las miles de fotografías en alta resolución transmitidas por el orbitador y el
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Metadatos de Control
+
 - **Timestamp de verificación:** 2026-09-07 12:02:27 CST
 - **Fuentes primarias/institucionales consultadas:** NASA Science Mission Directorate, Jet Propulsion Laboratory (JPL-Caltech), NASA History Division.
 - **Fuentes secundarias de contraste:** Encyclopædia Britannica, Harvard Astrophysics Data System (ADS).
