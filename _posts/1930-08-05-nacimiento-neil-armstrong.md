@@ -74,7 +74,7 @@ La secuencia recorre las etapas sucesivas de una carrera que enlaza la aviación
 - **16 de marzo de 1966:** comanda el Gemini 8 junto a David Scott: primer acoplamiento de dos naves en órbita; un propulsor bloqueado obliga a abortar tras dominar un giro peligroso.
 - **16 de julio de 1969:** despega del Centro Espacial Kennedy con el Apolo 11, con Aldrin y Collins.
 - **20 de julio de 1969:** protagoniza <a href="https://www.efemeridesdeaviacion.com/espacial/1969/07/20/alunizaje-apolo11.html" style="color: #315fea; text-decoration: none;">el alunizaje del Apolo 11</a> en el Mar de la Tranquilidad y desciende a la superficie lunar.
-- **1970:** obtiene su máster por la USC, en Los Ángeles, y colabora con los equipos que investigan el accidente del Apolo 13.
+- **1970:** obtiene su máster por la USC, en Los Ángeles, y colabora con los equipos que investigan <a href="https://www.efemeridesdeaviacion.com/espacial/1970/04/17/apolo-13-amerizaje-regreso-tripulacion.html" style="color: #315fea; text-decoration: none;">el accidente del Apolo 13</a>.
 - **1971:** abandona la NASA e ingresa como profesor de Ingeniería Aeroespacial en la Universidad de Cincinnati, hasta 1979.
 - **1986:** forma parte de la Comisión Rogers, que investiga <a href="https://www.efemeridesdeaviacion.com/espacial/accidente/1986/01/28/accidente-challenger-sts51l.html" style="color: #315fea; text-decoration: none;">el accidente del transbordador Challenger</a>.
 - **25 de agosto de 2012:** fallece en Ohio a los 82 años.
