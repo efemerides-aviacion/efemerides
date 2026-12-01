@@ -55,6 +55,7 @@ A principios de la década de 1930, la aviación comercial y ejecutiva vivía un
 Walter Beech ya era una figura conocida en la industria. Había cofundado Travel Air en 1924 junto a Lloyd Stearman y Clyde Cessna, y luego se había desempeñado como vicepresidente de Curtiss-Wright. Su esposa, Olive Ann Mellor, había sido su secretaria en Travel Air y se había ganado una reputación como administradora astuta. La prensa local siguió de cerca el regreso de los Beech a Wichita en abril de 1932, y Walter declaró a los periodistas que había vuelto para formar una nueva compañía y realizar "experimentos ambiciosos" que revolucionarían la aviación comercial.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
+
 ## Desarrollo Cronológico
 
 - **19 de abril de 1932:** Se constituye legalmente la Beech Aircraft Company en Wichita, Kansas, con los cinco socios fundadores .
@@ -77,6 +78,8 @@ Walter Beech ya era una figura conocida en la industria. Había cofundado Travel
 - **Revolución de la aviación ejecutiva:** El Staggerwing estableció un nuevo estándar para los aviones de negocios, combinando velocidad, lujo y capacidad. Más tarde, el King Air definiría el mercado de los turbopropulsores ejecutivos .
 
 - **Contribución al esfuerzo bélico:** Beechcraft produjo miles de aviones para las fuerzas aliadas durante la Segunda Guerra Mundial, incluyendo el Staggerwing (como UC-43 y GB) y el AT-7 Navigator (entrenador de navegación) .
+
+- **De la aviación privada al entrenador militar:** el Bonanza sirvió de base al Beechcraft Model 45, que voló por primera vez el 2 de diciembre de 1948 y, ya como <a href="https://www.efemeridesdeaviacion.com/evento/1948/12/02/primer-vuelo-t34-mentor.html" style="color: #315fea; text-decoration: none;">T-34 Mentor</a>, llevó el nombre de la casa a las escuelas de vuelo de medio mundo.
 
 - **Legado femenino en la industria:** Olive Ann Beech se convirtió en un modelo de liderazgo femenino en una industria dominada por hombres. Fue la primera mujer en presidir una empresa del Fortune 500 y recibió el Trofeo Conmemorativo Wright Brothers en 1980 .
 
