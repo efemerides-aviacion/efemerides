@@ -79,11 +79,7 @@ Wichita se había ganado el apodo de capital mundial de la aviación ligera: Ces
 
 El T-34 Mentor se ganó un puesto duradero entre los entrenadores del siglo: tendió el puente entre los aviones de tela y los reactores de las décadas siguientes, y llegó a las escuelas con tren triciclo cuando ningún primario estadounidense lo llevaba. Su silueta, heredera de la línea del Bonanza, sigue siendo reconocible en los circuitos de aviación deportiva. La variante turbohélice prolongó el modelo hasta 1990 y algunas fuerzas aéreas lo mantuvieron en servicio ya entrado el siglo XXI.
 
-<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
-
-<div class="note-box">
-<p><strong>Nota aclaratoria:</strong> las fuentes coinciden en la fecha y en el nombre del piloto, pero no documentan la matrícula del Model 45 que voló aquel día; al ser un proyecto privado, es probable que llevara una marca de fábrica sin registro público. Los primeros T-34 con designación militar fueron los tres YT-34 entregados a la Fuerza Aérea en 1950, una fase posterior del programa.</p>
-</div>
+Lo que sostiene esa longevidad es la idea que encerró: un aparato que el alumno podía dominar antes de que la máquina lo dominara a él. Esa fórmula viajó con las licencias a tres continentes y formó promociones enteras que después pasaron a reacción, de la aviación naval japonesa a las escuelas sudamericanas. Los ejemplares restaurados vuelven a los festivales, donde el seis cilindros plano suena a otra época.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -102,9 +98,15 @@ El T-34 Mentor se ganó un puesto duradero entre los entrenadores del siglo: ten
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
+<div class="note-box">
+<p><strong>Nota aclaratoria:</strong> las fuentes coinciden en la fecha y en el nombre del piloto, pero no documentan la matrícula del Model 45 que voló aquel día; al ser un proyecto privado, es probable que llevara una marca de fábrica sin registro público. Los primeros T-34 con designación militar fueron los tres YT-34 entregados a la Fuerza Aérea en 1950, una fase posterior del programa.</p>
+</div>
+
+<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-01 11:02:06 CST
+- **Timestamp de verificación:** 2026-12-01 17:25:50 CST
 - **Fuentes primarias/institucionales consultadas:** Afterburner, Wikipedia (EN/ES), Vintage Aviation News, Avgeekery, Wikimedia Commons
 - **Discrepancias resueltas:** las fuentes divergen en tres puntos. El T-34C se desarrolló en 1973 con un PT6A-25, y su primer vuelo con turbina fue el 21 de septiembre de 1973; las fuentes dan 550 shp nominales y 715 shp de motor con la potencia limitada por par a 400 shp en la instalación. El prototipo voló con un E-185 de 185 hp, mientras la serie de producción pasó al O-470 de 225 hp. La cifra de 1.904 corresponde a los aparatos de pistón; con el T-34C el total supera los 2.300.
 - **Nivel de confianza:** Alto
