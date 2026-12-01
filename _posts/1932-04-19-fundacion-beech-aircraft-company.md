@@ -26,15 +26,16 @@ image: 1932-04-19-fundacion-beech-aircraft-company.webp
 
 ## Datos verificados del evento
 
-- **Fecha de fundación:** 19 de abril de 1932
-- **Lugar:** Wichita, Kansas, Estados Unidos
-- **Nombre original:** Beech Aircraft Company
-- **Fundadores:** Walter Herschel Beech (presidente), Olive Ann Beech (secretaria), Ted A. Wells (vicepresidente de ingeniería), K.K. Shaul (tesorero), C.G. Yankey (vicepresidente e inversionista)
-- **Capital inicial:** 25.000 dólares
-- **Instalaciones iniciales:** Una pequeña planta en Wichita (antigua fábrica inactiva de Cessna)
-- **Primer modelo:** Beechcraft Model 17 Staggerwing (primer vuelo: 4 de noviembre de 1932)
-- **Primera venta:** Junio de 1933 (segunda unidad construida, unos 8.000 dólares; salvó a la compañía de la bancarrota)
-- **Denominación actual:** Beechcraft (marca de Textron Aviation desde 2014)
+- **Fecha de fundación:** 19 de abril de 1932, en plena Gran Depresión.
+- **Lugar:** Wichita, Kansas, Estados Unidos, entonces conocida como la «Capital Aérea del Mundo».
+- **Nombre original:** Beech Aircraft Company.
+- **Fundadores:** Walter Herschel Beech (presidente), Olive Ann Beech (secretaria), Ted A. Wells (vicepresidente de ingeniería), K.K. Shaul (tesorero), C.G. Yankey (vicepresidente e inversionista).
+- **Capital inicial:** 25.000 dólares, aportados entre los cinco socios.
+- **Instalaciones iniciales:** Una pequeña planta en Wichita, antigua fábrica inactiva de Cessna que hubo de ser acondicionada con medios rudimentarios.
+- **Primer modelo:** Beechcraft Model 17 Staggerwing, biplano de cabina cerrada y alas en flecha negativa; su primer vuelo tuvo lugar el 4 de noviembre de 1932 y superó las 200 mph.
+- **Primera venta:** Junio de 1933, correspondiente a la segunda unidad construida, por unos 8.000 dólares; el ingreso salvó a la compañía de la bancarrota.
+- **Producción en la Segunda Guerra Mundial:** Más de 7.400 aviones para el esfuerzo aliado entre 1939 y 1945, de ellos 352 Staggerwing para el Ejército y 67 para la Armada.
+- **Denominación actual:** Beechcraft, marca de Textron Aviation desde 2014.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -44,11 +45,15 @@ La fundación de Beech Aircraft Company ocurrió en uno de los momentos más adv
 
 ### Entorno social
 
-Wichita, Kansas, ya se perfilaba como la "Capital Aérea del Mundo" (Air Capital of the World). Allí habían surgido empresas como Cessna, Travel Air y Stearman. La ciudad contaba con una masa crítica de ingenieros, pilotos y trabajadores especializados en la construcción aeronáutica. La población local apoyaba entusiastamente la industria, y la prensa seguía con atención los movimientos de los empresarios del aire.
+Wichita, Kansas, ya se perfilaba como la «Capital Aérea del Mundo» (Air Capital of the World). Allí habían surgido empresas como Cessna, Travel Air y Stearman, y la ciudad contaba con una masa crítica de ingenieros, pilotos y trabajadores especializados en la construcción aeronáutica difícil de igualar en el país. La población local apoyaba entusiastamente la industria, y la prensa seguía con atención los movimientos de los empresarios del aire.
+
+El desempleo derivado de la Depresión había abaratado la mano de obra y dejado vacías naves industriales como la antigua fábrica de Cessna, circunstancia que permitió a los fundadores instalar su taller con un desembolso mínimo. Aquel ecosistema de talleres, proveedores y pilotos veteranos, unido a la tradición de vuelo cultivada desde los años veinte, permitió que una empresa de cinco socios compitiera desde su primer año con fabricantes mejor dotados.
 
 ### Entorno tecnológico
 
-A principios de la década de 1930, la aviación comercial y ejecutiva vivía una época de cambios. Los biplanos de estructura mixta (madera y tela) aún dominaban, pero comenzaban a aparecer los monoplanos metálicos. Ted Wells, el ingeniero jefe de Beech, había diseñado en 1931, mientras trabajaba para Curtiss-Wright, un innovador biplano de cabina cerrada con alas en flecha negativa (negative stagger), donde el ala inferior está más adelantada que la superior. Esta configuración mejoraba la visibilidad del piloto y reducía la resistencia aerodinámica.
+A principios de la década de 1930, la aviación comercial y ejecutiva vivía una época de cambios. Los biplanos de estructura mixta (madera y tela) aún dominaban, pero comenzaban a aparecer los monoplanos metálicos. Ted Wells, el ingeniero jefe de Beech, había diseñado en 1931, mientras trabajaba para Curtiss-Wright, un innovador biplano de cabina cerrada con alas en flecha negativa (negative stagger), donde el ala inferior está más adelantada que la superior. Esta configuración mejoraba la visibilidad del piloto y reducía la resistencia aerodinámica, aunque encarecía la construcción.
+
+La crisis había dejado además un mercado poco propicio: las ventas de aviones civiles se habían desplomado tras el crack de 1929 y muchas compañías sobrevivían a base de contratos militares y del correo aéreo. Frente a los biplanos de madera y tela que aún dominaban, el Staggerwing apostaba por una cabina cerrada y acabados de lujo, pensado para una clientela reducida pero dispuesta a pagar por prestaciones superiores.
 
 ### Entorno cultural
 
@@ -58,47 +63,37 @@ Walter Beech ya era una figura conocida en la industria. Había cofundado Travel
 
 ## Desarrollo Cronológico
 
-- **19 de abril de 1932:** Se constituye legalmente la Beech Aircraft Company en Wichita, Kansas, con los cinco socios fundadores .
-- **4 de noviembre de 1932:** Primer vuelo del Beechcraft Model 17 Staggerwing, prototipo que alcanzó más de 200 mph .
-- **Junio de 1933:** Se vende la primera unidad del Modelo 17, salvando a la compañía de la bancarrota .
-- **1936:** Olive Ann Beech sugiere que la aviadora Louise Thaden compita en la carrera Bendix Trophy con un Staggerwing. Thaden gana la carrera, aportando gran publicidad a la compañía .
-- **1939-1945:** Durante la Segunda Guerra Mundial, Beechcraft produce más de 7.400 aviones para el esfuerzo bélico aliado, incluyendo 352 Staggerwing para las Fuerzas Aéreas del Ejército de EE.UU. y 67 para la Armada .
-- **1947:** Beechcraft introduce el Modelo 35 Bonanza, un monoplano de alto rendimiento que se convertiría en un clásico de la aviación privada, con una producción que rebasó las diez mil unidades .
-- **1950:** Fallece Walter Beech; Olive Ann Beech asume la presidencia: primera mujer al frente de una empresa del ranking Fortune 500 .
-- **1964:** Beechcraft introduce el King Air Modelo 90, el primer turbopropulsor de cabina presurizada, que se convertiría en la línea de aviones ejecutivos más exitosa del mundo .
-- **1980:** Raytheon adquiere Beech Aircraft Corporation; Olive Ann Beech se retira en 1982. La compañía cambió de propietario varias veces (Raytheon, Goldman Sachs, Textron), pero la marca Beechcraft nunca desapareció.
-- **2014:** Textron Aviation (propietaria de Cessna) adquiere Beechcraft Corporation, que continúa como una marca del grupo Textron Aviation junto a Cessna y Hawker.
+- **19 de abril de 1932:** Se constituye legalmente la Beech Aircraft Company en Wichita, Kansas, con los cinco socios fundadores y un capital inicial de 25.000 dólares, en la antigua fábrica inactiva de Cessna, que hubo de acondicionarse con medios rudimentarios. Walter Beech declaró a la prensa local que regresaba para realizar «experimentos ambiciosos», y el primer vuelo del prototipo del Modelo 17 —el Staggerwing— no tardó en llegar: el 4 de noviembre de ese mismo año, con más de 200 mph y una visibilidad inédita en su clase gracias al ala inferior adelantada.
+- **Junio de 1933:** Se vende la primera unidad del Modelo 17, correspondiente a la segunda construida, por unos 8.000 dólares; el ingreso salvó a la compañía de la bancarrota en el peor año de la Depresión.
+- **1936:** Olive Ann Beech sugiere que la aviadora Louise Thaden compita en la carrera Bendix Trophy con un Staggerwing; Thaden gana la prueba, y la publicidad consiguiente —en una competición dominada hasta entonces por pilotos masculinos— consolida el prestigio del modelo entre los aviones de negocios y refuerza la imagen de la compañía en plena recuperación económica.
+- **1939-1945:** Beechcraft produce más de 7.400 aviones para el esfuerzo bélico aliado; la carga militar transforma definitivamente la escala de la empresa y la convierte en proveedor estratégico del Ejército y de la Armada.
+- **1947:** Beechcraft introduce el Modelo 35 Bonanza, monoplano de alto rendimiento con empenaje en V clásico de la aviación privada, con una producción que rebasó las diez mil unidades.
+- **1950-1964:** Tras el fallecimiento de Walter Beech en 1950, Olive Ann asume la presidencia —primera mujer al frente de una empresa del Fortune 500— y en 1964 la compañía lanza el King Air Modelo 90, el primer turbopropulsor de cabina presurizada, que se convertiría en la línea de aviones ejecutivos más exitosa del mundo.
+- **1980-2014:** Raytheon adquiere Beech Aircraft Corporation en 1980 y Olive Ann se retira en 1982; tras pasar por varios propietarios (Raytheon, Goldman Sachs), Beechcraft Corporation es adquirida en 2014 por Textron Aviation, propietaria de Cessna, y la marca continúa vigente junto a Cessna y Hawker.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Consecuencias e Impacto
 
-- **Consolidación de Wichita como capital aérea:** Beechcraft se sumó a Cessna y otras empresas para consolidar a Wichita como el "Air Capital of the World", un centro de innovación aeronáutica de clase mundial .
+- **Consolidación de Wichita como capital aérea:** Beechcraft se sumó a Cessna y otras empresas para consolidar a Wichita como el «Air Capital of the World», centro de innovación aeronáutica que aún hoy concentra la industria aeroespacial del país.
 
-- **Revolución de la aviación ejecutiva:** El Staggerwing estableció un nuevo estándar para los aviones de negocios, combinando velocidad, lujo y capacidad. Más tarde, el King Air definiría el mercado de los turbopropulsores ejecutivos .
+- **Revolución de la aviación ejecutiva:** El Staggerwing estableció un nuevo estándar para los aviones de negocios al combinar velocidad, lujo y capacidad, y demostró que un biplano podía superar a los monoplanos de su época. Más tarde, el King Air definiría el mercado de los turbopropulsores ejecutivos.
 
-- **Contribución al esfuerzo bélico:** Beechcraft produjo miles de aviones para las fuerzas aliadas durante la Segunda Guerra Mundial, incluyendo el Staggerwing (como UC-43 y GB) y el AT-7 Navigator (entrenador de navegación) .
+- **Contribución al esfuerzo bélico:** Beechcraft produjo miles de aviones para las fuerzas aliadas, entre ellos el Staggerwing —como UC-43 y GB— y el AT-7 Navigator, entrenador de navegación.
 
 - **De la aviación privada al entrenador militar:** el Bonanza sirvió de base al Beechcraft Model 45, que voló por primera vez el 2 de diciembre de 1948 y, ya como <a href="https://www.efemeridesdeaviacion.com/evento/1948/12/02/primer-vuelo-t34-mentor.html" style="color: #315fea; text-decoration: none;">T-34 Mentor</a>, llevó el nombre de la casa a las escuelas de vuelo de medio mundo.
 
 - **Legado femenino en la industria:** Olive Ann Beech se convirtió en un modelo de liderazgo femenino en una industria dominada por hombres. Fue la primera mujer en presidir una empresa del Fortune 500 y recibió el Trofeo Conmemorativo Wright Brothers en 1980 .
 
+
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
 
-Beechcraft es, junto a Cessna y Piper, una de las tres grandes marcas de la aviación general estadounidense. Fundada en el peor momento de la Gran Depresión, la compañía sobrevivió gracias a la visión de sus fundadores y a la calidad excepcional de sus productos.
+Beechcraft sigue siendo, junto a Cessna y Piper, una de las tres grandes marcas de la aviación general estadounidense. Nacida en el peor momento de la Depresión, la compañía sobrevivió gracias a la visión de sus fundadores y a la calidad de sus productos. El Staggerwing está considerado uno de los biplanos más bellos jamás construidos; el Bonanza, con su cola en V, sigue siendo la imagen de la aviación privada; y el King Air, con miles de unidades construidas, es el turbopropulsor ejecutivo más exitoso de la historia y continúa en producción después de más de cincuenta años.
 
-El Modelo 17 Staggerwing es considerado uno de los biplanos más bellos jamás construidos y una obra maestra del diseño aeronáutico. El Bonanza, con su distintiva cola en V, sigue siendo la imagen de la aviación privada. El King Air, del cual se han construido miles de unidades, es el turbopropulsor ejecutivo más exitoso de la historia y continúa en producción después de más de 50 años .
+Walter Beech falleció en 1950, pero Olive Ann continuó al frente hasta 1982, consolidando el legado de su esposo y construyendo el suyo. Hoy Beechcraft es una marca de Textron Aviation, con sede en Wichita, y sigue produciendo aviones con el sello de calidad que los Beech establecieron hace más de noventa años.
 
-Walter Beech falleció en 1950, pero Olive Ann Beech continuó liderando la empresa hasta 1982, consolidando el legado de su esposo y construyendo el suyo propio. Hoy, Beechcraft es una marca de Textron Aviation, con sede en Wichita, Kansas, y sigue produciendo aviones que llevan el sello de calidad y excelencia que los Beech establecieron hace más de 90 años.
-
-<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
-
-<div class="note-box">
-<p><strong>Nota aclaratoria sobre la constitución:</strong> Aunque el 19 de abril de 1932 es la fecha oficial de constitución de Beech Aircraft Company, los Beech habían regresado a Wichita a principios de abril y la compañía comenzó a operar inmediatamente después de la constitución legal. El primer vuelo del prototipo del Modelo 17 ocurrió el 4 de noviembre de 1932, pero la compañía ya existía desde abril. Algunas fuentes mencionan también al inversionista C.G. Yankey como vicepresidente, aunque no siempre aparece en todas las listas de fundadores.</p>
-<p><strong>Sobre Olive Ann Beech:</strong> Aunque nunca aprendió a volar, Olive Ann Beech fue la estratega financiera y administrativa que permitió a la compañía sobrevivir a la Depresión y prosperar durante la guerra. Alcanzó la presidencia de una empresa Fortune 500 y recibió numerosos reconocimientos a lo largo de su carrera. Recordaría después que «Walter prefería arriesgarse al fracaso construyendo el biplano de Wells que desvanecerse detrás de un escritorio corporativo».</p>
-</div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -117,6 +112,13 @@ Walter Beech falleció en 1950, pero Olive Ann Beech continuó liderando la empr
     <li><a href="https://www.kansashistory.gov/kansapedia/beech-aircraft-company/16726" style="color: #315fea; text-decoration: none;">Kansas Historical Society - Beech Aircraft Company</a></li>
     <li><a href="https://www.britannica.com/money/Olive-Ann-Beech" style="color: #315fea; text-decoration: none;">Britannica - Olive Ann Beech</a></li>
   </ul>
+</div>
+
+<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
+
+<div class="note-box">
+<p><strong>Nota aclaratoria sobre la constitución:</strong> Aunque el 19 de abril de 1932 es la fecha oficial de constitución de Beech Aircraft Company, los Beech habían regresado a Wichita a principios de abril y la compañía comenzó a operar inmediatamente después de la constitución legal. El primer vuelo del prototipo del Modelo 17 ocurrió el 4 de noviembre de 1932, pero la compañía ya existía desde abril. Algunas fuentes mencionan también al inversionista C.G. Yankey como vicepresidente, aunque no siempre aparece en todas las listas de fundadores.</p>
+<p><strong>Sobre Olive Ann Beech:</strong> Aunque nunca aprendió a volar, Olive Ann Beech fue la estratega financiera y administrativa que permitió a la compañía sobrevivir a la Depresión y prosperar durante la guerra. Alcanzó la presidencia de una empresa Fortune 500 y recibió numerosos reconocimientos a lo largo de su carrera. Recordaría después que «Walter prefería arriesgarse al fracaso construyendo el biplano de Wells que desvanecerse detrás de un escritorio corporativo».</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
