@@ -88,6 +88,7 @@ El T-34 Mentor se ganó un puesto duradero entre los entrenadores del siglo: ten
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
     <li><a href="https://afterburner.com.pl/2-december-1948-maiden-flight-of-beechcraft-t-34-mentor/" style="color: #315fea; text-decoration: none;">Afterburner – 2 December 1948: Maiden flight of Beechcraft T-34 Mentor</a></li>
