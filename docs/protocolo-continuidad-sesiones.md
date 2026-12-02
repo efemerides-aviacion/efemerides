@@ -58,7 +58,7 @@ https://api.github.com/repos/efemerides-aviacion/efemerides/branches/restauracio
 
 Debe enumerar nominalmente los seis rectores y sus versiones:
 
-1. `docs/plantilla-maestra-efemerides-v2.27.md`
+1. `docs/plantilla-maestra-efemerides-v2.28.md`
 2. `docs/instrucciones-formato-efemerides-v2.26.md`
 3. `docs/instrucciones-procesar-efemerides-v2.19.md`
 4. `docs/manual-estilo-efemerides-v1.27.md`

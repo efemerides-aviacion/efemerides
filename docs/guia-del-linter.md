@@ -1,7 +1,7 @@
 # Guía del validador estructural de efemérides
 > Última actualización: 2026-11-25 (orden del editor: la **auditoría 11** de enlaces internos deja de limitarse a la forma de la URL y verifica además categoría —incluidas las **categorías dobles**, `/espacial/accidente/…`—, fecha y existencia del destino, mediante `tools/verifica-enlaces.py`, que debe copiarse junto al linter; el autoenlace y la fecha con guiones se siguen comprobando en el propio script para los posts aún no publicados, y si falta el verificador, `python3` o el corpus la auditoría se degrada a la comprobación anterior con un `[AVISO]`. No añade comprobaciones: en la fotografía del corpus de trabajo (774 posts, 1.592 enlaces internos distintos, de ellos 9 de categoría doble) el recuento de `[OK]` por post y los **códigos de salida son idénticos** a los de la versión anterior —0 diferencias en los 771 posts—, de modo que la comprobación **no es retroactiva** ni reabre cierres. El único post que falla en ese corpus (`1886-11-14`, con las H2 normativas ausentes) ya fallaba antes,
 de modo que el reparto de veredictos es 773 aprobados y 1 fallo previo.)
-> Última actualización anterior: 2026-11-16 (enmienda presidencial de D1-a y nueva comprobación **16** en modo `[AVISO]`: retirada de `Presidente` de `CIVIL_RE` —de modo que `Presidente` y `Presidenta` ante nombre propio ya no disparan `[FALLECE]`— y aviso cuando `presidente`/`presidenta` va en minúscula ante nombre propio como jefe/a de Estado; Manual de Estilo v1.26 § 4.3, Plantilla Maestra v2.27, Instrucciones de Formato v2.26. Censo sobre los `744` posts del HEAD `5770364266e2`: **80** posts y **118** ocurrencias en minúscula de jefe/a de Estado, más **1** exención documentada en `1961-10-20` —cargo directivo de asociación civil— y **664** posts conformes; **0** cambios de código de salida en los `744` posts.)
+> Última actualización anterior: 2026-11-16 (enmienda presidencial de D1-a y nueva comprobación **16** en modo `[AVISO]`: retirada de `Presidente` de `CIVIL_RE` —de modo que `Presidente` y `Presidenta` ante nombre propio ya no disparan `[FALLECE]`— y aviso cuando `presidente`/`presidenta` va en minúscula ante nombre propio como jefe/a de Estado; Manual de Estilo v1.26 § 4.3, Plantilla Maestra v2.28, Instrucciones de Formato v2.26. Censo sobre los `744` posts del HEAD `5770364266e2`: **80** posts y **118** ocurrencias en minúscula de jefe/a de Estado, más **1** exención documentada en `1961-10-20` —cargo directivo de asociación civil— y **664** posts conformes; **0** cambios de código de salida en los `744` posts.)
 > Última actualización anterior: 2026-11-01 (nueva comprobación **15**: extensión del `<figcaption class="post-caption">` — banda de **20 a 30 palabras** de texto visible, descontadas las etiquetas HTML y, con ellas, las URL; señala tanto el pie recargado como el que no llega al mínimo descriptivo. Censo sobre los `697` posts del HEAD `49b3f51e`: **134** en banda, **538** por encima de 30 y **25** por debajo de 20; mediana de `38` palabras, máximo de `131`. En modo `[AVISO]`, no retroactiva, sin cambios de veredicto: **0** diferencias de código de salida en los `697` posts. Orden del editor del `01-11-2026` para que el pie breve se respete siempre.)
 > Última actualización anterior: 2026-10-25 (nueva auditoría **14**: marcado de `## Referencias Verificadas` — envoltorio obligatorio `<div class="references"><ul><li>…</li></ul></div>`, aviso ante cualquier clase ajena a la hoja de estilos del sitio —`references-box` u otra— y aviso ante lista Markdown sin `<li>`; en modo `[AVISO]`, no retroactiva y sin cambios de código de salida. Censo sobre `672` posts en el HEAD `fbc8d8024f46`: **665** con el envoltorio normativo, **7** sin él y **11** avisos nuevos; `0` cambios de veredicto).
 > Última actualización anterior: 2026-10-22 (calibración integral de la auditoría [AVISO] 12 en `awk` POSIX compatible con `bash 3.2` de macOS: audita todas las ocurrencias de `YAML` (`title`/`excerpt`), cuerpo y `Nota aclaratoria`, incluidos apócopes `un`/`veintiún`, `A X años de…`, aproximaciones `casi`/`más de`/`durante X años`, edad viva `cumple X años` y `Un siglo después` sin ancla; censo verificado sobre `663` posts: **117 posts** y **132 ocurrencias**; `0` cambios de código de salida). Actualización previa del mismo día: 2026-10-22 (nueva auditoría [AVISO] 13: títulos de realeza, nobleza y dignidades en minúscula ante nombre propio — Manual de Estilo v1.22, § 4.3, decisión D1-c; Plantilla Maestra v2.25, regla maestra 5; Instrucciones de Formato v2.24 —; no computa como fallo y no es retroactiva). Actualización anterior: 2026-10-21 (nueva auditoría [AVISO] 12: recuento de años anclado al presente, tras la derogación de la regla de cómputo — Manual de Estilo v1.20, § 5.9 —; no computa como fallo y no es retroactiva). > Última actualización: 2026-10-19 (la auditoría de imagen deja de bifurcar por categoría: el tamaño de casa es **1.200 × 675 para todas**, incluida `nacimiento`, conforme a la Plantilla Maestra v2.22 y su regla maestra 12; el código y el número de comprobaciones no cambian). Actualización anterior: 2026-10-06 (a partir de hoy el validador audita además las bandas por sección; se documenta esa auditoría y se corrige el localizador del bloque `Resumen Ejecutivo`). Actualización anterior: 2026-10-06 (reconciliación de los recuentos de extensión del corpus en dos fotografías verificadas; sin cambios de reglas ni de código ejecutable). Actualización anterior: 2026-10-02 (alineación de referencias con Plantilla Maestra v2.21, Instrucciones de Formato v2.20 e Instrucciones de Procesar v2.15; sin cambios de código ni auditorías nuevas).
@@ -198,6 +198,60 @@ nacimiento 209, accidente 112, espacial 103, seguridad 14, espacial/accidente 9,
 linter en los 774 posts. La norma **no es retroactiva**: los
 posts ya publicados no se reabren.
 
+Desde el 2026-12-02 el validador incorpora cuatro auditorías nuevas (**15**, **16**, **17** y
+**18**), las cuatro en modo `[AVISO]`, que ejecutan normas ya escritas en `docs/` y hasta hoy sin
+comprobación alguna. Su origen es la «Ceguera del linter ante la geometría del documento» registrada
+en el Estado del 01-12-2026: todas las auditorías previas leen líneas con `grep` y **una línea en
+blanco no es un token**, de modo que la separación entre bloques, la posición de la nota aclaratoria,
+la acreditación del pie y el contenido del YAML escapaban al script. Ninguna de las cuatro computa
+como fallo ni es retroactiva: el bloque nuevo no contiene ni una llamada a `fail()`, de modo que no
+puede alterar un veredicto. Verificado sobre una muestra de `132` posts de los `794` del HEAD
+`dd82e2d`: **0 diferencias de código de salida**.
+
+**Auditoría 15 — línea en blanco tras el `<hr>`** (Plantilla Maestra v2.28, regla 13, enmienda
+ratificada del 02-12-2026; Instrucciones de Formato §8.3). Emite `[AVISO]` con el recuento y la línea
+de cada caso cuando una línea divisoria no va seguida de línea en blanco. El motivo es de render y no
+de estilo: `<hr>` abre un bloque HTML y CommonMark absorbe en él todo el texto posterior hasta la
+primera línea vacía, con lo que la cabecera y la lista siguientes se publican como texto literal; es
+lo que el lector ve como «títulos pegados» y «metadatos amontonados». La línea en blanco que precede
+al `<hr>` no basta. **Fotografía:** `1.223` ocurrencias en `203` posts de los `792` del corpus de
+sesión. **No se incluye** ninguna comprobación de cabecera seguida de prosa: un encabezado ATX no
+abre bloque HTML, el patrón es válido y así lo declara la regla 1 de la Plantilla; se comprobó en
+producción sobre `1893-09-20`, que tiene diez cabeceras así y renderiza correctamente sus `<h2>` y
+`<h3>`. Una versión intermedia del script llegó a vigilarlo y **no debe publicarse**.
+
+**Auditoría 16 — posición de la nota aclaratoria** (Plantilla Maestra v2.28, «Orden de secciones»:
+la nota va entre `## Referencias Verificadas` y `## Metadatos de Control`). Emite `[AVISO]` indicando
+la línea del `<div class="note-box">` y las de las dos secciones que deberían acotarla, también cuando
+falta alguna de ellas. **Fotografía:** `20` posts de los `792` del corpus de sesión.
+
+**Auditoría 17 — acreditación del pie de foto** (Plantilla Maestra v2.28, «Pie de foto: modelos
+válidos», cuyos tres modelos escriben `Fuente: <a href="…">`; Manual de Estilo v1.27, § 5.2;
+Instrucciones de Procesar v2.19, «con el enlace al archivo de origen»; Instrucciones de Formato v2.26,
+ap. 5, que reservan los enlaces documentales a `## Referencias Verificadas` y al `<figcaption>`).
+Emite `[OK]` cuando todos los `<figcaption class="post-caption">` enlazan y `[AVISO]` con el recuento
+y el fragmento de cada pie que acredita la fuente en texto plano. **Fotografía:** `333` de los `792`
+posts del corpus de sesión.
+
+**Auditoría 18 — `excerpt` y claves del YAML en texto plano** (Plantilla Maestra v2.28, regla 16,
+enmienda ratificada del 02-12-2026). Emite `[AVISO]` con la línea y el fragmento de cada clave del
+front matter que contenga etiquetas HTML. El `excerpt` se publica en `<meta name="description">` y en
+los listados, donde el marcado no se interpreta y aparece literal ante el lector; la misma prohibición
+rige para `title:`, `pais:`, `operator:` y `author:`. **Fotografía:** `0` casos en los `794` posts del
+HEAD `dd82e2d`.
+
+**Nota sobre las cifras.** Las fotografías de 15, 16 y 17 se midieron sobre los `792` posts del corpus
+de la sesión (`3c5a4b3`), que no incluye las altas de `1832-02-18` ni `1913-02-14`; ambas, auditadas
+por separado, dan `[OK]` en las cuatro comprobaciones. El HEAD vigente es `dd82e2d`, con `794` posts.
+Para reproducir cualquier cifra hay que construir un corpus que contenga HEAD completo, porque el
+script resuelve `SCRIPT_DIR/../corpus/_posts` antes que otras rutas y un corpus incompleto produce
+falsos `FALLECE` de enlace muerto.
+
+Las cuatro admiten lectura humana y se documentan con sus cifras conforme a las normas de
+mantenimiento 2 y 3. Su incorporación **no crea norma**: §7.2.11 establece que el linter es
+herramienta de la Puerta de Entrega y no rector, de modo que las comprobaciones solo pueden nacer de
+preceptos ya escritos, que es el caso una vez ratificada la enmienda de la Plantilla del 02-12-2026.
+
 ## Normas de mantenimiento
 
 1. Todo cambio del script debe contrastarse con los seis rectores vigentes.
@@ -287,7 +341,7 @@ congelados.
 
 Desde el 2026-11-16 el validador incorpora la **enmienda presidencial de la regla D1-a**
 (comprobación **16**, modo `[AVISO]`, **no retroactiva**; Manual de Estilo v1.26 § 4.3,
-Plantilla Maestra v2.27 regla maestra 5, Instrucciones de Formato v2.26):
+Plantilla Maestra v2.28 regla maestra 5, Instrucciones de Formato v2.26):
 
 1. Retira `Presidente` de `CIVIL_RE` en la comprobación de cargos civiles en minúscula (D1-a),
    de modo que `Presidente` y `Presidenta` como jefes de Estado ante nombre propio dejan de

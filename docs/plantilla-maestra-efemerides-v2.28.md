@@ -1,11 +1,38 @@
 # Documento Maestro de Plantillas de Efemérides de Aviación
-> Última actualización: 2026-11-16  
-> Versión: v2.27
+> Última actualización: 2026-12-02  
+> Versión: v2.28
 > Corrección del 23-11-2026 (errata sobre la v2.27, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## Nota sobre esta versión
+
+**Novedad de la v2.28.** Orden del editor del 02-12-2026: tres normas que estaban implícitas pasan a
+estar escritas, con la autorización expresa del editor. Se derivan de una auditoría de corpus y de una
+comprobación en producción, no de un encargo previo. Sustituyen a la v2.27, que queda como versión
+anterior.
+
+1. **Regla 1 — la cabecera puede ir seguida de su contenido sin línea en blanco.** No es un defecto:
+   un encabezado ATX no abre bloque HTML y no absorbe el texto siguiente. Comprobado en producción
+   sobre `1893-09-20`, que tiene diez cabeceras así y renderiza sus siete `<h2>` y tres `<h3>`
+   correctamente. La regla solo proscribe dos cabeceras seguidas sin contenido.
+2. **Regla 13 — toda línea divisoria va seguida de una línea en blanco.** Sí es un defecto de render:
+   `<hr>` abre bloque HTML y absorbe el texto posterior hasta la primera línea vacía, con lo que la
+   cabecera y la lista siguientes se publican como texto literal. Es la causa de los «títulos pegados»
+   y los «metadatos amontonados» observados en tres posts el 02-12-2026, ya corregidos.
+3. **Regla 16 — el `excerpt` es texto plano.** No admite etiquetas HTML porque se publica en
+   `<meta name="description">` y en los listados, donde el marcado aparece literal. Misma prohibición
+   para `title:`, `pais:`, `operator:` y `author:`.
+
+**Estado de la herramienta.** `tools/efemerides-linter.sh` queda alineado con estas tres normas en la
+misma tanda: auditoría `[AVISO]` 15 (línea en blanco tras el `<hr>`), 16 (posición de la nota
+aclaratoria), 17 (enlace a la fuente en el pie) y 18 (`excerpt` y claves del YAML en texto plano).
+**No** incluye comprobación de cabecera seguida de prosa: es forma válida según la regla 1 y una
+versión intermedia que la vigilaba fue retirada antes de publicarse.
+
+Registro de la versión anterior debajo.
+
+
 
 **Novedad de la v2.27.** Decisión del editor del 16-11-2026 (**enmienda presidencial a D1-a**):
 **«Presidente» y «Presidenta» referidos a un jefe o jefa de Estado se escriben con mayúscula
@@ -282,6 +309,12 @@ Las cabeceras normativas del post deben mantenerse **exactamente** así:
 
 No deben sustituirse por variantes como “Referencias”, “Contexto histórico”, “Estado actual”, “Conclusiones” o equivalentes, salvo autorización expresa del editor.
 
+**La cabecera puede ir seguida inmediatamente de su contenido, sin línea en blanco intermedia.** Tanto
+`## Legado` + párrafo como `## Datos verificados del evento` + lista son válidos y renderizan igual:
+un encabezado ATX no abre bloque HTML, de modo que no absorbe el texto siguiente. La línea en blanco
+entre cabecera y contenido es cuestión de estilo y aquí no se prescribe. Lo que sí se prescribe es
+que **nunca** haya dos cabeceras seguidas sin contenido entre ellas (regla del editor del 03-09-2026).
+
 El campo `date:` del YAML, el título y el nombre permanente del archivo llevan la **fecha canónica en
 calendario gregoriano**; cuando la fuente primaria dé la fecha en calendario juliano, la conversión
 se aplica a esos tres elementos y la equivalencia se declara en la primera mención del cuerpo
@@ -542,6 +575,12 @@ plano. La categoría `fundacion` emplea el mismo verde que `nacimiento`
 figuras») añaden su separador propio. La comprobación es mecanizable: un barrido
 por script debe confirmar un separador del color correcto por frontera.
 
+**Toda línea divisoria va seguida de una línea en blanco.** No es una preferencia de estilo sino una
+condición de render: `<hr>` es un bloque HTML y CommonMark absorbe en él todo el texto posterior hasta
+la primera línea vacía. Sin esa línea, la cabecera y la lista siguientes se publican como texto
+literal —el lector ve los títulos sin dar formato y las viñetas amontonadas— aunque el archivo fuente
+parezca correcto. La línea en blanco que precede al `<hr>` no basta: hace falta la posterior.
+
 Los barridos de normalización deben detectar **todas las variantes** de la
 línea divisoria ajena: orden de colores reverso (`#283593, #1a237e` frente a
 `#1a237e, #283593`) y redacción sin espacios (`to right,#1a237e,#283593`); los
@@ -585,6 +624,10 @@ Cuando el hito se extiende a lo largo de varios días (travesía, récord, misi�
 **Principio de asignación única («un dato, una sección»).** Fuera de la síntesis inicial del `Resumen Ejecutivo`, **ningún hecho, cifra técnica, modificación de aeronave, episodio del viaje ni premio o distinción se repite en otra sección del post**. Cada bloque cumple su función una sola vez:
 
 - **`excerpt` (YAML):** una frase (≈30–45 palabras) útil para SEO y listados, sin datos secundarios.
+  **Es texto plano: no admite etiquetas HTML** —ni enlaces, ni `<em>`, ni `<br>`— porque se publica
+  en `<meta name="description">` y en los listados, donde el marcado no se interpreta y aparece
+  literal ante el lector. Los enlaces van al cuerpo y al `<figcaption>`, nunca al `excerpt`. Lo mismo
+  rige para `title:`, `pais:`, `operator:` y `author:`.
 - **`<figcaption>`:** describe solo lo visible en la imagen y acredita su fuente documental, sin adelantar la crónica técnica ni los episodios del vuelo.
 - **`Resumen Ejecutivo` (100–130 palabras, máximo dos párrafos):** núcleo del hito (quién, cuándo, dónde, en qué aeronave y por qué es histórico); es la única sección cuya información esencial se desarrolla después con detalle.
 - **`Datos verificados del evento` (140–190 palabras):** ficha telegráfica (fecha, hito, ruta o lugar, aeronave, tripulación, operador, duración/distancia o cifras clave), sin prosa explicativa.

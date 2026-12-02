@@ -1,9 +1,14 @@
 #!/usr/bin/env bash
 # ============================================================================
 # efemerides-linter.sh — Validador estructural de posts de efemérides
-# Normas auditadas: Plantilla Maestra v2.27 · Manual de Estilo v1.27 ·
+# Normas auditadas: Plantilla Maestra v2.28 · Manual de Estilo v1.27 ·
 # Instrucciones de Procesar v2.19 · Instrucciones de Formato v2.26 ·
 # anexo y registro de excepciones de rangos/tratamientos.
+# geometría del documento el 2026-12-02 (enmiendas ratificadas por el editor): auditorías [AVISO]
+# 15 (línea en blanco tras el <hr>), 16 (posición de la nota aclaratoria), 17 (enlace a la fuente
+# en el pie de foto) y 18 (`excerpt` y demás claves del YAML en texto plano). No retroactivas y sin
+# efecto en el veredicto (§7.2.11: el script ejecuta la norma, no la crea). No incluye comprobación
+# de cabecera seguida de prosa: es forma válida y no un defecto (Plantilla v2.28, regla 1).
 # Reconstruido el 2026-09-03; alineado y preparado para versionado el 2026-09-05;
 # alineado con Manual v1.16 (aviso léxico «adolecer», todas sus formas, § 4.2) el 2026-09-17;
 # radio de las auditorías 9 y 10 ampliado a cualquier mención de «borrador» (reglas maestras 6 y 8) el 2026-09-17;
@@ -60,7 +65,7 @@
 #  (regla permanente del barrido obligatorio de enlaces recíprocos; cambio documental:
 #  sin auditorías nuevas, sin cambios de código y con 0 diferencias de veredicto en el corpus).
 #
-# alineado con Plantilla Maestra v2.27 · Manual de Estilo v1.27 · Instrucciones de Formato v2.26
+# alineado con Plantilla Maestra v2.28 · Manual de Estilo v1.27 · Instrucciones de Formato v2.26
 #  el 2026-11-16 (orden del editor: enmienda presidencial de D1-a —«Presidente» y «Presidenta»
 #  como jefes de Estado se escriben con mayúscula inicial ante nombre propio—; se retira
 #  «Presidente» de CIVIL_RE y se añade la comprobación [AVISO] 16, no retroactiva, para señalar
@@ -1097,6 +1102,96 @@ if [ -n "$MOT_OUT" ]; then
 else
   ok "Recuento de motores: coherente con la configuración del modelo citado (Manual v1.27 § 4.10)"
 fi
+
+# ======================= Geometría del documento (15–17) =====================
+# Las tres normas están escritas en docs/ desde el 01-12-2026 (§8.3 de las
+# Instrucciones de Formato y «Orden de secciones» de la Plantilla v2.28) y
+# ninguna comprobación las vigilaba: todas las auditorías leen líneas con grep
+# y una línea en blanco no es un token. Nacen en modo [AVISO], no computan
+# como fallo y no son retroactivas (§7.2.11: el script ejecuta la norma, no
+# la crea). Cifras de corpus en el HEAD 4ca66a3b (2026-12-02; 792 posts):
+# <hr> pegado 1.223 en 203 posts · cabecera pegada a prosa 1.229 en 277 posts
+# · nota aclaratoria fuera de su ventana 20 posts · pie de foto sin enlace 333.
+
+# ------------------------------------- Línea en blanco tras el <hr> (15)
+# Un <hr> abre un bloque HTML que absorbe el texto siguiente hasta la primera
+# línea en blanco: si no la hay, CommonMark deja de interpretar cabeceras y listas.
+GEO_HR=$(awk '
+  pend && /^[[:space:]]*$/ { pend=0 }
+  pend { printf "%d: %s\n", nr, substr($0,1,54); pend=0 }
+  /^[[:space:]]*<hr/ { pend=1; nr=NR+1 }
+' "$FILE")
+GEO_HR_N=$(printf '%s' "$GEO_HR" | grep -c . || true)
+if [ "${GEO_HR_N:-0}" -eq 0 ]; then
+  ok "Geometría: todo <hr> va seguido de línea en blanco"
+else
+  printf '[AVISO]   Geometría del documento: %s <hr> sin línea en blanco detrás (Plantilla v2.28, regla 13, enmienda 02-12-2026; Instrucciones de Formato §8.3; no retroactivo):\n' "${GEO_HR_N:-0}"
+  printf '%s\n' "$GEO_HR" | sed 's/^/           · <hr> seguido de texto en línea /'
+  printf '           Sin esa línea, CommonMark absorbe el bloque siguiente en el <hr>\n'
+  printf '           y el render publica títulos y listas como texto literal.\n'
+fi
+
+# -------------------------------------- Nota aclaratoria entre Referencias y Metadatos (16)
+NOTA_POS=$(awk '
+  /^## Referencias Verificadas/ { ref=NR }
+  /^## Metadatos de Control/    { met=NR }
+  /^<div class="note-box">/     { nota=NR }
+  END {
+    if (nota) {
+      if (!ref || !met) printf "%d: nota sin sección de referencia o cierre\n", nota
+      else if (!(ref < nota && nota < met)) printf "%d: nota entre %s y %s\n", nota, (ref?ref:"-"), (met?met:"-")
+    }
+  }
+' "$FILE")
+if [ -z "$NOTA_POS" ]; then
+  ok "Nota aclaratoria en su posición normativa (entre Referencias y Metadatos)"
+else
+  printf '[AVISO]   Nota aclaratoria fuera de su posición (Plantilla v2.28, «Orden de secciones»; no retroactivo):\n'
+  printf '%s\n' "$NOTA_POS" | sed 's/^/           · nota-box en línea /'
+fi
+
+# ---------------------------------------------------- Acreditación del pie de foto (17)
+CAP_N=0; CAP_NO_A=0; CAP_DET=""
+while IFS= read -r cap; do
+  CAP_N=$((CAP_N+1))
+  if ! printf '%s' "$cap" | grep -q '<a '; then
+    CAP_NO_A=$((CAP_NO_A+1)); CAP_DET="${CAP_DET}${cap:0:78}\n"
+  fi
+done < <(awk '
+  /<figcaption class="post-caption">/ {
+    line=$0
+    while (line !~ /<\/figcaption>/ && (getline nl) > 0) line = line " " nl
+    print line
+  }
+' "$FILE")
+if [ "$CAP_N" -eq 0 ]; then
+  ok "Pie de foto: sin <figcaption class=\"post-caption\"> que auditar"
+elif [ "$CAP_NO_A" -eq 0 ]; then
+  ok "Pie de foto: los $CAP_N <figcaption> enlazan a su fuente (Manual v1.27 § 5.2)"
+else
+  printf '[AVISO]   Pie de foto: %s de %s <figcaption> acreditan la fuente sin enlace al archivo de origen (Plantilla v2.28, «Modelos válidos»; Manual v1.27 § 5.2; Instrucciones de Procesar v2.19; no retroactivo):\n' "$CAP_NO_A" "$CAP_N"
+  printf '%b' "$CAP_DET" | sed 's/^/           · /'
+fi
+
+# ------------------------------------------- `excerpt` en texto plano (18)
+# Plantilla v2.28, regla 16 (novedad del 02-12-2026): el excerpt y
+# las demás claves de texto del YAML no admiten etiquetas HTML porque se
+# publican en <meta name="description"> y en los listados, donde el marcado
+# aparece literal. [AVISO]; no computa como fallo.
+YAML_HTML=$(awk '
+  NR==1 && /^---$/ { inf=1; next }
+  inf && /^---$/    { exit }
+  inf && /^[a-zA-Z_]+:.*<[a-zA-Z!]/ { printf "%d: %s\n", NR, substr($0,1,64) }
+' "$FILE")
+if [ -z "$YAML_HTML" ]; then
+  ok "YAML en texto plano: sin etiquetas HTML en las claves del front matter"
+else
+  printf '[AVISO]   YAML con etiquetas HTML (Plantilla v2.28, regla 16, enmienda 02-12-2026; no retroactivo):\n'
+  printf '%s\n' "$YAML_HTML" | sed 's/^/           · clave con marcado en línea /'
+  printf '           El excerpt se publica en <meta name="description"> y en los listados,\n'
+  printf '           donde el marcado no se interpreta. Los enlaces van al cuerpo o al <figcaption>.\n'
+fi
+
 
 # ------------------------------------------------------------------ Veredicto
 if [ -n "$GREP_ERR" ]; then fail "Auditoría(s) de rangos estropeadas (error de grep en: $GREP_ERR) — no se puede certificar ninguna ausencia de violaciones"; fi
