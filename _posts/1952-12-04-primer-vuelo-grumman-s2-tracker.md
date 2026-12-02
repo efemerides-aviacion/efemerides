@@ -38,7 +38,7 @@ image: 1952-12-04-primer-vuelo-grumman-s2-tracker.webp
 - **Tripulación habitual:** cuatro personas, distribuidas entre la cabina de vuelo y los puestos de los operadores de equipos.
 - **Equipos de las versiones operativas:** radar de búsqueda, sonoboyas y detector de anomalías magnéticas; la dotación concreta dependía de la variante.
 - **Medios de ataque:** torpedos y cargas de profundidad, transportados en la bodega o en soportes exteriores según configuración.
-- **Cambio de designación:** S2F pasó a S-2 en 1962, dentro del sistema conjunto de las fuerzas armadas estadounidenses.
+- **Cambio de designación:** en 1962, con el sistema conjunto de designaciones, el S2F pasó a S-2 y el S2F-1 de serie a S-2A.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -56,7 +56,7 @@ Para la Armada, la organización del trabajo importaba tanto como el rendimiento
 
 Antes del Tracker, la Armada utilizó versiones especializadas del <a href="https://www.efemeridesdeaviacion.com/evento/1941/08/07/primer-vuelo-grumman-tbf-tbm-avenger.html" style="color: #315fea; text-decoration: none;">Grumman Avenger</a> y del <a href="https://www.efemeridesdeaviacion.com/evento/1946/12/23/primer-vuelo-grumman-xtb3f-guardian.html" style="color: #315fea; text-decoration: none;">AF Guardian</a>. En el Guardian, un AF-2W equipado para buscar acompañaba a un AF-2S armado para atacar. La solución repartía el peso de equipos y armamento entre dos células, pero dependía de la coordinación de la pareja.
 
-El G-89 de Grumman reunió ambas funciones en una célula bimotora de ala alta. El radar de búsqueda se alojaba en un radomo ventral retráctil; el detector de anomalías magnéticas, situado en una extensión de cola, ayudaba a buscar alteraciones del campo magnético asociadas a objetos metálicos. Las sonoboyas transmitían información acústica desde el agua. Un reflector servía para iluminar objetivos en la superficie; torpedos y cargas de profundidad proporcionaban medios de ataque. 
+El G-89 de Grumman reunió ambas funciones en una célula bimotora de ala alta. El radar de búsqueda se alojaba en un radomo ventral retráctil; el detector de anomalías magnéticas, situado en una extensión de cola, ayudaba a buscar alteraciones del campo magnético asociadas a objetos metálicos. Las sonoboyas transmitían información acústica desde el agua. Un reflector servía para iluminar objetivos en la superficie; torpedos y cargas de profundidad proporcionaban medios de ataque.
 
 Las alas plegables y el gancho de apontaje respondían a las limitaciones de un portaaviones. El plegado reducía el espacio ocupado en cubierta o en el hangar, mientras el gancho permitía frenar el aparato al enganchar un cable de detención. Los sensores retráctiles debían dejar suficiente separación con la cubierta durante las operaciones de recuperación.
 
