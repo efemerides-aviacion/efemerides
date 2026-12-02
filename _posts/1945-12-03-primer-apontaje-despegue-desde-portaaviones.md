@@ -53,20 +53,20 @@ El trabajo no fue una hazaña individual aislada. La operación dependía de pro
 
 El Sea Vampire era una versión naval del caza Vampire, adaptada para operar desde portaaviones. Su motor Goblin impulsaba el avión sin una hélice. El diseño naval incluía soluciones para facilitar la recuperación y la sujeción en cubierta; la estructura y la posición del gancho de apontaje debían soportar cargas muy diferentes de las de un aterrizaje convencional en pista. El registro del Imperial War Museums identifica al aparato LZ551/G en el contexto de las pruebas y describe su operación a bordo del <em>Ocean</em>.
 
-El precedente híbrido del Ryan FR-1 Fireball ayuda a precisar el significado del hito. Un avión con motor de pistón y turborreactor podía utilizar el primero a baja velocidad o como respaldo; el Sea Vampire no tenía ese apoyo. Por eso, las primeras pruebas de un aparato híbrido en portaaviones no invalidan la condición de primer reactor puro embarcado. La distinción se refiere a la fuente de propulsión, no a si el avión ya había aterrizado alguna vez en un buque.
+El precedente híbrido del Ryan FR-1 Fireball ayuda a precisar el significado del hito. Un avión con motor de pistón y turborreactor podía utilizar el primero a baja velocidad o como respaldo; el Sea Vampire no tenía ese apoyo. Por eso, las primeras pruebas de un aparato híbrido en portaaviones no invalidan la condición de primer reactor puro embarcado. La distinción se refiere a la fuente de propulsión, no a si el avión ya había apontado alguna vez en un buque.
 
 ### Entorno cultural
 
-La aviación a reacción se asoció en la posguerra con velocidad, modernidad y superioridad técnica. En la Marina, esa imagen debía convertirse en una capacidad práctica: operar desde cubiertas y regresar sin depender de aeródromos terrestres. El ensayo del Sea Vampire fue importante porque trasladó al mar una tecnología aún joven. Su significado debe expresarse con precisión: un hito experimental para un reactor puro, no la adopción inmediata de una flota naval de Sea Vampires ni el primer aterrizaje de cualquier avión con motor a reacción auxiliar.
+La aviación a reacción se asoció en la posguerra con velocidad, modernidad y superioridad técnica. En la Marina, esa imagen debía convertirse en una capacidad práctica: operar desde cubiertas y regresar sin depender de aeródromos terrestres. El ensayo del Sea Vampire fue importante porque trasladó al mar una tecnología aún joven. Su significado debe expresarse con precisión: un hito experimental para un reactor puro, no la adopción inmediata de una flota naval de Sea Vampires ni el primer apontaje de cualquier avión con motor a reacción auxiliar.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
 - **1945, etapa de posguerra:** la Royal Navy inició pruebas para conocer el comportamiento de aviones a reacción en el entorno de portaaviones. Las experiencias de pista permitían evaluar el avión, pero no reproducían el movimiento del buque ni la corta distancia de recuperación. La cubierta planteaba retos distintos de una pista terrestre: velocidad relativa al viento, longitud de carrera y recuperación mediante cable debían evaluarse como un ciclo coordinado.
-- **Antes del ensayo de diciembre:** el Ryan FR-1 Fireball ya había demostrado que un avión con planta motriz combinada de pistón y reacción podía apontar. Su arquitectura híbrida no resolvía la cuestión de operar un avión impulsado exclusivamente por un reactor. La experiencia con el FR-1 ofrecía un contraste útil: demostraba que una planta híbrida podía apuntar, pero no respondía si un reactor puro podía completar por sí solo la operación de cubierta.
+- **Antes del ensayo de diciembre:** el Ryan FR-1 Fireball ya había demostrado que un avión con planta motriz combinada de pistón y reacción podía apontar. Su arquitectura híbrida no resolvía la cuestión de operar un avión impulsado exclusivamente por un reactor. La experiencia con el FR-1 ofrecía un contraste útil: demostraba que una planta híbrida podía apontar, pero no respondía si un reactor puro podía completar por sí solo la operación de cubierta.
 - **3 de diciembre de 1945:** Eric Brown llevó el Sea Vampire LZ551/G al HMS <em>Ocean</em>. El aparato realizó despegues y recuperaciones en la cubierta, con el uso de los sistemas del portaaviones. La secuencia fue significativa porque incluyó tanto el despegue como la recuperación a bordo; no se trató únicamente de que el avión pasara sobre la cubierta a baja altura.
-- **Durante las pruebas:** el avión efectuó apontajes con el gancho de detención y volvió a despegar. Los registros del Imperial War Museums describen la captura del cable de detención y sitúan el ensayo dentro de la historia temprana de los reactores embarcados. El cable de detención absorbía la energía del aterrizaje y permitía frenar dentro del espacio disponible. El ensayo aportó datos operativos además de confirmar que el avión podía aproximarse a velocidad de reactor.
+- **Durante las pruebas:** el avión efectuó apontajes con el gancho de detención y volvió a despegar. Los registros del Imperial War Museums describen la captura del cable de detención y sitúan el ensayo dentro de la historia temprana de los reactores embarcados. El cable de detención absorbía la energía del apontaje y permitía frenar dentro del espacio disponible. El ensayo aportó datos operativos además de confirmar que el avión podía aproximarse a velocidad de reactor.
 - **Después del ensayo:** la información obtenida pasó a los programas de desarrollo naval a reacción. El acontecimiento demostró una posibilidad técnica, pero la integración de reactores en portaaviones requirió más pruebas, diseños apropiados y cambios de procedimiento. La experiencia debía convertirse en requisitos para aeronaves navales posteriores, con atención a la resistencia estructural, la velocidad de aproximación y la seguridad de cubierta.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -103,16 +103,16 @@ El episodio también muestra cómo se construyen los hitos aeronáuticos. La pal
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> el hito se formula como la primera operación de cubierta de un avión propulsado exclusivamente por reacción. El Ryan FR-1 Fireball había realizado pruebas embarcadas con una planta motriz híbrida, compuesta por motor de pistón y turborreactor. Esa diferencia evita presentar el vuelo del Sea Vampire como el primer aterrizaje de cualquier aeronave que incluyera un motor a reacción.</p>
+  <p><strong>Nota aclaratoria:</strong> el hito se formula como la primera operación de cubierta de un avión propulsado exclusivamente por reacción. El Ryan FR-1 Fireball había realizado pruebas embarcadas con una planta motriz híbrida, compuesta por motor de pistón y turborreactor. Esa diferencia evita presentar el vuelo del Sea Vampire como el primer apontaje de cualquier aeronave que incluyera un motor a reacción.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-02 05:02:08 CST
+- **Timestamp de verificación:** 2026-12-02 05:29:29 CST
 - **Fuentes primarias/institucionales consultadas:** Imperial War Museums, registro WPN 246.
 - **Fuentes de contraste:** Guinness World Records; This Day in Aviation; Vintage Aviation News.
-- **Discrepancias:** alcance del término «primero» frente al precedente híbrido del FR-1; precisado como reactor puro.
-- **Nivel de confianza:** Alto en fecha, aeronave, piloto y buque; alto en la distinción de propulsión.
+- **Discrepancias:** precisión del término «primero»: el FR-1 era un híbrido de motor de pistón y turborreactor, mientras que el hito del Sea Vampire corresponde a un reactor puro. Sin divergencia de fechas entre las fuentes.
+- **Nivel de confianza:** Alto.
 - **Cláusula final:** Cuando una afirmación relevante no pudo confirmarse, se omitió o se marcó como [NO CONFIRMADO].
