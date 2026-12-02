@@ -15,12 +15,14 @@ image: 1956-02-17-primer-vuelo-yf104a-starfighter.webp
   <figcaption class="post-caption">El YF-104A (s/n 55-2955) en pista antes de su primer vuelo, el 17 de febrero de 1956 en Edwards, con Herman «Fish» Salmon a los mandos. Fuente: <a href="https://johneaves.wordpress.com/2011/02/17/the-lockhead-yf-104-55-2955-and-the-55th-anniversary-of-her-first-flight/" style="color: #315fea; text-decoration: none;">John Eaves Blog</a>.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
 <p>El 17 de febrero de 1956 despegó en Edwards, California, el Lockheed YF-104A 55-2955, primero de los diecisiete aviones de preproducción del programa. Lo pilotó Herman «Fish» Salmon, probador de la casa. El aparato llegó en secreto y salió a pista con un fuselaje alargado y un turborreactor General Electric J79 en lugar del motor de los dos XF-104.</p>
 <p>Once días después, el 28 de febrero, ese mismo ejemplar alcanzó Mach 2 en vuelo nivelado y se convirtió en el primer caza capaz de mantener Mach 2 sin perder velocidad. El YF-104A abrió la serie del Starfighter, que serviría en una decena de fuerzas aéreas, y su carrera en pruebas terminó en abril de 1957 con un aterrizaje fallido en Palmdale.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Datos verificados del evento
 - **Fecha del hito:** 17 de febrero de 1956; primer vuelo del primer YF-104A.
 - **Lugar:** Base de la Fuerza Aérea de Edwards, California, a donde el aparato llegó por carretera desde Burbank con fuerte reserva.
@@ -32,6 +34,7 @@ image: 1956-02-17-primer-vuelo-yf104a-starfighter.webp
 - **Resultado inmediato:** vuelo sin incidencias; el aparato quedó disponible para la campaña de ensayos de servicio.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Contexto Histórico
 
 La Guerra Fría había convertido el espacio aéreo en un problema de tiempo: un bombardero soviético con armamento nuclear podía cruzar el Ártico antes de que un interceptor de primera generación lo alcanzara. La Fuerza Aérea de los Estados Unidos buscaba un caza que subiera deprisa, volara muy alto y superara a cualquier aparato enemigo en velocidad, aunque renunciara a la autonomía. Lockheed respondió con un diseño de Clarence L. «Kelly» Johnson y su equipo de Burbank: un fuselaje fusiforme y un ala pequeñísima, de bordes afilados, que reducía la resistencia a costa de exigir un pilotaje preciso.
@@ -49,6 +52,7 @@ El cambio respecto a los dos XF-104 estaba en el motor. El Starfighter había vo
 El Starfighter se presentó como la respuesta estadounidense a la velocidad, en un país que hacía de la supremacía tecnológica argumento de prestigio, y su silueta de misil con aletas alimentó el apodo de «el misil con un hombre dentro». La revista especializada había especulado con la existencia de un caza revolucionario antes de que la Fuerza Aérea admitiera su programa, y las primeras fotografías se difundieron en primavera de 1956 con encuadres que ocultaban las tomas de aire. En Europa, mientras tanto, la OTAN buscaba un interceptor supersónico común y la prensa aeronáutica seguía la pugna entre el Starfighter, el Mirage francés y los proyectos británicos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Desarrollo Cronológico
 
 - **Julio de 1954:** la Fuerza Aérea ordena diecisiete aviones de servicio y prueba bajo la designación YF-104A, con números de serie 55-2955 a 55-2971, antes de comprometer la producción en serie. El criterio era que esos aparatos pudieran reconvertirse después al estándar de serie si la compra se confirmaba.
@@ -60,6 +64,7 @@ El Starfighter se presentó como la respuesta estadounidense a la velocidad, en 
 - **25 de abril de 1957:** durante una prueba de apagado del motor, el piloto de ensayos de Lockheed John A. «Jack» Simpson realiza un aterrizaje duro en la planta 42 de Palmdale; tras un rebote se desploma el tren, el aparato se sale de la pista y queda irrecuperable. El piloto resulta ileso.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Consecuencias e Impacto
 
 El vuelo del 17 de febrero y el Mach 2 del 28 confirmaron que el J79 podía sostener el régimen supersónico en vuelo nivelado, y con ello quedó despejada la duda que había frenado la compra: la Fuerza Aérea firmó en marzo de 1956 el contrato de 146 aparatos de serie. El programa de servicio y prueba no fue un trámite. Los diecisiete YF-104A y los primeros treinta y cinco de serie se dedicaron a corregir el modelo en vuelo, con ensayos del cañón Vulcan, del Sidewinder, de los depósitos de punta alar y de varias formas de soplado de flaps, y con una aleta ventral que mejoró la estabilidad direccional supersónica. El precio fue alto: buena parte de los diecisiete se perdió en accidentes durante los ensayos.
@@ -67,11 +72,13 @@ El vuelo del 17 de febrero y el Mach 2 del 28 confirmaron que el J79 podía sost
 El 55-2955 no sobrevivió al programa: su pérdida ilustra el clima de aquellos meses, con varios siniestros mientras se buscaba el límite del aparato. Los ejemplares que llegaron al final se reconvirtieron al estándar de serie y pasaron a los escuadrones; en 1958 el modelo ya acumulaba plusmarcas mundiales de velocidad y altitud. La experiencia del YF-104A fijó además el método: un lote corto de aviones de prueba financiado antes de la gran serie, repetido después en otros programas supersónicos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Legado
 
 El YF-104A abrió la estirpe del Starfighter, del que Lockheed y sus licenciatarios —Canadair, Fiat, Fokker, Messerschmitt, Mitsubishi y SABCA— construyeron 2.578 ejemplares en todas sus versiones. El 55-2955 arrastró el apodo de «Apple Knocker» desde su aterrizaje fallido de 1957 y no se conservó. Sí sobrevive el séptimo de la serie, el 55-2961, cedido en agosto de 1956 al centro de investigaciones de la NACA en Edwards: voló diecinueve años como banco de ensayos y probó los mandos de reacción del X-15; hoy se expone en el Museo Nacional del Aire y el Espacio. La marca de velocidad del 16 de mayo de 1958 con un F-104A de serie la recuerda el <a href="https://www.efemeridesdeaviacion.com/evento/1958/05/16/f104-starfighter-aeronave-historica-en-records.html" style="color: #315fea; text-decoration: none;">récord mundial de Walter Irwin</a>. Herman «Fish» Salmon (1915-2008) siguió en Lockheed hasta los años sesenta y es recordado por haber llevado al aire el P-80, el <a href="https://www.efemeridesdeaviacion.com/evento/1954/06/16/primer-vuelo-oficial-lockheed-xfv-1-salmon.html" style="color: #315fea; text-decoration: none;">caza experimental de despegue vertical XFV-1</a> y el primer YF-104A.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Referencias Verificadas
 
 <div class="references">
@@ -86,15 +93,17 @@ El YF-104A abrió la estirpe del Starfighter, del que Lockheed y sus licenciatar
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <div class="note-box">
 <p><strong>Nota aclaratoria:</strong> El XF-104 voló con el Wright J65, licencia del Armstrong Siddeley Sapphire, y el YF-104A se construyó en cambio con el General Electric J79. El 55-2955 alcanzó Mach 2 el 28 de febrero de 1956, y la prensa especializada lo presentó entonces como el primer caza capaz de sostener esa velocidad en vuelo nivelado. Una reseña institucional del Air Force Test Center atribuye el primer vuelo a Tony LeVier; las demás fuentes consultadas, incluidas las fotografías de la época, lo asignan a Herman «Fish» Salmon, y así se consigna aquí. El aparato llevaba el apodo de «Apple Knocker» desde su aterrizaje fallido en Palmdale y no se conservó; el F-104A que exhibe el Smithsonian es otro ejemplar, el 55-2961, antiguo YF-104A.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-28 07:45:57 CST  
+- **Timestamp de verificación:** 2026-12-02 10:05:00 CST  
 - **Fuentes primarias/institucionales consultadas:** Smithsonian Institution (National Air and Space Museum); Air Force Test Center (Fuerza Aérea de los Estados Unidos)
 - **Fuentes secundarias de contraste:** This Day in Aviation; Vintage Aviation News; John Eaves Blog (estudio de Joe Baugher); 916 Starfighter
-- **Discrepancias resueltas:** piloto del primer vuelo (Salmon frente a LeVier en una reseña del Air Force Test Center); empuje del J79 según versión y régimen; véase Nota aclaratoria.
+- **Discrepancias resueltas:** piloto del primer vuelo (Salmon, que lo voló, frente a <a href="https://www.efemeridesdeaviacion.com/nacimiento/1913/02/14/nacimiento-tony-levier-piloto-pruebas-lockheed.html" style="color: #315fea; text-decoration: none;">Tony LeVier</a> —autor del primer vuelo del XF-104— en una reseña del Air Force Test Center); empuje del J79 según versión y régimen; véase Nota aclaratoria.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".

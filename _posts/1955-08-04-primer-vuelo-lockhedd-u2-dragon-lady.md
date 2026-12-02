@@ -12,14 +12,14 @@ image: 1955-08-04-primer-vuelo-lockhedd-u2-dragon-lady.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1955-08-04-primer-vuelo-lockhedd-u2-dragon-lady.webp" alt="El primer prototipo del Lockheed U-2 en el lecho del lago seco de Groom Lake, con sus alas de gran alargamiento y el fuselaje metálico sin pintar">
-  <figcaption class="post-caption">El primer Lockheed U-2, «Article 341», en Groom Lake, Nevada, en 1955. La imagen corresponde al prototipo protagonista del hecho recordado, aunque no está documentada como tomada durante el vuelo del 4 de agosto. Fuente: <a href="https://www.thisdayinaviation.com/1-august-1955/1280px-article_001_the_first_u-2/" style="color: #315fea; text-decoration: none;">Lockheed Martin, vía This Day in Aviation</a>.</figcaption>
+  <figcaption class="post-caption">El primer Lockheed U-2, «Article 341», en el lago seco de Groom Lake, Nevada, en 1955. Fuente: <a href="https://www.thisdayinaviation.com/1-august-1955/" style="color: #315fea; text-decoration: none;">Lockheed Martin, vía This Day in Aviation</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 4 de agosto de 1955, el piloto de pruebas Anthony W. «Tony» LeVier despegó del lecho del lago seco de Groom Lake, en el desierto de Nevada, pilotando el primer Lockheed U-2. Fue el primer vuelo de pruebas planificado del programa AQUATONE, tres días después de que el mismo aparato se despegara del suelo de forma involuntaria durante una prueba de carreteo veloz en el lago seco.</p>
+<p>El 4 de agosto de 1955, el piloto de pruebas <a href="https://www.efemeridesdeaviacion.com/nacimiento/1913/02/14/nacimiento-tony-levier-piloto-pruebas-lockheed.html" style="color: #315fea; text-decoration: none;">Anthony W. «Tony» LeVier</a> despegó del lecho del lago seco de Groom Lake, en el desierto de Nevada, pilotando el primer Lockheed U-2. Fue el primer vuelo de pruebas planificado del programa AQUATONE, tres días después de que el mismo aparato se despegara del suelo de forma involuntaria durante una prueba de carreteo veloz en el lago seco.</p>
 <p>Concebido por Clarence «Kelly» Johnson y su equipo en la división Skunk Works de Lockheed, y financiado por la Agencia Central de Inteligencia, el aparato debía volar a cotas inalcanzables para los interceptores y misiles soviéticos con el fin de fotografiar el interior de la Unión Soviética. Aquella silueta de planeador con motor de reacción inauguró siete décadas de servicio ininterrumpido que todavía no han concluido.</p>
 </div>
 
@@ -117,6 +117,7 @@ Queda además una lección de método. El U-2 se diseñó, construyó y llevó a
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <div class="note-box">
   <p><strong>Nota aclaratoria:</strong> Conviene distinguir entre dos hechos próximos y frecuentemente confundidos. El 1 de agosto de 1955 el prototipo se elevó del suelo de manera involuntaria durante un ensayo de rodaje, episodio que numerosas fuentes registran como «primer vuelo» del tipo; el 4 de agosto tuvo lugar el primer vuelo de pruebas deliberado y planificado, que es el hecho recordado en esta efeméride. Ambas fechas están documentadas de forma consistente y no constituyen una discrepancia entre fuentes, sino dos acontecimientos distintos. Las cifras de prestaciones corresponden a la versión U-2A inicial y no a las variantes posteriores, sensiblemente distintas. La instalación de Groom Lake se designa aquí con su nombre geográfico, que es el empleado en la documentación de la época; la denominación «Área 51» es posterior y de origen popular.</p>
 </div>
@@ -124,7 +125,7 @@ Queda además una lección de método. El U-2 se diseñó, construyó y llevó a
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 09:25:00 CST  
+- **Timestamp de verificación:** 2026-12-02 10:05:00 CST  
 - **Fuentes primarias/institucionales consultadas:** National Air and Space Museum (Smithsonian Institution), Central Intelligence Agency (archivo histórico), Air Combat Command (USAF)  
 - **Fuentes secundarias de contraste:** This Day in Aviation, Wikipedia (EN/ES)  
 - **Discrepancias resueltas:** se deslinda el salto involuntario en rodaje del 1 de agosto de 1955 respecto del primer vuelo planificado del 4 de agosto de 1955 y se acotan las especificaciones a la variante inicial U-2A.  
