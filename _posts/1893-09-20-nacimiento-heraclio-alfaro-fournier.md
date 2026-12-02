@@ -12,7 +12,7 @@ image: 1893-09-20-nacimiento-heraclio-alfaro-fournier.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1893-09-20-nacimiento-heraclio-alfaro-fournier.webp" alt="Heraclio Alfaro Fournier de pie junto a su primer monoplano en el campo de vuelo de Vitoria, hacia 1914">
-  <figcaption class="post-caption">Heraclio Alfaro posa junto al monoplano que él mismo diseñó y construyó en Vitoria, con su motor rotativo Gnôme y el logotipo «HF» en el capó; al fondo, la torre de Arriaga. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Heraclio_Fournier_-_fotograf%C3%ADa_de_Enrique_Guinea_Maqu%C3%ADbar.jpg" style="color: #315fea; text-decoration: none;">Enrique Guinea Maquíbar, hacia 1914, vía Wikimedia Commons (dominio público)</a>.</figcaption>
+  <figcaption class="post-caption">Heraclio Alfaro junto al monoplano que diseñó y construyó, con su motor rotativo Gnôme, en Vitoria hacia 1914. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Heraclio_Fournier_-_fotograf%C3%ADa_de_Enrique_Guinea_Maqu%C3%ADbar.jpg" style="color: #315fea; text-decoration: none;">Enrique Guinea Maquíbar, vía Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -46,7 +46,7 @@ Heraclio Alfaro creció en la España de la Restauración, cuando el aeroplano l
 Las demostraciones aéreas eran el gran espectáculo de masas de la época. Aquel Vitoria de 1909 había visto fracasar en los campos de Lakua el avión AMA de los donostiarras Amestoy, Múgica y Azcona, y el entusiasmo prendió entre los adolescentes de la ciudad: grupos de chavales imitaban a los pioneros con planeadores caseros.
 
 ### Entorno tecnológico
-Los planeadores tipo Chanute, de dos alas superpuestas y varillas de madera, eran la escuela accesible de los aficionados sin recursos; el «ACHA» fue uno de ellos. Un escalón más arriba, los monoplanos con motor rotativo Gnôme —como el de 50 CV que Alfaro compró de segunda mano a Loygorri— exigían resolver estructura y sustentación con medios artesanales.
+Los planeadores <a href="https://www.efemeridesdeaviacion.com/nacimiento/1832/02/18/nacimiento-octave-chanute-pionero-aviacion.html" style="color: #315fea; text-decoration: none;">tipo Chanute</a>, de dos alas superpuestas y varillas de madera, eran la escuela accesible de los aficionados sin recursos; el «ACHA» fue uno de ellos. Un escalón más arriba, los monoplanos con motor rotativo Gnôme —como el de 50 CV que Alfaro compró de segunda mano a Loygorri— exigían resolver estructura y sustentación con medios artesanales.
 
 ### Entorno cultural
 El apellido materno Fournier ya era célebre por la baraja: su abuelo había fundado en Vitoria la fábrica de naipes Heraclio Fournier. La aviación se vivía allí con fervor local: el vuelo de 1914 congregó a unas 25.000 personas, prácticamente la ciudad entera, y el recuerdo colectivo lo convirtió en el padre de la aviación alavesa.
@@ -119,7 +119,7 @@ La figura de Heraclio Alfaro enlaza en una sola biografía los planeadores de ma
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-01 15:58:28 CST
+- **Timestamp de verificación:** 2026-12-02 08:28:42 CST
 - **Fuentes primarias/institucionales consultadas:** Real Aero Club de España, Real Academia de la Historia, EITB (Ente Público de Radiotelevisión Vasca) y Wikimedia Commons.  
 - **Fuentes secundarias de contraste:** Wikipedia, El Correo (2013 y 2025) y Norte Exprés/EFE (2025).  
 - **Discrepancias resueltas:** fecha de fallecimiento (10 frente a 20 de agosto de 1962; se adopta el 10 de agosto); nombre del primer monoplano («Alfaro I» frente a «Alfaro 2»; se cita sin numeración); potencia del «Baby Motor» (se adopta «unos 24 CV»).
