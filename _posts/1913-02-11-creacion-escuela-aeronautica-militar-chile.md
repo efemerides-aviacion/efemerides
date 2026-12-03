@@ -43,7 +43,7 @@ La creación del instituto consta en el decreto de fundación, en la ley previa 
 
 ## Contexto Histórico
 
-Chile aprendió a volar antes de tener escuela. En diciembre de 1910, el Comandante Pedro Pablo Dartnell elevó desde París, al Estado Mayor General del Ejército, un informe que declaraba de extrema necesidad crear un servicio de aviación; el General Arístides Pinto Concha, jefe de aquel Estado Mayor, llevó la propuesta al Gobierno. En 1911, el Teniente Manuel Ávalos Prado y el Teniente Eduardo Molina Lavín viajaron a Francia con los mecánicos Miguel Cabezas y Pedro Donoso, y obtuvieron allí sus brevets de piloto.
+Chile aprendió a volar antes de tener escuela. En diciembre de 1910, el Comandante Pedro Pablo Dartnell elevó desde París, al Estado Mayor General del Ejército, un informe que declaraba de extrema necesidad crear un servicio de aviación; el General Arístides Pinto Concha, jefe de aquel Estado Mayor, llevó la propuesta al Gobierno. En 1911, el Teniente Manuel Ávalos Prado y el <a href="https://www.efemeridesdeaviacion.com/evento/1913/01/06/primer-lanzamiento-bombas-aire-america-molina-lavin.html" style="color: #315fea; text-decoration: none;">Teniente Eduardo Molina Lavín</a> viajaron a Francia con los mecánicos Miguel Cabezas y Pedro Donoso, y obtuvieron allí sus brevets de piloto.
 
 ### Entorno social
 
