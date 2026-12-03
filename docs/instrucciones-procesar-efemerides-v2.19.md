@@ -2,6 +2,7 @@
 > Última actualización: 2026-11-14  
 > Versión: v2.19
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
+> Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
 
 ---
 
@@ -416,6 +417,8 @@ posteriores al commit de la efeméride nueva, con mensaje que lista los archivos
 y el cambio; nunca mezclados con el commit de incorporación de una efeméride.
 Práctica consolidada el 14 de agosto de 2026 (posts de los hermanos Wright).
 
+**Lectura obligatoria de avisos en saneamientos (03-12-2026).** Un post **no se da por saneado con avisos sin leer**: en toda corrección o saneamiento se ejecutan y se leen todos los `[AVISO]` emitidos por el linter, no solo el veredicto `APROBADO`. Un veredicto estructural limpio no sustituye la revisión de coherencia entre el pie de foto, la nota aclaratoria y los datos verificados.
+
 ### Comprobación del estado publicado
 La verificación en producción corresponde al navegador del editor. La del
 asistente se hace **contra un clon fresco de la rama**: el `.git` del entorno de
@@ -468,6 +471,7 @@ asume como estado vigente. Práctica registrada los días 27 y 28 de agosto de
 - [ ] El post tiene al menos cuatro referencias verificadas, dos de ellas primarias o institucionales.
 - [ ] Los grados militares están capitalizados.
 - [ ] Se hizo `read_file` completo antes de presentar.
+- [ ] En correcciones y saneamientos, se leyeron todos los `[AVISO]` del linter y se comprobó la coherencia de contenido, sin limitarse al veredicto `APROBADO`.
 - [ ] Si el usuario pidió solo un snippet, se respondió solo con el snippet.
 - [ ] El commit se propone al final del flujo, no al principio.
 - [ ] Los enlaces internos usan la URL canónica con barras y el slug sin guion terminal.
