@@ -419,6 +419,8 @@ Práctica consolidada el 14 de agosto de 2026 (posts de los hermanos Wright).
 
 **Lectura obligatoria de avisos en saneamientos (03-12-2026).** Un post **no se da por saneado con avisos sin leer**: en toda corrección o saneamiento se ejecutan y se leen todos los `[AVISO]` emitidos por el linter, no solo el veredicto `APROBADO`. Un veredicto estructural limpio no sustituye la revisión de coherencia entre el pie de foto, la nota aclaratoria y los datos verificados.
 
+**Revisión de contenido y enlaces externos en saneamientos (03-12-2026).** Todo saneamiento incluye además: (1) **lectura íntegra del post** para contrastar hecho, fecha, protagonista, aeronave/matrícula y cifras clave contra fuentes actuales, corrigiendo datos erróneos, imprecisos o desactualizados; y (2) **comprobación viva de las URLs externas** de `## Referencias Verificadas` y `<figcaption>`, sustituyendo cualquier enlace roto por una referencia activa.
+
 ### Comprobación del estado publicado
 La verificación en producción corresponde al navegador del editor. La del
 asistente se hace **contra un clon fresco de la rama**: el `.git` del entorno de
@@ -472,6 +474,7 @@ asume como estado vigente. Práctica registrada los días 27 y 28 de agosto de
 - [ ] Los grados militares están capitalizados.
 - [ ] Se hizo `read_file` completo antes de presentar.
 - [ ] En correcciones y saneamientos, se leyeron todos los `[AVISO]` del linter y se comprobó la coherencia de contenido, sin limitarse al veredicto `APROBADO`.
+- [ ] En saneamientos, se realizó lectura íntegra del post contrastando datos históricos/actuales y se verificó que las URLs externas de `## Referencias Verificadas` y `<figcaption>` respondan activas.
 - [ ] Si el usuario pidió solo un snippet, se respondió solo con el snippet.
 - [ ] El commit se propone al final del flujo, no al principio.
 - [ ] Los enlaces internos usan la URL canónica con barras y el slug sin guion terminal.
