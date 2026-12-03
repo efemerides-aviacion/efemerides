@@ -40,7 +40,7 @@ image: 1878-12-08-nacimiento-domingo-rosillo-del-toro.webp
 
 ## Contexto Histórico
 
-Rosillo nació en Orán en 1878, mucho antes de que el aeroplano dejara de ser una quimera para convertirse en una máquina práctica. Los hermanos Wright habían volado en 1903 y Louis Blériot cruzó el Canal de la Mancha en 1909, demostrando que el aeroplano podía unir puntos separados por el mar. Los vuelos sobre agua seguían siendo empresas extremas: aparatos de poca potencia, sin instrumentos de navegación fiables, sin radio ni flotadores, con el mar como única alternativa ante una avería. Hijo de padres españoles vinculados a Cuba, Rosillo haría del estrecho de Florida su escenario histórico.
+Rosillo nació en Orán en 1878, mucho antes de que el aeroplano dejara de ser una quimera para convertirse en una máquina práctica. Los hermanos Wright habían inaugurado el vuelo propulsado en 1903 y Louis Blériot atravesó el Canal de la Mancha en 1909, demostrando que el aeroplano podía unir puntos separados por el mar. Los vuelos sobre agua seguían siendo empresas extremas: aparatos de poca potencia, sin instrumentos de navegación fiables, sin radio ni flotadores, con el mar como única alternativa ante una avería. Hijo de padres españoles vinculados a Cuba, Rosillo haría del estrecho de Florida su escenario histórico.
 
 ### Entorno social
 
