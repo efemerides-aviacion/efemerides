@@ -12,7 +12,7 @@ image: 1952-07-29-primer-cruce-transpacifico-rb45c.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1952-07-29-primer-cruce-transpacifico-rb45c.webp" alt="North American RB-45C Tornado de la Fuerza Aérea de los Estados Unidos en vuelo">
-  <figcaption class="post-caption">Un North American RB-45C Tornado de la Fuerza Aérea de los Estados Unidos en vuelo, similar al avión empleado por la tripulación del Mayor Louis H. Carrington en el primer cruce transpacífico sin escalas de un jet. La fotografía es representativa y no permite identificar de forma concluyente el ejemplar histórico. Fuente: <a href="https://www.airplanes-online.com/b45-tornado.htm" style="color: #315fea; text-decoration: none;">Airplanes Online</a>.</figcaption>
+  <figcaption class="post-caption">Un North American RB-45C Tornado de la Fuerza Aérea de los Estados Unidos en vuelo (<a href="https://www.airplanes-online.com/b45-tornado.htm" style="color: #315fea; text-decoration: none;">Airplanes Online</a>).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -50,11 +50,11 @@ La Guerra Fría exigía trasladar personal y sistemas de reconocimiento con rapi
 
 ### Entorno tecnológico
 
-El RB-45C era la variante de reconocimiento estratégico del B-45 Tornado, el primer bombardero a reacción estadounidense producido en serie. Sus cuatro motores y sus depósitos de combustible en las puntas alares le proporcionaban velocidad y autonomía, pero el cruce oceánico exigió complementarlos con reabastecimiento aéreo.
+El RB-45C era la variante de reconocimiento estratégico del <a href="https://www.efemeridesdeaviacion.com/evento/1947/03/17/primer-vuelo-north-american-xb45-tornado.html" style="color: #315fea; text-decoration: none;">B-45 Tornado</a>, el primer bombardero a reacción estadounidense producido en serie. Sus cuatro motores y sus depósitos de combustible en las puntas alares le proporcionaban velocidad y autonomía, pero el cruce oceánico exigió complementarlos con reabastecimiento aéreo.
 
 ### Entorno cultural
 
-El vuelo se convirtió en un símbolo de la nueva era de la aviación a reacción. La hazaña no dependió únicamente de la velocidad del avión, sino de la coordinación entre la tripulación, los navegantes y los aviones cisterna que ampliaron su alcance sobre un océano sin bases intermedias.
+El vuelo se convirtió en un símbolo del despliegue global de los reactores. La hazaña no dependió únicamente de la velocidad del avión, sino de la coordinación entre la tripulación, los navegantes y los aviones cisterna que ampliaron su alcance sobre un océano sin bases intermedias.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
