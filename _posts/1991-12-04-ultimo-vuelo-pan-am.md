@@ -12,12 +12,14 @@ image: 1991-12-04-ultimo-vuelo-pan-am.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1991-12-04-ultimo-vuelo-pan-am.webp" alt="Boeing 727 Clipper Goodwill, último vuelo de Pan Am">
-  <figcaption class="post-caption">El Vuelo 436, operado por el Boeing 727-221 Clipper Goodwill (matrícula N368PA), completó el último trayecto de Pan Am desde Bridgetown, Barbados, hasta Miami, el 4 de diciembre de 1991. Fuente: archivos históricos / prensa especializada.</figcaption>
+  <figcaption class="post-caption">Boeing 727-221 Clipper Goodwill (matrícula N368PA) de Pan Am, protagonista del servicio final de la compañía el 4 de diciembre de 1991 (<a href="https://commons.wikimedia.org/wiki/Category:N368PA_(aircraft)" target="_blank" rel="noopener" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>).</figcaption>
 </figure>
+
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El miércoles 4 de diciembre de 1991, Pan American World Airways (Pan Am), emblema mundial de la edad de oro de la aviación comercial, cesó definitivamente sus operaciones tras más de sesenta y cuatro años en los cielos. El último servicio regular de su historia, el Vuelo 436 entre Bridgetown (Barbados) y el Aeropuerto Internacional de Miami, operado por el Boeing 727-221 matrícula N368PA —bautizado <em>Clipper Goodwill</em> y al mando del Capitán Mark Pyle—, tomó tierra en la pista 12 de Miami pasadas las once de la mañana. El cierre se precipitó la tarde anterior cuando Delta Air Lines decidió suspender la inyección adicional de capital prevista en el plan de reorganización bajo el Capítulo 11, poniendo punto final a una compañía debilitada por la desregulación doméstica de 1978, la costosa compra de National Airlines, el atentado de Lockerbie de 1988 y el encarecimiento del combustible durante la Guerra del Golfo.</p>
+<p>El miércoles 4 de diciembre de 1991, Pan American World Airways (Pan Am), emblema mundial de la edad de oro de la aviación comercial, cesó definitivamente sus operaciones tras más de sesenta y cuatro años en los cielos. El último servicio regular de su historia, el Vuelo 436 entre Bridgetown (Barbados) y el Aeropuerto Internacional de Miami, operado por el Boeing 727-221 matrícula N368PA —bautizado <em>Clipper Goodwill</em> y al mando del Capitán Mark Pyle—, aterrizó en la pista 12 de Miami pasadas las once de la mañana. El cierre se precipitó la tarde anterior cuando Delta Air Lines decidió suspender la inyección adicional de capital prevista en el plan de reorganización bajo el Capítulo 11, poniendo punto final a una compañía debilitada por la desregulación doméstica de 1978, la costosa compra de National Airlines, el atentado de Lockerbie de 1988 y el encarecimiento del combustible durante la Guerra del Golfo.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -92,6 +94,7 @@ Más de tres décadas después de aquel último aterrizaje en Miami, Pan America
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <div class="note-box">
   <p><strong>Nota aclaratoria:</strong> Conviene distinguir entre la declaración inicial de suspensión de pagos bajo el Capítulo 11 (8 de enero de 1991) y el cese definitivo de operaciones de vuelo (4 de diciembre de 1991). Respecto al último vuelo (PA436), las crónicas periodísticas difieren ligeramente en la hora exacta de llegada a Miami (entre las 11:07 y las 11:25 EST, según se compute el toque en pista o la detención en la puerta E31 tras la pasada baja y el saludo de los bomberos) y en el número exacto de ocupantes a bordo del Boeing 727-221 N368PA, aparato entregado nuevo a Pan Am en 1978 que tras el cierre pasó por otros operadores antes de su retiro definitivo.</p>
 </div>
