@@ -42,7 +42,7 @@ image: 1906-11-15-nacimiento-curtis-lemay.webp
 
 ## Contexto Histórico
 
-El siglo en que nació LeMay fue el de la invención del arma aérea y el de la disputa sobre su poder. Cuando los hermanos Wright volaron en 1903, ningún ejército tenía aviación; una década después, la Gran Guerra había convertido el aeroplano en observador, caza y bombardero. Del conflicto salió una generación de oficiales convencidos de que el aeroplano podía decidir una guerra por sí solo, atacando la industria y la moral del enemigo antes de que los ejércitos chocaran en el frente.
+El siglo en que nació LeMay fue el de la invención del arma aérea y el de la disputa sobre su poder. Cuando los hermanos Wright volaron en 1903, la aviación militar ya había empleado globos, pero el aeroplano aún no estaba incorporado a los ejércitos; una década después, la Gran Guerra había convertido el aeroplano en observador, caza y bombardero. Del conflicto salió una generación de oficiales convencidos de que el aeroplano podía decidir una guerra por sí solo, atacando la industria y la moral del enemigo antes de que los ejércitos chocaran en el frente.
 
 ### Entorno social
 
@@ -62,10 +62,10 @@ Entre las dos guerras, el aviador fue en Estados Unidos una figura de prestigio 
 
 - **15 de noviembre de 1906:** nace Curtis Emerson LeMay en Columbus, Ohio, en el seno de una familia de recursos escasos y mudanzas constantes.
 - **1929:** tras formarse como piloto en Kelly Field, recibe las alas y el despacho de segundo teniente; su primer destino es el 27.º Escuadrón de Persecución, en Selfridge Field, Michigan, donde sirve como piloto de caza.
-- **Marzo y mayo de 1938:** ya en bombarderos, participa en el vuelo de buena voluntad del 2.º Grupo de Bombardeo a Buenos Aires —que obtiene el Trofeo Mackay— y navega la intercepción del transatlántico italiano Rex por tres B-17, a 620 millas náuticas de la costa.
-- **17 de agosto de 1943:** al frente del 305.º Grupo de Bombardeo, dirige el ataque a las fábricas de Regensburg dentro de la ofensiva diurna de la Octava Fuerza Aérea, tras imponer la formación en caja de combate que multiplicó la defensa mutua de las <a href="https://www.efemeridesdeaviacion.com/evento/1935/07/28/primer-vuelo-boeing-b17-flying-fortress.html" style="color: #315fea; text-decoration: none;">Fortalezas Volantes</a>.
+- **Febrero y mayo de 1938:** ya en bombarderos, participa en el vuelo de buena voluntad del 2.º Grupo de Bombardeo a Buenos Aires —que obtiene el Trofeo Mackay— y navega la intercepción del transatlántico italiano Rex por tres B-17, a 620 millas náuticas de la costa.
+- **17 de agosto de 1943:** al frente de la 3.ª División de Bombardeo, dirige el ataque a las fábricas de Regensburg dentro de la ofensiva diurna de la Octava Fuerza Aérea, tras imponer la formación en caja de combate que multiplicó la defensa mutua de las <a href="https://www.efemeridesdeaviacion.com/evento/1935/07/28/primer-vuelo-boeing-b17-flying-fortress.html" style="color: #315fea; text-decoration: none;">Fortalezas Volantes</a>.
 - **9 y 10 de marzo de 1945:** desde las Marianas, ordena la <a href="https://www.efemeridesdeaviacion.com/evento/1945/03/09/operacion-meetinghouse-bombardeo-sobre-tokio.html" style="color: #315fea; text-decoration: none;">Operación Meetinghouse</a>: 334 B-29 despegan y 279 arrojan 1.665 toneladas de incendiarias sobre Tokio a baja cota; mueren cerca de 100.000 personas y arden unos 41 kilómetros cuadrados.
-- **18 y 19 de septiembre de 1945:** pilota uno de los tres B-29 que despegan de Hokkaido y aterrizan en Chicago tras 5.840 millas y 27 horas y 28 minutos, marca del vuelo sin escala más largo de las Fuerzas Aéreas del Ejército; el <a href="https://www.efemeridesdeaviacion.com/evento/1942/09/21/primer-vuelo-boeing-b-29-superfortress.html" style="color: #315fea; text-decoration: none;">Superfortress</a> había entrado en servicio apenas tres años antes.
+- **18 y 19 de septiembre de 1945:** pilota uno de los tres B-29 que despegan de Hokkaido y aterrizan en Chicago tras 5.840 millas y 27 horas y 28 minutos, marca del vuelo sin escala más largo de las Fuerzas Aéreas del Ejército; el <a href="https://www.efemeridesdeaviacion.com/evento/1942/09/21/primer-vuelo-boeing-b-29-superfortress.html" style="color: #315fea; text-decoration: none;">Superfortress</a> había volado por primera vez en 1942.
 - **11 y 12 de noviembre de 1957:** con el KC-135A 55-3126, ya como vicejefe de Estado Mayor, vuela de Westover a Buenos Aires 6.322,85 millas en 13 horas, 2 minutos y 51 segundos, sin escalas ni reabastecimiento; en el regreso cubre las 5.204 millas a Washington en 11 horas y 5 minutos, a una media de 471,5 millas por hora. El vuelo probaba que un reactor podía cruzar un hemisferio sin escalas, la premisa sobre la que había construido su doctrina de alcance global.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -74,7 +74,7 @@ Entre las dos guerras, el aviador fue en Estados Unidos una figura de prestigio 
 
 La primera consecuencia de su carrera fue institucional. Cuando asumió el Strategic Air Command en octubre de 1948, la unidad apenas podía sostener sus grupos de B-29 heredados de la guerra; en menos de una década la convirtió en una fuerza de bombarderos a reacción con tripulaciones entrenadas, alertas permanentes y una doctrina de represalia inmediata que fue el núcleo de la disuasión estadounidense. El <a href="https://www.efemeridesdeaviacion.com/evento/1949/09/30/culminacion-oficial-del-puente-aereo-de-berlin.html" style="color: #315fea; text-decoration: none;">puente aéreo de Berlín</a>, que coordinó en 1948 desde las fuerzas aéreas en Europa, mostró al mundo que la aviación podía sostener una ciudad sitiada durante meses.
 
-La segunda fue política. Como jefe de Estado Mayor desde 1961, defendió en la crisis de los misiles de Cuba el ataque aéreo y la invasión frente al bloqueo que eligió el presidente Kennedy, a quien advirtió que la contención se leería como debilidad; en Vietnam reclamó una campaña de bombardeo sostenida que la Casa Blanca no adoptó en la escala que él pedía. Sus posiciones, expuestas sin matices ante el Congreso y la prensa, agrandaron la distancia entre el mando militar y el poder civil en un momento de máxima tensión internacional.
+La segunda fue política. Como jefe de Estado Mayor desde 1961, defendió en la crisis de los misiles de Cuba el ataque aéreo y la invasión frente al bloqueo que eligió el Presidente Kennedy, a quien advirtió que la contención se leería como debilidad; en Vietnam reclamó una campaña de bombardeo sostenida que la Casa Blanca no adoptó en la escala que él pedía. Sus posiciones, expuestas sin matices ante el Congreso y la prensa, agrandaron la distancia entre el mando militar y el poder civil en un momento de máxima tensión internacional.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -87,6 +87,7 @@ LeMay murió el 1 de octubre de 1990 en la base aérea de March y está enterrad
 ## Referencias Verificadas
 <div class="references">
   <ul>
+    <li><a href="https://www.airuniversity.af.edu/Portals/10/ASOR/Journals/Volume-4_Number-2/Reilly.pdf" style="color: #315fea; text-decoration: none;">Air University — «Diplomats in Fortresses»: LeMay y la misión de buena voluntad de febrero de 1938</a></li>
     <li><a href="https://www.af.mil/About-Us/Biographies/Display/Article/106462/general-curtis-emerson-lemay/" style="color: #315fea; text-decoration: none;">Fuerza Aérea de los Estados Unidos — General Curtis Emerson LeMay</a></li>
     <li><a href="https://www.jfklibrary.org/about-us/social-media-podcasts-and-apps/atomic-gambit/episode-2-a-pretty-bad-fix/transcript" style="color: #315fea; text-decoration: none;">Biblioteca y Museo Presidencial John F. Kennedy — Atomic Gambit, episodio 2: A Pretty Bad Fix</a></li>
     <li><a href="https://www.8thafhs.org/timeline/" style="color: #315fea; text-decoration: none;">8th Air Force Historical Society — Timeline of the 8th</a></li>
@@ -105,7 +106,7 @@ LeMay murió el 1 de octubre de 1990 en la base aérea de March y está enterrad
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-14 07:58:00 CST  
+- **Timestamp de verificación:** 2026-12-04 09:35:11 CST
 - **Fuentes primarias/institucionales consultadas:** Fuerza Aérea de los Estados Unidos; Biblioteca y Museo Presidencial John F. Kennedy; 8th Air Force Historical Society  
 - **Fuentes secundarias de contraste:** Encyclopaedia Britannica; U.S. Centennial of Flight Commission; Wikipedia (EN)  
 - **Discrepancias resueltas:** grado de 1944 frente al de 1951, cifra de la distancia de 1957 y fechas de llegada y regreso, resumidas en la Nota aclaratoria  
