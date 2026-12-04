@@ -20,7 +20,7 @@ image: 1906-11-15-nacimiento-curtis-lemay.webp
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
 <p>El 15 de noviembre de 1906 nació en Columbus, Ohio, Curtis Emerson LeMay, ingeniero civil y oficial de aviación. En la Segunda Guerra Mundial impuso la caja de combate en los bombardeos diurnos sobre Alemania y, al mando de los B-29 en el Pacífico, ordenó los ataques incendiarios a baja cota que arrasaron Tokio y otras ciudades japonesas.</p>
-<p>Dirigió el Strategic Air Command entre 1948 y 1957, lo transformó en una fuerza de bombarderos a reacción y, ya como vicejefe, batió en noviembre de 1957 el récord de distancia sin reabastecimiento con un KC-135 de Westover a Buenos Aires. jefe de Estado Mayor entre 1961 y 1965, sostuvo posiciones extremas en Cuba y Vietnam que lo volvieron una de las figuras más controvertidas de la Guerra Fría.</p>
+<p>Dirigió el Strategic Air Command entre 1948 y 1957, lo transformó en una fuerza de bombarderos a reacción y, ya como vicejefe, batió en noviembre de 1957 el récord de distancia sin reabastecimiento con un KC-135 de Westover a Buenos Aires. Jefe de Estado Mayor entre 1961 y 1965, sostuvo posiciones extremas en Cuba y Vietnam que lo volvieron una de las figuras más controvertidas de la Guerra Fría.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -62,7 +62,7 @@ Entre las dos guerras, el aviador fue en Estados Unidos una figura de prestigio 
 
 - **15 de noviembre de 1906:** nace Curtis Emerson LeMay en Columbus, Ohio, en el seno de una familia de recursos escasos y mudanzas constantes.
 - **1929:** tras formarse como piloto en Kelly Field, recibe las alas y el despacho de segundo teniente; su primer destino es el 27.º Escuadrón de Persecución, en Selfridge Field, Michigan, donde sirve como piloto de caza.
-- **Febrero y mayo de 1938:** ya en bombarderos, participa en el vuelo de buena voluntad del 2.º Grupo de Bombardeo a Buenos Aires —que obtiene el Trofeo Mackay— y navega la intercepción del transatlántico italiano Rex por tres B-17, a 620 millas náuticas de la costa.
+- **Febrero y mayo de 1938:** ya en bombarderos, participa en <a href="https://www.efemeridesdeaviacion.com/evento/1938/02/27/regreso-vuelo-buena-voluntad-b17-argentina.html" style="color: #315fea; text-decoration: none;">el vuelo de buena voluntad del 2.º Grupo de Bombardeo a Buenos Aires</a> —que obtiene el Trofeo Mackay— y navega la intercepción del transatlántico italiano Rex por tres B-17, a 620 millas náuticas de la costa.
 - **17 de agosto de 1943:** al frente de la 3.ª División de Bombardeo, dirige el ataque a las fábricas de Regensburg dentro de la ofensiva diurna de la Octava Fuerza Aérea, tras imponer la formación en caja de combate que multiplicó la defensa mutua de las <a href="https://www.efemeridesdeaviacion.com/evento/1935/07/28/primer-vuelo-boeing-b17-flying-fortress.html" style="color: #315fea; text-decoration: none;">Fortalezas Volantes</a>.
 - **9 y 10 de marzo de 1945:** desde las Marianas, ordena la <a href="https://www.efemeridesdeaviacion.com/evento/1945/03/09/operacion-meetinghouse-bombardeo-sobre-tokio.html" style="color: #315fea; text-decoration: none;">Operación Meetinghouse</a>: 334 B-29 despegan y 279 arrojan 1.665 toneladas de incendiarias sobre Tokio a baja cota; mueren cerca de 100.000 personas y arden unos 41 kilómetros cuadrados.
 - **18 y 19 de septiembre de 1945:** pilota uno de los tres B-29 que despegan de Hokkaido y aterrizan en Chicago tras 5.840 millas y 27 horas y 28 minutos, marca del vuelo sin escala más largo de las Fuerzas Aéreas del Ejército; el <a href="https://www.efemeridesdeaviacion.com/evento/1942/09/21/primer-vuelo-boeing-b-29-superfortress.html" style="color: #315fea; text-decoration: none;">Superfortress</a> había volado por primera vez en 1942.
@@ -106,7 +106,7 @@ LeMay murió el 1 de octubre de 1990 en la base aérea de March y está enterrad
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-04 09:35:11 CST
+- **Timestamp de verificación:** 2026-12-04 10:26:01 CST
 - **Fuentes primarias/institucionales consultadas:** Fuerza Aérea de los Estados Unidos; Biblioteca y Museo Presidencial John F. Kennedy; 8th Air Force Historical Society  
 - **Fuentes secundarias de contraste:** Encyclopaedia Britannica; U.S. Centennial of Flight Commission; Wikipedia (EN)  
 - **Discrepancias resueltas:** grado de 1944 frente al de 1951, cifra de la distancia de 1957 y fechas de llegada y regreso, resumidas en la Nota aclaratoria  
