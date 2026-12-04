@@ -11,14 +11,14 @@ image: 1956-10-10-primer-vuelo-lockheed-l-1649-starliner.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1956-10-10-primer-vuelo-lockheed-l-1649-starliner.webp" alt="Lockheed L-1649A Starliner N7301C de TWA en vuelo de pruebas">
-  <figcaption class="post-caption">El L-1649A Starliner N7301C de Trans World Airlines (TWA) en vuelo de pruebas; la fecha de la toma no está determinada. No es el prototipo N60968 del vuelo conmemorado. Fotografía de NACA, procedente del Ames Imaging Library System (AILS), A83-0499-18; dominio público en Estados Unidos según la <a href="https://commons.wikimedia.org/wiki/File:Lockheed_L-1649_Constellation_TWA.jpg" style="color: #315fea; text-decoration: none;">ficha de Wikimedia Commons</a>.</figcaption>
+  <figcaption class="post-caption">El Starliner N7301C de TWA en vuelo de pruebas, en fecha no precisada; no es el prototipo. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Lockheed_L-1649_Constellation_TWA.jpg" style="color: #315fea; text-decoration: none;">NACA, vía Wikimedia Commons</a>; dominio público en Estados Unidos.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 10 de octubre de 1956, el prototipo Lockheed L-1649 Starliner despegó en Burbank, California, en el vuelo inaugural que cerró la evolución comercial de la familia Constellation. La crónica del <i>Los Angeles Times</i>, publicada al día siguiente y transcrita por This Day in Aviation, fecha el despegue el 10; el SAA Museum Society sitúa el mismo hito el 11, diferencia que esta efeméride conserva sin resolver. El nuevo avión respondía a la demanda de travesías intercontinentales más largas y al desafío de competidores de alcance similar. Su programa enlazó el refinamiento de los cuatrimotores de pistón con la entrada de una generación más rápida de aeronaves de turbina.</p>
+<p>El 10 de octubre de 1956, el prototipo Lockheed L-1649 Starliner despegó en Burbank, California, en el vuelo inaugural que cerró la evolución comercial de la familia Constellation. This Day in Aviation sitúa el despegue el día 10 y reproduce una crónica del <i>Los Angeles Times</i> publicada al día siguiente; el SAA Museum Society sitúa el mismo hito el 11, diferencia que esta efeméride conserva sin resolver. El nuevo avión respondía a la demanda de travesías intercontinentales más largas y al desafío de competidores de alcance similar. Su programa enlazó el refinamiento de los cuatrimotores de pistón con la entrada de una generación más rápida de aeronaves de turbina.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -31,7 +31,7 @@ image: 1956-10-10-primer-vuelo-lockheed-l-1649-starliner.webp
 - **Tripulación:** Herman Richard «Fish» Salmon y Roy Edwin Wimmer, pilotos de pruebas; Glenn Fisher, ingeniero de vuelo; John Stockdale, ingeniero de pruebas de vuelo.  
 - **Hora y carrera de despegue:** 16:15, tras 20 segundos de carrera en tierra, según la transcripción periodística.  
 - **Duración y regreso:** 50 minutos; el prototipo volvió a Burbank.  
-- **Publicación del relato:** el <i>Los Angeles Times</i> lo publicó el 11 de octubre de 1956; la nota sitúa el vuelo en la víspera.  
+- **Publicación del relato:** el <i>Los Angeles Times</i> publicó el relato el 11 de octubre de 1956, según la transcripción.  
 - **Alcance del hito:** primer vuelo de prueba del prototipo, no inicio del servicio comercial del modelo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -60,7 +60,7 @@ La trayectoria del Starliner pasó por estudios de propulsión, ensayos y una en
 
 - **1954–1955 — Estudios de propulsión.** Lockheed revisó las propuestas L-1449 y L-1549, concebidas para largo alcance con turbopropulsores. El costo y la viabilidad de los motores previstos debilitaron esas alternativas; la incertidumbre no permitía sostener la inversión con seguridad. La compañía abandonó esos proyectos y fijó la L-1649A, manteniendo la ambición de cubrir rutas largas con una configuración de pistón más próxima a producción. El antecedente inmediato está en el <a href="https://www.efemeridesdeaviacion.com/evento/1951/07/14/primer-vuelo-produccion-lockheed-l1049-super-constellation.html" style="color: #315fea; text-decoration: none;">primer vuelo de producción del L-1049</a>.  
 - **1956 — Del diseño al prototipo.** En Burbank, el programa pasó de los planos a un avión listo para pruebas. Las verificaciones en tierra precedieron el ensayo en vuelo y permitieron comenzar la evaluación antes de certificar el modelo para transporte comercial. La documentación distingue este aparato experimental de los Starliners que luego salieron de fábrica para las aerolíneas.  
-- **10 de octubre de 1956 — Vuelo inaugural.** La cronología que adopta esta efeméride sitúa en esta fecha la primera salida del prototipo. El ensayo marcó el comienzo de la fase de pruebas en vuelo; la discrepancia con la fecha del catálogo del SAA Museum Society queda expuesta en la nota aclaratoria.  
+- **10 de octubre de 1956 — Vuelo inaugural.** La cronología que adopta esta efeméride sitúa en esta fecha la primera salida del prototipo, con <a href="https://www.efemeridesdeaviacion.com/nacimiento/1913/07/11/nacimiento-herman-fish-salmon-piloto-pruebas-lockheed.html" style="color: #315fea; text-decoration: none;">Herman «Fish» Salmon</a> entre sus pilotos. El ensayo marcó el comienzo de la fase de pruebas en vuelo; la discrepancia con la fecha del catálogo del SAA Museum Society queda expuesta en la nota aclaratoria.  
 - **1 de junio de 1957 — Entrada en servicio.** El Smithsonian National Air and Space Museum fecha en este día la entrada del Model 1649A en servicio comercial. TWA utilizó el Starliner en sus servicios de largo recorrido; el ensayo de fábrica había pasado así a una operación programada para pasajeros.  
 - **1957–1958 — Operación internacional.** Air France y Lufthansa incorporaron Starliners junto con TWA, llevando el modelo a redes transatlánticas europeas y estadounidenses. La producción total alcanzó 44 aviones. Aunque la flota fue pequeña frente a los grandes programas de la época, repartió el diseño entre tres compañías y distintas identidades comerciales.  
 - **Desde 1958 — Cambio de referencia.** La entrada de los Bristol Britannia y Boeing 707 alteró la comparación entre aviones de largo alcance: la velocidad de los turbopropulsores avanzados y los reactores empezó a pesar tanto como la autonomía. El L-1649 no dejó de ser capaz, pero se encontró ante una transición que ya no podía resolver con una mejora adicional de su fórmula de pistón.
@@ -93,13 +93,13 @@ El L-1649 cerró la evolución comercial de la familia Constellation, pero la hi
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> Las fuentes no coinciden en la fecha del vuelo. La transcripción que <i>This Day in Aviation</i> atribuye al <i>Los Angeles Times</i> (edición del 11 de octubre de 1956, parte 1, p. 5, col. 5) sitúa el despegue el día 10, a las 16:15. La ficha de la South African Airways Museum Society, en cambio, afirma que el L-1649A voló por primera vez el 11 de octubre. Esta entrada mantiene el 10 como fecha de referencia, pero no resuelve cuál datación es correcta; la fecha impresa en el periódico no basta por sí sola para zanjar la diferencia.</p>
+  <p><strong>Nota aclaratoria:</strong> Las fuentes no coinciden en la fecha del vuelo. <i>This Day in Aviation</i> sitúa el despegue el día 10, a las 16:15, y reproduce un pasaje del <i>Los Angeles Times</i> del 11 de octubre (parte 1, p. 5, col. 5). El pasaje transcrito no expresa por sí mismo la fecha del vuelo. La ficha de la South African Airways Museum Society, en cambio, afirma que el L-1649A voló por primera vez el 11 de octubre. Esta entrada mantiene el 10 como fecha de referencia, pero no resuelve cuál datación es correcta; la fecha impresa en el periódico no basta por sí sola para zanjar la diferencia.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-04 12:00:45 CST.  
+- **Timestamp de verificación:** 2026-12-04 07:19:37 CST
 - **Fuentes primarias/institucionales consultadas:** Los Angeles Times (transcripción en This Day in Aviation); Smithsonian NASM; SAA Museum Society; Lufthansa Group; TWA Hotel.  
 - **Fuentes secundarias de contraste:** This Day in Aviation; Vintage Aviation News.  
 - **Discrepancias resueltas:** Fecha conservada: 10 de octubre; SAA Museum Society señala el 11; diferencia abierta (véase Nota aclaratoria).  
