@@ -4,7 +4,7 @@ title: "22 de febrero de 1958 | Un Canberra T.4 bate el récord Washington-Carac
 date: 1958-02-22
 categories: [evento]
 author: Enrique Pomares
-pais: Estados Unidos / Venezuela
+pais: Reino Unido / Venezuela
 operator: Fuerza Aérea Venezolana
 excerpt: "El 22 de febrero de 1958, un English Electric Canberra T.4 de la Fuerza Aérea Venezolana estableció un récord oficial punto a punto entre Washington y Caracas, cubiertos en 4 horas, 10 minutos y 59 segundos durante su vuelo de entrega."
 image: 1958-02-22-record-washington-caracas-canberra-t4-fav.webp
@@ -109,7 +109,7 @@ La marca Washington-Caracas permanece en las tablas históricas de récords del 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-05 05:23:54 CST  
+- **Timestamp de verificación:** 2026-12-05 05:48:08 CST  
 - **Fuentes primarias/institucionales consultadas:** BAE Systems Heritage, Yorkshire Air Museum  
 - **Fuentes secundarias de contraste:** FAV Club, ByWat, Key Aero, Aeroflight  
 - **Discrepancias resueltas:** el tiempo oficial del récord difiere del de FAV Club; se adopta el de la tabla de récords, según la nota aclaratoria.  
