@@ -47,7 +47,7 @@ El decreto se inserta en la reorganización militar de la posguerra, cuando el a
 
 ### Entorno social
 
-La iniciativa se desarrolló durante el gobierno de Juan Vicente Gómez, cuyo poder político y militar se articulaba desde Maracay. Fuentes históricas posteriores relacionan la decisión con la impresión causada por las demostraciones del aviador Cosme Renella y con el interés de Florencio Gómez Núñez; estos relatos aportan contexto, pero el decreto no identifica en sus artículos a esos impulsores ni expone esa motivación. El texto legal sí permite establecer quién firmó la norma y cuál era el vínculo institucional previsto.
+La iniciativa se desarrolló durante el gobierno de Juan Vicente Gómez, cuyo poder político y militar se articulaba desde Maracay. Fuentes históricas posteriores relacionan la decisión con la impresión causada por las demostraciones del aviador <a href="https://www.efemeridesdeaviacion.com/nacimiento/1890/02/15/nacimiento-cosme-rennella-barbatto.html" style="color: #315fea; text-decoration: none;">Cosme Renella</a> y con el interés de Florencio Gómez Núñez; estos relatos aportan contexto, pero el decreto no identifica en sus artículos a esos impulsores ni expone esa motivación. El texto legal sí permite establecer quién firmó la norma y cuál era el vínculo institucional previsto.
 
 ### Entorno tecnológico
 
