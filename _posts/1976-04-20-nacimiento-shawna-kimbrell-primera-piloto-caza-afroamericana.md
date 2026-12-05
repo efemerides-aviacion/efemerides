@@ -25,12 +25,13 @@ image: 1976-04-20-nacimiento-shawna-kimbrell-primera-piloto-caza-afroamericana.w
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Datos verificados del evento
-- **Nombre:** Shawna Rochelle Kimbrell; en algunas fuentes aparece también la forma Ng-A-Qui, apellido familiar que llevó antes de casarse.
-- **Nacimiento:** 20 de abril de 1976, en Lafayette, Indiana, Estados Unidos; fue la menor de cuatro hermanos.
-- **Familia y raíces:** sus padres, Eve Blackman Ng-A-Qui y Norman Ng-A-Qui, emigraron desde Guyana. Su padre cursó estudios universitarios en Estados Unidos y el trabajo de la familia llevó a su traslado a Colorado, donde Shawna creció.
-- **Vocación temprana:** decidió que quería pilotar cazas durante la primaria, tomó su primera lección de vuelo a los catorce años y obtuvo una licencia privada antes de ingresar en la carrera militar.
-- **Hito profesional:** primera mujer afroamericana cualificada como piloto de caza en la USAF, tras completar su instrucción inicial en el F-16 Fighting Falcon.
-- **Servicio posterior:** continuó en la Reserva de la Fuerza Aérea y llegó a pilotar el avión remotamente tripulado MQ-9 Reaper como piloto y comandante de misión.
+- **Nombre:** Shawna Rochelle Kimbrell; también aparece como Ng-A-Qui.
+- **Nacimiento:** 20 de abril de 1976, Lafayette, Indiana; fue la menor de cuatro hermanos.
+- **Familia:** Eve Blackman y Norman Ng-A-Qui, sus padres, emigraron de Guyana; la familia se estableció en Parker, Colorado.
+- **Vocación:** decidió ser piloto de caza en cuarto grado; tuvo su primera lección de vuelo a los catorce años y obtuvo licencia privada antes de ingresar a la Academia de la Fuerza Aérea.
+- **Hito:** primera mujer afroamericana piloto de caza de la USAF, tras graduarse de la instrucción inicial del F-16 Fighting Falcon.
+- **Grados documentados:** la Fuerza Aérea la identificó como Mayor en 2012; Civil Air Patrol la describió como Teniente Coronel de la USAF en 2018. Las fuentes disponibles confirman esos grados, pero no permiten reconstruir ni fechar los ascensos intermedios.
+- **Situación:** se retiró de la Fuerza Aérea como Teniente Coronel tras 22 años. El grado de Teniente Coronel que ostenta en Civil Air Patrol pertenece a esa organización auxiliar civil, no a un servicio militar activo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -52,12 +53,12 @@ La aviación de combate suele asociarse a imágenes de velocidad, destreza y com
 
 ## Desarrollo Cronológico
 - **20 de abril de 1976:** nace en Lafayette, Indiana, dentro de una familia guyanesa que más tarde se establece en Parker, Colorado. En la infancia se interesa inicialmente por el espacio; hacia cuarto grado cambia su objetivo y decide que quiere pilotar un avión de caza.
-- **Adolescencia:** a los catorce años toma su primera lección de vuelo. Se incorpora a la Patrulla Aérea Civil, trabaja en exhibiciones aéreas y obtiene una licencia privada; estas experiencias preceden a su ingreso a la Academia de la Fuerza Aérea.
+- **Adolescencia:** a los catorce años toma su primera lección de vuelo. Se incorpora a la Patrulla Aérea Civil, trabaja en exhibiciones aéreas y obtiene una licencia privada; esas experiencias formaron parte de la preparación para su carrera militar.
 - **1998:** se gradúa de la Academia militar estadounidense y comienza el entrenamiento de vuelo de pregrado en Laughlin, Texas. El programa exige progresar desde aeronaves de instrucción hasta la selección y preparación para una especialidad de vuelo.
 - **Agosto–noviembre de 1999:** recibe sus alas de piloto en agosto y continúa la formación militar. En noviembre completa la instrucción de fundamentos de caza, etapa previa a la transición a un avión de combate operacional.
 - **Agosto de 2000:** se gradúa del curso inicial de F-16 en Luke, Arizona. La culminación de esa instrucción marca su entrada como piloto de caza y la primacía que la hizo conocida en la Fuerza Aérea estadounidense.
 - **2001–2003:** su primera asignación operacional es el 13.º Escuadrón de Caza en Misawa, Japón. Desde allí participa en despliegues a Turquía y Arabia Saudita en apoyo de las operaciones Northern Watch y Southern Watch; vuela su primera salida de combate durante Northern Watch, sobre el norte de Irak.
-- **Años siguientes:** sirve en funciones de apoyo de vuelo y enlace aéreo, y ocupa responsabilidades de instrucción y planificación. En 2013 deja el servicio activo y pasa a la Reserva de la Fuerza Aérea; fuentes biográficas posteriores la identifican como piloto del MQ-9 y comandante de misión en el 78.º Escuadrón de Ataque.
+- **2004–2013:** tras graduarse en el curso de control conjunto de fuego, pasa a funciones de enlace aéreo y apoya la Operación Iraqi Freedom. En los años siguientes cumple labores de instrucción y planificación; en octubre de 2013 deja el servicio activo y se incorpora a la Reserva. Durante esa etapa vuela el MQ-9 y sirve como comandante de misión en el 78.º Escuadrón de Ataque.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -82,6 +83,8 @@ Su legado no se limita a una primacía individual: recuerda que el cambio instit
     <li><a href="https://www.174attackwing.ang.af.mil/Media/Article-Display/Article/439530/meet-the-air-forces-first-female-african-american-fighter-pilot/" style="color: #315fea; text-decoration: none;">174th Attack Wing, USAF — «Meet the Air Force's first female African-American fighter pilot»</a></li>
     <li><a href="https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/2383446/women-in-the-air-force-displays-in-cold-war-gallery/" style="color: #315fea; text-decoration: none;">National Museum of the U.S. Air Force — «Women in the Air Force»</a></li>
     <li><a href="https://www.dvidshub.net/news/121405/inspiring-change-air-force-female-mavericks" style="color: #315fea; text-decoration: none;">DVIDS — «Inspiring Change: Air Force female mavericks»</a></li>
+    <li><a href="https://www.cap.news/p/ambitious-cadet-became-air-forces-1st-black-female-fighter-pilot" style="color: #315fea; text-decoration: none;">Civil Air Patrol News — «Ambitious Cadet Became Air Force’s 1st Black Female Fighter Pilot» (2018; la identifica como Teniente Coronel)</a></li>
+    <li><a href="https://www.cap.news/p/kimbrell-former-cadet-and-air-force-fighter-pilot-returns-to-cap" style="color: #315fea; text-decoration: none;">Civil Air Patrol News — «Kimbrell, Former Cadet and Air Force Fighter Pilot, Returns to CAP» (2022; confirma su retiro de la USAF y distingue su grado en CAP)</a></li>
     <li><a href="https://www.aerotechnews.com/nellisafb/2020/01/31/shawna-kimbrell-first-african-american-female-fighter-pilot/" style="color: #315fea; text-decoration: none;">Desert Lightning News — «Shawna Kimbrell: First African American female fighter pilot»</a></li>
     <li><a href="https://blackpast.org/african-american-history/people-african-american-history/shawna-rochelle-ng-a-qui-kimbrell-1976/" style="color: #315fea; text-decoration: none;">BlackPast.org — «Shawna Rochelle (Ng A Qui) Kimbrell (1976– )»</a></li>
   </ul>
@@ -90,8 +93,8 @@ Su legado no se limita a una primacía individual: recuerda que el cambio instit
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-05 08:27:04 CST
-- **Fuentes primarias/institucionales consultadas:** U.S. Air Force, 174th Attack Wing, National Museum of the U.S. Air Force, DVIDS.
+- **Timestamp de verificación:** 2026-12-05 08:50:04 CST
+- **Fuentes primarias/institucionales consultadas:** U.S. Air Force, Civil Air Patrol News, 174th Attack Wing, National Museum of the U.S. Air Force, DVIDS.
 - **Fuentes secundarias de contraste:** Desert Lightning News, BlackPast.org.
 - **Nivel de confianza:** Alto; nacimiento y trayectoria básica sostenidos por fuentes institucionales y contrastados con una biografía secundaria.
 - **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».
