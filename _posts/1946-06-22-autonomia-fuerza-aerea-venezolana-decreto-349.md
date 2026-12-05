@@ -1,26 +1,26 @@
 ---
 layout: post
-title: "22 de junio de 1946 | El Decreto N.º 349 instituye la Fuerza Aérea Venezolana como rama autónoma"
+title: "22 de junio de 1946 | El Decreto N.º 349 reconoce a las Fuerzas Aéreas como rama autónoma"
 date: 1946-06-22
 categories: [fundacion]
 author: Enrique Pomares
 pais: Venezuela
 operator: Fuerza Aérea Venezolana
-excerpt: "El 22 de junio de 1946, la Junta Revolucionaria de Gobierno promulgó en Caracas el Decreto N.º 349, que instituyó las Fuerzas Aéreas como componente militar autónomo equiparado al Ejército y la Armada dentro de las Fuerzas Armadas Nacionales."
+excerpt: "El 22 de junio de 1946, el Decreto N.º 349 reconoció a las Fuerzas Aéreas como rama militar autónoma, con rango equivalente al Ejército y la Armada; su organización operativa se desarrolló en 1947."
 image: 1946-06-22-autonomia-fuerza-aerea-venezolana-decreto-349.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1946-06-22-autonomia-fuerza-aerea-venezolana-decreto-349.webp" alt="Los siete integrantes de la Junta Revolucionaria de Gobierno firmantes del Decreto N.º 349 en el Palacio de Miraflores">
-  <figcaption class="post-caption">Los siete integrantes de la Junta Revolucionaria de Gobierno firmantes del Decreto N.º 349 en el Palacio de Miraflores, Caracas, hacia 1947. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Junta_Revolucionaria_de_Gobierno_de_Venezuela.jpg" style="color: #315fea; text-decoration: none;">Biblioteca Nacional vía Wikimedia Commons</a>.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1946-06-22-autonomia-fuerza-aerea-venezolana-decreto-349.webp" alt="Integrantes de la Junta Revolucionaria de Gobierno de Venezuela, reunidos en Caracas hacia 1947">
+  <figcaption class="post-caption">Integrantes de la Junta Revolucionaria de Gobierno en Caracas, hacia 1947; imagen de archivo, no del acto de promulgación. Fuente: Biblioteca Nacional, vía <a href="https://commons.wikimedia.org/wiki/File:Junta_Revolucionaria_de_Gobierno_de_Venezuela.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 22 de junio de 1946, en el Palacio de Miraflores de Caracas, la Junta Revolucionaria de Gobierno promulgó el Decreto N.º 349 (<em>Sobre Funciones de las Fuerzas Armadas Nacionales</em>), que emancipó orgánicamente a la aviación militar de su histórica subordinación al Ejército. La norma clasificó las Fuerzas Armadas Nacionales en Militares, de Cooperación y Policiales, y dividió las primeras en tres ramas equivalentes: Fuerzas Terrestres, Fuerzas Navales y Fuerzas Aéreas.</p>
-<p>Suscrito por los siete integrantes de la Junta bajo el recién denominado Ministerio de la Defensa Nacional, el decreto consolidó la denominación de Fuerza Aérea Venezolana (FAV) y estableció el marco jurídico que permitió la reorganización operativa de 1947, permaneciendo vigente hasta 1995.</p>
+<p>El 22 de junio de 1946, la Junta Revolucionaria de Gobierno promulgó en Caracas el Decreto N.º 349 (<em>Sobre Funciones de las Fuerzas Armadas Nacionales</em>). Su artículo 3.º reconoció a las Fuerzas Aéreas como rama militar con rango equivalente al de las Fuerzas Terrestres y Navales, modificando jurídicamente su relación subordinada al Ejército. La norma distinguió, además, las Fuerzas Armadas Militares de las fuerzas de cooperación y policiales.</p>
+<p>Firmado por los siete integrantes de la Junta, el decreto asignó su ejecución al Ministerio de la Defensa Nacional. El nombre Fuerza Aérea Venezolana ya constaba en el Decreto N.º 85 de 1945; el N.º 349 reconoció el estatuto autónomo y dio base jurídica a la organización de mando desarrollada en 1947.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -44,7 +44,7 @@ Durante veintiséis años, la aviación castrense venezolana se desarrolló bajo
 
 ### Entorno social
 
-El golpe cívico-militar del 18 de octubre de 1945 derrocó al General Isaías Medina Angarita e instaló al día siguiente una Junta Revolucionaria de Gobierno integrada por cinco civiles y dos jóvenes oficiales: el presidente Rómulo Betancourt, Raúl Leoni, Gonzalo Barrios, Luis Beltrán Prieto Figueroa, Edmundo Fernández, Carlos Delgado Chalbaud y Mario Ricardo Vargas. El nuevo ejecutivo impulsó la modernización del Estado y la profesionalización de los cuadros castrenses, desplazando la vieja estructura heredada del gomecismo y atendiendo las aspiraciones institucionales de la oficialidad formada en academias y escuelas técnicas.
+El golpe cívico-militar del 18 de octubre de 1945 derrocó al General Isaías Medina Angarita e instaló al día siguiente una Junta Revolucionaria de Gobierno integrada por cinco civiles y dos jóvenes oficiales: el Presidente Rómulo Betancourt, Raúl Leoni, Gonzalo Barrios, Luis Beltrán Prieto Figueroa, Edmundo Fernández, Carlos Delgado Chalbaud y Mario Ricardo Vargas. El nuevo ejecutivo impulsó la modernización del Estado y la profesionalización de los cuadros castrenses, desplazando la vieja estructura heredada del gomecismo y atendiendo las aspiraciones institucionales de la oficialidad formada en academias y escuelas técnicas.
 
 ### Entorno tecnológico
 
@@ -109,7 +109,7 @@ En el siglo XXI, la institución adoptó sucesivamente los nombres de Aviación 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-13 09:36:12 CST
+- **Timestamp de verificación:** 2026-12-05 11:02:19 CST
 - **Fuentes primarias/institucionales consultadas:** División de Historia-FAV (edición LXXV Aniversario); <em>Gaceta Oficial</em> N.º 4.860 Extraordinario; U.S. Department of State (FRUS 1946); Wikimedia Commons (Biblioteca Nacional de Venezuela).
 - **Fuentes secundarias de contraste:** Fundación Empresas Polar; Universidad de Carabobo (<em>Mañongo</em>); Aviación Civil Venezuela; Wikipedia en español.
 - **Discrepancias resueltas:** Distinción entre cambio nominal (1945), autonomía legal (22 de junio de 1946) y estructura operativa (1947), rectificación de la errata «1945» del Decreto N.º 348 y cotejo facsimilar del Decreto N.º 349.
