@@ -1,108 +1,121 @@
 ---
 layout: post
-title: "9 de diciembre de 1955 | Inauguración de la Base Aérea El Libertador"
+title: "9 de diciembre de 1955 | Inauguración de la Base Aérea de Palo Negro"
 date: 1955-12-09
 categories: [fundacion]
 author: Enrique Pomares
 pais: Venezuela
 operator: Fuerza Aérea Venezolana
-excerpt: "El 9 de diciembre de 1955 se inauguró oficialmente la Base Aérea El Libertador en Palo Negro, Aragua, consolidándose como la mayor instalación aérea de Venezuela."
+excerpt: "El 9 de diciembre de 1955, Marcos Pérez Jiménez inauguró las instalaciones de la Base Aérea de Palo Negro, en Aragua; en 1958 recibió el nombre de Base Aérea El Libertador."
 image: 1955-12-09-inauguracion-base-aerea-el-libertador.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1955-12-09-inauguracion-base-aerea-el-libertador.webp" alt="Marcos Pérez Jiménez en la inauguración de la BAEL">
-  <figcaption class="post-caption">Marcos Pérez Jiménez pasando revista en las instalaciones de la Base Aérea El Libertador en Palo Negro, Aragua, el día de su inauguración, 9 de diciembre de 1955. (Fuente: Archivo oficial / Aviación Militar Bolivariana).</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1955-12-09-inauguracion-base-aerea-el-libertador.webp" alt="Marcos Pérez Jiménez pasa revista en la inauguración de la base aérea de Palo Negro">
+  <figcaption class="post-caption">Marcos Pérez Jiménez pasa revista en Palo Negro, el 9 de diciembre de 1955. (Fuente: <a href="https://commons.wikimedia.org/wiki/File:Marcos_P%C3%A9rez_Jim%C3%A9nez_en_BAEL.jpg" style="color: #315fea; text-decoration: none;">Museo Aeronáutico de Maracay, vía Wikimedia Commons</a>).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 9 de diciembre de 1955, en el marco del XXXV aniversario de la Aviación Militar Venezolana, el Presidente de la República, General Marcos Pérez Jiménez, inauguró oficialmente las instalaciones de la <strong>Base Aérea de Palo Negro</strong> —denominada posteriormente <strong>Base Aérea «El Libertador» (BAEL)</strong>—, ubicada en los antiguos Potreros de San Vicente entre Palo Negro y Maracay (estado Aragua). Concebida para albergar las nuevas unidades de combate a reacción, bombardeo y transporte estratégico que ya desbordaban los aeródromos históricos de Base Aragua y Boca de Río, la instalación inició sus operaciones bajo el mando del Teniente Coronel (Av.) Alberto Delgado Ontiveros y se consolidó como la mayor guarnición aérea de Venezuela.</p>
+<p>El 9 de diciembre de 1955, el Presidente de Venezuela, General Marcos Pérez Jiménez, inauguró las instalaciones de la base aérea de Palo Negro, en Aragua, durante los actos por el XXXV aniversario de la Fuerza Aérea Venezolana. La fecha conmemorativa del 10 de diciembre honraba la instalación de la Escuela de Aviación Militar en 1920, cuando esta dependía del Ejército; la rama aérea autónoma se creó jurídicamente en 1946, no en 1920. La base recibió el nombre «El Libertador» en 1958, por una resolución distinta. Las fuentes consultadas no fijan una sola fecha para el comienzo de sus obras.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Datos verificados del evento
 
-- **Fecha de inauguración oficial:** 9 de diciembre de 1955 (acto central del XXXV aniversario de la Fuerza Aérea Venezolana).
-- **Emplazamiento:** terrenos de los antiguos Potreros de San Vicente (adquiridos por el Estado en 1934), en Palo Negro, municipio José Ángel Lamas (y eje con el municipio Libertador), estado Aragua, Venezuela (`10°10′50″N, 67°33′40″O`; elevación de 442 metros / 1.450 pies sobre el nivel del mar).
-- **Denominación original y actual:** *Base Aérea de Palo Negro* (1952–1958); *Base Aérea «El Libertador» (BAEL)* en honor a Simón Bolívar (establecida por Resolución N.º 707 y formalizada el 2 de diciembre de 1958 mediante la Resolución ministerial N.º A-57).
-- **Códigos aeronáuticos y pista:** código OACI `SVBL` (IATA `MYC`); pista principal `09/27` de hormigón, de 3.169 metros de longitud por 47 metros de anchura.
-- **Autoridades en el acto inaugural y primer mando:** inaugurada por el Presidente de la República, General Marcos Pérez Jiménez, acompañado por el Comandante de la Aviación, Coronel (Av.) José Saúl Guerrero Rosales; primer comandante de la base: Teniente Coronel (Av.) Alberto Delgado Ontiveros.
-- **Primeras unidades de vuelo asentadas (1953–1955):** Escuadrón de Bombardeo N.º 40 (bombarderos biturbina English Electric Canberra B.Mk.2), Escuadrón de Caza N.º 36 (monorreactores transónicos North American F-86F Sabre) y Escuadrón de Caza N.º 34 (cazabombarderos británicos de Havilland Venom FB.Mk.54).
+- **Fecha:** 9 de diciembre de 1955.
+- **Hecho:** inauguración de las instalaciones de la base aérea de Palo Negro, en el estado Aragua, Venezuela.
+- **Autoridad que presidió el acto:** el Presidente de la República, General Marcos Pérez Jiménez.
+- **Marco conmemorativo:** la apertura se programó en vísperas del 10 de diciembre, fecha conmemorativa de la aviación militar venezolana, no de su autonomía.
+- **Denominación posterior:** Base Aérea «El Libertador», adoptada por Resolución N.º A-57 del 2 de diciembre de 1958, según las referencias históricas consultadas.
+- **Lugar:** el aeródromo SVBL se encuentra en Aragua, entre Palo Negro y Maracay; los datos aeronáuticos actuales no prueban la configuración exacta de la instalación en 1955.
+- **Imagen:** la ficha de Wikimedia Commons identifica la fotografía como una revista de Pérez Jiménez durante la inauguración y atribuye el original a la colección del Museo Aeronáutico de Maracay.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
 
-El nacimiento de la gran base de Palo Negro respondió al salto tecnológico que experimentó la aviación militar venezolana en el tránsito de los aviones de émbolo a las flotas de turborreactores de posguerra.
+La apertura de Palo Negro se inscribe en la expansión de la infraestructura aeronáutica venezolana de posguerra. El emplazamiento, entre Palo Negro y Maracay, pertenece a la región donde ya operaban instalaciones militares anteriores. La base de Boca de Río —más tarde llamada Base Escuela «Mariscal Sucre»— era otro recinto; no deben fundirse ambas ubicaciones en una sola historia local.
 
 ### Entorno social
 
-Cuando el 17 de abril de 1920 se decretó la <a href="https://www.efemeridesdeaviacion.com/fundacion/1920/04/17/fundacion-escuela-aviacion-militar-venezuela.html" style="color: #315fea; text-decoration: none;">fundación de la Escuela de Aviación Militar en Maracay</a>, bastó un campo de aterrizaje de apenas cuatrocientos metros de lado en la hacienda San Jacobo (futura Base Aragua), complementado años más tarde por el aeródromo mixto civil y militar de Boca de Río (futura Base Escuela «Mariscal Sucre»). Sin embargo, el crecimiento urbano de Maracay y la incorporación a partir de 1949 de reactores de alta velocidad hicieron imprescindible levantar una tercera instalación de gran escala en los valles de Aragua, dotada de amplias zonas de seguridad y situada en el corazón geográfico del centro-norte del país.
+Los planes de mediados de siglo contemplaban para Palo Negro una instalación aeroportuaria de usos civiles y militares. Alfredo Cilento-Sarli, en un artículo de la Academia Nacional de la Ingeniería y el Hábitat, indica que el Plan Preliminar de Vialidad preveía adquirir terrenos y construir pistas, drenajes y edificios de servicios. Su estudio fecha en 1945 el inicio de la construcción y en 1953 la torre de control.
+
+Una reseña secundaria de la base da 1952 para la torre. No se localizó el expediente de obra ni otra documentación primaria que permita conciliar las fechas; por eso se conservan ambas atribuciones, sin escoger una como definitiva. La convergencia de los relatos consiste en que el desarrollo del lugar precedió a la apertura militar de 1955.
 
 ### Entorno tecnológico
 
-Los terrenos elegidos —conocidos como Potreros de San Vicente y comprados por el Gobierno Nacional a la familia Martínez en 1934 por la suma de 280.000 bolívares— se habían barajado inicialmente para construir un aeropuerto civil internacional. Descartada esa opción en favor del uso castrense, el Ministerio de Obras Públicas y el Servicio de Ingeniería Militar proyectaron una pista de hormigón de más de tres kilómetros de longitud capaz de soportar tanto el peso de los bombarderos a reacción English Electric Canberra y los transportes pesados como las elevadas velocidades de despegue y aterrizaje de los reactores aflechados F-86F Sabre. En 1952 se levantaron las tres primeras edificaciones del complejo: la torre de control y los edificios sede de los escuadrones de caza C-36 y C-34.
+Durante la década de 1950, la Fuerza Aérea Venezolana incorporó material de reacción. Erwin Fuguet menciona entre esos sistemas los bombarderos English Electric Canberra y los cazas North American F-86F Sabre y De Havilland Venom. Su síntesis ofrece contexto nacional, pero no permite confirmar cuáles estaban presentes en Palo Negro el día de la ceremonia; el artículo no los atribuye como inventario inaugural.
+
+El trabajo de Cilento-Sarli sitúa el aeropuerto dentro de un programa más amplio de obras para conectar el territorio. Así, la historia de la base contiene etapas diferentes: planificación aeroportuaria, construcción de infraestructura y apertura militar. El acto presidencial no debe leerse como fecha automática del comienzo de todas las obras ni del primer uso del terreno.
 
 ### Entorno cultural
 
-Al bautizar la nueva guarnición con el título de «El Libertador», la institución vinculó su principal plataforma operativa con la memoria de Simón Bolívar. Desde su inauguración en vísperas del Día de la Aviación de 1955, la base de Palo Negro pasó a ser el escenario habitual de las grandes revistas aéreas nacionales, recepciones de nuevos sistemas de armas y desfiles conmemorativos de las alas venezolanas.
+«El Libertador» honra a Simón Bolívar. Sin embargo, la secuencia documental consultada atribuye ese nombre a una resolución de 1958, no a la ceremonia original. La Resolución N.º A-57, fechada el 2 de diciembre de ese año, marca el cambio de denominación; en 1955 se inauguraron las instalaciones de Palo Negro.
+
+La instalación escolar de 1920 no fue el nacimiento de una rama aérea independiente: Fuguet la describe como servicio del Ejército, y el Decreto N.º 127, según la transcripción consultada, destinó sus pilotos al Ejército y subordinó la Escuela a la Comandancia en Jefe. El Decreto N.º 83 (1945) designó el 10 de diciembre como aniversario; el N.º 85 dispuso el nombre Fuerza Aérea Venezolana. La autonomía jurídica llegó con el Decreto-Ley N.º 349 en 1946 y la organización se desarrolló en 1947. Así, la conmemoración de 1955 remitía al aniversario escolar, no a décadas de independencia.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
 
-La evolución de la base desde la compra de los terrenos hasta su consolidación como eje logístico y operativo abarca más de siete décadas:
+La secuencia documental distingue los antecedentes del aeropuerto, la inauguración de las instalaciones militares y el cambio de nombre posterior. Las fechas de obra se atribuyen a las publicaciones que las sostienen; la ceremonia y la resolución se consignan como acontecimientos separados. Así se evita convertir una cronología incompleta en una fecha fundacional única. Los hitos siguientes no suponen continuidad ininterrumpida de las obras: las referencias disponibles describen etapas distintas y no contienen un registro técnico completo del proyecto ni sus contratos originales.
 
-- **1934:** el Estado venezolano adquiere los terrenos de los Potreros de San Vicente (entre Palo Negro y Maracay) por 280.000 bolívares.
-- **1952–1953:** se construyen la torre de control y los pabellones de los escuadrones C-34 y C-36, e inician operaciones en la pista los primeros bombarderos English Electric Canberra B.Mk.2 del Escuadrón B-40.
-- **Julio–octubre de 1955:** se establecen en el recinto el Escuadrón de Caza N.º 36 (comandado desde el 5 de julio por el Teniente Coronel Alberto Delgado Ontiveros y dotado desde octubre con <a href="https://www.efemeridesdeaviacion.com/evento/1955/11/24/primer-vuelo-supersonico-venezuela-f86f-sabre.html" style="color: #315fea; text-decoration: none;">los nuevos F-86F Sabre</a>) y el Escuadrón de Caza N.º 34 (equipado con reactores británicos de Havilland Venom FB.Mk.54).
-- **9 de diciembre de 1955:** el presidente Marcos Pérez Jiménez y el Comandante de la Aviación, Coronel José Saúl Guerrero Rosales, inauguran oficialmente la base con motivo del XXXV aniversario de la fuerza; el Teniente Coronel Delgado Ontiveros asume como primer comandante del comando de base e inicia con el Servicio de Ingeniería las obras de canales de drenaje y cercado perimétrico.
-- **2 de diciembre de 1958:** por disposición del despacho de la Defensa (Resolución N.º A-57) se oficializa el nombre de **Base Aérea «El Libertador» (BAEL)**.
-- **27 de julio de 1961 y 1962:** en el marco de la reorganización en grupos aéreos, la base alberga nueve escuadrones operativos (C-34, C-35, C-36, B-39, B-40, T-1, T-2, R-1 y Vuelo «A») y pasa a ser sede fundacional del <a href="https://www.efemeridesdeaviacion.com/fundacion/1961/07/27/creacion-grupo-aereo-transporte-6-pegasos.html" style="color: #315fea; text-decoration: none;">Grupo Aéreo de Transporte N.º 6 «Pegasos»</a>, del Grupo Aéreo de Caza N.º 12 y del Grupo Aéreo de Bombardeo N.º 13, iniciándose en 1962 la construcción de su área industrial de mantenimiento de tercer escalón.
-- **26 de julio de 1973 y 31 de agosto de 1983:** se activan en sus hangares el <a href="https://www.efemeridesdeaviacion.com/fundacion/1973/07/26/creacion-grupo-aereo-caza-11-los-diablos.html" style="color: #315fea; text-decoration: none;">Grupo Aéreo de Caza N.º 11 «Diablos»</a> (con cazas supersónicos Dassault Mirage IIIEV/5V) y diez años más tarde el <a href="https://www.efemeridesdeaviacion.com/fundacion/1983/08/31/creacion-grupo-aereo-caza-16.html" style="color: #315fea; text-decoration: none;">Grupo Aéreo de Caza N.º 16 «Dragones»</a>, que recibe en la plataforma de BAEL los primeros General Dynamics F-16A/B Fighting Falcon el 17 de noviembre de 1983.
+- **1945:** Cilento-Sarli sitúa en este año el comienzo del proyecto aeroportuario de Palo Negro, previsto con usos civiles y militares; el estudio no confirma qué obras estaban terminadas al inaugurarse la base. En diciembre, dos disposiciones distintas fijaron el 10 de diciembre como aniversario institucional y sustituyeron «Aviación Militar de Venezuela» por el nombre Fuerza Aérea Venezolana; ninguna declaró autónoma a la Escuela fundada en 1920.
+- **22 de junio de 1946:** el Decreto-Ley N.º 349 dio a las Fuerzas Aéreas una posición institucional equivalente a las ramas terrestre y naval. La estructura de mando fue organizada posteriormente, en 1947; por eso las fechas de autonomía legal y reorganización no son intercambiables.
+- **1952–1953:** una reseña secundaria fecha la construcción de la torre en 1952; el estudio académico indica 1953. Ninguna de las fuentes consultadas incluye el expediente de obra que permita resolver la diferencia.
+- **9 de diciembre de 1955:** Marcos Pérez Jiménez presidió el acto de apertura militar; la fotografía conservada en Wikimedia Commons registra la revista durante la ceremonia. La referencia al XXXV aniversario alude a la fecha conmemorativa, no a que la institución llevara treinta y cinco años como fuerza autónoma.
+- **2 de diciembre de 1958:** la Resolución N.º A-57 formalizó el nombre «El Libertador», según las referencias históricas consultadas. No se localizó el texto oficial de la resolución para comprobar su tenor literal.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Consecuencias e Impacto
 
-La entrada en servicio pleno de la Base Aérea «El Libertador» dotó a Venezuela de un complejo aeronáutico central desde el cual las unidades de caza, bombardeo, transporte pesado y operaciones especiales podían proyectarse en pocos minutos hacia cualquier punto de la geografía nacional.
+La inauguración dio carácter oficial a las instalaciones militares de Palo Negro en un momento de modernización de la Fuerza Aérea Venezolana. Su emplazamiento en Aragua la situó dentro de una región con larga actividad aeronáutica, pero no debe confundirse con la base de Boca de Río ni con la historia de su escuela militar. Las fuentes abiertas consultadas respaldan esa distinción geográfica y el uso posterior de Palo Negro como asiento de unidades aéreas; no ofrecen, sin embargo, una relación institucional completa de las unidades y aeronaves presentes el día inaugural.
 
-Además de concentrar los grupos de vuelo más potentes del país, el desarrollo a partir de 1962 de sus talleres industriales de reparación mayor de células, motores, aviónica y pintura, junto con los grupos logísticos de Abastecimiento y Electrónica, confirió a la institución autonomía técnica para sostener en línea de vuelo generaciones sucesivas de aeronaves norteamericanas, europeas y asiáticas.
+La diferencia entre proyecto aeroportuario, obras y apertura militar también modifica la lectura cronológica: la ceremonia de 1955 no marca necesariamente el comienzo de la construcción ni el primer uso del terreno. La discrepancia entre 1952 y 1953 para la torre de control permanece explícita hasta que aparezca documentación primaria que permita fecharla con seguridad.
+
+El cambio de nombre de 1958 añadió otro hito a la historia del recinto. Mantener separadas las denominaciones de 1955 y 1958 evita proyectar retrospectivamente el nombre actual sobre la ceremonia original y permite enlazar el acontecimiento con su contexto sin borrar la secuencia administrativa.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
 
-Desde aquel corte de cinta del 9 de diciembre de 1955, la Base Aérea «El Libertador» se ha mantenido como el principal bastión operativo y logístico de la Aviación Militar Bolivariana. Sede de los grupos aéreos de Transporte N.º 6, de Operaciones Especiales N.º 10 y de Caza N.º 16, así como de los principales comandos de mantenimiento y defensa aérea de la región central, sus pistas e instalaciones resumen toda la historia contemporánea del poder aéreo venezolano.
+La base de Palo Negro se convirtió después en la Base Aérea «El Libertador», una instalación de larga trayectoria dentro de la aviación militar del país. Su trayectoria recoge la transición desde los proyectos aeroportuarios de mediados del siglo XX hasta su consolidación como base militar y su posterior cambio de denominación.
+
+El acto del 9 de diciembre de 1955 conserva un lugar propio en esa historia: fue la inauguración pública de las instalaciones militares, celebrada en vísperas del aniversario de la Fuerza Aérea. La documentación consultada no autoriza a comprimir en esa fecha el inicio de las obras, la construcción de la torre y la adopción del nombre «El Libertador». Distinguir esas etapas ofrece una cronología más precisa y deja abierta la investigación de los documentos de obra y de la resolución original.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Referencias Verificadas
 <div class="references">
   <ul>
-    <li><a href="https://es.wikipedia.org/wiki/Base_A%C3%A9rea_El_Libertador" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – «Base Aérea El Libertador» (con bibliografía histórica de Luis H. Paredes, Guillermo Pacanins y el Museo Aeronáutico de la FAV)</a></li>
-    <li><a href="https://acading.org.ve/wp-content/uploads/2023/02/BOLETIN_53.pdf" style="color: #315fea; text-decoration: none;">Academia Nacional de la Ingeniería y el Hábitat – «Boletín N.º 53 (octubre–diciembre de 2021)»</a></li>
-    <li><a href="https://metar-taf.com/airport/SVBL-el-libertador-airbase" style="color: #315fea; text-decoration: none;">OurAirports / METAR-TAF – Datos aeronáuticos de pista y elevación de la Base Aérea El Libertador (OACI: SVBL)</a></li>
-    <li><a href="https://www.defensa.com/en-abierto/n-100-anos-aviacion-militar-venezuela" style="color: #315fea; text-decoration: none;">Defensa.com – «100 años de la aviación militar en Venezuela»</a></li>
+    <li><a href="https://acading.org.ve/wp-content/uploads/2023/02/BOLETIN_53.pdf" style="color: #315fea; text-decoration: none;">Academia Nacional de la Ingeniería y el Hábitat — Alfredo Cilento-Sarli, «Campos de aterrizaje, aeródromos y aeropuertos en Venezuela. Siglo XX», Boletín 53 (2021), pp. 1–30</a></li>
+    <li><a href="https://www.defensa.com/en-abierto/n-100-anos-aviacion-militar-venezuela" style="color: #315fea; text-decoration: none;">Defensa.com — Erwin Fuguet, «100 años de la aviación militar en Venezuela» (23 de enero de 2021); describe la instalación de 1920 como servicio del Ejército</a></li>
+    <li>Fuerza Aérea Venezolana, División de Historia — <em>Fuerza Aérea Venezolana: LXXV Aniversario (1920–1995)</em>, Comandancia General de la Aviación (1995), p. 36; transcripción institucional del Decreto-Ley N.º 349.</li>
+    <li><a href="https://www.aviacioncivil.com.ve/decreto-n%C2%B0-85-fuerza-aerea-venezolana/" style="color: #315fea; text-decoration: none;">Aviación Civil Venezuela — transcripción y referencia a los Decretos N.º 83 y 85, Gaceta Oficial N.º 21.882 (11 de diciembre de 1945)</a></li>
+    <li><a href="https://www.aporrea.org/actualidad/a295328.html" style="color: #315fea; text-decoration: none;">Francisco Visconti Osorio — «Hace un siglo, un día 23 de septiembre, nacieron las alas de Venezuela» (Aporrea, 2020); reproduce los artículos 1 y 2 del Decreto N.º 127 de 1920</a></li>
+    <li><a href="https://es.wikipedia.org/wiki/Base_A%C3%A9rea_El_Libertador" style="color: #315fea; text-decoration: none;">Wikipedia (ES) — «Base Aérea El Libertador», referencias históricas y cronología de Palo Negro</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Marcos_P%C3%A9rez_Jim%C3%A9nez_en_BAEL.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — «Marcos Pérez Jiménez en BAEL.jpg», colección del Museo Aeronáutico de Maracay, fotografía fechada el 9 de diciembre de 1955</a></li>
+    <li><a href="https://metar-taf.com/airport/SVBL-el-libertador-airbase" style="color: #315fea; text-decoration: none;">METAR-TAF / OurAirports — datos actuales del aeródromo SVBL; referencia aeronáutica, no fuente de la historia de 1955</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <div class="note-box">
-<p><strong>Nota aclaratoria:</strong> el proceso fundacional de la guarnición comprende tres hitos administrativos y constructivos complementarios: el inicio de obras y operaciones en <strong>1952</strong> con la edificación de la torre de control y las sedes de los escuadrones C-34 y C-36; la <strong>inauguración oficial del 9 de diciembre de 1955</strong> como <em>Base Aérea de Palo Negro</em> (asociada también en los registros institucionales a la Resolución N.º 707 del Ministerio de la Defensa); y el cambio formal de denominación a <strong>Base Aérea «El Libertador» (BAEL)</strong> dispuesto mediante la Resolución N.º A-57 del 2 de diciembre de 1958.</p>
+<p><strong>Nota aclaratoria:</strong> las fuentes consultadas difieren en la fecha de construcción de la torre de control: una reseña secundaria la sitúa en 1952, mientras el artículo de Alfredo Cilento-Sarli publicado por la Academia Nacional de la Ingeniería y el Hábitat indica 1953 y describe un proyecto aeroportuario iniciado en 1945. No se halló documentación primaria suficiente para resolver la divergencia. La inauguración de las instalaciones militares se sitúa el 9 de diciembre de 1955; la denominación «Base Aérea El Libertador» corresponde al cambio de nombre fechado el 2 de diciembre de 1958 mediante la Resolución N.º A-57.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-26 10:30:37 CST  
-- **Fuentes primarias/institucionales consultadas:** registros históricos de la Fuerza Aérea Venezolana / Aviación Militar Bolivariana (resoluciones N.º 707 y N.º A-57), Academia Nacional de la Ingeniería y el Hábitat  
-- **Fuentes de contraste:** Wikipedia (ES), Defensa.com, OurAirports (SVBL)  
-- **Discrepancias resueltas:** se articulan las tres fechas del proceso fundacional: inicio de obras de la torre de control (1952), inauguración oficial en Palo Negro (9 de diciembre de 1955) y denominación formal «El Libertador» (2 de diciembre de 1958).  
-- **Nivel de confianza:** Alto  
+- **Timestamp de verificación:** 2026-12-05 09:54:52 CST  
+- **Fuentes primarias/institucionales consultadas:** Academia Nacional de la Ingeniería y el Hábitat; División de Historia-FAV, *LXXV Aniversario* (1995); transcripciones de los Decretos N.º 127, 83 y 85; ficha de la colección del Museo Aeronáutico de Maracay en Wikimedia Commons  
+- **Fuentes de contraste:** Erwin Fuguet, Defensa.com; Wikipedia (ES); METAR-TAF / OurAirports  
+- **Discrepancias resueltas:** se distingue la instalación de la Escuela en 1920 (dependiente del Ejército), el nombre conmemorativo establecido en 1945 y la autonomía jurídica de 1946; también se separan inauguración en 1955 y denominación «El Libertador» de 1958. Sigue abierta la divergencia entre 1952 y 1953 para la torre.  
+- **Nivel de confianza:** Medio  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
