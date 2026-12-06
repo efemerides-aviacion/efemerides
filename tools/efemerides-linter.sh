@@ -85,6 +85,12 @@
 #  Conserva el autoenlace y la fecha con guiones para los posts no publicados; si falta el
 #  script, python3 o el corpus, degrada a la comprobación anterior y lo advierte. No añade
 #  comprobaciones: el recuento de [OK] y el veredicto del corpus no cambian.
+# auditoría 9 («Discrepancias resueltas») afinada el 2026-12-06 (orden del editor, Opción B):
+#  contextualiza 40[34] con marcadores HTTP/error/respuesta y acota «acceso» y «entorno» a
+#  locuciones de incidencia de proceso, evitando falsos positivos en cifras aeronáuticas (como
+#  «404–405 mph» en 1940-05-29 o «1.404» misiones en 1922-04-19), e imprime el fragmento
+#  detectado en el mensaje [FALLECE]. No añade comprobaciones ni cambia el veredicto de los
+#  804 posts del corpus.
 # Uso:   efemerides-linter.sh /ruta/al/post.md [ruta/al/directorio/img]
 # Salidas: cada auditoría imprime [OK] o [FALLECE]. Exit 0 = aprobado.
 # ============================================================================
@@ -321,10 +327,14 @@ grep -qE '\*\*Nivel de confianza:\*\* (Alto|Medio|Bajo)' <<<"$META" && ok "Metad
 grep -qi "años transcurridos" <<<"$META" && fail "Metadatos: contiene 'Años transcurridos' (campo derogado — Manual v1.20 § 5.9: el post no consigna la distancia en años con el presente)" || ok "Metadatos: sin campo 'Años transcurridos'"
 grep -qi "borrador" <<<"$META" && fail "Metadatos: cita el borrador preliminar (regla maestra 6; radio: la palabra «borrador» en cualquier formulación)" || ok "Metadatos: no cita el borrador preliminar"
 # Discrepancias: solo divergencias entre fuentes publicadas — advertencia de revisión
+# Afinada el 2026-12-06 (Opción B): exige contexto HTTP/error para 403/404 y contexto de
+# proceso para «acceso» y «entorno», evitando falsos positivos en cifras aeronáuticas.
 DISC=$(grep '\*\*Discrepancias resueltas:\*\*' <<<"$META")
 if [ -n "$DISC" ]; then
-  if grep -qiE "borrador|40[34]|acceso|entorno|verific[oó] la coherencia" <<<"$DISC"; then
-    fail "«Discrepancias resueltas» documenta incidencias del proceso, no divergencias entre fuentes"
+  DISC_PAT='\bborrador(es)?\b|\b(http(/[0-9.]+)?|error(es)?|c[oó]digos?|status|estados?|respuestas?|devolvi[oó]|retorn[oó]|arroj[oó])[[:space:]:-]{1,3}40[34]\b|\b40[34][[:space:]]+(forbidden|not[[:space:]]+found|en[[:space:]]+(la[[:space:]]+)?(web|url|fuente|p[aá]gina|enlace))\b|\b(sin|problemas?[[:space:]]+de|bloqueos?[[:space:]]+de|(restricci[oó]n|restricciones)[[:space:]]+de|imposibilidad[[:space:]]+de|fallos?[[:space:]]+de|error(es)?[[:space:]]+de)[[:space:]]+acceso\b|\bacceso[[:space:]]+(denegado|bloqueado|restringido|directo[[:space:]]+a[[:space:]]+la[[:space:]]+(web|url|fuente))\b|\b(en[[:space:]]+este|por[[:space:]]+el|desde[[:space:]]+el|(limitaci[oó]n|limitaciones|restricci[oó]n|restricciones)[[:space:]]+del)[[:space:]]+entorno\b|\bentorno[[:space:]]+(de[[:space:]]+(red|ejecuci[oó]n|verificaci[oó]n|trabajo|pruebas)|sandbox|aislado|restringido|local)\b|verific[oó] la coherencia'
+  DISC_HIT=$(grep -oiE "$DISC_PAT" <<<"$DISC" | head -1 || true)
+  if [ -n "$DISC_HIT" ]; then
+    fail "«Discrepancias resueltas» documenta incidencias del proceso («${DISC_HIT}»), no divergencias entre fuentes"
   else
     ok "«Discrepancias resueltas» presente (revisar que refleje solo divergencias entre fuentes publicadas)"
   fi
