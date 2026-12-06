@@ -69,7 +69,7 @@ El vuelo inaugural convocó a unas 50.000 personas en el perímetro de Toulouse-
 
 ## Consecuencias e Impacto
 
-- **Estándar tecnológico para nuevas familias:** las soluciones estrenadas en el A380 —arquitectura hidráulica de 5.000 psi, aviónica modular integrada (IMA) y estructuras primarias de compuestos— sirvieron de base directa para el posterior desarrollo del bimotor de largo alcance Airbus A350 XWB.
+- **Estándar tecnológico para nuevas familias:** las soluciones estrenadas en el A380 —arquitectura hidráulica de 5.000 psi, aviónica modular integrada (IMA) y estructuras primarias de compuestos— sirvieron de base directa para el posterior desarrollo del bimotor de largo alcance Airbus A350 XWB y aportaron experiencia en cabina digital y mandos electrónicos al transporte militar <a href="https://www.efemeridesdeaviacion.com/evento/2009/12/11/primer-vuelo-airbus-a400m-atlas.html" style="color: #315fea; text-decoration: none;">Airbus A400M Atlas</a>.
 - **Transformación de infraestructuras aeroportuarias:** sus casi 80 metros de envergadura y 73 metros de longitud obligaron a los principales aeropuertos del mundo a certificar calles de rodaje de categoría F y pasarelas de embarque de doble nivel.
 - **Balance comercial frente al auge de los bimotores:** aunque se construyeron 254 unidades y Emirates consolidó con él su modelo de gran centro de conexión en Dubái, la preferencia de la mayoría de las aerolíneas por bimotores de largo radio más flexibles limitó los pedidos totales muy por debajo de las previsiones iniciales del año 2000.
 
@@ -105,7 +105,7 @@ A más de dos décadas de aquel despegue en Blagnac, el Airbus A380 acumula más
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 19:23:00 CST  
+- **Timestamp de verificación:** 2026-12-06 13:53:59 CST  
 - **Fuentes primarias/institucionales consultadas:** Airbus (comunicados e historia oficial); BBC News; El País.
 - **Fuentes secundarias de contraste:** Fly News; Aviacionline; Aerospace Global News; Wikipedia (EN).
 - **Discrepancias resueltas:** Se documentan las dos duraciones reportadas (3 h 54 min / 3 h 52 min) y se fija el peso al despegue verificado de 421 toneladas (928.300 lb).

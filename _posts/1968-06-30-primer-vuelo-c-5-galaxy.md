@@ -81,7 +81,7 @@ A más de cincuenta años de su primer vuelo, el Lockheed C-5 Galaxy continúa s
 
 - **El coloso activo de la USAF:** Con la modernización a la versión C-5M Super Galaxy (completada con la de nuevos motores CF6 y aviónica digital avanzada), el Galaxy se proyecta para seguir en servicio activo más allá del año 2040, acumulando una vida útil extraordinaria de más de setenta años de operaciones.
 - **Misiones especiales para la NASA:** Las variantes especiales C-5C, modificadas para contar con un compartimento de carga ampliado de gran volumen útil, continúan desempeñando un papel clave en el transporte de carga espacial pesada (como satélites de telecomunicaciones e instrumental científico) en coordinación con la NASA.
-- **Hito de la ingeniería de transporte:** El C-5 sigue figurando en los registros internacionales como uno de los aviones más grandes del planeta en servicio activo, un coloso que redefinió los límites físicos de lo que un reactor de transporte pesado podía levantar y transportar sobre los océanos del mundo.
+- **Hito de la ingeniería de transporte:** El C-5 sigue figurando en los registros internacionales como uno de los aviones más grandes del planeta en servicio activo, un coloso que redefinió los límites físicos de lo que un reactor de transporte pesado podía levantar y transportar sobre los océanos del mundo, en el extremo superior de una escala logística que décadas más tarde se completaría en Europa con propuestas intermedias como el <a href="https://www.efemeridesdeaviacion.com/evento/2009/12/11/primer-vuelo-airbus-a400m-atlas.html" style="color: #315fea; text-decoration: none;">Airbus A400M Atlas</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -105,7 +105,7 @@ A más de cincuenta años de su primer vuelo, el Lockheed C-5 Galaxy continúa s
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 16:10:00 CST  
+- **Timestamp de verificación:** 2026-12-06 13:53:59 CST  
 - **Fuentes primarias/institucionales consultadas:** Lockheed Martin (archivos de Marietta, 1968), USAF, National Museum of the United States Air Force y *Code One Magazine*.
 - **Fuentes secundarias de contraste:** Wikipedia (ES), *This Day in Aviation*, *On the Wings*, *Fused Learning*.
 - **Discrepancias resueltas:** Se adoptaron los cuatro turbofán de alta derivación General Electric TF39-GE-1C frente a la mención errónea de motores TF34 en algunas fuentes secundarias, y se precisó la nómina de cinco tripulantes de prueba del vuelo inaugural frente a la dotación operativa estándar de siete miembros.

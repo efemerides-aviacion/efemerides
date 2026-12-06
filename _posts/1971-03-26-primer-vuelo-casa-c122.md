@@ -59,7 +59,7 @@ El Ejército del Aire español había mostrado tradicionalmente una fuerte vocac
 - **Éxito comercial e industrial:** El C-212 se convirtió en el avión más vendido de CASA, con exportaciones a más de 30 países. Su éxito allanó el camino para desarrollos posteriores como el CN-235 y el C-295.
 - **Capacidad militar española:** El Ejército del Aire, la Armada y el Ejército de Tierra obtuvieron una plataforma polivalente que desempeñó funciones de transporte, búsqueda y rescate, guerra electrónica y apoyo a fuerzas especiales durante décadas.
 - **Referente STOL:** El Aviocar demostró que un avión de diseño nacional podía competir con productos estadounidenses y europeos en el nicho de transporte táctico ligero, gracias a su robustez, bajo costo operativo y excepcionales capacidades para operar desde pistas cortas o sin preparar.
-- **Legado tecnológico:** La filosofía de diseño del C-212 —estructura simple, facilidad de mantenimiento, versatilidad de misiones— influyó en toda la familia de aviones de transporte de Airbus Defence and Space.
+- **Legado tecnológico:** La filosofía de diseño del C-212 —estructura simple, facilidad de mantenimiento, versatilidad de misiones— influyó en toda la familia de aviones de transporte de Airbus Defence and Space, cuya planta sevillana asumiría más tarde el ensamblaje final del <a href="https://www.efemeridesdeaviacion.com/evento/2009/12/11/primer-vuelo-airbus-a400m-atlas.html" style="color: #315fea; text-decoration: none;">Airbus A400M Atlas</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Legado
@@ -88,7 +88,7 @@ El primer vuelo de 1971 marcó el inicio de una historia de éxito que trasciend
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:02:22 CST
+- **Timestamp de verificación:** 2026-12-06 13:53:59 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/ES), Defensa.com, Historia y Tecnología, Aviastar.org, HandWiki, AirHistory.net, Airplane‑Pictures.net, AerialVisuals, Volavi.co, J‑Models, SKYbrary, AMILARG, C‑212 Ala‑37  
 - **Discrepancias resueltas:** No se identificaron discrepancias; todas las fuentes coinciden en la fecha (26 de marzo de 1971), la matrícula del prototipo (XT.12-1) y el lugar (Getafe).  
 - **Nivel de confianza:** Alto  

@@ -62,7 +62,7 @@ Airbus rompió el monopolio estadounidense y estableció un nuevo modelo de coop
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 ## Legado
-Airbus es hoy uno de los dos grandes fabricantes de aviones comerciales del mundo. En 2001, el consorcio GIE se transformó en Airbus S.A.S., una sociedad anónima integrada, y en 2017 adoptó la estructura de Airbus SE. Su fundación en 1970 es considerada el inicio de la cooperación aeroespacial europea moderna.
+Airbus es hoy uno de los dos grandes fabricantes de aviones comerciales del mundo. En 2001, el consorcio GIE se transformó en Airbus S.A.S., una sociedad anónima integrada, y en 2017 adoptó la estructura de Airbus SE. Su fundación en 1970 es considerada el inicio de la cooperación aeroespacial europea moderna, extendida posteriormente también al ámbito del transporte militar con programas como el <a href="https://www.efemeridesdeaviacion.com/evento/2009/12/11/primer-vuelo-airbus-a400m-atlas.html" style="color: #315fea; text-decoration: none;">Airbus A400M Atlas</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 ## Referencias Verificadas
@@ -86,7 +86,7 @@ Airbus es hoy uno de los dos grandes fabricantes de aviones comerciales del mund
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:02:22 CST
+- **Timestamp de verificación:** 2026-12-06 13:53:59 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (History of Airbus), Airways Magazine, Reference for Business, Britannica, AVweb  
 - **Discrepancias resueltas:** Diferencia entre acuerdo ministerial de 1969 y constitución legal en 1970; se ha verificado que España se incorporó en octubre de 1971 con un 4,2% de participación.  
 - **Datos no confirmados:** Hora exacta de la firma en Toulouse.  
