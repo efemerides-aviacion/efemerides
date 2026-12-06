@@ -3,6 +3,7 @@
 > Versión: v2.19
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
 > Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
+> Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se unifican las reglas permanentes de workspace, verificación de commits y purga: copia única de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), uso de `en-proceso/post/` y `en-proceso/img/` para **altas y correcciones**, cotejo obligatorio en tres pasos de cada SHA comunicado (micro-puerta de cierre; nunca cerrar solo por aviso del editor) y purga por lista blanca tras cada publicación verificada, incluidas las descargas de búsqueda de imagen.
 
 ---
 
@@ -215,10 +216,12 @@ Se conmemora la **culminación** (aterrizaje, llegada, término), no el inicio. 
 El barrido deja de ser una precaución y pasa a ser un paso obligatorio y medido del flujo. Se
 ejecuta antes de entregar el post y su resultado se presenta siempre al editor, aunque sea cero.
 
-1. **Medición sobre el corpus completo.** Descargar por `raw@SHA` los `.md` de `_posts/` de la rama
-   `restauracion-efemerides-3` y buscar con `grep -i` un repertorio de términos declarado en el chat
-   —nombre del sujeto, siglas, variantes ortográficas, topónimos y, cuando existan, matrícula o número
-   de vuelo—. El tamaño del corpus medido se declara con su cifra.
+1. **Medición sobre el corpus completo (copia única).** Usar el `corpus/_posts/` **único** ya
+   descargado y cotejado en la apertura (§0.2 del Estado) sobre la rama `restauracion-efemerides-3`
+   —**sin descargar una segunda copia del corpus en el workspace**— y buscar en serie con `grep -i`
+   un repertorio de términos declarado en el chat —nombre del sujeto, siglas, variantes ortográficas,
+   topónimos y, cuando existan, matrícula o número de vuelo—. El tamaño del corpus medido se declara
+   con su cifra, precedido por `SHA local:` y `SHA remoto: … → EN FASE`.
 2. **Filtrado y lectura.** Descartar los falsos positivos —cadenas numéricas, homónimos, siglos
    ajenos— y leer la línea completa de cada candidato antes de calificarlo. Prohibido deducir la
    ausencia de candidatos sin la medición y presentar un candidato sin leer su contexto.
@@ -233,8 +236,9 @@ ejecuta antes de entregar el post y su resultado se presenta siempre al editor, 
 6. **Commit propio y orden de publicación.** Los recíprocos viajan en commit de corrección posterior al
    alta, nunca mezclados con ella. Si el destino aún no está publicado, se advierte al editor del
    orden: alta primero, corrección después.
-7. **Empaquetado y purga.** Los `.md` editados van en `.zip` con `COMMIT.md` en la raíz, y el paquete
-   se purga tras confirmar la publicación y el despliegue.
+7. **Empaquetado y purga.** Si se edita **un solo** `.md`, se trabaja en `en-proceso/post/` y se
+   entrega suelto (sin ZIP); si son **varios**, van en `.zip` con los `.md` bajo `_posts/` y
+   `COMMIT.md` en la raíz. Todo se purga por lista blanca tras verificar el SHA y el despliegue.
 8. **Efecto en el contador.** El barrido y su commit no suman unidad `R4`: solo suman las efemérides
    publicadas.
 
@@ -327,26 +331,35 @@ documentada más abajo.
 
 ## VERIFICACIÓN EN PRODUCCIÓN Y ENTORNO TÉCNICO
 
-### 1) El navegador del editor es el único verificador de producción
-Las sondas de red del entorno del investigador devuelven 404 envejecidos contra
-`www.efemeridesdeaviacion.com` y **no son medio de verificación**. La
-comprobación en producción la realiza el editor en su navegador (captura o
-confirmación) tras cada push. El investigador verifica en local con el
-verificador del repositorio y mediante lectura de fuentes.
+### 1) Comprobación del despliegue y confirmación visual
+El asistente **no se conforma** con el aviso de que el commit fue ejecutado: tras
+cada SHA comunicado (o detectado en la rama), comprueba por API, `raw@SHA` y
+descarga de HTML/WebP en `https://www.efemeridesdeaviacion.com/` (véase
+«Comprobación del estado publicado», más abajo). Si aparecen errores `503`
+transitorios de GitHub Pages, se reintenta tras 20 s; una respuesta HTTP `200`
+no sustituye por sí sola la inspección visual ni descarta cachés envejecidas,
+de modo que la confirmación visual definitiva corresponde al navegador del editor.
+*(Regla original del 09-08-2026 actualizada el 06-12-2026 conforme al cotejo en
+tres pasos del 28-11-2026.)*
 
-### 2) Consulta del catálogo: clon disperso con rama, o API
-Para consultar el corpus se usa clon disperso apuntando a la rama de
-publicación:
+### 2) Consulta del catálogo: copia única del corpus (y clon disperso de respaldo)
+El corpus se obtiene una sola vez en la apertura mediante §0.2 del Estado sobre
+la rama explícita `restauracion-efemerides-3` (`raw@SHA` de 40 hex) y se conserva
+en **una única copia de `corpus/`** dentro de `/home/user/`. **No debe existir
+más de una copia del corpus en el workspace.** La copia temporal para `eco7.py`
+se crea fuera del workspace (en `/tmp`) y se elimina al terminar la corrida.
+Solo cuando la API devuelva `403 rate limit exceeded` se usa como respaldo el
+clon disperso (sin coexistir con otro `corpus/` en `/home/user/`):
 
 ```
 git clone -b restauracion-efemerides-3 --depth 1 --filter=blob:none --sparse <repo>
 git sparse-checkout set _posts
 ```
 
-o la API/raw de GitHub para archivos puntuales. Prohibido el clon íntegro:
-satura el espacio de trabajo compartido. Sin el modificador de rama, el clon
-trae contenido ajeno y el catálogo miente (precedente: omisión de un enlace a
-Los Rodeos en la efeméride de Aviaco, 2026-08-09).
+Prohibido el clon íntegro: satura el espacio de trabajo compartido. Sin el
+modificador de rama, el clon trae contenido ajeno y el catálogo miente
+(precedente: omisión de un enlace a Los Rodeos en la efeméride de Aviaco,
+2026-08-09).
 
 ### 3) Reconstrucción de texto desde PDF
 Al reconstruir párrafos desde extracciones de PDF: (a) no aplicar la unión de
@@ -402,13 +415,20 @@ Quedan derogados el prefijo `feat(efemerides): ...` y el cierre Categoría/País
 No se entregan parches `git am` ni commits construidos en el clon del entorno.
 Los cambios homogéneos de muchos archivos se agrupan en tandas cronológicas con
 mensaje propio; cada efeméride nueva viaja en un commit único con su imagen.
-Las **altas individuales** se entregan como archivos directos en el espacio de
-trabajo del asistente (`en-proceso/post/` y `en-proceso/img/`, presentados en el
-visor) más el mensaje de commit en texto; **el ZIP queda reservado a las tandas
-de corrección** que alcanzan a varios posts, con la estructura del repo. El
-espacio `en-proceso/` se depura tras cada publicación confirmada. Práctica
-acordada los días 27 y 28 de agosto de 2026, cuando el ZIP llegó a emplearse
-para una alta única y quedó derogado para ese caso.
+Todas las **altas y correcciones (o saneamientos)** se trabajan en la carpeta
+`/home/user/en-proceso/`, con sus dos subcarpetas obligatorias **`en-proceso/post/`**
+y **`en-proceso/img/`**. Un solo archivo se entrega suelto (sin ZIP), presentado en
+el visor, con su ruta, bytes, blob y el mensaje de commit en texto; **el ZIP queda
+reservado a varios archivos o tandas de corrección** que alcanzan a varios posts
+(con los `.md` bajo `_posts/` y `COMMIT.md` en la raíz). Tras verificar el SHA y el
+despliegue de **cada** publicación (alta o corrección), se ejecuta la **purga
+completa por lista blanca**: se eliminan `en-proceso/`, los `.zip`, originales,
+recortes, **archivos descargados por búsquedas de imagen** (p. ej. `image_search`),
+enlaces internos, recíprocos y temporales, conservando en `/home/user/` únicamente
+`uploads/` (intacto), **una sola** carpeta de sesión con `arranque.py`, `rectores/`
+y **un único** `corpus/`, y los entregables de cierre solo cuando el editor haya
+ordenado cierre. *(Práctica de entrega directa: 27–28-08-2026; purga por lista
+blanca: 25-11-2026; unificación de altas y correcciones: 06-12-2026.)*
 
 ### Correcciones sobre posts ya publicados
 Los cambios a posts ya publicados (enlaces recíprocos, armonización de nombres,
@@ -421,18 +441,34 @@ Práctica consolidada el 14 de agosto de 2026 (posts de los hermanos Wright).
 
 **Revisión de contenido y enlaces externos en saneamientos (03-12-2026).** Todo saneamiento incluye además: (1) **lectura íntegra del post** para contrastar hecho, fecha, protagonista, aeronave/matrícula y cifras clave contra fuentes actuales, corrigiendo datos erróneos, imprecisos o desactualizados; y (2) **comprobación viva de las URLs externas** de `## Referencias Verificadas` y `<figcaption>`, sustituyendo cualquier enlace roto por una referencia activa.
 
-### Comprobación del estado publicado
-La verificación en producción corresponde al navegador del editor. La del
-asistente se hace **contra un clon fresco de la rama**: el `.git` del entorno de
-trabajo no persiste entre sesiones, de modo que el clon se rehace siempre y lo
-publicado solo se lee —lo ya publicado no se regenera ni se modifica; el clon es
-la fuente de verdad—. Cotejos: el post publicado debe ser idéntico byte a byte
-al entregado, salvo las correcciones que el editor haya aplicado, las cuales
-prevalecen y no se revierten. Las imágenes las reexporta el editor al publicar
-(perfil ICC, peso y suma de verificación distintos, mismas cotas y encuadre):
-el cotejo es de encuadre y dimensiones, nunca de md5, y la recodificación se
-asume como estado vigente. Práctica registrada los días 27 y 28 de agosto de
-2026 (jornadas de los altos de KAL 007 y Varig 254).
+### Comprobación del estado publicado (micro-puerta de cierre por commit)
+No se da por cerrada un alta ni una corrección —ni suma unidad `R4`— por la sola
+indicación del editor de que ejecutó el commit. Ante **cada SHA suministrado**
+(o detectado en `restauracion-efemerides-3`), el asistente ejecuta y muestra en
+terminal el **cotejo obligatorio en tres pasos** (orden del 28-11-2026):
+
+1. **API y blob:** consultar `/branches/restauracion-efemerides-3` y `/commits/<SHA>`
+   —comprobando el texto exacto del mensaje de commit entre corchetes que devuelve
+   la API, nunca una salida concatenada ni una copia del editor— y verificar que el
+   blob calculado con `git hash-object` sobre `raw@<SHA completo de 40 hex>` coincide
+   con el declarado por el commit y con el archivo entregado. Si el editor aplicó
+   ediciones manuales, prevalecen y no se revierten.
+2. **Contenido real:** comprobar que el fichero entregado y el publicado contienen
+   aquello que se afirmó entregar (**la coincidencia de blob no acredita el
+   contenido**). Cuando el editor reexporta la imagen (perfil ICC, peso y suma de
+   verificación distintos, mismas cotas y encuadre), el cotejo es de escena,
+   encuadre y dimensiones, nunca de `md5` ni de compresión.
+3. **Producción servida:** verificar que el HTML canónico, el WebP y los enlaces
+   internos afectados se muestran en `https://www.efemeridesdeaviacion.com/`
+   (reintentando los `503` transitorios tras 20 s; la confirmación visual final
+   corresponde al navegador del editor).
+
+Con el cotejo conforme, el asistente **sincroniza in situ** el único `corpus/_posts/`
+y `corpus/SHA-local.txt` al nuevo `HEAD` (`→ EN FASE`, sin crear una segunda copia
+del corpus), ejecuta la **purga completa por lista blanca** (incluida toda descarga
+de búsqueda de imagen) y consigna el listado limpio de `/home/user/`. *(Origen del
+cotejo de contenido e imagen: 27–28-08-2026, KAL 007 y Varig 254; tres pasos:
+28-11-2026; micro-puerta de cierre unificada: 06-12-2026.)*
 
 ---
 
@@ -478,7 +514,8 @@ asume como estado vigente. Práctica registrada los días 27 y 28 de agosto de
 - [ ] Si el usuario pidió solo un snippet, se respondió solo con el snippet.
 - [ ] El commit se propone al final del flujo, no al principio.
 - [ ] Los enlaces internos usan la URL canónica con barras y el slug sin guion terminal.
-- [ ] La verificación en producción se encargó al navegador del editor, no a las sondas del entorno.
+- [ ] El trabajo (alta o corrección) se preparó en `/home/user/en-proceso/post/` y `/home/user/en-proceso/img/`, manteniendo **una sola copia** de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` eliminada al terminar).
+- [ ] Tras cada commit comunicado por el editor, se verificó el SHA real en tres pasos (API/blob, contenido `raw@SHA` y HTML/WebP servidos, más confirmación visual en el navegador del editor), se sincronizó in situ `corpus/_posts/` y `SHA-local.txt` (`EN FASE`), y se purgó todo lo relativo a la publicación (incluidas las descargas de búsqueda de imagen) dejando solo la lista blanca del workspace.
 
 ---
 

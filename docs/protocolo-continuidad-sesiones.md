@@ -2,6 +2,7 @@
 
 > Propuesta operativa preparada el 5 de septiembre de 2026, actualizada el 25 de septiembre de 2026 para versionar el detector de ecos `tools/eco7.py`, actualizada el 29 de septiembre de 2026 para reflejar los rectores vigentes tras la enmienda de asignación única, extensión y metadatos telegráficos, actualizada el 1 de octubre de 2026 para registrar Formato v2.19 y actualizada el 2 de octubre de 2026 para registrar Plantilla Maestra v2.21, Formato v2.20 e Instrucciones de Procesar v2.15 tras la corrección de coherencia del flujo de commit, y actualizada el 10 de octubre de 2026 para anclar la rama en toda consulta al repositorio y registrar la auditoría 11 del linter (bandas por sección), y el 19 de octubre de 2026 para registrar Plantilla Maestra v2.22, Formato v2.21, Procesar v2.16 y Manual de Estilo v1.19 tras la unificación del tamaño de casa en 1.200 × 675 para todas las categorías. el 21 de octubre de 2026 para registrar Plantilla Maestra v2.23, Formato v2.22, Procesar v2.17 y Manual de Estilo v1.20 tras la derogación de la cuenta de años transcurridos (auditoría [AVISO] 12), el 21 de octubre de 2026 para registrar Plantilla Maestra v2.24, Formato v2.23, Procesar v2.18 y Manual de Estilo v1.21 sobre el reparto del trabajo con la imagen y la convención de entrega en `rectores/`, y el 22 de octubre de 2026 para registrar Plantilla Maestra v2.25, Formato v2.24 y Manual de Estilo v1.22 (Procesar v2.18 sin novedad), la auditoría [AVISO] 13 sobre títulos de realeza y nobleza en minúscula (D1-c), el paso a RECTOR del reparto de la imagen en § 5 y la ratificación de `en-proceso/` en § 7, y actualizada el 14 de noviembre de 2026 para registrar Plantilla Maestra v2.26, Formato v2.25 y Manual de Estilo v1.23 (Procesar v2.18 sin novedad) tras la fijación de la regla de fecha canónica y doble cómputo calendárico, que hasta hoy no constaba en ninguno de los once documentos de `docs/` y `tools/`, y actualizada de nuevo el 14 de noviembre de 2026 para registrar Instrucciones de Procesar v2.19 y Manual de Estilo v1.24 tras la aprobación de la regla permanente del barrido obligatorio de enlaces recíprocos, y actualizada el 15 de noviembre de 2026 para registrar Manual de Estilo v1.25 tras la aprobación de la norma del léxico de las justas aeronáuticas (§ 4.9), y actualizada el 16 de noviembre de 2026 para registrar Plantilla Maestra v2.27, Instrucciones de Formato v2.26 y Manual de Estilo v1.26 (Procesar v2.19 sin novedad) tras la enmienda presidencial de D1-a y la comprobación [AVISO] 16 de `tools/efemerides-linter.sh` junto con la quinta excepción de `tools/efemerides-rangos-excepciones.txt` y `docs/excepciones-rangos-y-tratamientos.md`, y actualizada el 20 de noviembre de 2026 para registrar Manual de Estilo v1.27 (Plantilla Maestra v2.27, Formato v2.26 y Procesar v2.19 sin novedad) tras la fijación del léxico del contacto con la superficie y la coherencia entre modelo de aeronave y número de motores, con las comprobaciones [AVISO] 17 y 18 de `tools/efemerides-linter.sh`. Corregida la cifra del censo el 20 de noviembre de 2026 —759 posts del corpus, 760 `.md` en `_posts/`— sin cambio de versión. No modifica por sí sola los seis rectores ni levanta su moratoria. Su finalidad es que cada `AAAA-MM-DD-ESTADO-Y-PENDIENTES.md` permita reconstruir una sesión nueva sin memoria implícita ni archivos locales heredados, y actualizada el 25 de noviembre de 2026 para registrar el verificador de enlaces internos `tools/verifica-enlaces.py` como compañero obligatorio del linter y comprobarlo en el arranque, y actualizada el 2 de diciembre de 2026 para fijar que la comparación de HEAD del paso 2 se declare siempre con dos líneas de SHA y veredicto `EN FASE` antes de presentar cualquier cifra del corpus o del censo, sin prescribir la herramienta que la produce (enmienda del editor del 02-12-2026, motivada por el recuento sobre 792 posts cuando el HEAD tenía 794).
 > Corrección del 23-11-2026 (errata sobre la versión vigente, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
+> Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se actualiza §7 al flujo reconstruible de §0.2 y se formalizan las cuatro reglas permanentes del workspace para todas las sesiones: **copia única del corpus** en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), **`en-proceso/post/` y `en-proceso/img/`** para altas **y correcciones**, **micro-puerta de cierre por commit** (cotejo obligatorio en tres pasos de cada SHA comunicado; nunca cerrar solo por aviso del editor) y **purga por lista blanca** tras cada publicación verificada, incluidas las descargas de búsqueda de imagen (alineado con `docs/instrucciones-procesar-efemerides-v2.19.md`).
 
 ## Principio
 
@@ -213,18 +214,23 @@ No debe mezclar elementos «resueltos y publicados» con pendientes. Los cerrado
 
 ### 7. Espacio de trabajo y conservación
 
-Configuración reconstruible recomendada:
+Configuración reconstruible vigente (mediante §0.2 del Estado; el clon disperso queda como respaldo cuando la cuota de la API esté agotada):
 
 ```text
 /home/user/
-  efemerides/                         clon disperso de consulta; incluye docs, _posts y tools
-  en-proceso/
-    post/                              entregables de texto pendientes
-    img/                               imágenes pendientes
-  AAAA-MM-DD-ESTADO-Y-PENDIENTES.md   puente vigente
+  uploads/                             adjuntos del editor (INTACTO; nunca se modifica)
+  sesion-efemerides-XXXXXX/            ÚNICA carpeta de sesión activa
+    arranque.py                        script extraído de §0.2
+    rectores/                          catálogo N/N descargado y cotejado por blob
+    corpus/                            ÚNICA copia del corpus en /home/user/
+      _posts/                          .md cotejados con HEAD
+      SHA-local.txt                    SHA de 40 hex en fase con HEAD
+  en-proceso/                          solo mientras haya un alta o corrección activa
+    post/                              entregables de texto (altas y correcciones)
+    img/                               imágenes (originales y recortes)
 ```
 
-Clonado de apertura:
+Respaldo por clon disperso (solo si la API devuelve `403 rate limit exceeded`, **sin coexistir** con otro `corpus/` en `/home/user/`):
 
 ```bash
 git clone --filter=blob:none --no-checkout \
@@ -236,11 +242,14 @@ git -C efemerides sparse-checkout set docs _posts tools
 git -C efemerides checkout restauracion-efemerides-3
 ```
 
-Reglas:
+Reglas permanentes (aplican a **todas** las sesiones):
 
-- nunca materializar `assets/img`;
+- **Copia única del corpus en `/home/user/`:** no debe haber más de una copia de `corpus/` (ni coexistir un clon adicional con `_posts/`) en el workspace. Para bajar un WebP puntual con `arranque.py`, usar `--sin-corpus --imagen ARCHIVO.md` y purgar el directorio auxiliar al terminar. La copia temporal del corpus con el candidato superpuesto para `eco7.py` se crea **fuera del workspace (en `/tmp`) y se elimina inmediatamente al terminar la corrida**. Tras cada commit verificado, se actualiza **in situ** el único `corpus/_posts/` y `corpus/SHA-local.txt` al nuevo `HEAD`, en lugar de descargar otro corpus.
+- **Carpeta `en-proceso/` para altas y correcciones:** toda alta, corrección o saneamiento se procesa en `/home/user/en-proceso/` con sus dos subcarpetas obligatorias **`en-proceso/post/`** y **`en-proceso/img/`** (ratificada el 22-10-2026 para altas y extendida expresamente a correcciones el 06-12-2026). Un solo archivo se entrega suelto (sin ZIP); las tandas multi-post o varios recíprocos van en `.zip` con los `.md` bajo `_posts/` y `COMMIT.md` en la raíz.
+- **Verificación obligatoria de cada SHA (micro-puerta de cierre por commit):** no se da por cerrada un alta ni una corrección —ni suma `R4`— por el solo aviso del editor de que ejecutó el commit. Ante **cada SHA suministrado** (o detectado en `restauracion-efemerides-3`), ejecutar y mostrar en terminal el **cotejo en tres pasos** (orden del 28-11-2026): (1) API y blob (`git hash-object` sobre `raw@<SHA de 40 hex>` y texto exacto del mensaje de commit entre corchetes); (2) contenido real del fichero entregado y publicado (**la coincidencia de blob no acredita el contenido**; en imágenes reexportadas, cotejar escena, encuadre y dimensiones); (3) HTML canónico y WebP servidos en producción (con confirmación visual final del navegador del editor). A continuación, sincronizar **in situ** `corpus/_posts/` y `SHA-local.txt` → `EN FASE`.
+- **Purga completa por lista blanca tras cada publicación verificada** (orden del 25-11-2026, explicitada el 06-12-2026): solo **después** de verificar el SHA y el despliegue de cada alta o corrección, purgar todo lo relativo a esa publicación —`en-proceso/`, `.zip`, originales, recortes, **archivos descargados por búsquedas de imagen** (p. ej. `image_search`), enlaces internos, recíprocos y temporales— y mostrar el listado limpio de `/home/user/`. Tras cada purga, el workspace conserva **únicamente**: `uploads/` (intacto), la única carpeta de sesión (`arranque.py`, `rectores/` y el único `corpus/`) y los entregables de cierre (solo si el editor ordenó cierre). Al cierre de jornada se purga también la carpeta de sesión.
+- nunca materializar `assets/img` completo;
 - no asumir que el `.git` o los archivos locales sobreviven a un chat nuevo; las herramientas obligatorias deben recuperarse desde `tools/` en el HEAD remoto;
-- `en-proceso/` (`en-proceso/post/` y `en-proceso/img/`, ratificada por el editor el 22-10-2026 como carpeta de trabajo de las altas) se purga solo después de confirmar publicación y cotejo;
 - las carpetas de resguardo solo se eliminan por orden del editor;
 - el agente no hace commit ni push;
 - el editor publica mediante GitHub Desktop.
@@ -293,7 +302,7 @@ No debe convertirse en un historial acumulativo de todo el proyecto.
    script de apoyo): lo que se prescribe es la salida, no la herramienta. Si los dos SHA
    no coinciden, se sincroniza antes de medir; si no es posible sincronizar, se declara y
    se suspende la entrega que dependa de esa cifra.
-3. Reconstruir el clon disperso con la rama explícita.
+3. Ejecutar §0.2 del Estado en una única carpeta de sesión limpia (o, si la API está agotada por cuota, reconstruir el clon disperso con la rama explícita), garantizando **una sola copia** del corpus en `/home/user/`.
 4. Confirmar que `assets/img` no se materializó.
 5. Leer íntegramente los seis rectores antes de aceptar una efeméride.
 6. Comprobar el linter, su archivo de excepciones, el detector versionado `tools/eco7.py` y el verificador de enlaces `tools/verifica-enlaces.py`, y anotar el `default_branch` del repositorio.
@@ -305,15 +314,16 @@ Si no es posible acceder al repositorio, los rectores o una herramienta obligato
 
 #### Cierre
 
-1. Confirmar con la API el HEAD publicado final.
-2. Cotejar los posts byte a byte contra la rama, aceptando las ediciones del editor como estado vigente.
-3. Cotejar imágenes por contenido, encuadre y dimensiones; no objetar la recomprensión del editor.
+1. Confirmar con la API el HEAD publicado final (verificando de oficio cualquier commit posterior y su mensaje exacto entre corchetes).
+2. Aplicar el cotejo en tres pasos (API/blob con `git hash-object` sobre `raw@<SHA de 40 hex>`, contenido real de lo entregado y publicado aceptando las ediciones del editor como estado vigente, y HTML/WebP servidos en producción).
+3. Cotejar imágenes por escena, encuadre y dimensiones; no objetar la recomprensión del editor.
 4. Registrar commits, publicaciones, incidencias y pendientes reales.
 5. Depurar del estado los asuntos ya resueltos.
 6. Inventariar archivos locales únicos y mecanismos de recuperación.
 7. Generar el estado con esta estructura.
 8. Sellarlo con `TZ=America/Mexico_City date` después de la última edición.
 9. Si el estado cambia después del sello, volver a sellarlo.
+10. Purgar la carpeta de sesión (`arranque.py`, `rectores/`, `corpus/`) y cualquier resto de trabajo, conservando intacto `/home/user/uploads/` y los entregables sellados del cierre.
 
 ## Control mínimo de coherencia del estado
 
