@@ -39,7 +39,7 @@ image: 1940-09-22-heinkel-he-280-primer-vuelo-caza-a-reaccion.webp
 
 ## Contexto Histórico
 
-Al concluir los años treinta, varios fabricantes alemanes exploraban una generación de aviones que no dependería de hélices. Heinkel había apoyado el trabajo de Hans von Ohain y, tras el vuelo del He 178, decidió llevar la idea a un caza. El proyecto, iniciado bajo una designación interna previa al He 280, quedó dirigido por Robert Lusser.
+Al concluir los años treinta, varios fabricantes alemanes exploraban una generación de aviones que no dependería de hélices. Heinkel había apoyado el <a href="https://www.efemeridesdeaviacion.com/nacimiento/1911/12/14/nacimiento-hans-von-ohain-pionero-propulsion-a-reaccion.html" style="color: #315fea; text-decoration: none;">trabajo de Hans von Ohain</a> y, tras el vuelo del He 178, decidió llevar la idea a un caza. El proyecto, iniciado bajo una designación interna previa al He 280, quedó dirigido por Robert Lusser.
 
 ### Entorno social
 
@@ -112,7 +112,7 @@ Ninguna de las células construidas llegó a conservarse como avión de museo. S
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-22 09:59:59 CST
+- **Timestamp de verificación:** 2026-12-07 16:35:06 CST
 - **Fuentes primarias/institucionales consultadas:** Deutsches Museum (archivo de Heinkel); San Diego Air & Space Museum.
 - **Fuentes secundarias de contraste:** Defense Media Network; LuftArchiv.de; Wikipedia (DE/EN).
 - **Discrepancias:** piloto y lugar del vuelo de 1940, fecha del primer vuelo motorizado y año de la eyección permanecen abiertos en la nota.
