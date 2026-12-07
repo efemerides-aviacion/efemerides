@@ -1,5 +1,7 @@
 # Guía del validador estructural de efemérides
-> Última actualización: 2026-11-25 (orden del editor: la **auditoría 11** de enlaces internos deja de limitarse a la forma de la URL y verifica además categoría —incluidas las **categorías dobles**, `/espacial/accidente/…`—, fecha y existencia del destino, mediante `tools/verifica-enlaces.py`, que debe copiarse junto al linter; el autoenlace y la fecha con guiones se siguen comprobando en el propio script para los posts aún no publicados, y si falta el verificador, `python3` o el corpus la auditoría se degrada a la comprobación anterior con un `[AVISO]`. No añade comprobaciones: en la fotografía del corpus de trabajo (774 posts, 1.592 enlaces internos distintos, de ellos 9 de categoría doble) el recuento de `[OK]` por post y los **códigos de salida son idénticos** a los de la versión anterior —0 diferencias en los 771 posts—, de modo que la comprobación **no es retroactiva** ni reabre cierres. El único post que falla en ese corpus (`1886-11-14`, con las H2 normativas ausentes) ya fallaba antes,
+> Última actualización: 2026-12-07 (auditoría 19: texto ancla de enlaces cruzados; filtro `[AVISO]` no retroactivo y sin efecto en el veredicto. En el HEAD `f0144b55d48234ceff3ed497706dafecbb0f4534` —807 posts— el filtro señala 40 candidatos en 31 posts, incluidos 3 anclas exactamente «ver efeméride» en 2 posts. Se retiró la asociación metatextual con la línea completa que señalaba falsamente `RB-45C`; ese post ya no recibe el aviso. Son candidatos heurísticos, no infracciones confirmadas; regresión de 8 posts (incluido ese control): 0 diferencias de código de salida.)
+> Actualización anterior: 2026-12-02 (auditorías 15–18: separación tras `<hr>`, posición de la nota, enlace de fuente en el pie y texto plano en el YAML; detalle y cifras en «Auditoría 15–18».)
+> Actualización anterior: 2026-11-25 (orden del editor: la **auditoría 11** de enlaces internos deja de limitarse a la forma de la URL y verifica además categoría —incluidas las **categorías dobles**, `/espacial/accidente/…`—, fecha y existencia del destino, mediante `tools/verifica-enlaces.py`, que debe copiarse junto al linter; el autoenlace y la fecha con guiones se siguen comprobando en el propio script para los posts aún no publicados, y si falta el verificador, `python3` o el corpus la auditoría se degrada a la comprobación anterior con un `[AVISO]`. No añade comprobaciones: en la fotografía del corpus de trabajo (774 posts, 1.592 enlaces internos distintos, de ellos 9 de categoría doble) el recuento de `[OK]` por post y los **códigos de salida son idénticos** a los de la versión anterior —0 diferencias en los 771 posts—, de modo que la comprobación **no es retroactiva** ni reabre cierres. El único post que falla en ese corpus (`1886-11-14`, con las H2 normativas ausentes) ya fallaba antes,
 de modo que el reparto de veredictos es 773 aprobados y 1 fallo previo.)
 > Última actualización anterior: 2026-11-16 (enmienda presidencial de D1-a y nueva comprobación **16** en modo `[AVISO]`: retirada de `Presidente` de `CIVIL_RE` —de modo que `Presidente` y `Presidenta` ante nombre propio ya no disparan `[FALLECE]`— y aviso cuando `presidente`/`presidenta` va en minúscula ante nombre propio como jefe/a de Estado; Manual de Estilo v1.26 § 4.3, Plantilla Maestra v2.28, Instrucciones de Formato v2.26. Censo sobre los `744` posts del HEAD `5770364266e2`: **80** posts y **118** ocurrencias en minúscula de jefe/a de Estado, más **1** exención documentada en `1961-10-20` —cargo directivo de asociación civil— y **664** posts conformes; **0** cambios de código de salida en los `744` posts.)
 > Última actualización anterior: 2026-11-01 (nueva comprobación **15**: extensión del `<figcaption class="post-caption">` — banda de **20 a 30 palabras** de texto visible, descontadas las etiquetas HTML y, con ellas, las URL; señala tanto el pie recargado como el que no llega al mínimo descriptivo. Censo sobre los `697` posts del HEAD `49b3f51e`: **134** en banda, **538** por encima de 30 y **25** por debajo de 20; mediana de `38` palabras, máximo de `131`. En modo `[AVISO]`, no retroactiva, sin cambios de veredicto: **0** diferencias de código de salida en los `697` posts. Orden del editor del `01-11-2026` para que el pie breve se respete siempre.)
@@ -240,6 +242,32 @@ los listados, donde el marcado no se interpreta y aparece literal ante el lector
 rige para `title:`, `pais:`, `operator:` y `author:`. **Fotografía:** `0` casos en los `794` posts del
 HEAD `dd82e2d`.
 
+**Auditoría 19 — texto ancla de enlaces cruzados** (Instrucciones de Formato v2.27, apartado 3;
+Plantilla Maestra v2.29, apartado 3; Instrucciones de Procesar v2.20, paso 5; decisión del editor del
+07-12-2026). Emite `[AVISO]` con línea, motivo y texto visible del ancla, solo para patrones
+léxicos explícitos en enlaces internos del cuerpo narrativo antes de `## Referencias Verificadas`.
+Ignora el `<figcaption>` y las referencias bibliográficas. El filtro revisa: (a) anclas genéricas
+exactas como «aquí», «ver efeméride», «leer más» o «más información»; (b) anclas que nombran la
+publicación —«efeméride del…», «entrada sobre…»—; y (c) llamadas de consulta o referencias al
+recurso en los últimos 140 caracteres visibles **anteriores** al enlace. El contexto no se toma de la
+línea completa ni del texto posterior al enlace. El analizador admite etiquetas HTML interiores y se
+limita a enlaces inline en una misma línea.
+
+Es una **heurística de revisión**, no una evaluación semántica: no determina si la oración conserva
+sentido histórico, si la relación entre los dos posts es pertinente ni si la gramática es natural;
+puede omitir variantes o señalar una excepción cuando la publicación misma sea el tema. El aviso no
+llama a `fail()`, no modifica `FAILS` ni el código de salida y es **no retroactivo**. La cifra del
+corpus es de candidatos, no de infracciones confirmadas.
+
+**Fotografía exploratoria:** HEAD `f0144b55d48234ceff3ed497706dafecbb0f4534`, `807` posts: `40`
+alertas candidatas en `31` posts —`26` anclas con etiqueta de publicación, `3` genéricas y `11`
+contextuales (`5` referencias explícitas a la publicación y `6` marcos de consulta); tres anclas
+exactamente «ver efeméride» aparecen en dos posts. Al retirar el chequeo que asociaba frases de la
+línea completa, el post de 1947 con el ancla `RB-45C` dejó de recibir un aviso espurio. No se hizo
+revisión manual exhaustiva de las `40` alertas. La regresión de salida sobre una muestra de ocho posts
+representativos —incluido ese control— dejó **0 diferencias de código de salida** entre los linters
+anterior y nuevo; no se ejecutó la regresión completa del linter sobre los `807` posts.
+
 **Nota sobre las cifras.** Las fotografías de 15, 16 y 17 se midieron sobre los `792` posts del corpus
 de la sesión (`3c5a4b3`), que no incluye las altas de `1832-02-18` ni `1913-02-14`; ambas, auditadas
 por separado, dan `[OK]` en las cuatro comprobaciones. El HEAD vigente es `dd82e2d`, con `794` posts.
@@ -255,7 +283,7 @@ preceptos ya escritos, que es el caso una vez ratificada la enmienda de la Plant
 ## Normas de mantenimiento
 
 1. Todo cambio del script debe contrastarse con los seis rectores vigentes.
-2. Si cambian nombres de cabeceras, categorías, gradientes, dimensiones, enlaces, reglas D1-a/D2-a o las bandas de extensión y repetición, debe actualizarse el script en el mismo flujo autorizado por el editor. Toda auditoría nueva que afecte a normas no retroactivas nace en modo `[AVISO]` y se documenta aquí con sus cifras de corpus. Las demás normas de mantenimiento se conservan sin cambio.
+2. Si cambian nombres de cabeceras, categorías, gradientes, dimensiones, enlaces —incluido el criterio de texto ancla—, reglas D1-a/D2-a o las bandas de extensión y repetición, debe actualizarse el script en el mismo flujo autorizado por el editor. Toda auditoría nueva que afecte a normas no retroactivas nace en modo `[AVISO]` y se documenta aquí con sus cifras de corpus. Las demás normas de mantenimiento se conservan sin cambio.
 3. El encabezado debe indicar las versiones rectoras contra las que fue auditado.
 4. Las excepciones nuevas deben documentarse simultáneamente en el registro humano y en el archivo legible por máquina.
 5. El linter debe ejecutarse después de la última edición. Si el post cambia luego, se renueva el timestamp y se vuelve a ejecutar.

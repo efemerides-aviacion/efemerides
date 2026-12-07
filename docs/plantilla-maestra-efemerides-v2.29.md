@@ -1,11 +1,26 @@
 # Documento Maestro de Plantillas de Efemérides de Aviación
-> Última actualización: 2026-12-02  
-> Versión: v2.28
+> Última actualización: 2026-12-07  
+> Versión: v2.29
 > Corrección del 23-11-2026 (errata sobre la v2.27, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## Nota sobre esta versión
+
+**Novedad de la v2.29.** Orden del editor del 07-12-2026: se precisa la regla maestra 3 para que el
+texto ancla de los enlaces cruzados identifique el hecho o referente histórico del destino, forme
+parte de una oración narrativa natural y gramatical, y no convierta el pasaje en una referencia al
+recurso editorial ni en una llamada de navegación.
+
+**No retroactiva:** no reabre publicaciones ni cierres anteriores. `tools/efemerides-linter.sh`
+incorpora la auditoría `[AVISO]` 19, limitada a patrones léxicos explícitos; el aviso no computa como
+fallo ni altera el código de salida. La sintaxis y el sentido histórico siguen sujetos a revisión
+humana. En paralelo: Instrucciones de Formato v2.27, Instrucciones de Procesar v2.20,
+`tools/efemerides-linter.sh` y `docs/guia-del-linter.md`. Manual de Estilo v1.27: sin cambios.
+
+Registro de la versión anterior debajo.
+
+### Registro de la v2.28
 
 **Novedad de la v2.28.** Orden del editor del 02-12-2026: tres normas que estaban implícitas pasan a
 estar escritas, con la autorización expresa del editor. Se derivan de una auditoría de corpus y de una
@@ -351,7 +366,8 @@ Cuando sea útil enlazar otra efeméride del proyecto:
 - colocarlos de preferencia en `## Desarrollo Cronológico`;
 - nunca enlazar el post consigo mismo;
 - usar únicamente la **URL pública real** de una efeméride ya publicada;
-- no usar `post_url`, nombres de archivo `.md` ni URLs futuras inferidas.
+- no usar `post_url`, nombres de archivo `.md` ni URLs futuras inferidas;
+- integrar el texto ancla descriptivo en una oración histórica, natural y gramatical; evitar las llamadas editoriales a consultar el recurso y las anclas genéricas. Solo se alude a la publicación como tal cuando ella misma es el tema del pasaje (Instrucciones de Formato v2.27, apartado 3; Instrucciones de Procesar v2.20, paso 5).
 
 ### 4) Imágenes seleccionadas por el usuario
 Si el usuario indica una imagen concreta:

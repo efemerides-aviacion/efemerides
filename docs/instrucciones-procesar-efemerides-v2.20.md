@@ -1,6 +1,6 @@
 # Documento de Instrucciones Editoriales para Procesar Efemérides de Aviación
-> Última actualización: 2026-11-14  
-> Versión: v2.19
+> Última actualización: 2026-12-07  
+> Versión: v2.20
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
 > Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
 > Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se unifican las reglas permanentes de workspace, verificación de commits y purga: copia única de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), uso de `en-proceso/post/` y `en-proceso/img/` para **altas y correcciones**, cotejo obligatorio en tres pasos de cada SHA comunicado (micro-puerta de cierre; nunca cerrar solo por aviso del editor) y purga por lista blanca tras cada publicación verificada, incluidas las descargas de búsqueda de imagen.
@@ -8,6 +8,21 @@
 ---
 
 ## NOTA SOBRE ESTA VERSIÓN
+
+**Novedad de la v2.20.** Orden del editor del 07-12-2026: se desarrolla el paso 5 de «Anclaje y forma
+canónica». Se conserva como norma ya vigente que el `<a>` recaiga sobre el sintagma cuyo contenido
+desarrolla el post de destino; se explicita que el ancla ha de identificar el hecho o referente
+histórico, integrarse en una oración natural y gramatical y no presentar el destino como recurso
+editorial ni usar etiquetas genéricas.
+
+**No retroactiva:** no reabre publicaciones ni cierres anteriores; rige para nuevas altas y
+correcciones entregadas desde esta versión. `tools/efemerides-linter.sh` incorpora la auditoría
+`[AVISO] 19`, limitada a patrones léxicos explícitos, sin efecto en el veredicto. La relación
+histórica, la gramática y la naturalidad requieren lectura humana. En paralelo: Instrucciones de
+Formato v2.27, Plantilla Maestra v2.29, `tools/efemerides-linter.sh` y `docs/guia-del-linter.md`.
+Registro de la versión anterior debajo.
+
+### Registro de la v2.19
 
 **Novedad de la v2.19.** Orden del editor del 14-11-2026: el **barrido de enlaces recíprocos pasa a ser
 obligatorio en cada alta**. Antes de entregar una efeméride nueva se mide el corpus completo y se presentan
@@ -230,9 +245,16 @@ ejecuta antes de entregar el post y su resultado se presenta siempre al editor, 
    veredicto global sea «ninguno».
 4. **Decisión del editor.** El barrido obliga a medir y presentar, no a aplicar: solo se enlazan los
    candidatos aprobados.
-5. **Anclaje y forma canónica.** El `<a>` recae sobre el sintagma cuyo contenido desarrolla el post de
-   destino; la URL sigue el patrón canónico —fecha en barras y slug sin prefijo de fecha— y el destino
-   se comprueba con respuesta `200` antes de entregar.
+5. **Anclaje y forma canónica.** Se conserva la regla vigente: el `<a>` recae sobre el sintagma cuyo
+   contenido desarrolla el post de destino. El texto enlazado debe identificar el acontecimiento,
+   aeronave, persona o lugar tratado por ese destino e integrarse en una oración narrativa que exprese
+   la relación histórica con el post actual. Al retirar únicamente las etiquetas HTML —conservando el
+   texto visible—, la oración debe seguir siendo gramatical, natural y comprensible como afirmación
+   histórica. No se presenta el destino como recurso editorial («consulte la efeméride/entrada/artículo
+   de…», «la efeméride enlazada…») ni se usan anclas genéricas («aquí», «ver efeméride», «leer más»,
+   «más información»); solo se alude a la publicación como tal cuando ella misma sea el tema del pasaje.
+   La URL sigue el patrón canónico —fecha en barras y slug sin prefijo de fecha— y el destino se
+   comprueba con respuesta `200` antes de entregar.
 6. **Commit propio y orden de publicación.** Los recíprocos viajan en commit de corrección posterior al
    alta, nunca mezclados con ella. Si el destino aún no está publicado, se advierte al editor del
    orden: alta primero, corrección después.
@@ -855,3 +877,25 @@ En paralelo el 21-10-2026: Plantilla Maestra v2.24, Instrucciones de Formato v2.
 de Estilo v1.21 y `docs/protocolo-continuidad-sesiones.md`. Desde el 22-10-2026 rigen
 Plantilla Maestra v2.25, Instrucciones de Formato v2.24 y Manual de Estilo v1.22,
 permaneciendo este documento en v2.18 sin novedad.
+
+---
+
+## ACTUALIZACIONES EDITORIALES V2.20 — 2026-12-07
+
+### Anclaje y forma canónica de los enlaces cruzados
+
+La regla existente —el `<a>` recae sobre el sintagma cuyo contenido desarrolla el post destino— se
+precisa sin sustituirla: el ancla identifica el acontecimiento o referente histórico, se integra en
+una oración narrativa natural y gramatical y no presenta la publicación como recurso editorial ni
+usa una llamada de navegación genérica. El criterio se aplica al texto visible; al retirar solo las
+etiquetas HTML, la oración debe conservar sentido histórico.
+
+La precisión rige para nuevas altas y correcciones entregadas desde el 07-12-2026. No reabre posts ni
+cierres anteriores. El linter incorpora la auditoría `[AVISO]` 19, de alcance léxico limitado y sin
+efecto en el veredicto; no sustituye la revisión humana de la relación histórica, la gramática ni la
+naturalidad.
+
+### Alineación
+
+Instrucciones de Formato v2.27, Plantilla Maestra v2.29, `tools/efemerides-linter.sh` y
+`docs/guia-del-linter.md`.

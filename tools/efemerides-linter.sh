@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # ============================================================================
 # efemerides-linter.sh — Validador estructural de posts de efemérides
-# Normas auditadas: Plantilla Maestra v2.28 · Manual de Estilo v1.27 ·
-# Instrucciones de Procesar v2.19 · Instrucciones de Formato v2.26 ·
+# Normas auditadas: Plantilla Maestra v2.29 · Manual de Estilo v1.27 ·
+# Instrucciones de Procesar v2.20 · Instrucciones de Formato v2.27 ·
 # anexo y registro de excepciones de rangos/tratamientos.
-# geometría del documento el 2026-12-02 (enmiendas ratificadas por el editor): auditorías [AVISO]
-# 15 (línea en blanco tras el <hr>), 16 (posición de la nota aclaratoria), 17 (enlace a la fuente
-# en el pie de foto) y 18 (`excerpt` y demás claves del YAML en texto plano). No retroactivas y sin
-# efecto en el veredicto (§7.2.11: el script ejecuta la norma, no la crea). No incluye comprobación
-# de cabecera seguida de prosa: es forma válida y no un defecto (Plantilla v2.28, regla 1).
+# auditorías [AVISO] 15 (línea en blanco tras el <hr>), 16 (posición de la nota aclaratoria), 17
+# (enlace a la fuente en el pie de foto), 18 (`excerpt` y demás claves del YAML en texto plano) y 19
+# (patrones explícitos de ancla genérica o referencia metatextual en enlaces cruzados). La 19 es
+# heurística, no retroactiva y no computa como fallo ni altera el veredicto; ninguna de estas
+# auditorías reabre cierres comunicados (§7.2.11: el script ejecuta la norma, no la crea). No incluye
+# comprobación de cabecera seguida de prosa: es forma válida y no un defecto (Plantilla v2.29, regla 1).
 # Reconstruido el 2026-09-03; alineado y preparado para versionado el 2026-09-05;
 # alineado con Manual v1.16 (aviso léxico «adolecer», todas sus formas, § 4.2) el 2026-09-17;
 # radio de las auditorías 9 y 10 ampliado a cualquier mención de «borrador» (reglas maestras 6 y 8) el 2026-09-17;
@@ -91,8 +92,15 @@
 #  «404–405 mph» en 1940-05-29 o «1.404» misiones en 1922-04-19), e imprime el fragmento
 #  detectado en el mensaje [FALLECE]. No añade comprobaciones ni cambia el veredicto de los
 #  804 posts del corpus.
+# alineado con Plantilla Maestra v2.29 · Instrucciones de Formato v2.27 · Instrucciones de Procesar
+#  v2.20 el 2026-12-07: nueva auditoría [AVISO] 19 para patrones explícitos de texto ancla en enlaces
+#  cruzados, no retroactiva y sin efecto en el veredicto. La comprobación contextual se limita al
+#  texto anterior al enlace: eliminada la asociación con la línea completa que marcaba falsamente
+#  RB-45C. En HEAD f0144b55d482 (807 posts), 40 candidatos en 31 posts —no son infracciones
+#  confirmadas—; regresión de salida en muestra de 8 posts, incluido ese control: 0 diferencias.
+#  El bloque no llama a fail() ni modifica FAILS.
 # Uso:   efemerides-linter.sh /ruta/al/post.md [ruta/al/directorio/img]
-# Salidas: cada auditoría imprime [OK] o [FALLECE]. Exit 0 = aprobado.
+# Salidas: las comprobaciones estructurales imprimen [OK]/[FALLECE]; las heurísticas, [AVISO]. Exit 0 = aprobado.
 # ============================================================================
 set -u
 export LC_ALL=C.UTF-8   # clases [áéíóú] por carácter, no por byte (corr. 2026-09-03: frag truncados y contaje de líneas)
@@ -1115,7 +1123,7 @@ fi
 
 # ======================= Geometría del documento (15–17) =====================
 # Las tres normas están escritas en docs/ desde el 01-12-2026 (§8.3 de las
-# Instrucciones de Formato y «Orden de secciones» de la Plantilla v2.28) y
+# Instrucciones de Formato y «Orden de secciones» de la Plantilla v2.29) y
 # ninguna comprobación las vigilaba: todas las auditorías leen líneas con grep
 # y una línea en blanco no es un token. Nacen en modo [AVISO], no computan
 # como fallo y no son retroactivas (§7.2.11: el script ejecuta la norma, no
@@ -1135,7 +1143,7 @@ GEO_HR_N=$(printf '%s' "$GEO_HR" | grep -c . || true)
 if [ "${GEO_HR_N:-0}" -eq 0 ]; then
   ok "Geometría: todo <hr> va seguido de línea en blanco"
 else
-  printf '[AVISO]   Geometría del documento: %s <hr> sin línea en blanco detrás (Plantilla v2.28, regla 13, enmienda 02-12-2026; Instrucciones de Formato §8.3; no retroactivo):\n' "${GEO_HR_N:-0}"
+  printf '[AVISO]   Geometría del documento: %s <hr> sin línea en blanco detrás (Plantilla v2.29, regla 13, enmienda 02-12-2026; Instrucciones de Formato §8.3; no retroactivo):\n' "${GEO_HR_N:-0}"
   printf '%s\n' "$GEO_HR" | sed 's/^/           · <hr> seguido de texto en línea /'
   printf '           Sin esa línea, CommonMark absorbe el bloque siguiente en el <hr>\n'
   printf '           y el render publica títulos y listas como texto literal.\n'
@@ -1156,7 +1164,7 @@ NOTA_POS=$(awk '
 if [ -z "$NOTA_POS" ]; then
   ok "Nota aclaratoria en su posición normativa (entre Referencias y Metadatos)"
 else
-  printf '[AVISO]   Nota aclaratoria fuera de su posición (Plantilla v2.28, «Orden de secciones»; no retroactivo):\n'
+  printf '[AVISO]   Nota aclaratoria fuera de su posición (Plantilla v2.29, «Orden de secciones»; no retroactivo):\n'
   printf '%s\n' "$NOTA_POS" | sed 's/^/           · nota-box en línea /'
 fi
 
@@ -1179,12 +1187,12 @@ if [ "$CAP_N" -eq 0 ]; then
 elif [ "$CAP_NO_A" -eq 0 ]; then
   ok "Pie de foto: los $CAP_N <figcaption> enlazan a su fuente (Manual v1.27 § 5.2)"
 else
-  printf '[AVISO]   Pie de foto: %s de %s <figcaption> acreditan la fuente sin enlace al archivo de origen (Plantilla v2.28, «Modelos válidos»; Manual v1.27 § 5.2; Instrucciones de Procesar v2.19; no retroactivo):\n' "$CAP_NO_A" "$CAP_N"
+  printf '[AVISO]   Pie de foto: %s de %s <figcaption> acreditan la fuente sin enlace al archivo de origen (Plantilla v2.29, «Modelos válidos»; Manual v1.27 § 5.2; Instrucciones de Procesar v2.20; no retroactivo):\n' "$CAP_NO_A" "$CAP_N"
   printf '%b' "$CAP_DET" | sed 's/^/           · /'
 fi
 
 # ------------------------------------------- `excerpt` en texto plano (18)
-# Plantilla v2.28, regla 16 (novedad del 02-12-2026): el excerpt y
+# Plantilla v2.29, regla 16 (novedad del 02-12-2026): el excerpt y
 # las demás claves de texto del YAML no admiten etiquetas HTML porque se
 # publican en <meta name="description"> y en los listados, donde el marcado
 # aparece literal. [AVISO]; no computa como fallo.
@@ -1196,12 +1204,99 @@ YAML_HTML=$(awk '
 if [ -z "$YAML_HTML" ]; then
   ok "YAML en texto plano: sin etiquetas HTML en las claves del front matter"
 else
-  printf '[AVISO]   YAML con etiquetas HTML (Plantilla v2.28, regla 16, enmienda 02-12-2026; no retroactivo):\n'
+  printf '[AVISO]   YAML con etiquetas HTML (Plantilla v2.29, regla 16, enmienda 02-12-2026; no retroactivo):\n'
   printf '%s\n' "$YAML_HTML" | sed 's/^/           · clave con marcado en línea /'
   printf '           El excerpt se publica en <meta name="description"> y en los listados,\n'
   printf '           donde el marcado no se interpreta. Los enlaces van al cuerpo o al <figcaption>.\n'
 fi
 
+
+# ==================== Texto ancla de enlaces cruzados (19) ====================
+# Filtro léxico deliberadamente limitado. Revisa enlaces internos del cuerpo y
+# solo señala etiquetas genéricas o marcos editoriales explícitos. No evalúa la
+# relación histórica, la gramática ni la naturalidad; no llama a fail() y no
+# altera FAILS ni el código de salida. La norma y el aviso no son retroactivos.
+ANCHOR_WARN=$(awk '
+function visible(s) {
+  gsub(/<[^>]*>/, " ", s)
+  gsub(/&nbsp;/, " ", s)
+  gsub(/&amp;/, "&", s)
+  gsub(/[[:space:]]+/, " ", s)
+  sub(/^[[:space:]]+/, "", s)
+  sub(/[[:space:]]+$/, "", s)
+  return s
+}
+function generic_anchor(s) {
+  s = tolower(visible(s))
+  sub(/^[[:space:][:punct:]]+/, "", s)
+  sub(/[[:space:][:punct:]]+$/, "", s)
+  return s ~ /^(aqui|aquí|ver|ver[[:space:]]+(aqui|aquí|la[[:space:]]+)?(efeméride|efemeride)|efeméride|efemeride|leer[[:space:]]+(más|mas)|ver[[:space:]]+(más|mas)|((más|mas)[[:space:]]+(información|informacion|detalles))|este[[:space:]]+enlace|enlace|esta[[:space:]]+(página|pagina)|haga[[:space:]]+clic[[:space:]]+(aqui|aquí)|pulse[[:space:]]+(aqui|aquí)|clic[[:space:]]+(aqui|aquí))$/
+}
+function editorial_anchor(s) {
+  s = tolower(visible(s))
+  sub(/^(puede consultarse|puede consultar|consulte[[:space:]]+también|consulte|consulta|consultar|ver|vea|lea|leer)[[:space:]]+/, "", s)
+  return s ~ /^((la|el|esta|esa|una|un|dicha)[[:space:]]+)?(efeméride|efemeride|entrada|artículo|articulo|página|pagina)[[:space:]]+(de|del|sobre|acerca[[:space:]]+de|dedicada[[:space:]]+a(l)?|dedicado[[:space:]]+a(l)?|enlazada|enlazado|vinculada|vinculado|completa|completo|correspondiente|oficial)/
+}
+function editorial_context(prefix, local_text) {
+  prefix = tolower(visible(prefix))
+  local_text = prefix
+  if (length(local_text) > 140) local_text = substr(local_text, length(local_text) - 139)
+  if (local_text ~ /(consulte|consulta|consultar|puede consultarse|puede consultar|se puede consultar|podrá consultar|podra consultar)[^.!?]{0,100}(efeméride|efemeride|entrada|artículo|articulo|página|pagina)/)
+    return "marco editorial de consulta"
+  if (local_text ~ /(efeméride|efemeride)[[:space:]]+(del?|sobre|dedicada|dedicado|enlazada|enlazado)[^.!?]*$/)
+    return "referencia explícita a la publicación"
+  if (local_text ~ /entrada[[:space:]]+(sobre|acerca[[:space:]]+de|dedicada|dedicado|enlazada|enlazado)[^.!?]*$/)
+    return "referencia explícita a la publicación"
+  if (local_text ~ /(consulte|consulta|consultar|puede consultar|puede consultarse|se puede consultar|vea|ver|lea|leer)[[:space:]]+(también[[:space:]]+)?(la[[:space:]]+|el[[:space:]]+|esta[[:space:]]+|este[[:space:]]+|un[[:space:]]+|una[[:space:]]+)?$/)
+    return "llamada de navegación antes del enlace"
+  if (local_text ~ /para[[:space:]]+(más|mas)[[:space:]]+(detalles|información|informacion)([[:space:]]+sobre)?[[:space:]]*$/)
+    return "llamada editorial de consulta"
+  return ""
+}
+/^## Referencias Verificadas$/ { exit }
+/<figcaption/ { next }
+{
+  raw = $0
+  remaining = raw
+  prefix_raw = ""
+  while ((pos = index(remaining, "<a")) > 0) {
+    before = substr(remaining, 1, pos - 1)
+    tail = substr(remaining, pos)
+    if (substr(tail, 3, 1) !~ /[[:space:]>]/) {
+      prefix_raw = prefix_raw before substr(tail, 1, 2)
+      remaining = substr(tail, 3)
+      continue
+    }
+    open_end = index(tail, ">")
+    if (!open_end) break
+    open_tag = substr(tail, 1, open_end)
+    after_open = substr(tail, open_end + 1)
+    close_at = index(after_open, "</a>")
+    if (!close_at) break
+    inner = substr(after_open, 1, close_at - 1)
+    rest = substr(after_open, close_at + 4)
+    if (index(open_tag, "https://www.efemeridesdeaviacion.com/") > 0) {
+      reason = ""
+      if (generic_anchor(inner)) reason = "ancla genérica"
+      else if (editorial_anchor(inner)) reason = "ancla que presenta el destino como publicación"
+      else reason = editorial_context(prefix_raw before)
+      if (reason != "") printf "%d|%s|%s\n", NR, reason, substr(visible(inner), 1, 160)
+    }
+    prefix_raw = prefix_raw before open_tag inner "</a>"
+    remaining = rest
+  }
+}
+' "$FILE")
+if [ -z "$ANCHOR_WARN" ]; then
+  ok "Texto ancla: sin patrones heurísticos explícitos (no certifica naturalidad ni sentido histórico)"
+else
+  ANCHOR_WARN_N=$(printf '%s\n' "$ANCHOR_WARN" | grep -c . || true)
+  printf '[AVISO]   Texto ancla de enlaces cruzados: %s candidato(s) léxico(s) para revisión humana (Formato v2.27 §3; Plantilla v2.29 §3; Procesar v2.20, paso 5; no retroactivo):\n' "$ANCHOR_WARN_N"
+  while IFS='|' read -r a_ln a_reason a_anchor; do
+    printf '           · línea %s, %s: «%s»\n' "$a_ln" "$a_reason" "$a_anchor"
+  done <<< "$ANCHOR_WARN"
+  printf '           El aviso no juzga la naturalidad, la gramática ni la relación histórica y no computa como fallo.\n'
+fi
 
 # ------------------------------------------------------------------ Veredicto
 if [ -n "$GREP_ERR" ]; then fail "Auditoría(s) de rangos estropeadas (error de grep en: $GREP_ERR) — no se puede certificar ninguna ausencia de violaciones"; fi

@@ -1,11 +1,26 @@
 # Instrucciones de formato de salida para efemérides
-> Última actualización: 2026-11-16  
-> Versión: v2.26
+> Última actualización: 2026-12-07  
+> Versión: v2.27
 > Corrección del 23-11-2026 (errata sobre la v2.26, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## NOTA SOBRE ESTA VERSIÓN
+
+**Novedad de la v2.27.** Orden del editor del 07-12-2026: se precisa la redacción del texto ancla de
+los enlaces cruzados. El `<a>` recae sobre el sintagma descriptivo que identifica el destino y se
+integra en una oración histórica, natural y gramatical; se excluyen las llamadas editoriales a abrir
+la publicación y las anclas genéricas. La precisión se incorpora al apartado 3 de «Enlaces
+cruzados entre efemérides».
+
+**No retroactiva:** no reabre publicaciones ni cierres anteriores; rige para las nuevas altas y las
+correcciones entregadas desde esta versión. `tools/efemerides-linter.sh` incorpora la auditoría
+`[AVISO] 19`, limitada a patrones léxicos explícitos. No computa como fallo ni altera el código de
+salida; la naturalidad y el sentido histórico siguen sujetos a lectura humana. En paralelo:
+Plantilla Maestra v2.29, Instrucciones de Procesar v2.20, `tools/efemerides-linter.sh` y
+`docs/guia-del-linter.md`. Manual de Estilo v1.27: sin cambios.
+
+### Registro de la v2.26
 
 **Novedad de la v2.26.** Decisión del editor del 16-11-2026 (**enmienda presidencial a D1-a**):
 **«Presidente» y «Presidenta» referidos a un jefe o jefa de Estado se escriben con mayúscula
@@ -175,6 +190,7 @@ Todo enlace insertado en párrafos narrativos debe usar HTML inline con este est
 - usar exclusivamente la URL pública real del post ya publicado;
 - nunca enlazar una efeméride consigo misma;
 - **no existe tope numérico de salientes**: la norma admite todos los enlaces cruzados pertinentes; el criterio es el aporte a la comprensión. Lo prohibido es repetir la misma URL, enlazarse a una misma y enlazar lo que nada aporta. (Aclaración de 2026-08-28: unas notas de trabajo de sesiones previas imponían por error un máximo de uno o dos enlaces, y por ellas llegó a suprimirse un enlace pertinente en el alta del Varig 254, restaurado en la ronda del editor.)
+- **texto ancla:** el `<a>` recae sobre un sintagma descriptivo que identifique el acontecimiento, aeronave, persona o lugar desarrollado por el destino. Se integra en una oración narrativa que exprese la relación histórica y que, al retirar solo las etiquetas HTML —conservando el texto enlazado—, siga siendo gramatical, natural y comprensible. No se presenta el destino como recurso editorial («consulte la efeméride/entrada/artículo de…», «la efeméride enlazada…») ni se usan anclas genéricas («aquí», «ver efeméride», «leer más», «más información»). Solo se alude a la publicación como tal cuando ella misma sea el tema del pasaje.
 
 ### 4) Forma canónica de los enlaces internos
 
@@ -946,3 +962,28 @@ Plantilla Maestra v2.27, Manual de Estilo v1.26, `tools/efemerides-linter.sh`,
 `tools/efemerides-rangos-excepciones.txt`, `docs/excepciones-rangos-y-tratamientos.md`,
 `docs/guia-del-linter.md` y `docs/protocolo-continuidad-sesiones.md`. Instrucciones de Procesar
 v2.19 y `docs/anexo-comparacion-tratamientos-y-rangos.md`: sin novedad.
+
+---
+
+## ACTUALIZACIONES DE FORMATO V2.27 — 2026-12-07
+
+### Texto ancla de enlaces cruzados (apartado 3)
+
+Orden del editor del 07-12-2026: el enlace cruzado se integra en una oración histórica, natural y
+gramatical; el ancla identifica el acontecimiento o referente desarrollado por el post de destino.
+Se prohíben las llamadas editoriales a consultar la publicación y las anclas genéricas, salvo cuando
+la publicación misma sea el tema del pasaje. Al retirar solo el marcado HTML, conservando el texto
+visible, la oración debe seguir siendo una afirmación histórica comprensible.
+
+La regla desarrolla —no sustituye— el criterio ya vigente en Instrucciones de Procesar v2.20, paso 5:
+el `<a>` recae sobre el sintagma cuyo contenido desarrolla el destino. No altera la ubicación
+preferente, la pertinencia, el tope numérico ni la forma canónica de la URL.
+
+**No retroactiva:** no reabre publicaciones ni cierres anteriores. `tools/efemerides-linter.sh`
+incorpora la auditoría `[AVISO] 19`, limitada a patrones léxicos explícitos, sin efecto en el veredicto;
+la gramática, la naturalidad y la relación histórica exigen revisión humana.
+
+### Alineación
+
+Plantilla Maestra v2.29, Instrucciones de Procesar v2.20, `tools/efemerides-linter.sh` y
+`docs/guia-del-linter.md`. Manual de Estilo v1.27: sin cambios.
