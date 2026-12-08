@@ -5,118 +5,113 @@ date: 2006-12-15
 categories: [evento]
 author: Enrique Pomares
 pais: Estados Unidos
-operator: Lockheed Martin (con participación de Northrop Grumman, BAE Systems y aliados internacionales)
-excerpt: "El 15 de diciembre de 2006, el prototipo AA-1 del F-35 Lightning II realizó su primer vuelo en Fort Worth, Texas, marcando el inicio del programa militar más costoso y ambicioso de la historia, que hoy equipa a más de una docena de países."
+operator: Lockheed Martin (vuelo de pruebas)
+excerpt: "El prototipo F-35A AA-1 realizó su primer vuelo en Fort Worth el 15 de diciembre de 2006 y abrió la campaña de ensayos en vuelo del programa Joint Strike Fighter."
 image: 2006-12-15-primer-vuelo-f35-aa1.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/2006-12-15-primer-vuelo-f35-aa1.webp" alt="F-35 Lightning II AA-1 en su primer vuelo">
-  <figcaption class="post-caption">Lockheed Martin F-35 Lightning II AA-1 sobre la pista de Fort Worth, Texas, durante su primer vuelo el 15 de diciembre de 2006. Piloto de pruebas: Jon Beesley. Fuente: Lockheed Martin.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/2006-12-15-primer-vuelo-f35-aa1.webp" alt="Prototipo F-35A AA-1 durante el despegue de su primer vuelo en Fort Worth">
+  <figcaption class="post-caption">El F-35A AA-1 despega en Fort Worth durante su primer vuelo, el 15 de diciembre de 2006. Fotografía de Lockheed Martin/Tom Harvey, difundida por la <a style="color: #315fea; text-decoration: none;" href="https://media.defense.gov/2006/Dec/15/2000526708/-1/-1/0/061215-F-0001Z-019.JPG">Fuerza Aérea de Estados Unidos</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 15 de diciembre de 2006, el prototipo AA-1 del caza de quinta generación Lockheed Martin F-35 Lightning II realizó su bautismo del aire en la factoría de Lockheed Martin en Fort Worth, Texas. Pilotado por el jefe de pilotos de pruebas Jon Beesley, el vuelo de 38 minutos a baja altitud y velocidad subsónica validó los sistemas básicos de vuelo, el tren de aterrizaje y las superficies de control. Este hito inició la fase de vuelo del programa Joint Strike Fighter (JSF), el proyecto de adquisición militar más costoso de la historia (estimado en más de 1,7 billones de dólares a lo largo de su vida útil). El F-35 fue diseñado en tres variantes: CTOL (despegue y aterrizaje convencionales, AA-1), STOVL (despegue corto y aterrizaje vertical) y CV (operación en portaaviones). Hoy, el F-35 está en servicio en Estados Unidos, Reino Unido, Italia, Australia, Japón, Corea del Sur, Israel y otros aliados, superando el millar de ejemplares fabricados.</p>
+<p>El 15 de diciembre de 2006, el prototipo AA-1 del F-35A inició su primer vuelo desde la pista del complejo de Lockheed Martin en Fort Worth, Texas, con el piloto de pruebas Jon Beesley. La aeronave ascendió a 15.000 pies y regresó tras una misión cuyo intervalo, calculado a partir de los horarios publicados por el fabricante, fue de 35 minutos. Con esa salida comenzaron las evaluaciones aéreas del programa Joint Strike Fighter: AA-1 era un aparato de pruebas, no un caza operativo ni la configuración aligerada que después entraría en producción. El programa desarrolló tres variantes para las fuerzas aéreas y navales participantes. En noviembre de 2026, la GAO estimó su coste total de ciclo de vida en más de 1,9 billones de dólares estadounidenses.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
-- **Fecha del primer vuelo:** 15 de diciembre de 2006
-- **Lugar:** Lockheed Martin Aeronautics Company, Fort Worth, Texas, EE. UU. (Base de la Fuerza Aérea de Fort Worth, también conocida como Carswell Field)
-- **Aeronave:** Lockheed Martin F-35 Lightning II, prototipo AA-1 (número de serie 001, variante F-35A CTOL)
-- **Piloto de pruebas:** Jon Beesley (jefe de pilotos de pruebas del F-35 en Lockheed Martin)
-- **Duración del vuelo:** 38 minutos (según Lockheed Martin)
-- **Altitud máxima alcanzada:** 5.000 pies (1.524 m) - vuelo subsónico y de baja altitud
-- **Velocidad máxima:** aproximadamente 250 nudos (463 km/h)
-- **Motor:** Pratt & Whitney F135-PW-100 (primer prototipo equipado con este motor)
-- **Objetivos del vuelo:** Verificar sistemas de vuelo, tren de aterrizaje, flaps, slats y controlabilidad preliminar
-- **Evento previo (rollout):** 7 de julio de 2006, en la misma planta de Fort Worth
-- **Coste estimado del programa JSF:** 1,7 billones de dólares (lifetime) [NO CONFIRMADO: las cifras varían según fuentes y año]
-- **Países socios iniciales del programa:** Estados Unidos, Reino Unido, Italia, Países Bajos, Turquía (posteriormente excluida), Canadá, Australia, Dinamarca, Noruega
-- **Estado actual del AA-1:** Retirado de vuelos en 2011 y empleado en ensayos estáticos; conservado desde 2021 en el Museo Nacional de la Fuerza Aérea de Estados Unidos (Base Aérea de Wright-Patterson, Ohio)
+- **Fecha:** 15 de diciembre de 2006.
+- **Lugar:** instalaciones de Lockheed Martin Aeronautics, Fort Worth, Texas, Estados Unidos.
+- **Aeronave:** prototipo AA-1, correspondiente a la variante F-35A de despegue y aterrizaje convencionales.
+- **Piloto:** Jon Beesley, piloto jefe de pruebas del programa.
+- **Motor:** Pratt & Whitney F135.
+- **Objetivo:** iniciar los ensayos en vuelo y evaluar el manejo de la aeronave, el motor y sus sistemas.
+- **Programa:** Joint Strike Fighter (JSF), con variantes F-35A, F-35B y F-35C.
+- **Representatividad:** la estructura interna del AA-1 precedió a las modificaciones de reducción de peso incorporadas en los aviones posteriores.
+- **Estimación económica vigente:** en noviembre de 2026, la GAO situó el coste global de adquisición, operación y apoyo por encima de 1,9 billones de dólares, en dólares de cada año de gasto y hasta el final previsto de las operaciones en 2088. No es el precio de una unidad.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
 
-El programa Joint Strike Fighter (JSF) fue concebido en la década de 1990 para reemplazar una amplia gama de aviones tácticos de la OTAN y aliados, incluyendo el F-16 Fighting Falcon, el A-10 Thunderbolt II, el <a href="https://www.efemeridesdeaviacion.com/evento/1978/11/18/primer-vuelo-mcdonnell-douglas-fa18-hornet.html" style="color: #315fea; text-decoration: none;">F/A-18 Hornet</a>, el AV-8B Harrier II y el Sea Harrier británico. Lockheed Martin compitió con Boeing por el contrato; en 2001, el X-35 de Lockheed fue declarado ganador frente al X-32 de Boeing.
+El F-35 nació del propósito de reunir bajo un programa común aviones tácticos para tres ramas militares estadounidenses y socios extranjeros. La competición JSF enfrentó las propuestas X-35 de Lockheed Martin y X-32 de Boeing; la selección de octubre de 2001 convirtió el diseño de Lockheed en la base de la etapa de desarrollo y demostración. El AA-1 fue el primer avión del programa que pasó de los ensayos en tierra al vuelo.
 
 ### Entorno social
-El F-35 representa el mayor esfuerzo de cooperación internacional en defensa. Nueve países socios contribuyeron financieramente al desarrollo (Nivel 1: Reino Unido; Nivel 2: Italia, Países Bajos; Nivel 3: Turquía, Canadá, Australia, Dinamarca, Noruega). Posteriormente se añadieron compradores como Israel, Japón, Corea del Sur, Polonia, Bélgica, Finlandia y Alemania. La exclusión de Turquía del programa (2019) tras la compra del sistema ruso S-400 fue una crisis diplomática significativa.
+
+La cooperación internacional formó parte del programa desde su desarrollo, aunque la participación de cada país tuvo distintos niveles y compromisos. El Reino Unido, Italia, Países Bajos, Turquía, Canadá, Australia, Dinamarca y Noruega se sumaron como socios junto con Estados Unidos. Northrop Grumman y BAE Systems participaron como socios industriales principales de Lockheed Martin, que asumió la integración y el montaje final. La relación entre socios y clientes cambió con los años: Turquía fue apartada del programa después de adquirir el sistema ruso S-400, mientras otros países pasaron a comprar el avión sin financiar su desarrollo. En 2026, la GAO identificó siete países socios y doce compradores de exportación, una distinción que evita presentar a todos los usuarios como participantes equivalentes.
 
 ### Entorno tecnológico
-El F-35 introdujo capacidades revolucionarias:
-- **Fusión de sensores:** Integra datos del radar AESA AN/APG-81, el sistema DAS (Distributed Aperture System) de seis cámaras infrarrojas, el sistema EO Targeting System (EOTS) y guerra electrónica.
-- **Casco HMDS (Helmet Mounted Display System):** Proyecta información crítica en la visera del piloto y permite “ver a través del avión”, mostrando imágenes de las cámaras del DAS en tiempo real.
-- **Capacidad furtiva:** Sección radar equivalente muy baja (RCS del orden de 0.001 m²), comparable a una canica de metal.
-- **Supercrucero limitado:** No puede supercrucero sostenido, pero puede alcanzar Mach 1.6 con postquemador.
+
+El programa no pretendía fabricar una única versión idéntica para todos. El F-35A fue concebido para operar desde pistas convencionales; el F-35B, para despegues cortos y aterrizajes verticales; y el F-35C, para operar desde portaaviones con catapultas y cables de frenado. Compartir una arquitectura general debía permitir atender requisitos distintos con sistemas y apoyos comunes, aunque las variantes conservaron diferencias estructurales y de operación. AA-1 precedió a una reducción de peso que modificó la estructura de los aviones posteriores; por eso, sus resultados servían sobre todo para probar sistemas comunes y aprender del comportamiento de un avión real, no para certificar por sí solos todas las prestaciones de los modelos definitivos. Los ensayos posteriores ampliaron el alcance desde los sistemas de vuelo hasta sensores, armamento y software.
 
 ### Entorno cultural
-El F-35 ha sido objeto de controversia por sobrecostos (el programa superó el presupuesto original en más de 200 mil millones de dólares), retrasos (el primer despliegue operacional se retrasó hasta 2015) y problemas técnicos (casco HMDS que mostraba imágenes verdes, bloqueo del software, fiabilidad del motor). Sin embargo, con el tiempo ha madurado y es considerado el caza de quinta generación más avanzado y extendido del mundo.
+
+El primer vuelo fue presentado por el fabricante como una demostración de que podía comenzar la validación aérea de un proyecto que llevaba años en desarrollo. La imagen pública del programa, sin embargo, quedó ligada tanto a la promesa de combinar capacidades en una familia de aeronaves como al debate sobre su complejidad, calendario y control de costes. El F-35 fue pensado como una plataforma que evolucionaría mediante distintas configuraciones y actualizaciones, por lo que el vuelo inicial no equivalía a disponer de un sistema de combate completo. La diferencia entre un prototipo de desarrollo y un avión listo para las unidades operativas resulta esencial para interpretar los anuncios y las cifras divulgadas durante las décadas siguientes.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
-- **1996:** Lanzamiento del programa JSF.
-- **26 de octubre de 2001:** Lockheed Martin gana el contrato JSF con su diseño X-35.
-- **7 de julio de 2006:** Ceremonia de rollout (presentación) del prototipo AA-1 en Fort Worth, con presencia de funcionarios del Departamento de Defensa y representantes de países socios.
-- **15 de diciembre de 2006, 13:00 hora local (19:00 UTC):** El piloto Jon Beesley despega en el AA-1 desde la pista de Fort Worth. El vuelo de 38 minutos comprende evaluaciones de respuesta de mandos a baja velocidad, accionamiento del tren de aterrizaje y verificación de flaps y slats.
-- **2007:** Comienzan las pruebas del segundo prototipo (AA-2) y la variante STOVL (BF-1).
-- **2011, abril:** El AA-1 realiza su último vuelo (50º vuelo) y es retirado para pruebas estructurales.
-- **2015, agosto:** Primer despliegue operacional del F-35B a bordo del USS Wasp (US Marine Corps).
-- **2020:** Se alcanza la capacidad operativa completa (FOC) para la Fuerza Aérea de EE. UU.
-- **2023:** Más de 1.000 F-35 entregados, acumulando más de 700.000 horas de vuelo.
-- **2021:** El AA-1 es restaurado e incorporado a la colección histórica del museo de la Fuerza Aérea en Dayton, Ohio.
+El primer vuelo fue un paso dentro de una secuencia extensa de desarrollo, pruebas de vuelo y evaluación operativa. Los hitos siguientes permiten distinguir la trayectoria del AA-1 de la del programa completo.
+
+- **26 de octubre de 2001:** el Departamento de Defensa estadounidense seleccionó el X-35 de Lockheed Martin para la fase de desarrollo y demostración del JSF, por delante del X-32 de Boeing. La decisión fijó el equipo industrial que desarrollaría el avión y dio paso al diseño del F-35.
+- **15 de diciembre de 2006:** Jon Beesley despegó con el AA-1 desde Fort Worth a las 12:44, hora central. Ascendió a 15.000 pies para realizar maniobras de evaluación de manejo, motor y sistemas, y aterrizó a las 13:19. El perfil publicado por el piloto fija un máximo de 225 nudos, limitado por el tren abajo. Un aviso por lecturas discrepantes de las sondas de datos aerodinámicos acortó la misión; Beesley continuó con la sonda izquierda gracias a la redundancia del sistema. El intervalo entre los horarios del fabricante es de 35 minutos.
+- **13 de noviembre de 2008:** el AA-1 rebasó Mach 1 por primera ocasión. En esa salida, realizada con una carga interna inerte, llegó a Mach 1,05; el hito amplió el registro de la envolvente de vuelo del prototipo.
+- **17 de diciembre de 2009:** el piloto de pruebas Jeff Knowles condujo el AA-1 en su 91.ª y última salida, desde Edwards, California, hasta China Lake. El avión concluyó así su etapa de pruebas de vuelo; posteriormente se destinó a ensayos de supervivencia y vulnerabilidad.
+- **11 de abril de 2018:** un F-35C completó el último vuelo de desarrollo requerido para la fase System Development and Demonstration. La campaña conjunta había reunido más de 9.200 salidas, 17.000 horas de vuelo y 65.000 puntos de prueba, y después continuaron los ensayos de modernización.
+- **12 de marzo de 2024:** el Departamento de Defensa autorizó el paso del programa a producción a ritmo completo, tras revisar los resultados de las pruebas operativas y otros criterios de adquisición. La decisión llegó después de que se hubieran fabricado centenares de ejemplares durante la etapa de producción inicial.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
 
-- **Revolución en la guerra aérea:** El F-35 ha cambiado la doctrina de combate, priorizando la conciencia situacional y la fusión de datos sobre la agilidad tradicional. En ejercicios, ha demostrado capacidades de "mata primero" contra cazas de cuarta generación.
-- **Impacto económico:** El programa generó cientos de miles de empleos directos e indirectos en EE. UU. y países socios. Lockheed Martin se consolidó como el mayor contratista de defensa del mundo.
-- **Críticas y lecciones aprendidas:** El sobrecosto y los retrasos llevaron a reformas en los procesos de adquisición del Pentágono (Ley de Adquisiciones de 2009). También impulsaron a otros países (Rusia, China) a acelerar sus propios programas de cazas furtivos (Su-57, J-20).
-- **Legado para la aviación:** El F-35 es el primer caza diseñado desde el inicio para compartir datos en red en tiempo real, concepto que se ha extendido a otros programas militares y civiles (UAV colaborativos).
+El vuelo de AA-1 abrió la validación de la aeronave en condiciones reales, pero también dejó claro que un primer ejemplar no podía resolver por sí solo las pruebas de las tres variantes, sus sistemas de misión y sus distintas formas de operación. La campaña se repartió entre prototipos de vuelo y bancos de prueba, y siguió más allá de la fase inicial para integrar capacidades y corregir problemas. A la vez, el programa superpuso desarrollo, ensayos y fabricación; esa estrategia permitió que los aviones comenzaran a salir antes de cerrar todas las evaluaciones, pero elevó el riesgo de cambios y retrasos.
+
+La GAO informó que las entregas de 2024 se retrasaron, en promedio, 238 días y atribuyó buena parte de la demora a la configuración TR-3, necesaria para futuras capacidades de modernización. También señaló que el programa de mejoras Block 4 acumulaba más de seis mil millones de dólares sobre las estimaciones originales y al menos cinco años de demora respecto del calendario inicial. Así, el primer vuelo inició un proceso que generó una familia de aviones, pero cuya evolución siguió condicionada por el equilibrio entre capacidad, disponibilidad, calendario y coste.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
 
-El prototipo AA-1, aunque ya no vuela, es una pieza histórica. Tras su retiro en 2011, fue utilizado para pruebas estructurales en la base de la Fuerza Aérea de Edwards (California). En 2021, fue trasladado al **National Museum of the United States Air Force** en Dayton, Ohio, donde se exhibe en la galería de desarrollo de aeronaves de investigación. El F-35, a pesar de las controversias iniciales, se ha convertido en el pilar de la OTAN y los aliados de EE. UU. para las próximas décadas. Su capacidad de evolución mediante actualizaciones de software (bloques 4, 5 y futuros) asegura que seguirá siendo relevante frente a amenazas emergentes.
-
-El apelativo «Lightning II» recuperaba, además, uno que ya había llevado de manera no oficial el <a href="https://www.efemeridesdeaviacion.com/evento/1990/09/29/primer-vuelo-lockheed-yf22.html" style="color: #315fea; text-decoration: none;">YF-22</a> de 1990, antes de recaer en este programa.
+AA-1 abrió la campaña y permitió probar subsistemas antes de que los modelos aligerados completaran la envolvente. Su última salida lo llevó a China Lake y cerró sus vuelos de prueba; las fuentes consultadas no confirman que se exhiba en un museo. El desarrollo siguió con sucesivas mejoras y modernizaciones. La disponibilidad también continúa bajo escrutinio: la GAO calculó que, entre los años fiscales 2021 y 2025, la tasa de aviones capaces de cumplir al menos una misión bajó del 67 al 44 por ciento, y la de los plenamente capaces, del 38 al 25 por ciento. Estos datos matizan cualquier idea de que el programa esté concluido. El apelativo «Lightning II» no nació con el F-35: Lockheed lo usó informalmente para el <a style="color: #315fea; text-decoration: none;" href="https://www.efemeridesdeaviacion.com/evento/1990/09/29/primer-vuelo-lockheed-yf22.html">YF-22</a>; en 2006 la Fuerza Aérea lo oficializó para el JSF en homenaje al P-38 Lightning.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
 <div class="references">
   <ul>
-    <li><a href="https://news.lockheedmartin.com/2006-12-15-Lockheed-Martin-F-35-Lightning-II-First-Flight-Successfully-Completed" style="color: #315fea; text-decoration: none;">Lockheed Martin – F-35 Lightning II First Flight Successfully Completed (15 diciembre 2006)</a></li>
-    <li><a href="https://www.f35.com/about/history/first-flight.html" style="color: #315fea; text-decoration: none;">F-35 Official Website – First Flight (Archived)</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Lockheed Martin F-35 Lightning II</a></li>
-    <li><a href="https://es.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Lockheed Martin F-35 Lightning II</a></li>
-    <li><a href="https://www.flightglobal.com/f35-first-flight-of-aa-1/70218.article" style="color: #315fea; text-decoration: none;">FlightGlobal – F-35 first flight of AA-1</a></li>
-    <li><a href="https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/2991324/lockheed-martin-f-35a-lightning-ii/" style="color: #315fea; text-decoration: none;">National Museum of the US Air Force – Lockheed Martin F-35A Lightning II (AA-1)</a></li>
-    <li><a href="https://www.defensenews.com/air/2021/10/07/f-35s-first-test-aircraft-finds-home-at-air-force-museum/" style="color: #315fea; text-decoration: none;">Defense News – F-35's first test aircraft finds home at Air Force museum</a></li>
-    <li><a href="https://www.gao.gov/products/gao-23-105678" style="color: #315fea; text-decoration: none;">GAO – F-35 Joint Strike Fighter: Cost growth and schedule delays (2023)</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://news.lockheedmartin.com/2006-12-15-Lockheed-Martin-F-35-Lightning-II-Stealth-Fighter-Completes-First-Flight">Lockheed Martin — comunicado del primer vuelo (15 de diciembre de 2006).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.af.mil/News/Photos/igphoto/2000526708/">Fuerza Aérea de Estados Unidos — ficha de la fotografía del despegue del AA-1.</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.af.mil/News/Article-Display/Article/130499/lightning-ii-moniker-given-to-joint-strike-fighter/">Fuerza Aérea de Estados Unidos — anuncio oficial del nombre «Lightning II» para el JSF (2006).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://news.lockheedmartin.com/2008-11-14-Lockheed-Martin-F-35-Lightning-II-Flies-Supersonic">Lockheed Martin — vuelo supersónico del AA-1.</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.codeonemagazine.com/article.html?item_id=11">Code One — actualización de pruebas y última salida del AA-1.</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://news.lockheedmartin.com/2018-04-12-F-35-Completes-Most-Comprehensive-Flight-Test-Program-in-Aviation-History">Lockheed Martin — cierre de los vuelos de desarrollo SDD.</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.war.gov/News/Releases/Release/Article/3704808/f-35-program-achieves-milestone-c-and-full-rate-production/">Departamento de Defensa de Estados Unidos — autorización de producción a ritmo completo (2024).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.congress.gov/crs-product/R48304">Congressional Research Service — antecedentes del programa, variantes y decisión de producción a ritmo completo.</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.gao.gov/products/gao-25-107632">GAO — retrasos de entrega y modernización Block 4 (2025).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.gao.gov/products/gao-26-108113">GAO — costes de sostenimiento y disponibilidad de la flota (2026).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.gao.gov/products/gao-27-108713">GAO — estimación de ciclo de vida del programa (2026).</a></li>
+    <li><a style="color: #315fea; text-decoration: none;" href="https://www.codeonemagazine.com/article.html?item_id=33">Code One — entrevista contemporánea a Jon Beesley y perfil del primer vuelo.</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> La duración exacta del primer vuelo varía según la fuente (Lockheed Martin: 38 minutos; otras fuentes: “aproximadamente 35-40 minutos”). Se adopta el dato oficial de Lockheed Martin. El prototipo AA-1 corresponde a la variante F-35A (CTOL). Las cifras de coste total del programa JSF (1,7 billones de dólares) son estimaciones del GAO y del Pentágono; varían según el año y la metodología. La ubicación actual del AA-1 está confirmada por el National Museum of the USAF a partir de 2021, pero algunas fuentes indican que todavía estaba en pruebas estructurales hasta 2019; se considera confirmada su exhibición.</p>
+  <p><strong>Nota aclaratoria:</strong> El comunicado de Lockheed Martin no declara una duración redondeada: informa despegue a las 12:44 y aterrizaje a las 13:19, hora central. Los 35 minutos indicados aquí son el intervalo entre esos horarios.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 09:22:05 CST
-- **Fuentes primarias/institucionales consultadas:** Lockheed Martin (comunicado oficial), F-35 official website, Wikipedia (EN/ES), FlightGlobal, National Museum of the US Air Force, Defense News, GAO
-- **Discrepancias resueltas:** Duración del vuelo (38 minutos confirmada por Lockheed Martin). Se ha añadido información sobre la ubicación actual del AA-1 en el museo de la USAF. Se han corregido y actualizado las referencias rotas.
-- **Nivel de confianza:** Alto
+- **Timestamp de verificación:** 2026-12-08 11:50:11 CST
+- **Fuentes primarias/institucionales consultadas:** Lockheed Martin, Fuerza Aérea de Estados Unidos, Departamento de Defensa, GAO.
+- **Fuentes secundarias de contraste:** Code One.
+- **Discrepancias resueltas:** la duración se calculó con los horarios exactos del comunicado, en lugar de atribuirle una cifra redondeada no publicada allí.
+- **Nivel de confianza:** Alto.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
