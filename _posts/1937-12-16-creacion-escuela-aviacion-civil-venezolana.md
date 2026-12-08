@@ -1,100 +1,97 @@
 ---
 layout: post
-title: "16 de diciembre de 1937 | Creación de la Escuela de Aviación Civil, proyecto impulsado por Alcides Quintero"
+title: "16 de diciembre de 1937 | Creación por decreto de la Escuela de Aviación Civil venezolana"
 date: 1937-12-16
 categories: [fundacion]
 author: Enrique Pomares
 pais: Venezuela
-operator: Ministerio de Guerra y Marina (Venezuela)
-excerpt: "El 16 de diciembre de 1937 se creó por decreto la Escuela de Aviación Civil en Venezuela, institución nacida para formar personal aeronáutico civil y cuyo impulso inicial se vincula a una propuesta previa del Mayor Alcides Quintero."
+excerpt: "El Gobierno de Eleazar López Contreras decretó la creación de la Escuela de Aviación Civil, adscrita al Ministerio de Guerra y Marina y destinada especialmente a formar pilotos civiles."
 published: true
 image: 1937-12-16-creacion-escuela-aviacion-civil-venezolana.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1937-12-16-creacion-escuela-aviacion-civil-venezolana.webp" alt="Primera sede de la Escuela de Aviación Civil frente a la plaza Los Tacariguas, Boca del Río, Maracay">
-  <figcaption class="post-caption">Primera sede de la Escuela de Aviación Civil frente a la plaza Los Tacariguas, en Boca del Río, Maracay, ya en su etapa inicial de funcionamiento. Fuente: FAV-CLUB.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1937-12-16-creacion-escuela-aviacion-civil-venezolana.webp" alt="Monumento de Los Tacariguas frente al edificio que alojó a la Escuela de Aviación Civil en Boca del Río, Maracay">
+  <figcaption class="post-caption">Monumento de la plaza Los Tacariguas ante la sede de la Escuela de Aviación Civil en Boca del Río, fecha no indicada; no representa el decreto de 1937. Fuente: <a href="https://favclubven.wordpress.com/wp-content/uploads/2025/09/eac-plaza-los-tacariguas.jpg" style="color: #315fea; text-decoration: none;">FAV-CLUB</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 16 de diciembre de 1937 se creó por decreto la Escuela de Aviación Civil en Venezuela, considerada la primera institución del país dedicada específicamente a la formación aeronáutica civil. Su nacimiento respondió a la necesidad de desarrollar pilotos y técnicos para una aviación comercial todavía incipiente, en un momento en que la actividad aérea había estado dominada por el ámbito militar. Diversas fuentes coinciden en la fecha de creación, mientras que una reconstrucción histórica reciente atribuye el impulso inicial del proyecto a una propuesta formulada semanas antes por el Mayor Alcides Quintero. La nueva escuela abriría el camino para profesionalizar la aviación civil venezolana en las décadas siguientes.</p>
+  <p>El 16 de diciembre de 1937, el gobierno de Eleazar López Contreras creó por decreto la Escuela de Aviación Civil, adscrita a la Dirección General de Aviación del Ministerio de Guerra y Marina. El acto legal fijó Maracay como sede y asignó a la institución tareas de enseñanza, experimentación y divulgación de la navegación aérea, con énfasis en formar pilotos civiles. La instalación y el inicio de actividades se sitúan en 1940, cuando recibió el nombre de Miguel Rodríguez, aunque las fuentes discrepan sobre las fechas de denominación e inauguración. Una reconstrucción de FAV-CLUB atribuye a Alcides Quintero una propuesta previa; el decreto, sin embargo, no menciona esa iniciativa.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Datos verificados del evento
 
-- **Fecha de creación:** 16 de diciembre de 1937
-- **Institución creada:** Escuela de Aviación Civil de Venezuela
-- **País:** Venezuela
-- **Marco legal:** decreto ejecutivo de la Presidencia de la República
-- **Presidencia:** General Eleazar López Contreras
-- **Adscripción inicial:** tutela del Ministerio de Guerra y Marina
-- **Ubicación inicial del proyecto:** Boca del Río, Maracay, estado Aragua
-- **Propósito central:** formación de personal aeronáutico civil y apoyo al desarrollo de la aviación comercial venezolana
-- **Vinculación destacada:** la génesis del proyecto se asocia a una propuesta previa del Mayor Alcides Quintero, según FAV-CLUB
-- **Epónimo:** desde 1940 lleva el nombre del Mayor Miguel Rodríguez Ravelo, veterano del Regimiento de Aviación N.º 1, fallecido en 1938
+- **Fecha del decreto:** 16 de diciembre de 1937
+- **Institución creada:** Escuela de Aviación Civil
+- **Autoridad firmante:** Presidente Eleazar López Contreras
+- **Adscripción establecida:** Dirección General de Aviación del Ministerio de Guerra y Marina
+- **Sede prevista por el decreto:** ciudad de Maracay, estado Aragua
+- **Objeto legal:** enseñanza, experimentación y divulgación de la navegación aérea
+- **Especialidad indicada:** formación de pilotos civiles
+- **Denominación posterior:** Escuela de Aviación Civil «Miguel Rodríguez», documentada desde 1940
+- **Naturaleza del hito:** creación jurídica; no equivale por sí sola a la apertura material ni fija el inicio de las clases.
+- **Alcance complementario:** el texto incluye la experimentación y la divulgación aeronáutica, además de la instrucción de pilotos.
+- **Límites del facsímil consultado:** no detalla matrícula, currículo, aeronaves iniciales ni calendario de apertura.
+- **Base documental:** reproducción del decreto publicada por FAV-CLUB; no se localizó un ejemplar digital oficial independiente.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
 
-La Escuela de Aviación Civil nació en un momento de transición para Venezuela. Tras años en los que el impulso aeronáutico había dependido casi por completo de estructuras militares, el país empezó a reconocer que el transporte aéreo civil exigía su propio sistema de formación y profesionalización.
+La norma fundacional define con precisión el carácter mixto del proyecto: su objetivo era formar pilotos civiles, pero la escuela quedaba bajo una dependencia militar. Esta combinación permite situar la iniciativa dentro de la organización estatal de la aviación venezolana de finales de la década de 1930.
 
 ### Entorno social
 
-La muerte de Juan Vicente Gómez en 1935 abrió un período de reformas graduales bajo Eleazar López Contreras. Durante la dictadura, la aviación en manos civiles había quedado relegada frente al predominio militar, y los intentos particulares de traer aeronaves o emprender la navegación aérea se vieron frustrados. En el nuevo clima surgió espacio para iniciativas civiles y técnicas que habían quedado postergadas.
+La muerte de Juan Vicente Gómez en 1935 precedió al gobierno de Eleazar López Contreras, bajo el cual se dictó el decreto. El propio texto legal presenta la aviación como una actividad que el Estado debía impulsar en distintas aplicaciones y finalidades; no ofrece, por sí solo, un diagnóstico de todas las iniciativas civiles anteriores. Por ello, el antecedente más firme para explicar la fundación es la motivación expresada en el decreto, no una generalización sobre la actividad aérea de todo el período previo.
+
+Una reconstrucción posterior de FAV-CLUB sitúa un antecedente inmediato en una propuesta atribuida al entonces Mayor Alcides Quintero, fechada el 30 de octubre de 1937. El artículo explica que accedió al documento por medio de José Miguel Quintero, nieto del aviador. La misma fuente describe la aviación civil anterior a 1935 como relegada frente al predominio militar; esa valoración pertenece a su relato retrospectivo y no se desprende literalmente del decreto. El documento familiar, tal como se reproduce, ayuda a registrar que existió una propuesta, pero no permite establecer por sí solo su circulación oficial, el trámite que siguió ni cuánto influyó en la redacción de diciembre. Por eso, la relación se presenta como antecedente atribuido, no como una causa probada ni como política ya aprobada.
 
 ### Entorno tecnológico
 
-Desde comienzos de la década de 1930, Venezuela ya contaba con experiencia en aviación militar y con los primeros pasos de la Línea Aeropostal Venezolana. Sin embargo, faltaba una estructura estable para preparar pilotos, técnicos y personal especializado en el ámbito civil. La nueva escuela pretendía cubrir ese vacío y crear una reserva de conocimientos adaptada a las exigencias del transporte aéreo moderno.
+La normativa proyectó un centro que, además de preparar aviadores, debía promover el estudio y la difusión de la navegación aérea. El facsímil no detalla un plan de estudios, la cantidad de alumnos ni el parque de aeronaves inicial; esos aspectos no se pueden deducir del acto fundacional. Las reseñas posteriores describen una instalación gradual en Maracay y el inicio de labores en 1940, pero no fijan una secuencia cronológica uniforme.
 
 ### Entorno cultural
 
-En los años treinta, la aviación era percibida como sinónimo de modernidad, velocidad y progreso nacional. Crear una escuela civil significaba trasladar ese imaginario desde el cuartel hacia la sociedad, formando profesionales capaces de sostener una aviación comercial y de servicios con identidad propia.
+El decreto enmarca la medida en el propósito gubernamental de impulsar la aeronáutica en sus diferentes usos. Al crear una escuela con una finalidad civil específica, el Ejecutivo incorporó la preparación de pilotos civiles a la estructura institucional del Estado, aunque la adscripción inicial permaneció dentro del Ministerio de Guerra y Marina. Esa tensión entre propósito civil y tutela militar es uno de los rasgos centrales del diseño de 1937.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
 
-La creación de la escuela fue el resultado de un proceso breve pero significativo, en el que convergieron iniciativa técnica, decisión política y una visión de largo plazo sobre la aviación civil venezolana.
+La documentación permite distinguir el decreto de 1937 de la instalación, los cambios de sede y las reorganizaciones posteriores. Las fechas de 1940 y la institución fusionada en 1968 aparecen descritas de forma distinta; se atribuye cada dato a su fuente y se explican las divergencias en la nota aclaratoria.
 
-- **30 de octubre de 1937:** una fuente histórica reciente sitúa en esta fecha un documento asociado a la propuesta del Mayor Alcides Quintero para promover una institución de formación aeronáutica civil.
-- **16 de diciembre de 1937:** la Presidencia de la República decreta la fundación de la Escuela de Aviación Civil.
-- **9 de junio de 1938:** muere en Maracay, probando un North American NA-16, el <a href="https://www.efemeridesdeaviacion.com/nacimiento/1892/06/02/nacimiento-miguel-rodriguez-ravelo-pionero-amv.html" style="color: #315fea; text-decoration: none;">Mayor Miguel Rodríguez Ravelo, nacido el 2 de junio de 1892</a>, jefe del Regimiento de Aviación N.º 1 y piloto fundador de la Línea Aeropostal Venezolana; su nombre será el que la escuela adopte dos años después.
-- **1937-1940:** la institución empieza a organizar sus cimientos bajo tutela militar, con sede inicial en Boca del Río, Maracay.
-- **2 de marzo de 1940:** según FAV-CLUB, el Ejecutivo pone el «ejecútese» al decreto y asigna la edificación existente frente a la plaza Los Tacariguas, levantada en su día como frustrada terminal de pasajeros para los vapores del lago de Valencia y para los hidroaviones de Air France y Pan American.
-- **Primeros meses de 1940:** la escuela recibe el nombre de «Miguel Rodríguez» e inaugura su sede; las fuentes discrepan sobre la fecha exacta, según se detalla en la nota aclaratoria.
-- **Marzo de 1940:** distintas fuentes coinciden en que las actividades académicas comenzaron durante este mes, nutridas por la Escuela de Aviación Militar con instructores de vuelo, técnicos de mantenimiento y aeronaves en comisión de servicio.
-- **22 de enero de 1941:** egresa la primera promoción, con trece jóvenes graduados en la institución.
-- **1 de julio de 1943:** Luisa Elena Contreras Mattera se gradúa de piloto civil, primera mujer del país en obtener el título.
-- **1946:** la escuela traslada su sede al Campo Aéreo de Maracay, cuna de la aviación militar venezolana.
-- **25 de septiembre de 1953:** por resolución del Ministerio de Defensa Nacional, la escuela es transferida y queda liberada del control militar.
-- **24 de noviembre de 1963:** se inaugura su sede administrativa en el aeropuerto de La Carlota, en Caracas, con sede operativa en Higuerote.
-- **2 de enero de 1968:** la fusión con la Escuela Técnica de Tránsito Aéreo da lugar a la creación del Centro de Instrucción de Aeronáutica Civil «Miguel Rodríguez» (CIAC).
+- **16 de diciembre de 1937:** se firma el decreto de creación. El facsímil reproducido por FAV-CLUB establece la dependencia administrativa, la sede prevista en Maracay y el objeto formativo de la Escuela.
+- **1940:** las reseñas sitúan la puesta en marcha en Boca del Río. El IUAC fecha el 10 de febrero la adopción del nombre «Miguel Rodríguez»; FAV-CLUB lo vincula con el <a href="https://www.efemeridesdeaviacion.com/nacimiento/1892/06/02/nacimiento-miguel-rodriguez-ravelo-pionero-amv.html" style="color: #315fea; text-decoration: none;">Mayor Miguel Rodríguez Ravelo</a>, fallecido el 9 de junio de 1938. FAV-CLUB distingue el «ejecútese» del 2 de marzo de la inauguración del 16, mientras otra nota institucional asocia el 10 de febrero con la apertura de la primera sede.
+- **1946:** FAV-CLUB sitúa el traslado de la Escuela al Campo Aéreo de Maracay. Su relato señala que allí funcionó hasta el cierre del aeródromo para operaciones aéreas, en diciembre de 1963.
+- **25 de septiembre de 1953:** según FAV-CLUB, una resolución del Ministerio de Defensa Nacional transfirió la Escuela y la separó del control militar. La reseña vincula el cambio posterior con su adscripción a la Dirección de Aeronáutica Civil del Ministerio de Comunicaciones.
+- **1959:** FAV-CLUB informa que el Gobierno adquirió siete entrenadores T-34A Mentor para la Escuela por intermedio del Ministerio de Comunicaciones; indica que las entregas comenzaron en mayo y concluyeron en septiembre.
+- **Noviembre de 1963:** Aviación Civil Venezuela fecha en ese mes el traslado a La Carlota. FAV-CLUB precisa la inauguración de la sede administrativa el día 24 y sitúa la sede operativa en el aeropuerto de Higuerote.
+- **2 de enero de 1968:** el IUAC registra la fusión que dio origen al CIAC «Miguel Rodríguez». Las fuentes discrepan sobre el nombre de la institución fusionada con la Escuela; por eso no se presenta aquí una denominación única como hecho indiscutido.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Consecuencias e Impacto
 
-La nueva escuela tuvo consecuencias inmediatas para la organización del sector aeronáutico venezolano y para la formación de sus primeros cuadros profesionales fuera del ámbito exclusivamente castrense.
+La creación convirtió la formación de pilotos civiles en una función pública definida, aunque su primera estructura administrativa y el apoyo descrito por las fuentes estuvieron ligados a la aviación militar. La documentación posterior permite observar resultados educativos, pero no reconstruir por completo el currículo ni el ritmo de actividad durante los primeros años.
 
-- **Institucionalización de la enseñanza civil:** estableció una vía formal para preparar pilotos y personal técnico para el sector no militar.
-- **Apoyo a la aviación comercial:** fortaleció el crecimiento de la aviación venezolana en una etapa temprana de expansión de rutas y servicios.
-- **Transferencia de conocimientos:** aprovechó experiencia acumulada por la aviación militar para impulsar capacidades civiles, con personal castrense en comisión de servicio durante sus primeros años.
-- **Apertura a las mujeres:** de sus aulas salió en 1943 la primera mujer piloto civil titulada en Venezuela.
-- **Base para desarrollos posteriores:** su existencia permitió consolidar una tradición educativa que derivaría en instituciones aeronáuticas civiles de mayor alcance.
+- **Formación con finalidad civil:** el decreto incorporó la preparación de pilotos civiles entre las funciones estatales.
+- **Primeros egresados:** FAV-CLUB fecha el 22 de enero de 1941 la graduación de un primer grupo de trece alumnos; este dato procede de esa reconstrucción histórica.
+- **Oferta educativa:** la reseña del Centro de Instrucción identifica los cursos de Piloto Aviador Privado y Piloto Aviador Comercial entre los impartidos en los comienzos, sin aportar un programa académico completo.
+- **Acceso de mujeres:** FAV-CLUB registra que Luisa Elena Contreras Mattera obtuvo el título de piloto civil el 1 de julio de 1943. Se conserva esa atribución sin extenderla a una afirmación de primacía histórica que las fuentes consultadas no permiten corroborar.
+- **Reorganización administrativa:** las reseñas posteriores describen el paso desde la tutela militar a organismos civiles; el cambio amplió la autonomía institucional, aunque las fuentes no detallan aquí sus efectos inmediatos sobre matrícula o enseñanza.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
 
-El legado de la Escuela de Aviación Civil creada en 1937 va más allá de su estructura original. Representó el reconocimiento temprano de que Venezuela necesitaba una cultura aeronáutica civil propia, con formación específica, continuidad administrativa y aspiración de servicio público.
+La historia institucional conservada por el IUAC enlaza la escuela fundada por decreto con el CIAC «Miguel Rodríguez», creado en 1968. Este cambio de estructura dio continuidad a la formación aeronáutica bajo nuevas denominaciones y dependencias, sin borrar la distinción entre el acto jurídico de 1937 y la puesta en marcha de 1940.
 
-Su memoria permanece vinculada a la profesionalización del vuelo civil en el país y a la transición desde una aviación dominada por la lógica militar hacia una red más amplia de usos comerciales, técnicos y educativos. La institución sigue viva como el CIAC, adscrito al Instituto Nacional de Aeronáutica Civil. También consolidó la figura de pioneros como Alcides Quintero dentro de un relato más amplio: el de quienes ayudaron a que la aviación venezolana dejara de ser solo una aventura o una herramienta estatal y se convirtiera en una actividad organizada con proyección nacional.
+El decreto resulta significativo por reconocer la preparación de pilotos civiles como una tarea pública, aun cuando la Escuela dependiera inicialmente de la autoridad militar. Esa combinación —formación dirigida a la aviación civil dentro de una estructura estatal vinculada a la aviación militar— define el legado institucional mejor sustentado por las fuentes consultadas. La continuidad, por tanto, fue funcional y educativa, no una identidad administrativa inmutable.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -102,27 +99,27 @@ Su memoria permanece vinculada a la profesionalización del vuelo civil en el pa
 
 <div class="references">
   <ul>
-    <li><a href="https://favclubven.wordpress.com/2025/09/16/la-escuela-de-aviacion-civil-mayor-miguel-rodriguez/" style="color: #315fea; text-decoration: none;">FAV-CLUB – La Escuela de Aviación Civil «Mayor Miguel Rodríguez»</a></li>
-    <li><a href="https://www.aviacioncivil.com.ve/centro-de-instruccion-de-aeronautica-civil-may-av-miguel-rodriguez/" style="color: #315fea; text-decoration: none;">Aviación Civil Venezuela – Centro de Instrucción de Aeronáutica Civil «May. (Av) Miguel Rodríguez»</a></li>
-    <li><a href="https://www.aviacioncivil.com.ve/centro-de-instruccion-de-aeronautica-civil-escuela-de-aviacion-civil-miguel-rodriguez-celebra-76-anos-de-fundacion/" style="color: #315fea; text-decoration: none;">Aviación Civil Venezuela – El CIAC celebra 76 años de fundación</a></li>
-    <li><a href="https://prensadigitalhorizontes.wordpress.com/4ta-edicion-divulgacion-2/" style="color: #315fea; text-decoration: none;">Horizontes – Reseña del Instituto Universitario de Aeronáutica Civil</a></li>
-    <li><a href="https://inacvenezuela.wordpress.com/category/historia/" style="color: #315fea; text-decoration: none;">Instituto Nacional de Aeronáutica Civil – Historia de la aviación civil venezolana</a></li>
+    <li><a href="https://favclubven.wordpress.com/wp-content/uploads/2025/09/decreto.jpg" style="color: #315fea; text-decoration: none;">FAV-CLUB – Facsímil del decreto de creación de la Escuela de Aviación Civil, 16 de diciembre de 1937</a></li>
+    <li><a href="https://igat.icao.int/ated/TrainingCatalogue/GetPromotionalBrochure/56" style="color: #315fea; text-decoration: none;">Instituto Universitario de Aeronáutica Civil (IUAC) – Reseña histórica institucional (folleto del catálogo OACI)</a></li>
+    <li><a href="https://www.aviacioncivil.com.ve/centro-de-instruccion-de-aeronautica-civil-escuela-de-aviacion-civil-miguel-rodriguez-celebra-76-anos-de-fundacion/" style="color: #315fea; text-decoration: none;">INAC – «El CIAC celebra 76 años de fundación» (reproducción de una nota institucional)</a></li>
+    <li><a href="https://favclubven.wordpress.com/2025/09/16/la-escuela-de-aviacion-civil-mayor-miguel-rodriguez/" style="color: #315fea; text-decoration: none;">FAV-CLUB – «La Escuela de Aviación Civil “Mayor Miguel Rodríguez”», por Arturo Soto Loreto</a></li>
+    <li><a href="https://www.aviacioncivil.com.ve/centro-de-instruccion-de-aeronautica-civil-may-av-miguel-rodriguez/" style="color: #315fea; text-decoration: none;">Aviación Civil Venezuela – Reseña del Centro de Instrucción de Aeronáutica Civil</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> en lo esencial las fuentes coinciden en la fecha de creación —16 de diciembre de 1937—, pero difieren en los detalles de su puesta en marcha. Sobre la fecha en que recibió la denominación «Miguel Rodríguez», el Centro de Instrucción de Aeronáutica Civil la sitúa el 10 de febrero de 1940, coincidiendo con la inauguración de la primera sede, mientras que FAV-CLUB fecha el «ejecútese» del decreto el 2 de marzo y la inauguración con el nuevo nombre el 16 de marzo de aquel año. Existen también versiones divergentes sobre la instalación efectiva en Boca del Río y sobre la identidad del primer director, atribuido al Capitán Raúl Sierralta Osorio por el Centro de Instrucción y al Mayor Víctor Sandoval Mendoza por FAV-CLUB. Asimismo, la vinculación directa de Alcides Quintero con el origen del proyecto procede principalmente de la reconstrucción histórica publicada por FAV-CLUB, basada en un documento fechado el 30 de octubre de 1937 y conservado por la familia del propio Quintero. Por ello, esa relación se presenta como fundamento histórico relevante, pero no como extremo respaldado de manera uniforme por todas las fuentes disponibles.</p>
+  <p><strong>Nota aclaratoria:</strong> Las fuentes no describen de manera idéntica la puesta en marcha de 1940. El folleto institucional del IUAC dice que la Escuela recibió el nombre «Miguel Rodríguez» el 10 de febrero; una nota institucional del INAC reproducida por Aviación Civil Venezuela vincula esa fecha con la inauguración de la primera sede. FAV-CLUB, en cambio, fecha el «ejecútese» del decreto el 2 de marzo y la inauguración con el nuevo nombre el 16 de marzo. Es posible que se trate de actos distintos, pero la documentación consultada no permite conciliarlos. También discrepan sobre el primer director: Raúl Sierralta Osorio en la reseña reproducida por Aviación Civil Venezuela y Víctor Sandoval Mendoza en FAV-CLUB; por ello, el texto no adjudica ese puesto. Para la fusión de 1968, el folleto del IUAC nombra a la Escuela de Aerovías Nacionales, mientras FAV-CLUB identifica a la Escuela Técnica de Tránsito Aéreo; el post conserva la fecha y el resultado institucional, pero no resuelve la identidad del socio de fusión.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 19:04:53 CST
-- **Fuentes primarias/institucionales consultadas:** Aviación Civil Venezuela, con la ficha del Centro de Instrucción de Aeronáutica Civil y la crónica de su 76.º aniversario; Instituto Nacional de Aeronáutica Civil
-- **Fuentes secundarias de contraste:** FAV-CLUB, Horizontes
-- **Discrepancias resueltas:** coincidencia en la fecha de creación, el 16 de diciembre de 1937; divergencias entre fuentes publicadas sobre la fecha de denominación «Miguel Rodríguez» —10 de febrero de 1940 según el Centro de Instrucción y 16 de marzo de 1940 según FAV-CLUB—, sobre la inauguración efectiva de la sede y sobre la identidad del primer director, todas consignadas en nota aclaratoria
+- **Timestamp de verificación:** 2026-12-08 14:28:39 CST
+- **Fuentes primarias/institucionales consultadas:** Decreto de 1937 (facsímil), IUAC, INAC
+- **Fuentes secundarias de contraste:** FAV-CLUB, Aviación Civil Venezuela
+- **Discrepancias resueltas:** Fechas de denominación e inauguración de 1940 y primer director; véase la nota aclaratoria
 - **Nivel de confianza:** Medio
 - **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
