@@ -48,7 +48,7 @@ Se convirtió en un símbolo de la aviación comercial de los años 60 y 70, con
 - **1963, 8 de abril:** Douglas aprueba internamente el programa DC‑9 para rutas cortas de alta frecuencia.  
 - **1965, 25 feb:** Primer vuelo del prototipo N9DC.  
 - **1965, 23 nov:** Certificación FAA.  
-- **1965, 8 dic:** Entrada en servicio con Delta Air Lines.  
+- **1965, 8 dic:** Entrada en servicio con <a href="https://www.efemeridesdeaviacion.com/fundacion/1925/03/02/fundacion-huff-daland-dusters-origen-de-delta-air-lines.html" style="color: #315fea; text-decoration: none;">Delta Air Lines</a>.  
 - **1982:** Fin de la producción del DC‑9, con 976 unidades construidas.  
 - **Décadas posteriores:** Evolución en MD‑80/90 y Boeing 717.  
 

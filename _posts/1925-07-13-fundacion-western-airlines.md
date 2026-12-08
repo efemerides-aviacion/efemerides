@@ -73,7 +73,7 @@ La fundación de 1925 solo fue el primer paso de una cadena de hitos que explica
 - **Décadas de 1940 a 1960:** Western se expande por el oeste de Estados Unidos y hacia el Medio Oeste, y refuerza su presencia en mercados de Canadá y México; se consolida como una de las aerolíneas clásicas del país.
 - **1967:** se fusiona con Pacific Northern Airlines, lo que consolida de forma decisiva su acceso a Alaska y al noroeste.
 - **Finales de la década de 1960:** amplía servicios hacia Hawái y sigue modernizando flota y red.
-- **1986:** Delta Air Lines acuerda la adquisición de Western.
+- **1986:** <a href="https://www.efemeridesdeaviacion.com/fundacion/1925/03/02/fundacion-huff-daland-dusters-origen-de-delta-air-lines.html" style="color: #315fea; text-decoration: none;">Delta Air Lines</a> acuerda la adquisición de Western.
 - **1 de abril de 1987:** se completa la integración operativa; Western deja de operar como marca independiente y Delta hereda, entre otros activos, los hubs de Los Ángeles (LAX) y Salt Lake City.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
