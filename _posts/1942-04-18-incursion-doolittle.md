@@ -38,7 +38,7 @@ image: 1942-04-18-incursion-doolittle.webp
 
 ## Contexto Histórico
 
-El ataque japonés a Pearl Harbor, el 7 de diciembre de 1941, llevó a Estados Unidos a la guerra y dejó a la población estadounidense a la espera de una respuesta. En los meses siguientes, Japón avanzó por el Pacífico y el sudeste asiático, mientras la flota estadounidense reorganizaba sus fuerzas. El gobierno buscaba una acción que mostrara que el territorio japonés podía ser alcanzado, aun cuando no estuviera disponible una campaña convencional desde bases cercanas.
+<a href="https://www.efemeridesdeaviacion.com/evento/1941/12/07/ataque-a-pearl-harbor.html" style="color: #315fea; text-decoration: none;">El ataque japonés a Pearl Harbor, el 7 de diciembre de 1941</a>, llevó a Estados Unidos a la guerra y dejó a la población estadounidense a la espera de una respuesta. En los meses siguientes, Japón avanzó por el Pacífico y el sudeste asiático, mientras la flota estadounidense reorganizaba sus fuerzas. El gobierno buscaba una acción que mostrara que el territorio japonés podía ser alcanzado, aun cuando no estuviera disponible una campaña convencional desde bases cercanas.
 
 ### Entorno social
 

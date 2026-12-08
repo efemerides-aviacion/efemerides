@@ -20,7 +20,7 @@ redirect_from:
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
     <p>
-        Masamitsu Yoshioka nació el 5 de enero de 1918 y participó como navegante del Nakajima B5N “Kate” lanzado desde el portaaviones Sōryū en la primera oleada contra Pearl Harbor. Reconocido como el último superviviente japonés del ataque, falleció a los 106 años en 2024.
+        Masamitsu Yoshioka nació el 5 de enero de 1918 y participó como navegante del Nakajima B5N “Kate” lanzado desde el portaaviones Sōryū en la <a href="https://www.efemeridesdeaviacion.com/evento/1941/12/07/ataque-a-pearl-harbor.html" style="color: #315fea; text-decoration: none;">primera oleada contra Pearl Harbor</a>. Reconocido como el último superviviente japonés del ataque, falleció a los 106 años en 2024.
     </p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
