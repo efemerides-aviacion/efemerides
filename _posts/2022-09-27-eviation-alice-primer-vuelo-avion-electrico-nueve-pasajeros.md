@@ -64,7 +64,7 @@ Lejos del estruendo de los motores de turbina o pistón, el prototipo despegó c
 - **Diciembre de 2021 – febrero de 2022:** comienzan los ensayos de rodaje en Arlington (Washington); el 28 de enero de 2022 el avión sufre una salida de pista a baja velocidad en terreno blando sin daños estructurales, mientras Gregory Davis asume la dirección ejecutiva.
 - **20 de septiembre de 2022:** ya trasladado a Moses Lake (MWH), el prototipo N882EV (serie FC001) completa su última prueba de carrera a alta velocidad y rotación de morro.
 - **27 de septiembre de 2022, 07:10–07:12 hora local:** el piloto Steve Crane despega de Moses Lake en el N882EV, asciende a 3.500 pies, completa dos circuitos estables para registrar parámetros aerodinámicos, térmicos y de control, y aterriza tras 8 minutos de vuelo.
-- **2023–2025:** Steve Crane recibe en 2023 el premio Iven C. Kincheloe de la Society of Experimental Test Pilots; en abril de 2024 Eviation y TLG Aerospace completan la revisión de diseño conceptual de una variante de serie con fuselaje de sección circular constante, y en 2025 el fabricante pausa temporalmente el programa a la espera de baterías de mayor densidad energética.
+- **2023–2026:** Steve Crane recibe en 2023 el premio Iven C. Kincheloe de la Society of Experimental Test Pilots; en abril de 2024 Eviation y TLG Aerospace completan la revisión de diseño conceptual de una variante de serie con fuselaje de sección circular constante, y en 2025 el fabricante pausa temporalmente el programa a la espera de baterías de mayor densidad energética. En un programa distinto, el <a href="https://www.efemeridesdeaviacion.com/evento/2026/11/14/primer-vuelo-tripulado-comac-ce-25a.html" style="color: #315fea; text-decoration: none;">primer vuelo de prueba tripulado del COMAC CE-25A</a> marcó otra etapa en la validación de aeronaves eléctricas regionales.
 - **Hito paralelo de descarbonización en el mismo año:** seis meses antes, el <a href="https://www.efemeridesdeaviacion.com/evento/2022/03/25/primer-vuelo-airbus-380-con-saf.html" style="color: #315fea; text-decoration: none;">primer vuelo del Airbus A380 con combustible sostenible de aviación (100 % SAF) el 25 de marzo de 2022</a> había explorado la vía complementaria para los aviones de gran capacidad.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -106,7 +106,7 @@ El Eviation Alice pasó a los anales del vuelo propulsado por baterías como el 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 20:05:00 CST
+- **Timestamp de verificación:** 2026-12-09 09:44:30 CST
 - **Fuentes primarias/institucionales consultadas:** Eviation Aircraft (comunicado 27-09-2022); FAA Registry (`N882EV`, serie `FC001`).
 - **Fuentes secundarias de contraste:** *Airways Magazine*, *CNN Business*, *FlightGlobal*, *HistoryLink* (Essay 22575), *GeekWire* y Wikipedia.
 - **Discrepancias resueltas:** Se documentan las variaciones de cronometraje (`07:10`–`07:12`, `8` min vs. `9` min `3` s), potencia nominal (`634`–`700` kW) y revisión post-vuelo del alcance (`440` a `250` NM).
