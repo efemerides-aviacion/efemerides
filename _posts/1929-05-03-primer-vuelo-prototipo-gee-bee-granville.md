@@ -38,7 +38,7 @@ image: 1929-05-03-primer-vuelo-prototipo-gee-bee-granville.webp
 
 ## Contexto Histórico
 
-Los Gee Bee nacieron en la red de talleres de East Boston, no en una planta aeronáutica. Bob Granville recordó que el aeropuerto ocupaba una marisma rellenada con ceniza de carbón y reunía operadores, aviones particulares y mecánicos de campo. El negocio de Zantford reparaba motores y estructuras; diseñar una aeronave propia aprovechaba herramientas, piezas, personal y experiencia que ya existían. Fabricar un avión para probar una idea y ofrecerlo al público extendía esa actividad cotidiana.
+La primera aeronave Gee Bee surgió de la red de talleres de East Boston, no de una planta aeronáutica. Bob Granville recordó que el aeropuerto ocupaba una marisma rellenada con ceniza de carbón y reunía operadores, aviones particulares y mecánicos de campo. El negocio de Zantford reparaba motores y estructuras; diseñar una aeronave propia aprovechaba herramientas, piezas, personal y experiencia que ya existían. Fabricar un avión para probar una idea y ofrecerlo al público extendía esa actividad cotidiana.
 
 ### Entorno social
 
@@ -103,7 +103,7 @@ Bob Granville relató que el prototipo se convirtió después en plataforma para
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-09 06:09:03 CST  
+- **Timestamp de verificación:** 2026-12-09 06:54:34 CST  
 - **Fuentes primarias/institucionales consultadas:** EAA Vintage Aircraft Association, University of Massachusetts Amherst, Aviation Museum of New Hampshire, New England Air Museum  
 - **Fuentes secundarias de contraste:** American Aviation Historical Society, Springfield Museums, U.S. Centennial of Flight Commission, MassLive, Wikimedia Commons, Wikipedia  
 - **Discrepancias resueltas:** Véase la Nota aclaratoria: fecha alternativa del 4 de marzo y variación entre Model E-1 y Model A.  
