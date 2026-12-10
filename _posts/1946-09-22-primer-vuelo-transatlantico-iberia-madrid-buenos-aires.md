@@ -30,7 +30,7 @@ image: 1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp
 - **Fecha del despegue inaugural:** 22 de septiembre de 1946.
 - **Origen y destino:** Aeropuerto de Madrid-Barajas (España) → Aeródromo de Morón, provincia de Buenos Aires (Argentina).
 - **Aeronave:** cuatrimotor Douglas DC-4, matrícula EC-DAB (número de construcción 42934).
-- **Pilotos al mando del vuelo del 22 de septiembre:** comandantes José María Ansaldo Vejarano, Teodosio Pombo y Fernando Martínez Gallardo.
+- **Pilotos al mando del vuelo del 22 de septiembre:** comandantes <a href="https://www.efemeridesdeaviacion.com/nacimiento/1899/03/25/jose-maria-ansaldo-vejarano.html" style="color: #315fea; text-decoration: none;">José María Ansaldo Vejarano</a>, Teodosio Pombo y Fernando Martínez Gallardo.
 - **Tripulación técnica:** navegante Indalecio Rego, radiotelegrafista Segundo Hernández y mecánico Alejandro Aragón.
 - **Primer vuelo comercial regular:** 15 de octubre de 1946, línea 1215, al mando de José María Ansaldo y Fernando Rein Loring.
 - **Tripulación de cabina de pasaje:** Marichu Ruiz de Gámiz, Pilar Macías, María José Ugarte y Ana Marsans (primeras auxiliares de vuelo de la compañía).
