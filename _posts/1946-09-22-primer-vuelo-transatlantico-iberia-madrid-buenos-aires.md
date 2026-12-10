@@ -6,7 +6,7 @@ categories: [evento]
 author: Enrique Pomares
 pais: España
 operator: Iberia, Líneas Aéreas de España
-excerpt: "El 22 de septiembre de 1946, un Douglas DC-4 de Iberia despegó del aeropuerto de Madrid-Barajas rumbo a Buenos Aires: el primer vuelo comercial trasatlántico de una aerolínea europea tras la Segunda Guerra Mundial. Tras 36 horas de viaje y escalas en Villa Cisneros, Natal y Río de Janeiro, abrió el puente aéreo con Sudamérica."
+excerpt: "El 22 de septiembre de 1946, un Douglas DC-4 de Iberia partió de Madrid hacia Buenos Aires en una expedición inaugural sin pasajeros de pago. La línea 1215, ya como servicio comercial regular, comenzó el 15 de octubre; su primer vuelo estuvo a cargo de José María Ansaldo y Fernando Rein Loring."
 image: 1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp
 ---
 
@@ -19,8 +19,8 @@ image: 1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 22 de septiembre de 1946, el cuatrimotor Douglas DC-4 de Iberia despegó del aeropuerto de Madrid-Barajas con destino al aeródromo de Morón, en Buenos Aires. Se trataba del primer vuelo comercial trasatlántico operado por una aerolínea europea tras la Segunda Guerra Mundial. La travesía cubrió más de diez mil kilómetros en 36 horas totales de viaje, con escalas en Villa Cisneros (Sáhara Español), Natal y Río de Janeiro (Brasil), antes de alcanzar la capital argentina.</p>
-<p>El servicio inaugural, al mando de los comandantes José María Ansaldo y Fernando Rein Loring junto con su tripulación técnica, supuso además el estreno de las cuatro primeras azafatas de la aviación comercial española y sentó las bases del enlace aéreo regular entre España y Sudamérica.</p>
+<p>El 22 de septiembre de 1946, el DC-4 de Iberia partió de Madrid hacia Buenos Aires en una expedición inaugural sin pasajeros de pago. Tras escalas en Villa Cisneros, Natal y Río de Janeiro, llegó a Morón el día 25. El viaje duró 36 horas y abrió la ruta trasatlántica de la compañía.</p>
+<p>La expedición estuvo al mando de los comandantes José María Ansaldo, Teodosio Pombo y Fernando Martínez Gallardo, con el navegante, el radiotelegrafista y el mecánico de a bordo. También viajaron las cuatro primeras azafatas de Iberia. El primer vuelo comercial regular, línea 1215, partió el 15 de octubre con Ansaldo y Fernando Rein Loring al mando.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -30,7 +30,9 @@ image: 1946-09-22-primer-vuelo-transatlantico-iberia-madrid-buenos-aires.webp
 - **Fecha del despegue inaugural:** 22 de septiembre de 1946.
 - **Origen y destino:** Aeropuerto de Madrid-Barajas (España) → Aeródromo de Morón, provincia de Buenos Aires (Argentina).
 - **Aeronave:** cuatrimotor Douglas DC-4, matrícula EC-DAB (número de construcción 42934).
-- **Pilotos al mando:** Comandante José María Ansaldo Vejarano y Comandante Fernando Rein Loring.
+- **Pilotos al mando del vuelo del 22 de septiembre:** comandantes José María Ansaldo Vejarano, Teodosio Pombo y Fernando Martínez Gallardo.
+- **Tripulación técnica:** navegante Indalecio Rego, radiotelegrafista Segundo Hernández y mecánico Alejandro Aragón.
+- **Primer vuelo comercial regular:** 15 de octubre de 1946, línea 1215, al mando de José María Ansaldo y Fernando Rein Loring.
 - **Tripulación de cabina de pasaje:** Marichu Ruiz de Gámiz, Pilar Macías, María José Ugarte y Ana Marsans (primeras auxiliares de vuelo de la compañía).
 - **Itinerario inaugural:** Madrid-Barajas → Villa Cisneros (Sáhara Español) → Natal (Brasil) → Río de Janeiro (Brasil) → Buenos Aires-Morón.
 - **Duración total y tarifa inicial:** unas 36 horas de viaje total (29 horas de vuelo efectivo y pernocte en ruta); billete de ida fijado en 7.250 pesetas.
@@ -63,9 +65,9 @@ La travesía de septiembre de 1946 introdujo en España la profesión de azafata
 - **12 de julio de 1932:** el piloto <a href="https://www.efemeridesdeaviacion.com/evento/1932/07/12/fernando-rein-loring-vuelo-madrid-manila.html" style="color: #315fea; text-decoration: none;">Fernando Rein Loring completa su raid individual de Madrid a Manila</a>, antecedente de los vuelos españoles de gran distancia.
 - **Enero de 1945:** la compañía firma en Estados Unidos la compra de cuatro cuatrimotores Douglas DC-4 destinados a las rutas transoceánicas.
 - **Julio de 1946:** aterriza en Barajas el primer DC-4 de la serie, matriculado inicialmente EC-DAB (posteriormente rematriculado EC-ACD).
-- **22 de septiembre de 1946:** despega de Madrid el vuelo inaugural hacia Sudamérica bajo el mando de Ansaldo y Rein Loring, con pasaje oficial, técnicos de vuelo y el nuevo cuerpo de auxiliares de cabina.
-- **22–24 de septiembre de 1946:** el aparato realiza escala y pernocte en Villa Cisneros, cruza el Atlántico Sur hasta Natal, prosigue a Río de Janeiro y aterriza en Morón (Buenos Aires) tras 36 horas de itinerario total.
-- **15 de octubre de 1946:** entra en vigor el calendario comercial regular de pasaje y correo con frecuencia decenal (línea 1215), incorporando la escala de Montevideo antes de rendir viaje en la capital argentina.
+- **22 de septiembre de 1946:** despega de Madrid la expedición inaugural sin pasajeros de pago, con técnicos de vuelo y las cuatro primeras azafatas.
+- **22–25 de septiembre de 1946:** el aparato realiza escala y pernocte en Villa Cisneros, cruza el Atlántico Sur hasta Natal, prosigue a Río de Janeiro y aterriza en Morón (Buenos Aires) tras 36 horas de viaje.
+- **15 de octubre de 1946:** comienza el servicio regular de pasaje y correo, línea 1215, con frecuencia decenal e incorporación de la escala de Montevideo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -97,7 +99,7 @@ Desde aquel viaje inaugural de septiembre de 1946 con escala atlántica en Natal
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> las fuentes distinguen entre el vuelo inaugural e institucional del 22 de septiembre de 1946 —operado por el Douglas DC-4 EC-DAB con la tripulación completa y las cuatro primeras azafatas— y la apertura del calendario de servicios regulares abiertos al público el 15 de octubre de 1946 bajo el número de línea 1215. Asimismo, mientras el vuelo del 22 de septiembre hizo escalas en Villa Cisneros, Natal y Río de Janeiro antes de aterrizar en Morón, el servicio regular incorporó desde octubre una cuarta parada intermedia en Montevideo.</p>
+  <p><strong>Nota aclaratoria:</strong> las fuentes distinguen entre la expedición inaugural del 22 de septiembre de 1946 —sin pasajeros de pago, al mando de Ansaldo, Teodosio Pombo y Fernando Martínez Gallardo— y el primer vuelo comercial regular de la línea 1215, el 15 de octubre, pilotado por Ansaldo y Fernando Rein Loring. La expedición de septiembre hizo escalas en Villa Cisneros, Natal y Río de Janeiro antes de llegar a Morón; el servicio regular añadió la parada en Montevideo.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
