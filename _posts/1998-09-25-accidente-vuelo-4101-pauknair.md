@@ -51,7 +51,7 @@ La conexión aérea regular entre la península y Melilla dependía de aproximac
 
 ### Entorno tecnológico
 
-El BAe 146-100 EC-GEO contaba con navegación GPS y GPWS. Los registros de vuelo mostraron que el GPWS funcionó y emitió sus avisos; las pruebas en simulador indicaron que la aeronave conservaba potencia suficiente para apartarse del terreno con una reacción adecuada. La investigación también señaló que el piloto automático permaneció conectado hasta el impacto y que la maniobra manual de escape ofrecía una capacidad de ascenso más rápida que la respuesta adoptada.
+El <a href="https://www.efemeridesdeaviacion.com/evento/1981/09/03/primer-vuelo-prototipo-bae-146.html" style="color: #315fea; text-decoration: none;">prototipo BAe 146-100 voló por primera vez el 3 de septiembre de 1981</a>. El EC-GEO contaba con navegación GPS y GPWS. Los registros de vuelo mostraron que el GPWS funcionó y emitió sus avisos; las pruebas en simulador indicaron que la aeronave conservaba potencia suficiente para apartarse del terreno con una reacción adecuada. La investigación también señaló que el piloto automático permaneció conectado hasta el impacto y que la maniobra manual de escape ofrecía una capacidad de ascenso más rápida que la respuesta adoptada.
 
 ### Entorno cultural
 
