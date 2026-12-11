@@ -33,7 +33,7 @@ image: 1959-01-25-primer-vuelo-transcontinental-jet-b707-aa.webp
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Contexto Histórico
-El Boeing 707 revolucionó el transporte aéreo en Estados Unidos, reduciendo a la mitad los tiempos de vuelo respecto a los aviones de pistón como el DC‑7.
+El <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">Boeing 707</a> revolucionó el transporte aéreo en Estados Unidos, reduciendo a la mitad los tiempos de vuelo respecto a los aviones de pistón como el DC‑7.
 
 ### Entorno social
 El vuelo inaugural fue presenciado por 25.000 personas en LAX y celebrado como un hito nacional.

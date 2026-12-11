@@ -61,7 +61,7 @@ El impacto mediático del desastre afectó la confianza en la tecnología a reac
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Consecuencias e Impacto
-El accidente llevó a la suspensión del Comet, revisiones de diseño y procedimientos de certificación que influyeron directamente en aeronaves posteriores como el Boeing 707 y el Douglas DC-8. El énfasis en pruebas de fatiga y en geometrías que evitan concentraciones de esfuerzos se integró al estándar industrial.
+El accidente llevó a la suspensión del Comet, revisiones de diseño y procedimientos de certificación que influyeron directamente en aeronaves posteriores como el <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">Boeing 707</a> y el Douglas DC-8. El énfasis en pruebas de fatiga y en geometrías que evitan concentraciones de esfuerzos se integró al estándar industrial.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 

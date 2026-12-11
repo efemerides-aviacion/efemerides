@@ -42,7 +42,7 @@ image: 1954-07-15-primer-vuelo-boeing-367-80-dash80.webp
 - **Peso vacío:** 92.100 libras (aprox. 41.775,9 kg)
 - **Peso cargado de prueba:** 190.000 libras (aprox. 86.182,6 kg)
 - **Propulsión:** 4 turborreactores Pratt & Whitney Turbo Wasp JT3C
-- **Destino histórico del diseño:** base común para el KC-135 Stratotanker y el Boeing 707
+- **Destino histórico del diseño:** base común para el KC-135 Stratotanker y el <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">Boeing 707</a>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
