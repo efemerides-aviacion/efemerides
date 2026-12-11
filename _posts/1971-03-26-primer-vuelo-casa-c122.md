@@ -30,7 +30,7 @@ image: 1971-03-26-primer-vuelo-casa-c122.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Contexto Histórico
 
-A finales de los años 60, la Fuerza Aérea Española operaba una flota de transporte táctico obsoleta, compuesta por veteranos Douglas C-47 (el mítico «Dakota») y Junkers Ju 52, cuya capacidad y eficiencia resultaban ya insuficientes para las necesidades de una aviación militar moderna. La industria nacional, representada por Construcciones Aeronáuticas S.A. (CASA), asumió el reto de diseñar un avión de transporte ligero que pudiera reemplazar a esos modelos y, al mismo tiempo, abrirse paso en el mercado civil.
+A finales de los años 60, la Fuerza Aérea Española operaba una flota de transporte táctico obsoleta, compuesta por veteranos Douglas C-47 (el mítico «Dakota») y <a href="https://www.efemeridesdeaviacion.com/evento/1932/03/07/primer-vuelo-junkers-ju-52-trimotor.html" style="color: #315fea; text-decoration: none;">Junkers Ju 52</a>, cuya capacidad y eficiencia resultaban ya insuficientes para las necesidades de una aviación militar moderna. La industria nacional, representada por Construcciones Aeronáuticas S.A. (CASA), asumió el reto de diseñar un avión de transporte ligero que pudiera reemplazar a esos modelos y, al mismo tiempo, abrirse paso en el mercado civil.
 
 ### Entorno social
 España vivía en aquella época una apertura económica gradual, con el turismo y la industrialización en auge. La aviación comercial comenzaba a expandirse, y existía una demanda latente de aeronaves capaces de operar en pistas cortas o sin pavimentar, tanto en la Península como en los territorios africanos. El desarrollo de un avión de diseño y fabricación propios se percibía como un símbolo de modernización tecnológica.
@@ -88,7 +88,7 @@ El primer vuelo de 1971 marcó el inicio de una historia de éxito que trasciend
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-06 13:53:59 CST
+- **Timestamp de verificación:** 2026-12-11 09:57:24 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/ES), Defensa.com, Historia y Tecnología, Aviastar.org, HandWiki, AirHistory.net, Airplane‑Pictures.net, AerialVisuals, Volavi.co, J‑Models, SKYbrary, AMILARG, C‑212 Ala‑37  
 - **Discrepancias resueltas:** No se identificaron discrepancias; todas las fuentes coinciden en la fecha (26 de marzo de 1971), la matrícula del prototipo (XT.12-1) y el lugar (Getafe).  
 - **Nivel de confianza:** Alto  

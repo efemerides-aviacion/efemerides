@@ -77,7 +77,7 @@ El Ju 52/3m convirtió a Deutsche Luft Hansa en una de las redes más tupidas de
 
 ## Legado
 
-La carrera del tipo se prolongó tres décadas después de la guerra. Los CASA 352 españoles, con motores nacionales, siguieron volando hasta 1975; la Fuerza Aérea suiza los retiró en 1981, y desde entonces los Ju 52 de la operadora Ju-Air trasladaron pasajeros en vuelos históricos hasta el accidente de 2018, en el que murieron veinte personas y que puso fin a esos servicios. Quedan ejemplares en museos: el D-AZAW en el Deutsches Technikmuseum de Berlín, un CASA 352L en el centro Udvar-Hazy del Smithsonian y otro en el Museo de la RAF en Cosford. La estampa del Tante Ju sigue siendo el atajo visual con que se ilustra la aviación civil de entreguerras.
+La carrera del tipo se prolongó tres décadas después de la guerra. Los <a href="https://www.efemeridesdeaviacion.com/evento/1971/03/26/primer-vuelo-casa-c122.html" style="color: #315fea; text-decoration: none;">CASA 352 españoles</a>, con motores nacionales, siguieron volando hasta 1975; la Fuerza Aérea suiza los retiró en 1981, y desde entonces los Ju 52 de la operadora Ju-Air trasladaron pasajeros en vuelos históricos hasta el accidente de 2018, en el que murieron veinte personas y que puso fin a esos servicios. Quedan ejemplares en museos: el D-AZAW en el Deutsches Technikmuseum de Berlín, un CASA 352L en el centro Udvar-Hazy del Smithsonian y otro en el Museo de la RAF en Cosford. La estampa del Tante Ju sigue siendo el atajo visual con que se ilustra la aviación civil de entreguerras.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -103,7 +103,7 @@ La carrera del tipo se prolongó tres décadas después de la guerra. Los CASA 3
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-11 08:35:52 CST
+- **Timestamp de verificación:** 2026-12-11 09:57:24 CST
 - **Fuentes primarias/institucionales consultadas:** ju52archiv (cronología del tipo); Smithsonian National Air and Space Museum; Lufthansa Group (hoja de datos del D-AQUI); Wikimedia Commons (ficha de la imagen)
 - **Fuentes secundarias de contraste:** Wikipedia (EN y DE); MiGFlug (producción y campañas); All Aero (cifras de producción y licencias)
 - **Discrepancias resueltas:** el 7 de marzo de 1932 es la fecha del primer vuelo trimotor; el 13 de octubre y el 3 de septiembre de 1930 designan el monomotor. Producción total: 4.845 (4.835 en otra fuente). El puente aéreo de 1936 oscila entre 14.000 y más de 20.000 hombres. El piloto del primer vuelo trimotor no consta.

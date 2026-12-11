@@ -63,7 +63,7 @@ La historia de Iberia en sus primeros años estuvo marcada por un rápido despeg
 - **14 de diciembre de 1927 (12:30):** El rey Alfonso XIII preside la inauguración oficial del servicio regular en el Aeropuerto de Carabanchel (Madrid), embarcando en la aeronave matrícula `M-CBBB` con rumbo a la Ciudad Condal.
 - **19 de abril de 1928:** Un Rohrbach Ro VIII Roland de Iberia (matrícula `M-CCCC`) realiza un aterrizaje forzoso en la provincia de Teruel debido a una densa niebla, lo que resulta en daños severos y la primera baja de la aerolínea.
 - **29 de mayo de 1929:** Por orden del directorio militar, Iberia cesa formalmente sus operaciones independientes y se fusiona en el monopolio estatal CLASSA, aunque el nombre de la compañía permanece legalmente registrado.
-- **1937:** En plena Guerra Civil, la compañía vuelve a reactivarse bajo las directrices del bando nacional, recuperando su marca histórica e incorporando aviones Junkers Ju 52 de transporte.
+- **1937:** En plena Guerra Civil, la compañía vuelve a reactivarse bajo las directrices del bando nacional, recuperando su marca histórica e incorporando <a href="https://www.efemeridesdeaviacion.com/evento/1932/03/07/primer-vuelo-junkers-ju-52-trimotor.html" style="color: #315fea; text-decoration: none;">aviones Junkers Ju 52 de transporte</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -109,7 +109,7 @@ A casi un siglo de su fundación, Iberia se erige como un patrimonio vivo de la 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 15:52:22 CST  
+- **Timestamp de verificación:** 2026-12-11 09:57:24 CST
 - **Fuentes primarias/institucionales consultadas:** archivos notariales de Iberia S.A. (1927), prensa del Grupo Iberia, catálogo filatélico de Correos de España, European Airlines
 - **Discrepancias resueltas:** el primer vuelo regular despegó de Carabanchel (no de Getafe) y el comercial de El Prat; capital: 76% Echevarrieta, 24% Deutsche Luft Hansa.
 - **Nivel de confianza:** Alto
