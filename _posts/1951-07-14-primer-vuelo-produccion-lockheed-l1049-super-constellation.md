@@ -79,7 +79,7 @@ El vuelo inaugural del primer ejemplar de producción tuvo consecuencias inmedia
 - **Inicio real de la producción del L-1049:** N6201C demostró que el programa había superado la etapa puramente experimental.
 - **Refuerzo de la posición de Lockheed:** el fabricante pudo ofrecer una respuesta concreta frente al avance de otros grandes cuatrimotores comerciales de pistón.
 - **Mayor capacidad para las aerolíneas:** el nuevo fuselaje y la configuración mejorada prometían más plazas y menores costos por asiento.
-- **Puente tecnológico antes del reactor:** el L-1049 extendió la vida competitiva de los grandes aviones de pistón en un mercado que pronto sería desafiado por la aviación a reacción.
+- **Puente tecnológico antes del reactor:** el L-1049 extendió la vida competitiva de los grandes aviones de pistón en un mercado que pronto sería desafiado por el <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">Boeing 707</a> y la aviación a reacción.
 - **Base para nuevas variantes:** el éxito estructural del primer modelo permitió desarrollar rápidamente versiones C, D, E, G y H, además de derivados militares C-121.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">

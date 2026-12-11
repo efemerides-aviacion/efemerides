@@ -69,7 +69,7 @@ Trippe fue un visionario que supo leer la demanda del público. Su apuesta por l
 - **1939:** Pan Am inaugura el primer servicio regular transatlántico con el «Yankee Clipper» 
 - **1945:** Crea la clase turista, abaratando los viajes aéreos 
 - **1946:** Funda InterContinental Hotels para alojar a los pasajeros de Pan Am 
-- **1955:** Pan Am se convierte en la primera aerolínea en pedir jets comerciales (Boeing 707) 
+- **1955:** Pan Am se convierte en la primera aerolínea en pedir jets comerciales (<a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">Boeing 707</a>) 
 - **1958:** Primer vuelo de un jet de Pan Am (Nueva York-París) 
 - **1965:** Trippe pide a Boeing un avión más grande que el 707; nace el 747 
 - **1966:** Pan Am encarga 25 Boeing 747, siendo el cliente de lanzamiento 
