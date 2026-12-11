@@ -42,7 +42,7 @@ image: 1972-10-01-singapore-airlines-inicia-operaciones-independientes.webp
 
 ## Contexto Histórico
 
-Singapore Airlines surgió de una genealogía empresarial más extensa, pero no debe confundirse con toda ella. Malayan Airways había sido constituida en 1937 y comenzó sus vuelos comerciales en 1947. Tras cambios políticos y societarios pasó a llamarse Malaysian Airways y, después de la independencia de Singapur, Malaysia-Singapore Airlines. Esta última pertenecía mayoritariamente y en partes iguales a los gobiernos de Malasia y Singapur.
+Singapore Airlines surgió de una genealogía empresarial más extensa, pero no debe confundirse con toda ella. <a href="https://www.efemeridesdeaviacion.com/fundacion/1937/10/12/fundacion-malayan-airways.html" style="color: #315fea; text-decoration: none;">Malayan Airways había sido constituida en 1937</a> y comenzó sus vuelos comerciales en 1947. Tras cambios políticos y societarios pasó a llamarse Malaysian Airways y, después de la independencia de Singapur, Malaysia-Singapore Airlines. Esta última pertenecía mayoritariamente y en partes iguales a los gobiernos de Malasia y Singapur.
 
 A comienzos de la década de 1970, ambos gobiernos defendían estrategias incompatibles. Malasia necesitaba una aerolínea que atendiera sus rutas interiores; Singapur pretendía desarrollar una compañía internacional comercialmente competitiva. En enero de 1971 anunciaron la separación de MSA. El reparto entregó a Malaysian Airline System las rutas domésticas malasias, mientras la futura SIA recibió los Boeing, la sede, instalaciones de mantenimiento, el sistema de reservas y la mayor parte de las oficinas y rutas internacionales.
 
@@ -62,7 +62,7 @@ El nombre y la identidad visual resolvieron un problema político y comercial. L
 
 ## Desarrollo Cronológico
 
-- **21 de octubre de 1937:** se constituye Malayan Airways Limited, antecedente empresarial de la futura MSA.
+- **12 de octubre de 1937:** se constituye Malayan Airways Limited, antecedente empresarial de la futura MSA.
 - **1 de mayo de 1947:** Malayan Airways realiza su primer servicio comercial desde Singapur hacia Kuala Lumpur, Ipoh y Penang.
 - **1963:** tras la creación de la Federación de Malasia, la compañía pasa a llamarse Malaysian Airways.
 - **1966:** adopta el nombre Malaysia-Singapore Airlines después de la independencia de Singapur.
@@ -117,8 +117,8 @@ Su punto de partida —diez aviones frente a 22 destinos en 18 países— revela
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-25 11:22:16 CST  
-- **Fuentes primarias/institucionales consultadas:** National Library Board Singapore (Singapore Infopedia y BiblioAsia); Singapore Airlines (historia corporativa y resultados FY2024/25); Wikimedia Commons y registro VRT de la licencia de Daniel Tanner.  
-- **Discrepancias resueltas:** Se distingue la incorporación legal del 28 de enero de 1972 del inicio de operaciones del 1 de octubre; ante la diferencia entre fichas de la National Library Board que sitúan el cambio de nombre el 27 o el 30 de junio, se consigna únicamente junio de 1972; se adopta la escala inicial de diez aeronaves, 22 destinos y 18 países publicada por Singapore Airlines.  
+- **Timestamp de verificación:** 2026-12-11 11:47:43 CST
+- **Fuentes primarias/institucionales consultadas:** National Library Board de Singapur; Singapore Airlines (historia corporativa y resultados FY2024/25); Wikimedia Commons (registro VRT de la licencia).
+- **Discrepancias resueltas:** Se distingue la incorporación legal del 28 de enero de 1972 del inicio de operaciones del 1 de octubre; el cambio de nombre se consigna en junio de 1972, sin día, porque la NLB duda entre el 27 y el 30; la escala inicial se toma de Singapore Airlines; y la constitución de Malayan Airways se fija el 12 de octubre de 1937, no el 21 que da la NLB, para alinearla con el alta de esa fecha.
 - **Nivel de confianza:** Alto  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
