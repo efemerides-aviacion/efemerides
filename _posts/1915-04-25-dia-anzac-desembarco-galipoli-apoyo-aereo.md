@@ -78,7 +78,7 @@ En Australia y Nueva Zelanda el efecto fue ante todo cívico. El Gobierno austra
 
 ## Legado
 
-El Día ANZAC conserva el repertorio que cuajó en los años treinta: el servicio del alba, la marcha, los dos minutos de silencio y las ofrendas florales. El Australian War Memorial, en Canberra, lo conmemora cada año desde 1942 y, desde los años ochenta, miles de australianos y neozelandeses viajan a la ensenada turca, reconocida oficialmente con el nombre de Anzac Cove en 1985. En 2015, al cumplirse cien años del desembarco, más de 10.000 personas asistieron allí al servicio del alba. El nombre del cuerpo pasó también a la aviación civil: en 1920, dos veteranos australianos registraron <a href="https://www.efemeridesdeaviacion.com/fundacion/1920/11/16/fundacion-qantas-tercera-aerolinea-mas-antigua-en-operacion.html" style="color: #315fea; text-decoration: none;">la aerolínea cuyo acrónimo conservaba, según su primer presidente, un «toque de ANZAC»</a>.
+El Día ANZAC conserva el repertorio que cuajó en los años treinta: el servicio del alba, la marcha, los dos minutos de silencio y las ofrendas florales. El Australian War Memorial, en Canberra, lo conmemora cada año desde 1942 y, desde los años ochenta, miles de australianos y neozelandeses viajan a la ensenada turca, reconocida oficialmente con el nombre de Anzac Cove en 1985. En 2015, al cumplirse cien años del desembarco, más de 10.000 personas asistieron allí al servicio del alba. El nombre del cuerpo pasó también a la aviación civil: en 1920, dos veteranos australianos y un ganadero registraron <a href="https://www.efemeridesdeaviacion.com/fundacion/1920/11/16/fundacion-qantas-tercera-aerolinea-mas-antigua-en-operacion.html" style="color: #315fea; text-decoration: none;">la aerolínea cuyo acrónimo, según su primer presidente, tenía un toque de ANZAC</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #2e7d32, #66bb6a, #fbc02d, #f9a825);">
 
@@ -105,7 +105,7 @@ El Día ANZAC conserva el repertorio que cuajó en los años treinta: el servici
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #2e7d32, #66bb6a, #fbc02d, #f9a825);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-11 06:33:24 CST
+- **Timestamp de verificación:** 2026-12-11 08:09:26 CST
 - **Fuentes primarias/institucionales consultadas:** Australian War Memorial; National Museum of Australia; Department of Veterans' Affairs; Library of Congress.
 - **Fuentes secundarias de contraste:** Aegean Air War; Naval Air History; State Library of New South Wales (imagen).
 - **Discrepancias resueltas:** las muertes neozelandesas de la campaña se cifran en 2.779 según el National Museum of Australia y en 2.721 según otras fuentes; se adopta la primera cifra y la variante se advierte en la nota aclaratoria.
