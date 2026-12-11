@@ -19,7 +19,7 @@ image: 1920-11-16-fundacion-qantas-tercera-aerolinea-mas-antigua-en-operacion.we
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 16 de noviembre de 1920 se constituyó en Queensland la sociedad Queensland and Northern Territory Aerial Services Limited, cuyo acrónimo daría nombre a Qantas. La promovieron dos veteranos del Cuerpo Aéreo Australiano, Paul McGinness y Hudson Fysh, con el ganadero Fergus McMaster como presidente y el mecánico Arthur Baird al frente del mantenimiento. La empresa nació para enlazar por aire las estaciones ganaderas y los ramales ferroviarios del oeste de Queensland, donde las distancias se medían en días de caballo. Con dos biplanos Avro 504K inició vuelos de paseo en 1921 y el primer servicio regular de correo y pasajeros en 1922. Por fecha de constitución es la tercera aerolínea más antigua que sigue volando, tras KLM y la colombiana SCADTA, origen de Avianca.</p>
+<p>El 16 de noviembre de 1920 se constituyó en Queensland la sociedad Queensland and Northern Territory Aerial Services Limited, cuyo acrónimo daría nombre a Qantas. La promovieron dos veteranos del Cuerpo Aéreo Australiano, Paul McGinness y Hudson Fysh, con el ganadero Fergus McMaster como presidente y el mecánico Arthur Baird al frente del mantenimiento. La empresa nació para enlazar por aire las estaciones ganaderas y los ramales ferroviarios del oeste de Queensland, donde las distancias se medían en días de caballo. Con un Avro 504K y un BE2E excedentes de guerra inició vuelos de paseo en 1921 y el primer servicio regular de correo y pasajeros en 1922. Por fecha de constitución es la tercera aerolínea más antigua que sigue volando, tras KLM y la colombiana SCADTA, origen de Avianca.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -31,7 +31,7 @@ image: 1920-11-16-fundacion-qantas-tercera-aerolinea-mas-antigua-en-operacion.we
 - **Ciudad de registro:** Brisbane; la base de operaciones se estableció en Winton, Queensland.
 - **Promotores:** Paul McGinness y Hudson Fysh, aviadores del Cuerpo Aéreo Australiano, y el ganadero Fergus McMaster, primer presidente.
 - **Jefe de mantenimiento:** Arthur Baird, sargento de vuelo en la guerra y primer ingeniero de la empresa.
-- **Capital y flota inicial:** suscripción local de accionistas; dos biplanos Avro 504K con motor Sunbeam Dyak, comprados en Sídney, a los que se sumó un BE2E.
+- **Capital y flota inicial:** suscripción local de accionistas; un Avro 504K con motor Sunbeam Dyak y un BE2E, comprados en Sídney, que formaron la flota de 1921; el encargo inicial de dos 504K se redujo a uno.
 - **Primera sede operativa:** Winton, con traslado a Longreach a comienzos de 1921.
 - **Actividad inicial:** vuelos chárter y de paseo desde 1921; servicio regular de correo y pasajeros desde el 2 de noviembre de 1922, en la ruta Charleville–Cloncurry.
 - **Posición histórica:** tercera aerolínea más antigua del mundo aún en operación por fecha de constitución, tras KLM (1919) y SCADTA (1919).
@@ -40,11 +40,11 @@ image: 1920-11-16-fundacion-qantas-tercera-aerolinea-mas-antigua-en-operacion.we
 
 ## Contexto Histórico
 
-Al terminar la Primera Guerra Mundial, Australia afrontaba el problema de siempre: un continente de siete millones y medio de kilómetros cuadrados con la población concentrada en la costa. El ferrocarril llegaba al interior en ramales aislados y las carreteras eran pistas de tierra que se volvían intransitables con la lluvia. Miles de aviadores formados en la guerra buscaban empleo y vieron en esos vacíos una oportunidad comercial. En Europa, la aviación civil daba sus primeros pasos con compañías que pronto serían rivales de largo recorrido: la <a href="https://www.efemeridesdeaviacion.com/fundacion/1919/10/07/fundacion-klm-aerolinea-mas-antigua-en-operacion.html" style="color: #315fea; text-decoration: none;">fundación de KLM en octubre de 1919</a> y la de la colombiana <a href="https://www.efemeridesdeaviacion.com/fundacion/1919/12/05/fundacion-scadta.html" style="color: #315fea; text-decoration: none;">SCADTA, precursora de Avianca, en diciembre de 1919</a> habían abierto el camino de las aerolíneas con vocación estable.
+Al terminar la Primera Guerra Mundial, Australia afrontaba el problema de siempre: un continente de casi ocho millones de kilómetros cuadrados con la población concentrada en la costa. El ferrocarril llegaba al interior en ramales aislados y las carreteras eran pistas de tierra que se volvían intransitables con la lluvia. Miles de aviadores formados en la guerra buscaban empleo y vieron en esos vacíos una oportunidad comercial. En Europa, la aviación civil daba sus primeros pasos con compañías que pronto serían rivales de largo recorrido: la <a href="https://www.efemeridesdeaviacion.com/fundacion/1919/10/07/fundacion-klm-aerolinea-mas-antigua-en-operacion.html" style="color: #315fea; text-decoration: none;">fundación de KLM en octubre de 1919</a> y la de la colombiana <a href="https://www.efemeridesdeaviacion.com/fundacion/1919/12/05/fundacion-scadta.html" style="color: #315fea; text-decoration: none;">SCADTA, precursora de Avianca, en diciembre de 1919</a> habían abierto el camino de las aerolíneas con vocación estable.
 
 ### Entorno social
 
-McGinness y Fysh se conocieron en el escuadrón n.º 1 del Cuerpo Aéreo Australiano durante la guerra y coincidieron en el regreso a casa, donde oyeron hablar del premio de 10.000 libras ofrecido al primer aparato que volara de Inglaterra a Australia. El recorrido que ambos hicieron por tierra hacia Cloncurry, en 1919, para inspeccionar posibles pistas, les mostró el aislamiento del oeste de Queensland. En junio de 1920 expusieron el proyecto a Fergus McMaster, presidente de la asociación de ganaderos local, que comprendió de inmediato su valor como servicio de comunicación más que como negocio. La compañía se sostuvo con accionistas de la zona, muchos de ellos propietarios rurales que compraban participaciones pequeñas.
+McGinness y Fysh se conocieron en el escuadrón n.º 1 del Cuerpo Aéreo Australiano durante la guerra y coincidieron en el regreso a casa, donde oyeron hablar del premio de 10.000 libras ofrecido al primer aparato que volara de Inglaterra a Australia. El recorrido que ambos hicieron por tierra hacia Cloncurry, en 1919, para inspeccionar posibles pistas, les mostró el aislamiento del oeste de Queensland. En junio de 1920 expusieron el proyecto a Fergus McMaster, presidente de la asociación de ganaderos local, que comprendió de inmediato su valor como servicio de comunicación más que como negocio. La compañía se sostuvo con accionistas de la zona, sobre todo propietarios rurales con participaciones pequeñas.
 
 ### Entorno tecnológico
 
@@ -52,19 +52,19 @@ El Avro 504K, biplano de entrenamiento militar reconvertido, era entonces un apa
 
 ### Entorno cultural
 
-La aviación australiana vivía una fiebre de competiciones y travesías que la prensa seguía como gesta nacional. El vuelo de <a href="https://www.efemeridesdeaviacion.com/evento/1928/06/09/primer-vuelo-transpacifico-usa-australia.html" style="color: #315fea; text-decoration: none;">Charles Kingsford Smith a través del Pacífico en 1928</a> y las travesías en solitario desde Inglaterra alimentaban la idea de que el avión podía vencer la tiranía de la distancia. En ese clima, el nombre elegido sonaba a empresa seria y local: McMaster celebró que el acrónimo tuviera «un toque de ANZAC», la resonancia del Australian and New Zealand Army Corps, el cuerpo expedicionario australiano y neozelandés que había combatido en Galípoli. El correo aéreo se convirtió además en símbolo de progreso para las poblaciones rurales.
+La aviación australiana vivía una fiebre de competiciones y travesías que la prensa seguía como gesta nacional. El vuelo de <a href="https://www.efemeridesdeaviacion.com/evento/1928/06/09/primer-vuelo-transpacifico-usa-australia.html" style="color: #315fea; text-decoration: none;">Charles Kingsford Smith a través del Pacífico en 1928</a> y las travesías en solitario desde Inglaterra alimentaban la idea de que el avión podía vencer la tiranía de la distancia. En ese clima, el nombre elegido sonaba a empresa seria y local: McMaster celebró que el acrónimo tuviera un toque de ANZAC, la resonancia del Australian and New Zealand Army Corps, el <a href="https://www.efemeridesdeaviacion.com/conmemoracion/1915/04/25/dia-anzac-desembarco-galipoli-apoyo-aereo.html" style="color: #315fea; text-decoration: none;">cuerpo expedicionario australiano y neozelandés que había combatido en Galípoli</a>. El correo aéreo se convirtió además en símbolo de progreso para las poblaciones rurales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
 
-- **19 de agosto de 1920:** el contrato de compra de dos Avro 504K en el aeródromo de Mascot, Sídney, se firma todavía a nombre de Western Queensland Auto Aero Service Limited, denominación que la compañía abandona enseguida; el precio de los aparatos y la urgencia por asegurarlos explican que la compra precediera a la constitución formal.
+- **19 de agosto de 1920:** el contrato de compra de dos Avro en el aeródromo de Mascot, Sídney, se firma todavía a nombre de Western Queensland Auto Aero Service Limited, denominación que la compañía abandona enseguida; de los dos aparatos solo uno llegará como 504K, y el precio y la urgencia por asegurarlos explican que la compra precediera a la constitución formal.
 - **16 de noviembre de 1920:** se registran en Brisbane el Memorandum y los Artículos de Asociación de Queensland and Northern Territory Aerial Services Limited, con Fergus McMaster como presidente y base en Winton; los documentos se firman en el Gresham Hotel y la sociedad queda integrada por accionistas de la comarca.
-- **Enero de 1921:** los aviones llegan a Winton volados por Fysh y Baird, tras un recorrido de casi 2.000 kilómetros desde Sídney en siete etapas, con una última jornada en la que se extraviaron; comienzan los vuelos chárter y de paseo sobre la comarca.
+- **Enero de 1921:** los aviones llegan a Winton, el 504K con McGinness a los mandos y el BE2E con Fysh, que llevaba a Baird a bordo, tras un recorrido de casi 2.000 kilómetros desde Sídney en siete etapas, con una última jornada en la que se extraviaron; comienzan los vuelos chárter y de paseo sobre la comarca.
 - **10 de febrero de 1921:** la primera reunión del consejo se celebra en el Winton Club y acuerda trasladar las operaciones a Longreach, más cerca del ferrocarril y con mejores accesos para pasajeros y repuestos; el municipio de Winton subvenciona después la mitad del costo del campo de aterrizaje.
 - **2 de noviembre de 1922:** el pasajero Alexander Kennedy, primer accionista y titular del billete n.º 1, vuela de Longreach a Cloncurry en el primer servicio regular de correo y pasajeros, que enlaza Charleville con Cloncurry.
 - **1926-1928:** Baird construye un D.H.50 en Longreach y la empresa abre escuela de pilotos; en 1928 un avión de Qantas realiza el primer vuelo del servicio de ambulancia aérea con base en Cloncurry.
-- **1934-1935:** Qantas se asocia con Imperial Airways para formar Qantas Empire Airways y en mayo de 1935 inaugura el primer servicio internacional, entre Darwin y Singapur.
+- **1934-1935:** Qantas se asocia con Imperial Airways para formar Qantas Empire Airways; en febrero de 1935 se hace cargo del tramo Darwin–Singapur y el 17 de abril inaugura el primer servicio internacional de pasajeros, entre Brisbane y Singapur.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -91,6 +91,8 @@ Qantas conserva el registro de haber sido fundada en 1920 y de haber operado de 
     <li><a href="https://www.reuters.com/business/aerospace-defense/australian-airline-qantas-turns-100-years-old-2020-11-15/" style="color: #315fea; text-decoration: none;">Reuters — «Australian airline Qantas turns 100 years old» (posición entre KLM y Avianca; registro con dos aviones)</a></li>
     <li><a href="https://www.slq.qld.gov.au/blog/qantas-first-logbook" style="color: #315fea; text-decoration: none;">State Library of Queensland — QANTAS' first logbook (firma de los documentos en el Gresham Hotel de Brisbane)</a></li>
     <li><a href="https://commons.wikimedia.org/wiki/File:StateLibQld_1_104684_QANTAS_aircraft,_the_Armstrong_Whitworth_FK8,_ca._1922.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — ficha de la fotografía del Armstrong Whitworth F.K.8 G-AUDE (John Oxley Library, State Library of Queensland)</a></li>
+    <li><a href="https://news.qantas.com/media-releases/2015/qantas-celebrates-80-years-of-international-services" style="color: #315fea; text-decoration: none;">Qantas Newsroom — «Qantas celebrates 80 years of international services» (primer servicio internacional de pasajeros el 17 de abril de 1935; ruta Canguro de 1947; primer Boeing 707 en 1959; flota compuesta solo por 747 a finales de los setenta)</a></li>
+    <li><a href="https://www.dcceew.gov.au/parks-heritage/heritage/places/national/qantas-hangar" style="color: #315fea; text-decoration: none;">Australian Government, DCCEEW — QANTAS Hangar, Longreach, National Heritage List (inscripción del 2 de mayo de 2009; hangar de 1922; primer servicio regular de 1922)</a></li>
   </ul>
 </div>
 
@@ -104,9 +106,9 @@ Qantas conserva el registro de haber sido fundada en 1920 y de haber operado de 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-12 08:33:26 CST
-- **Fuentes primarias/institucionales consultadas:** Queensland State Archives (ITM1139492 y blog institucional); Qantas (historia y logotipos); State Library of Queensland; Wikimedia Commons (ficha de la imagen)
+- **Timestamp de verificación:** 2026-12-11 07:45:20 CST
+- **Fuentes primarias/institucionales consultadas:** Queensland State Archives (ITM1139492 y blog institucional); Qantas (historia, logotipos y Newsroom); DCCEEW (National Heritage List); State Library of Queensland; Wikimedia Commons (ficha de la imagen)
 - **Fuentes secundarias de contraste:** Reuters
-- **Discrepancias resueltas:** la sociedad se registró como QANTAS el 16 de noviembre de 1920, tras una denominación anterior breve (Western Queensland Auto Aero Services); el nombre corporativo cambió en 1934 y 1967; se distinguen constitución, inicio de operaciones y primer servicio regular.
+- **Discrepancias resueltas:** el encargo de dos Avro 504K quedó en uno, con un BE2E como segundo avión de 1921; Qantas fecha el primer servicio internacional de pasajeros el 17 de abril de 1935, entre Brisbane y Singapur, mientras los Queensland State Archives dan mayo de 1935 y ruta Darwin–Singapur; el primer servicio regular consta el 2 de noviembre de 1922; la frase de McMaster sobre el acrónimo se redacta sin comillas por variar entre fuentes.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
