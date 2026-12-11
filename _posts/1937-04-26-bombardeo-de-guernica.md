@@ -61,7 +61,7 @@ El día del bombardeo era lunes, día de mercado, lo que aumentó la presencia d
 
 - **31 de marzo de 1937:** Bombardeo de Durango por la Legión Cóndor (250 víctimas), considerado un antecedente directo de Guernica.
 - **26 de abril de 1937, 16:20 horas:** Un avión alemán Dornier Do 17 (un bombardero rápido) sobrevuela Guernica lanzando bombas ligeras de 50 kg. Es la señal para la población civil.
-- **16:30 horas:** Comienza el ataque principal. Una primera oleada de bombarderos alemanes Heinkel He 111 y Junkers Ju 52 lanza bombas explosivas sobre el centro de la villa.
+- **16:30 horas:** Comienza el ataque principal. Una primera oleada de bombarderos alemanes Heinkel He 111 y <a href="https://www.efemeridesdeaviacion.com/evento/1932/03/07/primer-vuelo-junkers-ju-52-trimotor.html" style="color: #315fea; text-decoration: none;">Junkers Ju 52</a> lanza bombas explosivas sobre el centro de la villa.
 - **17:00 horas:** Segunda oleada. Se intensifica el lanzamiento de bombas incendiarias de 1 kg y proyectiles de aluminio termita, que inician un incendio de difícil extinción.
 - **18:00 horas:** Tercera oleada. Aviones italianos Savoia-Marchetti S-79 bombardean los alrededores del puente de Renteria, buscando cortar las vías de escape hacia el norte.
 - **19:00 horas:** Última oleada. Cazas y aviones de asalto (Heinkel He 51, Fiat CR-32) ametrallan a los civiles que huyen por las carreteras y campos.
@@ -140,7 +140,7 @@ El bombardeo de Guernica es recordado como un anticipo de los horrores que la av
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 18:29:43 CST
+- **Timestamp de verificación:** 2026-12-11 09:43:30 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (ES), Anne Frank Stichting, Fundación Museo de la Paz de Gernika, Ministerio de Cultura de España, WW2 Database, ACAMI
 - **Discrepancias resueltas:** Las fuentes coinciden en la fecha (26 de abril de 1937) y el horario aproximado (16:20-19:40). El número de víctimas varía: el informe del Gobierno de Euzkadi cifró 1.654 muertos; investigaciones posteriores reducen la cifra a varios centenares. La mayoría de los historiadores actuales coinciden en que hubo centenares de víctimas civiles, aunque la cifra exacta sigue siendo debatida.
 - **Nivel de confianza:** Alto

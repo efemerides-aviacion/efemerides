@@ -144,7 +144,7 @@ El Junkers F-13 sentó las bases de la aviación comercial moderna:
 
 El Junkers F-13 constituye un referente temprano del avión de línea moderno. Su concepción integró desde el origen comodidad, seguridad y eficiencia para el servicio de pasajeros.
 
-Aunque solo se construyeron 332 unidades, su influencia fue inmensa. Hugo Junkers, que había comenzado su carrera construyendo calderas y radiadores, demostró que el futuro de la aviación estaba en el metal. El F-13 fue el primero de una larga línea de aviones Junkers que incluiría el famoso Ju 52 "Tante Ju" y el Ju 87 "Stuka".
+Aunque solo se construyeron 332 unidades, su influencia fue inmensa. Hugo Junkers, que había comenzado su carrera construyendo calderas y radiadores, demostró que el futuro de la aviación estaba en el metal. El F-13 fue el primero de una larga línea de aviones Junkers que incluiría <a href="https://www.efemeridesdeaviacion.com/evento/1932/03/07/primer-vuelo-junkers-ju-52-trimotor.html" style="color: #315fea; text-decoration: none;">el famoso Ju 52 "Tante Ju"</a> y el Ju 87 "Stuka".
 
 El F-13 allanó el camino para la aviación comercial moderna, y su legado perdura en cada avión de pasajeros que surca los cielos. Su ala cantilever y su cabina cerrada anticiparon soluciones que la industria adoptó durante décadas.
 
@@ -177,7 +177,7 @@ En 2021, un equipo de entusiastas completó una réplica aeronavegable del Junke
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-03 14:08:15 CST
+- **Timestamp de verificación:** 2026-12-11 09:43:30 CST
 - **Fuentes primarias/institucionales consultadas:** This Day in Aviation, Junkers, Fly News, Smithsonian National Postal Museum, Deutsches Museum, PBS, Wikipedia (Archivado)
 - **Discrepancias resueltas:** El número de producción total varía entre 322 y 332 según las fuentes; se ha adoptado la cifra de 332 de This Day in Aviation. El nombre del primer prototipo era "Herta" (no "Annelise"), según la misma fuente. Se ha corregido en consecuencia.
 - **Nivel de confianza:** Alto
