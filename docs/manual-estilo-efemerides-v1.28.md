@@ -1,7 +1,8 @@
 # Manual de Estilo de Efemérides
-> Edición consolidada: 2026-11-20  
-> Versión: v1.27  
-> Erratas: 2026-11-20, la cifra del censo (§ 38) distingue los 759 posts del corpus de los 760 `.md` de `_posts/`
+> Edición consolidada: 2026-12-12  
+> Versión: v1.28  
+> Erratas: 2026-11-20, la cifra del censo (§ 38) distingue los 759 posts del corpus de los 760 `.md` de `_posts/`  
+> Novedad de la v1.28 (2026-12-12): el ámbito de la regla de unicidad de URL se limita a los enlaces cruzados entre efemérides; la acreditación de la fuente en el `<figcaption>` y su presencia en `## Referencias Verificadas` no es duplicación (§ 6.3 y § 6.4). Sin efecto retroactivo. En paralelo: Instrucciones de Formato v2.28, Plantilla Maestra v2.30 e Instrucciones de Procesar v2.21.
 
 ---
 
@@ -378,7 +379,10 @@ Usar HTML inline:
 - no archivos `.md` como enlaces públicos.
 
 ### 6.3 Enlaces cruzados internos
-- evitar repetir la misma URL;
+La regla de unicidad rige para los enlaces cruzados, los que apuntan a otra efeméride del proyecto;
+no se extiende a la coincidencia entre la fuente acreditada en el pie de foto y la consignada en la
+lista de referencias (§ 6.4).
+- evitar repetir la misma URL de otra efeméride;
 - pueden utilizarse varios enlaces cruzados distintos y pertinentes;
 - mejor en `## Desarrollo Cronológico`;
 - nunca enlazar una efeméride consigo misma;
@@ -409,7 +413,14 @@ documentales se reservan a `## Referencias Verificadas` y al `<figcaption>` que
 acredita la fuente de la imagen. En el cuerpo narrativo solo se admiten enlaces
 internos a otras efemérides del proyecto y, excepcionalmente, un enlace externo
 cuando el destino sea el objeto mismo del relato (página oficial del aparato,
-del organismo o de la norma citada) y no una fuente de contraste. Decisión del
+del organismo o de la norma citada) y no una fuente de contraste.
+
+**Acreditación de la fuente de la imagen.** El `<figcaption>` y `## Referencias Verificadas`
+cumplen funciones distintas y ambas son obligatorias: el pie acredita la procedencia de la imagen
+ante quien la contempla y la lista reúne las fuentes del post. Que la misma fuente aparezca en los
+dos **no es un enlace cruzado repetido** ni infringe la unicidad de § 6.3. Lo que se evita es la
+duplicación dentro de un mismo compartimento: la misma URL no se repite entre dos entradas de
+`## Referencias Verificadas` ni entre dos enlaces del mismo pie. Decisión del
 editor del 23-09-2026, que recoge la observación del 22-09 sobre enlaces a
 Museum of Flying y NASM insertos en prosa.
 
@@ -628,7 +639,7 @@ investigador (14 de agosto de 2026).
 - mantener el post limpio de incidencias del proceso de investigación (§ 9.1);
 - respetar ediciones manuales del editor en el repo;
 - usar enlaces HTML sin subrayado;
-- no repetir la misma URL en los enlaces cruzados, admitiendo varios distintos si son pertinentes;
+- no repetir la misma URL de otra efeméride en los enlaces cruzados, admitiendo varios distintos si son pertinentes; la fuente del pie de foto puede figurar también en la lista de referencias (§ 6.4);
 - evitar URLs públicas inferidas de posts no publicados;
 - capitalizar grados militares;
 - no citar el borrador preliminar entre las fuentes del post (§ 8.3);
@@ -705,6 +716,7 @@ investigador (14 de agosto de 2026).
 - [ ] ¿Se respetó exactamente lo que el editor pidió en esta ronda?
 - [ ] ¿«Presidente» o «Presidenta» como jefe/a de Estado ante nombre propio y los cargos civiles ante denominación institucional capitalizada llevan mayúscula, y minúscula los demás cargos civiles y el uso genérico (§ 4.3, D1-a y D1-b)?
 - [ ] ¿Quedan los enlaces externos institucionales o documentales fuera del cuerpo narrativo (§ 6.4)?
+- [ ] ¿Ninguna URL se repite dentro de la lista de referencias ni dentro de un mismo pie, sin confundir esa comprobación con la fuente del pie repetida en la lista (§ 6.4)?
 - [ ] ¿Cada dato o episodio aparece en una sola sección fuera del `Resumen Ejecutivo` y el cuerpo narrativo se mantiene dentro de las 1.150–1.550 palabras (§ 5)?
 - [ ] ¿`## Metadatos de Control` usa viñetas telegráficas (≤150 palabras) sin repetir títulos ni descripciones de `## Referencias Verificadas` (§ 10)?
 
@@ -743,7 +755,7 @@ documentos rectores. Han sido corregidas:
   ninguno apunte al propio post.
 
 ### Criterio unificado vigente
-- Una misma URL, una sola vez por post.
+- Una misma URL, una sola vez por post **en los enlaces cruzados entre efemérides** (precisión de alcance, v1.28: la fuente del pie puede repetirse en la lista de referencias).
 - Pueden emplearse varios enlaces cruzados distintos si son pertinentes.
 - Nunca debe enlazarse una efeméride consigo misma.
 - Solo se enlazan efemérides realmente publicadas, con su URL pública real.

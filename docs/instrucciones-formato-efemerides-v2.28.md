@@ -1,11 +1,28 @@
 # Instrucciones de formato de salida para efemérides
-> Última actualización: 2026-12-07  
-> Versión: v2.27
+> Última actualización: 2026-12-12  
+> Versión: v2.28
 > Corrección del 23-11-2026 (errata sobre la v2.26, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## NOTA SOBRE ESTA VERSIÓN
+
+**Novedad de la v2.28.** Orden del editor del 12-12-2026: se precisa el **ámbito de la regla de
+unicidad de URL** y se declara expresamente que la acreditación de la fuente de la imagen **no es
+un enlace cruzado**. El artículo «una misma URL, una sola vez por post» rige para los enlaces
+cruzados entre efemérides —los que apuntan a otra efeméride del proyecto— y no alcanza a la
+coincidencia entre la URL de la fuente citada en el `<figcaption>` y la misma fuente consignada en
+`## Referencias Verificadas`, que la norma vigente exige en ambos lugares. Se añade al apartado 5
+la regla de no duplicación de fuente dentro de cada compartimento. Motivo: el epígrafe del apartado
+3, que habla solo de enlaces cruzados, inducía a aplicar la unicidad a todo el archivo; en el alta
+`1917-10-24` esa lectura errónea llevó a suprimir una referencia legítima.
+
+**No retroactiva:** no reabre publicaciones ni cierres anteriores. No añade auditorías a
+`tools/efemerides-linter.sh` ni altera sus códigos de salida. En paralelo: Plantilla Maestra v2.30,
+Manual de Estilo v1.28 e Instrucciones de Procesar v2.21. `docs/guia-del-linter.md`,
+`docs/protocolo-continuidad-sesiones.md` y el resto de los anexos: sin novedad.
+
+### Registro de la v2.27
 
 **Novedad de la v2.27.** Orden del editor del 07-12-2026: se precisa la redacción del texto ancla de
 los enlaces cruzados. El `<a>` recae sobre el sintagma descriptivo que identifica el destino y se
@@ -184,7 +201,10 @@ Todo enlace insertado en párrafos narrativos debe usar HTML inline con este est
 - No usar `post_url` ni estructuras inferidas si el contenido aún no está publicado.
 
 ### 3) Enlaces cruzados entre efemérides
-- evitar repetir la misma URL;
+**Ámbito.** Esta regla rige para los enlaces cruzados, es decir, los que apuntan a otra efeméride del
+proyecto. La expresión «una misma URL, una sola vez por post» se refiere a ellos y **no** a la
+totalidad de los enlaces del archivo.
+- evitar repetir la misma URL de otra efeméride;
 - pueden utilizarse varios enlaces cruzados distintos si son pertinentes;
 - preferir su ubicación en `## Desarrollo Cronológico`;
 - usar exclusivamente la URL pública real del post ya publicado;
@@ -228,7 +248,15 @@ editor sustituyó los enlaces a mano copiándolos del navegador.
 ### 5) Enlaces externos en el cuerpo
 Los enlaces a museos, archivos, repositorios, instituciones y fuentes documentales se reservan a `## Referencias Verificadas` y al `<figcaption>` que acredita la fuente de la imagen. En el cuerpo narrativo solo se admiten enlaces internos a otras efemérides del proyecto y, excepcionalmente, un enlace externo cuando el destino sea el objeto mismo del relato (página oficial del aparato, del organismo o de la norma citada) y no una fuente de contraste.
 
-Motivo: observación del editor del 22-09-2026 sobre enlaces a Museum of Flying y NASM insertos en prosa; adoptada como norma el 23-09-2026.
+**Acreditación de la fuente de la imagen.** El `<figcaption>` y `## Referencias Verificadas` son
+compartimentos distintos y complementarios: el pie acredita la procedencia de la imagen para quien
+la está viendo y la lista reúne las fuentes del post. Que una misma fuente figure en los dos **no es
+un enlace cruzado repetido** ni infringe la regla de unicidad del apartado 3: la norma vigente pide
+expresamente el enlace de origen en el pie. Lo que sí se evita es la **duplicación dentro de un
+mismo compartimento**: la misma URL no se repite entre dos `<li>` de `## Referencias Verificadas`
+ni entre dos enlaces del mismo `<figcaption>`.
+
+Motivo: observación del editor del 22-09-2026 sobre enlaces a Museum of Flying y NASM insertos en prosa; adoptada como norma el 23-09-2026. Precisión del ámbito de unicidad y de la no duplicación por compartimento: orden del editor del 12-12-2026.
 
 ## FORMATO DE CIFRAS NUMÉRICAS
 
@@ -587,7 +615,8 @@ La sección «ENLACES: NORMA EDITORIAL VIGENTE» de este mismo documento ya
 recogía correctamente el criterio actual y no requirió modificación.
 
 ### Criterio unificado vigente
-- Una misma URL, una sola vez por post.
+*(Registro histórico del estado a 2026-07-29. El alcance de la primera viñeta quedó precisado en la v2.28: la unicidad rige para los enlaces cruzados entre efemérides y no alcanza a la fuente del pie de foto repetida en la lista de referencias.)*
+- Una misma URL, una sola vez por post **en los enlaces cruzados entre efemérides**.
 - Pueden emplearse varios enlaces cruzados distintos si son pertinentes.
 - Nunca debe enlazarse una efeméride consigo misma.
 - Solo se enlazan efemérides realmente publicadas, con su URL pública real.

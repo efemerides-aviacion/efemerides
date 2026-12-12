@@ -1,5 +1,6 @@
 # Guía del validador estructural de efemérides
-> Última actualización: 2026-12-07 (auditoría 19: texto ancla de enlaces cruzados; filtro `[AVISO]` no retroactivo y sin efecto en el veredicto. En el HEAD `f0144b55d48234ceff3ed497706dafecbb0f4534` —807 posts— el filtro señala 40 candidatos en 31 posts, incluidos 3 anclas exactamente «ver efeméride» en 2 posts. Se retiró la asociación metatextual con la línea completa que señalaba falsamente `RB-45C`; ese post ya no recibe el aviso. Son candidatos heurísticos, no infracciones confirmadas; regresión de 8 posts (incluido ese control): 0 diferencias de código de salida.)
+> Última actualización: 2026-12-12 (auditoría 20: URL repetida dentro de un mismo compartimento —lista de referencias o un mismo pie de foto—; alineación con Formato v2.28, Manual v1.28, Plantilla v2.30 y Procesar v2.21; filtro `[AVISO]`, no retroactivo y sin efecto en el veredicto. Censo sobre los `823` posts del HEAD `be1b7eb3`: `0` posts con URL repetida en la lista, `0` con URL repetida en un mismo pie y `0` diferencias de código de salida entre los linters anterior y nuevo; la prueba sintética de control —un `<li>` duplicado— sí dispara el aviso con su URL.)
+> Actualización anterior: 2026-12-07 (auditoría 19: texto ancla de enlaces cruzados; filtro `[AVISO]` no retroactivo y sin efecto en el veredicto. En el HEAD `f0144b55d48234ceff3ed497706dafecbb0f4534` —807 posts— el filtro señala 40 candidatos en 31 posts, incluidos 3 anclas exactamente «ver efeméride» en 2 posts. Se retiró la asociación metatextual con la línea completa que señalaba falsamente `RB-45C`; ese post ya no recibe el aviso. Son candidatos heurísticos, no infracciones confirmadas; regresión de 8 posts (incluido ese control): 0 diferencias de código de salida.)
 > Actualización anterior: 2026-12-02 (auditorías 15–18: separación tras `<hr>`, posición de la nota, enlace de fuente en el pie y texto plano en el YAML; detalle y cifras en «Auditoría 15–18».)
 > Actualización anterior: 2026-11-25 (orden del editor: la **auditoría 11** de enlaces internos deja de limitarse a la forma de la URL y verifica además categoría —incluidas las **categorías dobles**, `/espacial/accidente/…`—, fecha y existencia del destino, mediante `tools/verifica-enlaces.py`, que debe copiarse junto al linter; el autoenlace y la fecha con guiones se siguen comprobando en el propio script para los posts aún no publicados, y si falta el verificador, `python3` o el corpus la auditoría se degrada a la comprobación anterior con un `[AVISO]`. No añade comprobaciones: en la fotografía del corpus de trabajo (774 posts, 1.592 enlaces internos distintos, de ellos 9 de categoría doble) el recuento de `[OK]` por post y los **códigos de salida son idénticos** a los de la versión anterior —0 diferencias en los 771 posts—, de modo que la comprobación **no es retroactiva** ni reabre cierres. El único post que falla en ese corpus (`1886-11-14`, con las H2 normativas ausentes) ya fallaba antes,
 de modo que el reparto de veredictos es 773 aprobados y 1 fallo previo.)
@@ -267,6 +268,23 @@ línea completa, el post de 1947 con el ancla `RB-45C` dejó de recibir un aviso
 revisión manual exhaustiva de las `40` alertas. La regresión de salida sobre una muestra de ocho posts
 representativos —incluido ese control— dejó **0 diferencias de código de salida** entre los linters
 anterior y nuevo; no se ejecutó la regresión completa del linter sobre los `807` posts.
+
+**Auditoría 20 — URL repetida dentro de un mismo compartimento** (Instrucciones de Formato v2.28, apartados 3
+y 5; Manual de Estilo v1.28, §§ 6.3 y 6.4; Plantilla Maestra v2.30, regla maestra 5 y apartado de enlaces
+cruzados; orden del editor del 12-12-2026). Emite `[AVISO]` cuando la misma URL aparece **dos veces dentro de
+la lista de `## Referencias Verificadas`** o **dos veces dentro de un mismo `<figcaption>`**. Dos salidas `[OK]`
+acompañan al resto de las comprobaciones: «sin URL repetida dentro de la lista» y «sin URL repetida dentro del
+propio `<figcaption>`».
+
+**No compara el pie con la lista de referencias.** Esa coincidencia la exige la norma —el pie acredita la fuente
+de la imagen y la lista reúne las fuentes del post— y declararla duplicación fue justamente el error de lectura
+que la enmienda corrige. El defecto que la auditoría nombra es el otro: repetir la misma fuente dentro de un mismo
+compartimento. No llama a `fail()`, no altera `FAILS` ni el código de salida y es **no retroactivo**.
+
+**Fotografía:** HEAD `be1b7eb3ea536a50360065980348451f6f53ed3e`, `823` posts: `0` con URL repetida en la lista
+de referencias y `0` con URL repetida en un mismo pie. Regresión completa de los `823` posts contra el linter
+anterior: **0 diferencias de código de salida**. El control sintético —duplicar un `<li>` en `1956-11-08`— dispara
+el aviso con la URL duplicada, de modo que la comprobación discrimina.
 
 **Nota sobre las cifras.** Las fotografías de 15, 16 y 17 se midieron sobre los `792` posts del corpus
 de la sesión (`3c5a4b3`), que no incluye las altas de `1832-02-18` ni `1913-02-14`; ambas, auditadas

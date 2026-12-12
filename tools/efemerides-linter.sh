@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
 # ============================================================================
 # efemerides-linter.sh — Validador estructural de posts de efemérides
-# Normas auditadas: Plantilla Maestra v2.29 · Manual de Estilo v1.27 ·
-# Instrucciones de Procesar v2.20 · Instrucciones de Formato v2.27 ·
+# Normas auditadas: Plantilla Maestra v2.30 · Manual de Estilo v1.28 ·
+# Instrucciones de Procesar v2.21 · Instrucciones de Formato v2.28 ·
 # anexo y registro de excepciones de rangos/tratamientos.
 # auditorías [AVISO] 15 (línea en blanco tras el <hr>), 16 (posición de la nota aclaratoria), 17
 # (enlace a la fuente en el pie de foto), 18 (`excerpt` y demás claves del YAML en texto plano) y 19
-# (patrones explícitos de ancla genérica o referencia metatextual en enlaces cruzados). La 19 es
+# (patrones explícitos de ancla genérica o referencia metatextual en enlaces cruzados) y 20 (URL
+# repetida dentro de un mismo compartimento: la lista de «## Referencias Verificadas» o un mismo pie
+# de foto). La 20 obedece al alcance precisado en Formato v2.28 §3-§5: la unicidad de URL rige para
+# los enlaces cruzados entre efemérides y no alcanza a la fuente del pie repetida en la lista. La 19 es
 # heurística, no retroactiva y no computa como fallo ni altera el veredicto; ninguna de estas
 # auditorías reabre cierres comunicados (§7.2.11: el script ejecuta la norma, no la crea). No incluye
 # comprobación de cabecera seguida de prosa: es forma válida y no un defecto (Plantilla v2.29, regla 1).
@@ -1216,6 +1219,28 @@ fi
 # solo señala etiquetas genéricas o marcos editoriales explícitos. No evalúa la
 # relación histórica, la gramática ni la naturalidad; no llama a fail() y no
 # altera FAILS ni el código de salida. La norma y el aviso no son retroactivos.
+# ------------------------------------------- URLs repetidas por compartimento (Manual v1.28 § 6.4) (20)
+# Aviso, no fallo (no retroactiva). Audita el defecto que la enmienda del 12-12-2026 nombra: la misma
+# URL repetida DENTRO de un mismo compartimento. No compara el pie con la lista de referencias: esa
+# coincidencia la exige la norma y no es duplicación.
+DUP_REFS=$(grep -oE 'href="[^"]+"' <<<"$REFS_BLOQUE" | sed 's/^href="//;s/"$//' | sort | uniq -d)
+if [ -z "$DUP_REFS" ]; then
+  ok "Referencias: sin URL repetida dentro de la lista (una por fuente)"
+else
+  printf '[AVISO]   Referencias: URL repetida dentro de la lista (Manual v1.28 § 6.4: la misma fuente no se repite entre dos entradas; no retroactivo):\n'
+  while IFS= read -r d_url; do [ -n "$d_url" ] && printf '           · %s\n' "$d_url"; done <<< "$DUP_REFS"
+fi
+FECHA_TMP=$(mktemp); trap 'rm -f "$FECHA_TMP"' EXIT
+awk '/<figcaption/ { inf=1 } inf { print } /<\/figcaption>/ { inf=0 }' "$FILE" > "$FECHA_TMP" 2>/dev/null || true
+DUP_PIE=$(grep -oE 'href="[^"]+"' "$FECHA_TMP" | sed 's/^href="//;s/"$//' | sort | uniq -d)
+if [ -z "$DUP_PIE" ]; then
+  ok "Pie de foto: sin URL repetida dentro del propio <figcaption>"
+else
+  printf '[AVISO]   Pie de foto: URL repetida dentro del mismo <figcaption> (Manual v1.28 § 6.4: no retroactivo):\n'
+  while IFS= read -r d_url; do [ -n "$d_url" ] && printf '           · %s\n' "$d_url"; done <<< "$DUP_PIE"
+fi
+rm -f "$FECHA_TMP"; trap - EXIT
+
 ANCHOR_WARN=$(awk '
 function visible(s) {
   gsub(/<[^>]*>/, " ", s)

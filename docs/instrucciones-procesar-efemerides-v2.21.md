@@ -1,6 +1,7 @@
 # Documento de Instrucciones Editoriales para Procesar Efemérides de Aviación
-> Última actualización: 2026-12-07  
-> Versión: v2.20
+> Novedad de la v2.21 (2026-12-12): se precisa que la regla de unicidad de URL rige para los enlaces cruzados entre efemérides y que la fuente del `<figcaption>` repetida en `## Referencias Verificadas` no es duplicación. Sin cambio de procedimiento, sin auditorías nuevas y sin efecto retroactivo. En paralelo: Formato v2.28, Manual v1.28 y Plantilla v2.30.
+> Última actualización: 2026-12-12  
+> Versión: v2.21
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
 > Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
 > Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se unifican las reglas permanentes de workspace, verificación de commits y purga: copia única de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), uso de `en-proceso/post/` y `en-proceso/img/` para **altas y correcciones**, cotejo obligatorio en tres pasos de cada SHA comunicado (micro-puerta de cierre; nunca cerrar solo por aviso del editor) y purga por lista blanca tras cada publicación verificada, incluidas las descargas de búsqueda de imagen.
@@ -219,7 +220,7 @@ Se conmemora la **culminación** (aterrizaje, llegada, término), no el inicio. 
 ## ENLACES CRUZADOS ENTRE EFEMÉRIDES
 
 ### Regla editorial consolidada
-- evitar repetir la misma URL dentro del post;
+- evitar repetir la misma URL **de otra efeméride**: la regla rige para los enlaces cruzados y no alcanza a la fuente del pie de foto repetida en `## Referencias Verificadas`;
 - pueden utilizarse varios enlaces cruzados distintos si son pertinentes;
 - debe colocarse preferentemente en `## Desarrollo Cronológico`;
 - solo usar la URL pública real del post ya publicado;
@@ -573,7 +574,7 @@ cotejo de contenido e imagen: 27–28-08-2026, KAL 007 y Varig 254; tres pasos:
 Todo post debe conservar un divisor `<hr>` antes de cada sección principal, desde `## Datos verificados del evento` hasta `## Metadatos de Control`, utilizando el degradado correspondiente a la categoría.
 
 ### Enlaces cruzados
-La regla limita la repetición de la misma URL, no la cantidad absoluta de enlaces pertinentes. Pueden utilizarse varios enlaces cruzados distintos cuando aporten valor. Nunca debe enlazarse una efeméride consigo misma.
+La regla limita la repetición de la misma URL en los enlaces cruzados, no la cantidad absoluta de enlaces pertinentes, y no se aplica a la fuente de la imagen acreditada en el pie y consignada en la lista de referencias. Pueden utilizarse varios enlaces cruzados distintos cuando aporten valor. Nunca debe enlazarse una efeméride consigo misma.
 
 ### Timestamp
 El `Timestamp de verificación` debe generarse dinámicamente al concluir el procesamiento, reflejando la fecha y hora local exactas. No se deben reutilizar timestamps.
@@ -607,7 +608,7 @@ cuatro documentos rectores tras la corrección aplicada en el Manual de Estilo
 y en la Plantilla Maestra.
 
 ### Criterio unificado vigente
-- Una misma URL, una sola vez por post.
+- Una misma URL, una sola vez por post **en los enlaces cruzados entre efemérides** (precisión de alcance, v2.21: la fuente del pie puede repetirse en la lista de referencias).
 - Pueden emplearse varios enlaces cruzados distintos si son pertinentes.
 - Nunca debe enlazarse una efeméride consigo misma.
 - Solo se enlazan efemérides realmente publicadas, con su URL pública real.

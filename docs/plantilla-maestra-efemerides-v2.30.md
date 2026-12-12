@@ -1,11 +1,19 @@
 # Documento Maestro de Plantillas de Efemérides de Aviación
-> Última actualización: 2026-12-07  
-> Versión: v2.29
+> Última actualización: 2026-12-12  
+> Versión: v2.30
 > Corrección del 23-11-2026 (errata sobre la v2.27, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## Nota sobre esta versión
+
+**Novedad de la v2.30.** Orden del editor del 12-12-2026: se precisa el ámbito de la regla de
+unicidad de URL (apartado de enlaces cruzados y regla maestra 5) —rige para los enlaces que apuntan
+a otra efeméride— y se declara que la fuente acreditada en el `<figcaption>` y consignada en
+`## Referencias Verificadas` no constituye duplicación, por ser compartimentos distintos que la
+norma exige llenar. Sin efecto retroactivo y sin auditorías nuevas. En paralelo: Instrucciones de
+Formato v2.28, Manual de Estilo v1.28 e Instrucciones de Procesar v2.21.
+
 
 **Novedad de la v2.29.** Orden del editor del 07-12-2026: se precisa la regla maestra 3 para que el
 texto ancla de los enlaces cruzados identifique el hecho o referente histórico del destino, forme
@@ -301,7 +309,7 @@ Esta versión incorpora reglas nuevas surgidas del trabajo editorial reciente, e
 - capitalización de grados militares en contextos históricos o castrenses;
 - prohibición de citar el borrador preliminar del editor entre las fuentes (regla maestra 6);
 - mínimo de cuatro referencias verificadas por post (regla maestra 14);
-- prohibición de repetir la misma URL en enlaces cruzados; se permiten varios enlaces distintos y pertinentes, preferiblemente en `## Desarrollo Cronológico`;
+- prohibición de repetir la misma URL **en enlaces cruzados** —los que apuntan a otra efeméride—; se permiten varios enlaces distintos y pertinentes, preferiblemente en `## Desarrollo Cronológico`; la fuente del pie de foto repetida en la lista de referencias no es duplicación;
 - prohibición de usar URLs inferidas o futuras para posts no publicados;
 - **principio de documento limpio**: el post no relata el proceso de investigación
   ni las incidencias del entorno de trabajo (regla maestra 8);
@@ -361,7 +369,7 @@ Dentro del cuerpo del post, las referencias internas o externas integradas en p�
 
 ### 3) Enlaces cruzados entre efemérides
 Cuando sea útil enlazar otra efeméride del proyecto:
-- evitar repetir la misma URL dentro del post;
+- evitar repetir la misma URL de otra efeméride (la regla no alcanza a la fuente del `<figcaption>` repetida en `## Referencias Verificadas`, que la norma pide);
 - permitir varios enlaces cruzados distintos cuando sean pertinentes;
 - colocarlos de preferencia en `## Desarrollo Cronológico`;
 - nunca enlazar el post consigo mismo;
@@ -1948,7 +1956,7 @@ Debe existir un `<hr>` antes de cada sección principal del post. La plantilla d
 - `[espacial, accidente]` → `linear-gradient(to right, #0b2545, #134074, #e74c3c, #c0392b)`
 
 ### Enlaces cruzados
-La restricción se refiere a no repetir la misma URL. Se permiten varios enlaces cruzados diferentes si son pertinentes, están publicados y aportan valor. Está prohibido enlazar una efeméride consigo misma.
+La restricción se refiere a no repetir la misma URL **en los enlaces cruzados entre efemérides**. Se permiten varios enlaces cruzados diferentes si son pertinentes, están publicados y aportan valor. Está prohibido enlazar una efeméride consigo misma. La fuente acreditada en el `<figcaption>` puede figurar también en `## Referencias Verificadas` sin que ello infrinja la regla: lo que se evita es repetir la misma URL dentro de un mismo compartimento.
 
 ### Consistencia documental
 La fecha del YAML, la fecha del archivo, el título, el tema y la URL pública deben corresponder al mismo hecho. Las discrepancias deben resolverse o quedar explicadas.
@@ -1978,7 +1986,8 @@ original por tratarse de un registro histórico, acompañada de una nota que
 advierte de su superación.
 
 ### Criterio unificado vigente
-- Una misma URL, una sola vez por post.
+*(Registro histórico del estado a 2026-07-29. El alcance de la primera viñeta quedó precisado en la v2.30: la unicidad rige para los enlaces cruzados entre efemérides y no alcanza a la fuente del pie de foto repetida en la lista de referencias.)*
+- Una misma URL, una sola vez por post **en los enlaces cruzados entre efemérides**.
 - Pueden emplearse varios enlaces cruzados distintos si son pertinentes.
 - Nunca debe enlazarse una efeméride consigo misma.
 - Solo se enlazan efemérides realmente publicadas, con su URL pública real.
