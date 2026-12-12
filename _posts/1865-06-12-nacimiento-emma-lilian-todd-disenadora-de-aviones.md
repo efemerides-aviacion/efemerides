@@ -92,7 +92,7 @@ El Junior Aero Club dio a los jóvenes un espacio para construir cometas y model
 
 ### Acceso al vuelo
 
-La negativa a autorizarle el manejo de su propio avión mostró que la destreza técnica no eliminaba las barreras institucionales. Décadas después, en Estados Unidos, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1875/05/11/nacimiento-de-harriet-quimby-licencia-piloto.html" style="color: #315fea; text-decoration: none;">Nacimiento de Harriet Quimby, primera mujer piloto de EE. UU.</a> obtuvo su licencia; Blanche Stuart Scott también voló en 1910, aunque no recibió una licencia oficial. La trayectoria de Todd permite distinguir entre diseñar una aeronave y recibir permiso para volarla.
+La negativa a autorizarle el manejo de su propio avión mostró que la destreza técnica no eliminaba las barreras institucionales. Décadas después, en Estados Unidos, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1875/05/11/nacimiento-de-harriet-quimby-licencia-piloto.html" style="color: #315fea; text-decoration: none;">Nacimiento de Harriet Quimby, primera mujer piloto de EE. UU.</a> obtuvo su licencia; <a href="https://www.efemeridesdeaviacion.com/nacimiento/1885/04/08/nacimiento-blanche-stuart-scott-primera-mujer-vuelo-solitario.html" style="color: #315fea; text-decoration: none;">Blanche Stuart Scott</a> también voló en 1910, aunque no recibió una licencia oficial. La trayectoria de Todd permite distinguir entre diseñar una aeronave y recibir permiso para volarla.
 
 La prueba de 1910 separó dos cuestiones que a menudo se confunden: haber ideado y encargado la construcción de una aeronave no garantizaba que su creadora pudiera pilotarla. Todd participó en las decisiones técnicas y en la promoción del aparato, pero la demostración quedó a cargo de Masson. Esa distancia entre autoría, control y reconocimiento ayuda a entender por qué su caso resulta relevante en la historia de las mujeres en la aviación.
 
@@ -137,7 +137,7 @@ La Institution of Engineering and Technology y la Academy of Model Aeronautics t
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-29 15:47:01 CST
+- **Timestamp de verificación:** 2026-12-12 06:33:31 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN), Early Aviators, AMA History Project, The New York Times (1909), IET, AeroTime
 - **Discrepancias resueltas:** La fecha de nacimiento (12 de junio) es consistente en todas las fuentes; el año de inicio del diseño se presenta como «1906 o antes» para reflejar la discrepancia documentada; se ha verificado el vuelo de 1910 como un «salto motorizado de 20 pies» en lugar de «vuelo sostenido».
 - **Nivel de confianza:** Alto

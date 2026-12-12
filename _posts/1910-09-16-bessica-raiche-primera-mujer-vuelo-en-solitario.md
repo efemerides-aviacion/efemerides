@@ -54,7 +54,7 @@ El arranque requería ayuda desde tierra. Tufts recoge el recuerdo de hombres qu
 
 ### Entorno cultural
 
-Otra aviadora, Blanche Stuart Scott, había despegado antes durante su aprendizaje con Glenn Curtiss. La distinción entre aquella separación del suelo y un vuelo deliberadamente emprendido es central para entender los reconocimientos posteriores, sin borrar a ninguna de las dos mujeres.
+Otra aviadora, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1885/04/08/nacimiento-blanche-stuart-scott-primera-mujer-vuelo-solitario.html" style="color: #315fea; text-decoration: none;">Blanche Stuart Scott</a>, había despegado antes durante su aprendizaje con Glenn Curtiss. La distinción entre aquella separación del suelo y un vuelo deliberadamente emprendido es central para entender los reconocimientos posteriores, sin borrar a ninguna de las dos mujeres.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -110,7 +110,7 @@ Su caso exige nombrar con cuidado cada hito. Estar al mando, elevarse por primer
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-02 15:34:58 CST
+- **Timestamp de verificación:** 2026-12-12 06:33:31 CST
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM; Tufts; Midway Village Museum, cronología del expediente.
 - **Fuentes secundarias de contraste:** This Day in Aviation.
 - **Discrepancias resueltas:** Scott/Raiche: categorías distintas. Medicina acreditada; odontología no establecida. Medalla, sociedad otorgante y derechos gráficos abiertos.
