@@ -20,7 +20,7 @@ image: 1895-12-21-nacimiento-donald-hudson.webp
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
 <p>Donald Hudson nació en Topeka, Kansas, el 21 de diciembre de 1895 y se crio en Kansas City. En el 27th Aero Squadron del Air Service estadounidense se convirtió en as durante la Primera Guerra Mundial y obtuvo una Cruz por Servicio Distinguido.</p>
-<p>En 1919 marchó a Bolivia como piloto jefe de la Escuela de Aviación. El 17 de abril de 1920, a los mandos de un Curtiss 18T-2 Wasp, protagonizó el primer vuelo oficial de la aviación boliviana y la primera travesía aérea de la cordillera andina; semanas después llevó el aparato al lago Titicaca y fijó un récord sudamericano de altitud de 8.294 metros.</p>
+<p>En 1919 marchó a Bolivia como piloto jefe de la Escuela de Aviación. El 17 de abril de 1920, a los mandos de un Curtiss 18T-2 Wasp, protagonizó el primer vuelo oficial de la aviación boliviana y fue el primero en sobrevolar los Andes desde el altiplano; semanas después llevó el aparato al lago Titicaca y fijó un récord sudamericano de altitud de 8.294 metros.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -35,7 +35,7 @@ image: 1895-12-21-nacimiento-donald-hudson.webp
 - **Condecoración:** Cruz por Servicio Distinguido por su actuación del 1 de agosto de 1918
 - **Empleo en Bolivia:** Teniente Coronel, piloto jefe de la Escuela de Aviación
 - **Aeronave:** Curtiss 18T-2 Wasp, triplano bimotor de 400 caballos, adquirido por el gobierno boliviano en 1919
-- **Hitos:** primer vuelo oficial de Bolivia y primera travesía aérea de los Andes, el 17 de abril de 1920 desde El Alto; récord sudamericano de altitud de 8.294 metros al lago Titicaca; primer raid departamental La Paz–Oruro, el 19 de mayo de 1920
+- **Hitos:** primer vuelo oficial de Bolivia y primer sobrevuelo de los Andes desde El Alto, el 17 de abril de 1920; récord sudamericano de altitud de 8.294 metros al lago Titicaca; primer raid departamental La Paz–Oruro, el 19 de mayo de 1920
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -60,7 +60,7 @@ Cuando Hudson despegó, la aviación boliviana tenía un solo avión. El 17 de a
 - **24 de noviembre de 1917:** se incorpora al 27th Aero Squadron del Air Service, que a comienzos de 1918 embarca hacia Francia.
 - **2 de julio y 1 de agosto de 1918:** a los mandos de un Nieuport 28 comparte con John MacArthur y otros cuatro pilotos dos Fokker D.VII sobre Vervilly y Entrepilly; ya con el SPAD XIII que el escuadrón recibió en agosto, suma el 1 de agosto tres derribos en una patrulla de protección cerca de Fère-en-Tardenois, la acción que lo convierte en as y le vale la Cruz por Servicio Distinguido. Su sexta y última victoria confirmada es del 6 de octubre de 1918.
 - **6 de agosto y 20 de diciembre de 1919:** firma en agosto el contrato con el gobierno boliviano y en diciembre llega por ferrocarril a La Paz con el Wasp desmontado, su esposa y dos mecánicos; el aparato se arma en Viacha antes de ser llevado a El Alto.
-- **17 de abril de 1920, 17:30:** despega de El Alto rumbo a los Andes en lo que la historiografía boliviana registra como el estreno oficial de su aviación, con Robert Albaugh a bordo y la bandera tricolor sobre La Paz.
+- **17 de abril de 1920, 17:30:** despega de El Alto en lo que la historiografía boliviana registra como el estreno oficial de su aviación; con Robert Albaugh a bordo, sobrevuela La Paz y los Andes y es el primero en hacerlo desde el altiplano. El Teniente Armando Cortínez Mujica <a href="https://www.efemeridesdeaviacion.com/evento/1919/04/05/primera-doble-travesia-cordillera-andes.html" style="color: #315fea; text-decoration: none;">había cruzado la cordillera en 1919</a>, un año antes.
 - **19 de mayo de 1920:** tras fijar <a href="https://www.efemeridesdeaviacion.com/evento/1920/05/18/record-altura-sudamerica.html" style="color: #315fea; text-decoration: none;">su marca sudamericana de altitud</a> rumbo al Titicaca, sale a las 8:45 hacia Oruro, evoluciona quince minutos sobre la ciudad y aterriza a las 9:50 en la pista que él mismo había preparado; a las 17:20 emprende el regreso y un viento huracanado lo derriba en la planicie de Sica Sica, donde el triplano queda destruido y el piloto sale ileso.
 - **1921-1967:** su contrato no se renueva y regresa a Estados Unidos, donde prosigue su carrera militar hasta su fallecimiento en Fort Meade, Maryland, el 11 de junio de 1967.
 
@@ -74,7 +74,7 @@ El vuelo del 17 de abril de 1920 y los raids posteriores demostraron que Bolivia
 
 ## Legado
 
-Tras dejar Bolivia en 1920, Hudson regresó a Estados Unidos y reanudó su carrera militar. La investigación que siguieron las autoridades bolivianas por el accidente de Sica Sica no empañó su recuerdo en La Paz, donde se le erigió un monumento que lo recuerda como primer aviador en cruzar los Andes. Falleció el 11 de junio de 1967 en Fort Meade, Maryland, por las secuelas de una apoplejía, y fue sepultado en el Cementerio Nacional de Arlington. Su memoria quedó ligada a la fotografía de su uniforme de la Gran Guerra y al testimonio periodístico de la colecta de 1920, en tanto que la travesía del orureño Juan Mendoza en noviembre de 1921 desplazó por un tiempo el recuerdo inmediato del vuelo pionero. Medio siglo después, su nombre reapareció en los estudios sobre la aviación latinoamericana y en el registro de ases de la aviación estadounidense.
+Tras dejar Bolivia en 1920, Hudson regresó a Estados Unidos y reanudó su carrera militar. La investigación que siguieron las autoridades bolivianas por el accidente de Sica Sica no empañó su recuerdo en La Paz, donde se le erigió un monumento que lo recuerda como el primer aviador en sobrevolar los Andes desde Bolivia. Falleció el 11 de junio de 1967 en Fort Meade, Maryland, por las secuelas de una apoplejía, y fue sepultado en el Cementerio Nacional de Arlington. Su memoria quedó ligada a la fotografía de su uniforme de la Gran Guerra y al testimonio periodístico de la colecta de 1920, en tanto que la travesía del orureño Juan Mendoza en noviembre de 1921 desplazó por un tiempo el recuerdo inmediato del vuelo pionero. Medio siglo después, su nombre reapareció en los estudios sobre la aviación latinoamericana y en el registro de ases de la aviación estadounidense.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -92,13 +92,13 @@ Tras dejar Bolivia en 1920, Hudson regresó a Estados Unidos y reanudó su carre
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> Las fuentes discrepan en tres puntos. El número de victorias aéreas de Hudson, que la historiografía estadounidense fija en seis, la mayoría compartidas. La fecha del fallecimiento: la Wikipedia en inglés y la ficha de The Aerodrome lo sitúan el 11 de junio de 1967, mientras el registro del Hall of Valor consigna el 10 de junio. Y la denominación del récord de altitud: la tradición boliviana lo asocia al triplano sobre La Paz y la historiografía estadounidense a un vuelo al lago Titicaca, por lo que se conserva la cifra de 8.294 metros como referencia sudamericana. La imagen de esta entrada es un retrato en uniforme anterior al hecho y no corresponde al día del vuelo.</p>
+  <p><strong>Nota aclaratoria:</strong> Las fuentes discrepan en tres puntos. El número de victorias aéreas de Hudson, que la historiografía estadounidense fija en seis, la mayoría compartidas. La fecha del fallecimiento: la Wikipedia en inglés y la ficha de The Aerodrome lo sitúan el 11 de junio de 1967, mientras el registro del Hall of Valor consigna el 10 de junio. Y la denominación del récord de altitud: la tradición boliviana lo asocia al triplano sobre La Paz y la historiografía estadounidense a un vuelo al lago Titicaca, por lo que se conserva la cifra de 8.294 metros como referencia sudamericana. Su vuelo del 17 de abril de 1920 se registra aquí como el primer sobrevuelo de los Andes emprendido desde el altiplano, no como el primer cruce de la cordillera: ese cruce lo había completado el Teniente Armando Cortínez Mujica el 5 de abril de 1919. La imagen de esta entrada es un retrato en uniforme anterior al hecho y no corresponde al día del vuelo.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-12 14:55:16 CST
+- **Timestamp de verificación:** 2026-12-12 15:24:54 CST
 - **Fuentes primarias/institucionales consultadas:** Wikimedia Commons; Hall of Valor (Military Times)
 - **Fuentes secundarias de contraste:** Wikipedia (EN/ES); The Aerodrome; Historias de Bolivia
 - **Discrepancias resueltas:** Fecha del fallecimiento (10 o 11 de junio de 1967, con dos fuentes frente a una) y denominación del récord de altitud, explicadas en la nota aclaratoria
