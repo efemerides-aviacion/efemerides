@@ -33,7 +33,7 @@ image: 1958-10-08-vuelo-manhigh-iii-clifton-mcclure-estratosfera.webp
 - **Programa:** Proyecto Manhigh de la Fuerza Aérea de Estados Unidos.
 - **Misión:** Manhigh III, tercer y último vuelo tripulado de la serie.
 - **Piloto:** Teniente Clifton Moody «Demi» McClure III.
-- **Vehículo:** globo estratosférico de helio y góndola de aleación de aluminio sellada y presurizada, fabricados por Winzen Research.
+- **Vehículo:** globo estratosférico de helio y góndola de aleación de aluminio sellada y presurizada, fabricados por <a href="https://www.efemeridesdeaviacion.com/nacimiento/1917/10/24/nacimiento-otto-winzen-globo-polietileno-estratosfera.html" style="color: #315fea; text-decoration: none;">Winzen Research, la empresa de Otto Winzen</a>.
 - **Altitud máxima adoptada:** 98.097 pies, unos 29,9 kilómetros, según la historia técnica de NASA; otras fuentes oficiales publican aproximadamente 99.700 pies, unos 30,4 kilómetros.
 - **Duración:** cerca de doce horas desde el lanzamiento hasta el aterrizaje.
 - **Resultado:** observaciones y mediciones aeromédicas completadas parcialmente; terminación anticipada por el aumento de temperatura dentro de la góndola.
