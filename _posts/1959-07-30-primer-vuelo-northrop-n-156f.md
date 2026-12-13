@@ -11,7 +11,7 @@ image: 1959-07-30-primer-vuelo-northrop-n-156f.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1959-07-30-primer-vuelo-northrop-n-156f.webp" alt="Prototipo Northrop YF-5A, serie 59-4987, fotografiado en tierra desde tres cuartos frontal.">
-  <figcaption class="post-caption">Prototipo Northrop YF-5A, serie 59-4987, fotografiado en tierra; la fecha no consta y la imagen no documenta el primer vuelo. Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/Northrop_YF-5A_%28SN_59-4987%2C_first_prototype_aircraft%29_060905-F-1234S-001.jpg" style="color: #315fea; text-decoration: none;">U.S. Air Force, vía Wikimedia Commons</a>.</figcaption>
+  <figcaption class="post-caption">Prototipo Northrop N-156F/YF-5A, serie 59-4987, fotografiado en tierra con marcas «F-5A» posteriores; fecha de toma no indicada. Imagen representativa, no del vuelo inaugural. Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/Northrop_YF-5A_%28SN_59-4987%2C_first_prototype_aircraft%29_060905-F-1234S-001.jpg" style="color: #315fea; text-decoration: none;">USAF, vía Wikimedia Commons (dominio público)</a>.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -106,7 +106,7 @@ La preservación mantiene unido el objeto con la historia de sus designaciones: 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-13 08:37:13 CST
+- **Timestamp de verificación:** 2026-12-13 09:10:37 CST
 - **Fuentes primarias/institucionales consultadas:** Air Force Flight Test Center History Office, U.S. Air Force, National Museum of the U.S. Air Force, The Museum of Flight, Northrop Grumman
 - **Fuentes secundarias de contraste:** *Aviation Classics Monthly*
 - **Discrepancias resueltas:** Se distingue el vuelo del N-156F (30-07-1959) del vuelo del tercer prototipo YF-5A (31-07-1963) y del primer F-5A de serie (octubre de 1963); véase la nota aclaratoria.
