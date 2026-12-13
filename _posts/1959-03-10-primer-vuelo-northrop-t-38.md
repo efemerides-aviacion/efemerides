@@ -62,6 +62,7 @@ El Talon nació de un proyecto que su fabricante costeó de su propio bolsillo y
 - **1959:** Se construyen tres prototipos YT-38 (números de serie 58-1191, 58-1192 y 58-1193).
 - **10 de marzo de 1959:** El primer prototipo, YT-38 s/n 58-1191, realiza su vuelo inaugural desde la fábrica de Northrop en Hawthorne, California, pilotado por el jefe de pilotos de pruebas Lew Nelson. El vuelo tiene una duración aproximada de una hora y traslada el avión a la Base Aérea Edwards para continuar las pruebas.
 - **Abril de 1959:** Diversas fuentes, entre ellas el Smithsonian National Air and Space Museum y la Super Sabre Society, sitúan el primer vuelo el 10 de abril, posiblemente por confusión entre el vuelo inaugural y la aceptación formal del prototipo por parte de la USAF.
+- **30 de julio de 1959:** En Edwards tuvo lugar el <a href="https://www.efemeridesdeaviacion.com/evento/1959/07/30/primer-vuelo-northrop-n-156f.html" style="color: #315fea; text-decoration: none;">primer vuelo del prototipo de caza Northrop N-156F</a>. Este monoplaza constituía la rama de caza del programa N-156, paralela al entrenador biplaza N-156T.
 - **17 de marzo de 1961:** El primer T-38A operativo entra en servicio en la Base Aérea Randolph, en Texas, y comienza la producción en serie.
 - **1962:** El T-38 establece récords mundiales absolutos de tiempo de ascenso a 3.000, 6.000, 9.000 y 12.000 metros, superando las marcas del F-104 Starfighter y demostrando su excepcional relación empuje-peso.
 - **1974:** Al otro lado del Atlántico vuela el <a href="https://www.efemeridesdeaviacion.com/evento/1974/08/21/primer-vuelo-bae-hawk-entrenador-avanzado.html" style="color: #315fea; text-decoration: none;">Hawker Siddeley Hawk, el 21 de agosto</a>, un entrenador subsónico de un solo motor que renuncia a la velocidad del Talon para ganar en economía de operación. Con más de 1.000 unidades entregadas a dieciocho operadores, se convertirá en el entrenador a reacción occidental de mayor difusión internacional, frente a las 1.187 del T-38, concentradas casi por completo en la Fuerza Aérea de los Estados Unidos y en un puñado de aliados.
@@ -104,6 +105,7 @@ Para relevarlo, la Fuerza Aérea seleccionó el Boeing-Saab T-7 Red Hawk. Tras v
   <ul>
     <li><a href="https://www.si.edu/object/fuselage-northrop-t-38-talon:nasm_A20040215000" style="color: #315fea; text-decoration: none;">Smithsonian National Air and Space Museum – Northrop T-38 Talon</a></li>
     <li><a href="https://www.airmanmagazine.af.mil/Features/Display/Article/2597509/airframe-the-t-38-talon/" style="color: #315fea; text-decoration: none;">Airman Magazine (USAF) – Airframe: The T-38 Talon</a></li>
+    <li><a href="https://www.aftc.af.mil/Portals/55/Documents/Historian/E-Books/Ad%20Inexplorata.pdf" style="color: #315fea; text-decoration: none;">Air Force Flight Test Center History Office – <em>Ad Inexplorata: The Evolution of Flight Testing at Edwards Air Force Base</em>, Appendix B, “First Flights at Edwards Air Force Base” (N-156F, 30 July 1959)</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Northrop_T-38_Talon" style="color: #315fea; text-decoration: none;">Wikipedia (inglés) – Northrop T-38 Talon</a></li>
     <li><a href="https://es.wikipedia.org/wiki/Northrop_T-38_Talon" style="color: #315fea; text-decoration: none;">Wikipedia (español) – Northrop T-38 Talon</a></li>
     <li><a href="https://www.globalmilitary.net/es/aircraft/t38-talon/" style="color: #315fea; text-decoration: none;">GlobalMilitary.net – Northrop T-38 Talon (ficha técnica)</a></li>
@@ -121,8 +123,8 @@ Para relevarlo, la Fuerza Aérea seleccionó el Boeing-Saab T-7 Red Hawk. Tras v
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 08:13:24 CST
-- **Fuentes primarias/institucionales consultadas:** Smithsonian National Air and Space Museum (ficha del Northrop T-38 Talon); Airman Magazine, revista oficial de la United States Air Force
+- **Timestamp de verificación:** 2026-12-13 09:43:43 CST
+- **Fuentes primarias/institucionales consultadas:** Smithsonian National Air and Space Museum; Airman Magazine (USAF); Air Force Flight Test Center History Office (*Ad Inexplorata*, apéndice B)
 - **Fuentes secundarias de contraste:** Wikipedia en inglés y en español, GlobalMilitary.net, Warbird Alley, Super Sabre Society (referencia indirecta)
 - **Discrepancias resueltas:** las fuentes difieren sobre la fecha del primer vuelo, que unas sitúan el 10 de marzo de 1959 y otras el 10 de abril del mismo año, y sobre el lugar del despegue inicial, atribuido a la fábrica de Hawthorne o a la Base Aérea Edwards; ambas divergencias se explicitan en nota aclaratoria y se conserva la datación de marzo en el título y en los datos principales
 - **Nivel de confianza:** Alto
