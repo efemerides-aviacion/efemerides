@@ -39,7 +39,7 @@ image: 1975-04-30-apontaje-del-mayor-buang-ly-en-el-uss-midway.webp
 
 ## Contexto Histórico
 
-El 30 de abril de 1975 marcó el final de la Guerra de Vietnam. Las fuerzas norvietnamitas avanzaban sobre Saigón, y Estados Unidos lanzó la Operación Frequent Wind, la mayor evacuación por helicóptero de la historia de su Armada. Miles de refugiados intentaban huir por cualquier medio. En este contexto de caos, el Mayor Buang-Ly tomó una decisión desesperada.
+El 30 de abril de 1975 marcó el final de la Guerra de Vietnam. Las fuerzas norvietnamitas avanzaban sobre Saigón, y Estados Unidos lanzó la <a href="https://www.efemeridesdeaviacion.com/evento/1975/04/30/operacion-frequent-wind-evacuacion-aerea-saigon.html" style="color: #315fea; text-decoration: none;">Operación Frequent Wind</a>, la mayor evacuación por helicóptero de la historia de su Armada. Miles de refugiados intentaban huir por cualquier medio. En este contexto de caos, el Mayor Buang-Ly tomó una decisión desesperada.
 
 ### Entorno social
 
