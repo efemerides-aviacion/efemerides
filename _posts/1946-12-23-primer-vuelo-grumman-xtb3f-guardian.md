@@ -12,30 +12,27 @@ image: 1946-12-23-primer-vuelo-grumman-xtb3f-guardian.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1946-12-23-primer-vuelo-grumman-xtb3f-guardian.webp" alt="Prototipo antisubmarino Grumman XTB3F-1S en tierra, con un gran radomo bajo el fuselaje">
-  <figcaption class="post-caption">El prototipo de búsqueda XTB3F-1S, número 90506, en Patuxent River el 21 de diciembre de 1949; no es el ejemplar del vuelo inaugural. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Grumman_XTB3F-1_Guardian_at_NAS_Patuxent_River_in_December_1949.jpg" style="color: #315fea; text-decoration: none;">S. J. Nocera / Armada estadounidense</a>.</figcaption>
+  <figcaption class="post-caption">XTB3F-1S 90506 en Patuxent River, Maryland, el 21 de diciembre de 1949; el vuelo inaugural correspondió al prototipo 90504. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Grumman_XTB3F-1_Guardian_at_NAS_Patuxent_River_in_December_1949.jpg" style="color: #315fea; text-decoration: none;">S. J. Nocera / Armada estadounidense (NH 89666)</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 23 de diciembre de 1946, según el National Naval Aviation Museum y el Pima Air &amp; Space Museum, voló por primera vez el Grumman XTB3F-1, prototipo del avión que evolucionaría hasta convertirse en el AF Guardian. Concebido inicialmente como torpedero embarcado, el programa fue reorientado hacia la guerra antisubmarina. Sus versiones operativas trabajaron en pareja: una buscaba submarinos y la otra llevaba armas para atacarlos. Otras fuentes sitúan el vuelo el 19 de diciembre de 1946; la fecha adoptada sigue a los dos museos y no pretende cerrar esa discrepancia. El posterior Tracker reuniría ambas tareas en una sola aeronave.</p>
+<p>El Grumman XTB3F-1 realizó su primer vuelo el 23 de diciembre de 1946, según el National Naval Aviation Museum, Pima Air &amp; Space Museum y Flight Journal. La cronología oficial de la Armada confirma diciembre de 1946, pero no precisa el día; el U.S. Naval Institute y History of War dan el 19 de diciembre, mientras Greg Goebel publica incluso el 19 de diciembre de 1945. Se adopta el día 23 como la fecha mejor respaldada, sin considerar cerrada la discrepancia. Concebido como torpedero embarcado, el proyecto se reorientó a la guerra antisubmarina: las versiones AF-2W y AF-2S buscaban y atacaban submarinos en pareja, antes de que el Tracker reuniera ambas funciones en una aeronave.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
 
-- **Fecha adoptada:** 23 de diciembre de 1946; otras fuentes indican el día 19 del mismo mes y año.
-- **Aeronave:** Grumman XTB3F-1, prototipo de la familia que posteriormente recibiría la designación AF Guardian.
-- **Número de la Oficina de Aeronáutica:** 90504, identificado como primer prototipo en el registro de números de serie consultado.
-- **Fabricante:** Grumman Aircraft Engineering Corporation, Estados Unidos.
-- **Proyecto original:** torpedero diseñado para operar desde portaaviones y sustituir al Avenger.
-- **Propulsión prevista:** motor radial de pistón y turborreactor auxiliar; el reactor no se utilizó durante el vuelo, según History of War.
-- **Nueva misión:** guerra antisubmarina embarcada, adoptada durante el desarrollo posterior.
-- **Versiones operativas:** AF-2W para búsqueda mediante radar y AF-2S para ataque; integraban una pareja coordinada.
-- **Entrada en servicio:** 1950, de acuerdo con la ficha del National Naval Aviation Museum.
-- **Imagen:** muestra el prototipo de búsqueda 90506 en 1949, no el primer ejemplar 90504.
+- **Fecha adoptada:** 23 de diciembre de 1946; otras fuentes indican el día 19 y la cronología oficial solo especifica diciembre.
+- **Hito:** primer vuelo del Grumman XTB3F-1, prototipo número 90504.
+- **Contrato y misión original:** el 19 de febrero de 1945 la Armada encargó a Grumman tres prototipos como torpedero embarcado para sustituir al Avenger.
+- **Propulsión prevista:** motor radial de pistón y turborreactor auxiliar; el reactor no funcionó durante el vuelo.
+- **Reorientación:** el proyecto pasó a la guerra antisubmarina; AF-2W buscaba con radar y AF-2S atacaba, en parejas coordinadas.
+- **Recuento:** la compilación oficial de la Armada registra 389 aeronaves aceptadas; el U.S. Naval Institute separa 386 AF de serie y tres prototipos XTB3F.
+- **Servicio:** la tabla oficial registra la entrega a VS-25 el 18 de octubre de 1950; VS-37 retiró el Guardian de primera línea el 31 de agosto de 1955, con reservas hasta 1957.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -68,10 +65,10 @@ La operación también dependía del personal de cubierta, mecánicos y especial
 ## Desarrollo Cronológico
 
 - **1944–1945:** la Armada estudia con Grumman un sucesor del Avenger. El fabricante pasa de propuestas mayores a un proyecto de torpedero embarcado designado XTB3F. La combinación prevista de motor de pistón y reactor auxiliar busca equilibrar autonomía y potencia, aunque la configuración debe superar antes las pruebas de desarrollo.
-- **Diciembre de 1946:** el primer prototipo, número 90504, realiza su vuelo inaugural. El National Naval Aviation Museum y el Pima Air &amp; Space Museum indican el día 23; otras publicaciones lo sitúan el 19. En ambos casos se trata del prototipo inicial, no del primer vuelo de las posteriores variantes antisubmarinas.
+- **Diciembre de 1946:** vuela por primera vez el XTB3F-1, número 90504. El National Naval Aviation Museum, Pima Air &amp; Space Museum y Flight Journal indican el día 23; el U.S. Naval Institute y History of War, el 19. La compilación oficial solo da el mes, por lo que se conserva la discrepancia en la nota aclaratoria.
 - **1947:** tras perder prioridad como torpedero, el diseño se reconsidera para la misión antisubmarina. Los dos prototipos restantes se adaptan para funciones diferentes, al no poder reunir el radar voluminoso y la carga de ataque prevista en una misma configuración operativa.
 - **1948–1949:** vuela el prototipo de búsqueda XTB3F-1S y después el XTB3F-2S de ataque. El primero recibe un gran radomo ventral; el segundo conserva una bodega de armamento. Las versiones de serie serían conocidas como AF-2W y AF-2S, respectivamente.
-- **1950:** comienzan las entregas y los escuadrones de la Armada reciben el Guardian. La incorporación introduce en las unidades navales un sistema de dos aeronaves especializadas, cuya eficacia depende de la detección, las comunicaciones y el empleo coordinado de sus tripulaciones.
+- **18 de octubre de 1950:** la tabla oficial de la Armada registra la entrega del Guardian a VS-25. Las versiones especializadas comienzan a operar en pareja: una localiza el submarino y la otra se prepara para atacarlo.
 - **1952–1954:** vuela el prototipo del <a href="https://www.efemeridesdeaviacion.com/evento/1952/12/04/primer-vuelo-grumman-s2-tracker.html" style="color: #315fea; text-decoration: none;">Grumman S-2 Tracker</a>, y en 1954 comienza su servicio. El nuevo diseño combina en una sola célula los medios de búsqueda y ataque antisubmarinos, con una configuración bimotora distinta de la del Guardian.
 - **1955–1957:** el Guardian deja las operaciones de primera línea en portaaviones y continúa durante un tiempo en unidades de reserva. Tras su carrera militar, algunos ejemplares pasan a cometidos civiles, entre ellos la lucha contra incendios forestales.
 
@@ -101,28 +98,31 @@ Los ejemplares conservados permiten estudiar esa transición. El museo naval est
 
 <div class="references">
   <ul>
-    <li><a href="https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/a/af-2s-guardian0.html" style="color: #315fea; text-decoration: none;">National Naval Aviation Museum: ficha del AF-2S Guardian y fecha del primer vuelo</a></li>
-    <li><a href="https://pimaair.org/museum-aircraft/grumman-af-2s/" style="color: #315fea; text-decoration: none;">Pima Air &amp; Space Museum: desarrollo y servicio del AF-2S Guardian</a></li>
-    <li><a href="https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/dictionary-of-american-naval-aviation-squadrons-volume-1/pdfs/app1-1.pdf" style="color: #315fea; text-decoration: none;">Naval History and Heritage Command: <em>Dictionary of American Naval Aviation Squadrons</em>, ficha del AF Guardian</a></li>
-    <li><a href="https://www.historyofwar.org/articles/weapons_grumman_AF_guardian.html" style="color: #315fea; text-decoration: none;">History of War: Grumman AF Guardian y cronología alternativa del primer vuelo</a></li>
-    <li><a href="https://www.aircraftinformation.info/JB_AIF/navy_serials/thirdseries10.html" style="color: #315fea; text-decoration: none;">Registro de números de la Armada estadounidense: prototipos 90504 a 90506</a></li>
-    <li><a href="https://www.usni.org/magazines/naval-history-magazine/2006/june/navys-guardian" style="color: #315fea; text-decoration: none;">U.S. Naval Institute: «The Navy’s Guardian» (El Guardian de la Armada), con fecha alternativa</a></li>
-    <li><a href="https://www.faqs.org/docs/air/avguard.html" style="color: #315fea; text-decoration: none;">Greg Goebel: historia del Grumman AF Guardian y fecha alternativa publicada</a></li>
+    <li><a href="https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/a/af-2s-guardian0.html" style="color: #315fea; text-decoration: none;">National Naval Aviation Museum / Naval History and Heritage Command: historia, fecha del primer vuelo y servicio del Guardian</a></li>
+    <li><a href="https://pimaair.org/museum-aircraft/grumman-af-2s/" style="color: #315fea; text-decoration: none;">Pima Air &amp; Space Museum: historia y ficha del AF-2S, número 129233</a></li>
+    <li><a href="https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/dictionary-of-american-naval-aviation-squadrons-volume-1/pdfs/app1-1.pdf" style="color: #315fea; text-decoration: none;">Naval History and Heritage Command: <em>Dictionary of American Naval Aviation Squadrons</em>, variantes, números de la Oficina de Aeronáutica y aeronaves aceptadas</a></li>
+    <li><a href="https://www.history.navy.mil/content/dam/nhhc/research/histories/naval-aviation/pdf/APP06.PDF" style="color: #315fea; text-decoration: none;">Naval History and Heritage Command: <em>United States Naval Aviation 1910–1995</em>, fechas, escuadrones y total aceptado</a></li>
+    <li><a href="https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-89000/NH-89666.html" style="color: #315fea; text-decoration: none;">Naval History and Heritage Command: ficha fotográfica NH 89666, XTB3F-1S 90506</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Grumman_XTB3F-1_Guardian_at_NAS_Patuxent_River_in_December_1949.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons: archivo y licencia de la fotografía oficial NH 89666</a></li>
+    <li><a href="https://www.flightjournal.com/grumman%E2%80%99s-guardian/" style="color: #315fea; text-decoration: none;">Budd Davisson, Flight Journal: «Grumman’s AF Guardian», desarrollo y fecha del vuelo</a></li>
+    <li><a href="https://www.usni.org/magazines/naval-history-magazine/2006/june/navys-guardian" style="color: #315fea; text-decoration: none;">Norman Polmar, U.S. Naval Institute: «The Navy’s Guardian», fecha y recuento de producción</a></li>
+    <li><a href="https://www.historyofwar.org/articles/weapons_grumman_AF_guardian.html" style="color: #315fea; text-decoration: none;">History of War: Grumman AF Guardian, variantes y fecha alternativa del primer vuelo</a></li>
+    <li><a href="https://www.faqs.org/docs/air/avguard.html" style="color: #315fea; text-decoration: none;">Greg Goebel: «The Grumman AF Guardian», historia y fecha de 1945</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-<p><strong>Nota aclaratoria:</strong> El National Naval Aviation Museum y el Pima Air &amp; Space Museum fechan el primer vuelo el 23 de diciembre de 1946; History of War y el U.S. Naval Institute lo sitúan el 19 de diciembre de 1946, y otros repertorios publican el 19 de diciembre de 1945. La historia oficial de la Armada indica diciembre de 1946 sin día. Se adopta el día 23 por el respaldo de los dos museos, sin dar por resuelta la discrepancia: no se ha localizado la bitácora contemporánea del vuelo. El XTB3F-1 del hito fue el prototipo inicial; la fotografía representa otro ejemplar, modificado para búsqueda antisubmarina.</p>
+<p><strong>Nota aclaratoria:</strong> El National Naval Aviation Museum, Pima Air &amp; Space Museum y Flight Journal sitúan el primer vuelo el 23 de diciembre de 1946; Norman Polmar, en el U.S. Naval Institute, y History of War lo fechan el 19 de diciembre de 1946. Greg Goebel publica el 19 de diciembre de 1945. El apéndice oficial de la Armada confirma diciembre de 1946, pero no el día. Se adopta el 23 por el respaldo coincidente de ambos museos y Flight Journal; en las fuentes revisadas no se localizó una bitácora contemporánea que zanje el contraste.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-24 07:03:48 CST
+- **Timestamp de verificación:** 2026-12-13 13:51:10 CST
 - **Fuentes primarias/institucionales consultadas:** National Naval Aviation Museum; Pima Air &amp; Space Museum; Naval History and Heritage Command.
-- **Fuentes secundarias de contraste:** History of War; registro de números de la Armada; Greg Goebel.
-- **Discrepancias:** fechas publicadas del primer vuelo; se adopta el 23 de diciembre de 1946 con la reserva expuesta en la nota.
-- **Nivel de confianza:** Alto para mes y año; fecha diaria adoptada con reserva por divergencia entre fuentes.
+- **Fuentes secundarias de contraste:** U.S. Naval Institute; Flight Journal; History of War; Greg Goebel.
+- **Discrepancias resueltas:** se adopta el 23-12-1946 como fecha mejor respaldada, pero el día sigue controvertido.
+- **Nivel de confianza:** Medio; mes y año confirmados oficialmente, día controvertido.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
