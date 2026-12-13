@@ -48,7 +48,7 @@ En mayo de 1941, Washington todavía no participaba directamente en la guerra, p
 
 ### Entorno tecnológico
 
-Alexander Kartveli abandonó la propuesta ligera AP-10 y diseñó un fuselaje profundo que pudiera alojar el motor radial R-2800 y un turbocompresor General Electric. Los gases de escape accionaban la turbina situada detrás de la cabina; largos conductos conectaban el motor con ese sistema. La solución permitía mantener potencia en altura, pero requería volumen, peso y un sistema de refrigeración cuidadosamente integrado.
+<a href="https://www.efemeridesdeaviacion.com/nacimiento/1896/09/09/nacimiento-alexander-kartveli.html" style="color: #315fea; text-decoration: none;">Alexander Kartveli</a> abandonó la propuesta ligera AP-10 y diseñó un fuselaje profundo que pudiera alojar el motor radial R-2800 y un turbocompresor General Electric. Los gases de escape accionaban la turbina situada detrás de la cabina; largos conductos conectaban el motor con ese sistema. La solución permitía mantener potencia en altura, pero requería volumen, peso y un sistema de refrigeración cuidadosamente integrado.
 
 La hélice de gran diámetro también condicionó el tren de aterrizaje. Republic recurrió a un mecanismo telescópico que se extendía al desplegarse y se retraía para dejar espacio a las palas. El resultado era un avión de dimensiones poco habituales para un caza monomotor. Su masa no era un descuido: respondía a la combinación de motor, combustible, armamento y equipo necesario para misiones prolongadas.
 
