@@ -74,7 +74,7 @@ La secuencia sigue los días previos al vuelo y las maniobras que lo hicieron po
 
 ## Consecuencias e Impacto
 
-El vuelo de Auburn no tuvo eco inmediato. No apareció en los periódicos locales y Goddard lo mantuvo en reserva: solo informó de él, semanas después, a Charles G. Abbot, Director del Observatorio Astrofísico Smithsonian, y a muy pocas personas más. En el transcurso de 1926 ensayó variantes del aparato en las que el motor pasó a la parte inferior, tras comprobar que la configuración tractora no ofrecía ventaja de estabilidad, y añadió después superficies móviles en la corriente de gases y sistemas giroscópicos de gobierno. Con sus propios medios no podía sostener un programa de mayor escala. En 1930, la intercesión de Charles Lindbergh ante la familia Guggenheim le permitió trasladar su laboratorio a Roswell, Nuevo México, donde operó entre 1930 y 1942. La notoriedad del vuelo de 1926 llegó solo en 1936, cuando el Smithsonian publicó su informe *Liquid Propellant Rocket Development*: allí reveló por primera vez el lanzamiento y expuso una década de resultados. El aparato de 1926 se perdió en el impacto y de él no se encontraron planos.
+El vuelo de Auburn no tuvo eco inmediato. No apareció en los periódicos locales y Goddard lo mantuvo en reserva: solo informó de él, semanas después, a Charles G. Abbot, Director del Observatorio Astrofísico Smithsonian, y a muy pocas personas más. En el transcurso de 1926 ensayó variantes del aparato en las que el motor pasó a la parte inferior, tras comprobar que la configuración tractora no ofrecía ventaja de estabilidad, y añadió después superficies móviles en la corriente de gases y sistemas giroscópicos de gobierno. Con sus propios medios no podía sostener un programa de mayor escala. En 1930, la intercesión de <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Charles Lindbergh</a> ante la familia Guggenheim le permitió trasladar su laboratorio a Roswell, Nuevo México, donde operó entre 1930 y 1942. La notoriedad del vuelo de 1926 llegó solo en 1936, cuando el Smithsonian publicó su informe *Liquid Propellant Rocket Development*: allí reveló por primera vez el lanzamiento y expuso una década de resultados. El aparato de 1926 se perdió en el impacto y de él no se encontraron planos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -106,7 +106,7 @@ Goddard murió el 10 de agosto de 1945, antes de que la cohetería de combustibl
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-14 05:39:23 CST
+- **Timestamp de verificación:** 2026-12-14 06:20:23 CST
 - **Fuentes primarias/institucionales consultadas:** NASA History; Smithsonian National Air and Space Museum; National Park Service, National Historic Landmarks; Clark University, The Robert &amp; Esther Goddard Collection
 - **Fuentes secundarias de contraste:** This Day in Aviation; Wikipedia
 - **Discrepancias resueltas:** Longitud del cohete: diez pies en el National Park Service y NASA frente a 11 pies y 3 pulgadas en This Day in Aviation; se usa la cifra aproximada y se remite a la nota aclaratoria. La fecha de nacimiento de Goddard figura como 1883 en el cuerpo de la nota de NASA y como 1882 en su encabezado y en el expediente del NPS; se adopta 1882.
