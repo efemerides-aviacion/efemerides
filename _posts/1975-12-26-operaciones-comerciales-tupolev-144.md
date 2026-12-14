@@ -1,106 +1,116 @@
 ---
 layout: post
-title: "26 de diciembre de 1975 | Tupolev Tu-144 inicia operaciones comerciales"
+title: "26 de diciembre de 1975 | El Tupolev Tu-144 inaugura su servicio comercial de correo y carga"
 date: 1975-12-26
 author: Enrique Pomares
 operator: Aeroflot
-pais: Rusia / Unión Soviética
+pais: Unión Soviética
 categories: [evento]
-excerpt: "El 26 de diciembre de 1975, el Tupolev Tu-144 se convirtió en el primer avión supersónico de pasajeros en iniciar operaciones comerciales regulares, con una ruta de correo y carga entre Moscú y Alma-Atá. Los vuelos con pasajeros comenzaron el 1 de noviembre de 1977."
+excerpt: "Aeroflot estrenó el servicio comercial del Tupolev Tu-144 con correo y carga entre Moscú y Alma-Atá, antes de admitir pasajeros, una distinción esencial para comparar su entrada en explotación con la del Concorde."
 image: 1975-12-26-operaciones-comerciales-tupolev-144.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1975-12-26-operaciones-comerciales-tupolev-144.webp" alt="El Tupolev Tu-144, avión supersónico de pasajeros">
-  <figcaption class="post-caption">
-    El Tupolev Tu-144, avión supersónico de pasajeros en el momento del despegue. Imagen histórica, dominio público.
-  </figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1975-12-26-operaciones-comerciales-tupolev-144.webp" alt="Tupolev Tu-144 CCCP-77110 de Aeroflot durante el despegue, con el tren extendido">
+  <figcaption class="post-caption">Tu-144 CCCP-77110 de Aeroflot al despegar; fecha de la toma no documentada. Fotografía: clipperarctic, vía <a href="https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_(6060104119).jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 2.0</a>. Imagen recortada.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-  <p>El 26 de diciembre de 1975, el Tupolev Tu-144 se convirtió en el primer avión supersónico de pasajeros en entrar en servicio comercial: la unidad CCCP-77106 cubrió una ruta regular de correo y carga entre el aeropuerto de Moscú-Domodédovo y Alma-Atá (hoy Almatý, Kazajistán), de unos 3.240 kilómetros.</p>
-  <p>El servicio con pasajeros comenzó el 1 de noviembre de 1977 y fue breve: el 1 de junio de 1978 se realizó el quincuagésimo quinto y último vuelo programado con pasajeros. Nacido de la carrera tecnológica entre la Unión Soviética y Occidente durante la Guerra Fría, el Tu-144 había volado por primera vez el <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">31 de diciembre de 1968</a>, dos meses antes que el Concorde.</p>
+<p>El 26 de diciembre de 1975, Aeroflot abrió una nueva etapa del transporte supersónico al utilizar el Tupolev Tu-144 para llevar correo y carga entre Moscú y Alma-Atá. La primacía comercial soviética tuvo un alcance concreto: todavía no se transportaban pasajeros de pago. El servicio de viajeros llegó después que el del Concorde y tuvo una duración breve, condicionado por dificultades técnicas y económicas. Distinguir esas dos entradas en explotación permite valorar el logro sin confundir una ruta de mercancías con una operación de pasajeros consolidada. El avión pasó de símbolo de competencia tecnológica a convertirse, años después, en una plataforma de investigación internacional.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
-- **Fecha:** 26 de diciembre de 1975.
-- **Ruta inicial:** aeropuerto de Moscú-Domodédovo–Alma-Atá (actual Almatý, Kazajistán), de unos 3.240 km.
-- **Naturaleza del servicio inicial:** correo y carga regulares; los vuelos con pasajeros comenzaron el 1 de noviembre de 1977.
-- **Aeronave:** Tupolev Tu-144S, unidad 004-1, matrícula CCCP-77106, primer aparato de serie entregado a Aeroflot.
-- **Fabricante:** Oficina de Diseño Tupolev, construido en la Planta de Aviación de Vorónezh (VASO).
-- **Operador:** Aeroflot.
-- **Velocidad:** crucero de Mach 2,07 (unos 2.200 km/h) y máxima de Mach 2,35 (unos 2.500 km/h) en la versión Tu-144S.
-- **Capacidad:** hasta 120 pasajeros y tres tripulantes en la configuración Tu-144S.
-- **Resultado inmediato:** estreno mundial de un transporte comercial supersónico en línea regular; su par anglo-francés debutaría con pasaje semanas después, en enero de 1976.
+- **Fecha:** 26 de diciembre de 1975, apertura del servicio comercial inicial del modelo.
+- **Operador:** Aeroflot, organización de aviación civil de la Unión Soviética; no la sociedad mercantil rusa constituida posteriormente.
+- **Origen:** aeropuerto de Domodédovo, al sur de Moscú, centro de salida de la nueva línea.
+- **Destino:** Alma-Atá, entonces capital de la República Socialista Soviética de Kazajistán; actualmente Almatý, en Kazajistán.
+- **Distancia publicada:** aproximadamente 3.240 km para el trayecto, según la reconstrucción de Bryan R. Swopes.
+- **Servicio inaugurado:** transporte regular de correspondencia y mercancías, sin apertura simultánea de la venta de pasajes.
+- **Ejemplar identificado:** Tu-144S CCCP-77106, número de construcción 004-1; primer avión de serie entregado a Aeroflot para explotación comercial.
+- **Diseño y fabricación:** oficina Tupolev y planta aeronáutica de Vorónezh, respectivamente; programa soviético de transporte civil supersónico.
+- **Alcance del hito:** comienzo de la explotación de un transporte supersónico antes que su competidor occidental, no primer servicio mundial de pasajeros supersónicos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
-El programa Tupolev Tu-144 nació impulsado por la competencia tecnológica e industrial entre la Unión Soviética y las potencias occidentales durante la Guerra Fría. Concebido en el buró de diseño de Alekséi Túpolev e hijo directo de la ambición por adelantarse al consorcio franco-británico, el prototipo soviético se elevó por primera vez el <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">31 de diciembre de 1968</a>, dos meses antes que su rival europeo. Sin embargo, la premura impuesta por los plazos oficiales lastró la maduración de sus sistemas, y <a href="https://www.efemeridesdeaviacion.com/accidente/1973/06/03/accidente-tupolev-tu-144-paris.html" style="color: #315fea; text-decoration: none;">el siniestro del 3 de junio de 1973 en Le Bourget</a>, donde se perdió el primer ejemplar de producción, obligó a introducir extensas modificaciones antes de autorizar su explotación regular.
+
+El Tu-144 surgió cuando las grandes potencias discutían si el siguiente salto del transporte aéreo sería volar habitualmente a velocidades supersónicas. La Unión Soviética y el consorcio franco-británico del Concorde perseguían soluciones distintas para ese objetivo. El <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">estreno en vuelo del prototipo soviético</a>, fechado en la Nochevieja de 1968, adelantó a su rival, pero no equivalía todavía a disponer de un aparato preparado para operar una línea aérea.
 
 ### Entorno social
-La elección de la ruta Moscú–Alma-Atá respondió a criterios estratégicos y técnicos: sus más de 3.000 kilómetros discurrían en buena parte sobre zonas poco pobladas y unían dos ciudades importantes de la URSS. El servicio con pasajeros, iniciado el 1 de noviembre de 1977, se programó para coincidir con el sexagésimo aniversario de la Revolución de Octubre, una consideración simbólica que, según las fuentes documentales, pesó más que la madurez real del avión. Una vez en operación, la experiencia resultó incómoda para el pasaje: el ruido de los motores dificultaba la conversación a bordo y las quejas por el espacio y el estruendo fueron frecuentes, lo que contribuyó a la escasa popularidad de la ruta.
+
+La extensión del territorio soviético ofrecía una justificación práctica para investigar velocidades mayores: reducir desplazamientos entre centros administrativos e industriales alejados. Aeroflot disponía de una red que permitía ensayar esa posibilidad dentro del país, sin depender inicialmente de autorizaciones extranjeras de sobrevuelo o aterrizaje. Sin embargo, el interés estatal no eliminaba las exigencias de mantenimiento, disponibilidad y abastecimiento propias del transporte regular. Para introducir una tecnología nueva había que preparar instalaciones, personal y procedimientos, además de construir aviones. La asignación de recursos a este programa tenía una dimensión pública e industrial que no puede reducirse a la demanda de billetes ni interpretarse como una competencia comercial entre compañías privadas equivalentes.
 
 ### Entorno tecnológico
-El Tu-144 era un avión de gran tamaño con ala en doble delta, morro basculante para mejorar la visibilidad en maniobras a baja velocidad y canards retráctiles tras la cabina. Sus cuatro motores Kuznetsov NK-144A con poscombustión proporcionaban el empuje necesario para crucerar a Mach 2,07, pero el uso de la poscombustión se traducía en un consumo elevado y en un ruido de cabina notable. Su alcance práctico (unos 3.080 km en el Tu-144S) dejaba poco margen para las rutas previstas. La aceleración del desarrollo pasó factura: en sus primeras operaciones de carga y pasajeros (102 vuelos y 181 horas), el Tu-144S acumuló más de 226 fallos técnicos, 80 de ellos en vuelo, sobre todo en instrumentos, navegación, radios y piloto automático.
+
+La versión de serie incorporaba ala en doble delta, morro abatible para mejorar la visibilidad y superficies delanteras retráctiles detrás de la cabina. Estas últimas ayudaban en el vuelo lento, un régimen muy distinto del crucero previsto alrededor de Mach 2. Sus cuatro turbofanes Kuznetsov NK-144A utilizaban poscombustión, con una penalización importante de consumo. La tripulación técnica estaba formada por tres personas y Swopes atribuye al Tu-144S capacidad para hasta 120 pasajeros. Esas cifras no deben mezclarse con las de versiones posteriores ni con las plazas efectivamente vendidas. La variante Tu-144D recurriría a motores Kolesov RD-36-51: el cambio de propulsión buscaba precisamente mejorar las posibilidades de alcance del diseño.
 
 ### Entorno cultural
-El vuelo supersónico funcionó como emblema de prestigio durante la Guerra Fría: llegar primero importaba tanto como volar bien. La comparación con el Concorde fue permanente —en la prensa occidental el Tu-144 recibió el apodo de «Concordski»— y su breve carrera comercial se convirtió en un ejemplo citado sobre los programas en los que los tiempos políticos se imponen a la madurez de la ingeniería. Décadas después, el avión volvió al primer plano gracias a la colaboración con la NASA en los años noventa, cuando una unidad modificada sirvió como laboratorio volante de investigación supersónica.
+
+Las primeras marcas tenían un fuerte valor simbólico en la Guerra Fría. La prensa comparaba continuamente ambos proyectos y popularizó el apodo «Concordski», aunque la semejanza exterior no hacía intercambiables sus soluciones técnicas. La <a href="https://www.efemeridesdeaviacion.com/accidente/1973/06/03/accidente-tupolev-tu-144-paris.html" style="color: #315fea; text-decoration: none;">catástrofe del ejemplar CCCP-77102 en la exhibición parisina de 1973</a> dañó esa imagen de progreso y convirtió las demostraciones públicas en un recordatorio de los riesgos. La necesidad de acreditar prestigio convivía, por tanto, con otra prueba menos espectacular: conseguir vuelos repetibles, seguros y sostenibles. Ganar una fecha en el calendario no resolvía por sí solo esa transición.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
-- **31 de diciembre de 1968:** el prototipo del Tu-144 realiza su <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">primer vuelo</a>, dos meses antes que el Concorde.
-- **3 de junio de 1973:** la primera unidad de serie del Tu-144S (CCCP-77102) <a href="https://www.efemeridesdeaviacion.com/accidente/1973/06/03/accidente-tupolev-tu-144-paris.html" style="color: #315fea; text-decoration: none;">se destruye en vuelo durante una demostración en el Salón Aeronáutico de París</a>; el accidente retrasa el programa.
-- **4 de marzo de 1975:** la unidad 004-1 (CCCP-77106), el aparato que iniciaría el servicio comercial, realiza su primer vuelo en Vorónezh.
-- **26 de diciembre de 1975:** comienza el servicio regular de correo y carga entre Moscú-Domodédovo y Alma-Atá: es la entrada en servicio comercial del primer avión supersónico de pasajeros.
-- **29 de octubre de 1977:** el Gosaviaregister de la URSS emite el certificado de tipo del Tu-144.
-- **1 de noviembre de 1977:** se inician los vuelos con pasajeros en la ruta Moscú–Alma-Atá.
-- **23 de mayo de 1978:** un Tu-144D se accidenta en un vuelo de prueba previo a su entrega, con dos tripulantes fallecidos.
-- **1 de junio de 1978:** se realiza el quincuagésimo quinto y último vuelo programado con pasajeros.
-- **23 de junio de 1979:** se reanuda un servicio solo de carga con el Tu-144D, de mayor alcance gracias a los motores Kolesov RD-36-51.
-- **Años noventa:** una unidad modificada (Tu-144LL) vuela como laboratorio de investigación supersónica en colaboración con la NASA.
+
+La entrada en explotación fue un proceso escalonado. Las fechas siguientes distinguen la preparación del aparato comercial, el comienzo del transporte de mercancías y la posterior apertura y retirada del servicio de viajeros, sin tratar esas etapas como un único estreno.
+
+- **4 de marzo de 1975:** el avión destinado a inaugurar la línea realiza su primer vuelo en Vorónezh. Su incorporación representa un paso desde los aparatos de desarrollo hacia un ejemplar equipado para uso comercial, aunque aún faltaban ensayos y autorizaciones para el transporte de personas con billete.
+- **26 de diciembre de 1975:** comienza la ruta postal y de carga. El estreno introduce al modelo en una operación programada y permite acumular experiencia de explotación sin abrir todavía una cabina al público. La naturaleza del cargamento es la precisión decisiva al describir la prioridad alcanzada ese día.
+- **21 de enero de 1976:** el Concorde inaugura <a href="https://www.efemeridesdeaviacion.com/evento/1976/01/21/concorde-primeros-vuelos-comerciales.html" style="color: #315fea; text-decoration: none;">sus servicios comerciales de pasajeros</a>. Desde entonces, hablar de una carrera con un solo vencedor resulta engañoso: el proyecto soviético había adelantado el traslado de mercancías, mientras el europeo se adelantaba en admitir viajeros de pago.
+- **29 de octubre de 1977:** el registro aeronáutico soviético expide el certificado de tipo. La aprobación formal precede a la siguiente fase del programa y no debe confundirse con la fecha anterior de utilización postal, pues corresponden a condiciones de explotación diferentes.
+- **1 de noviembre de 1977:** se abre el servicio con pasajeros en el mismo corredor. La incorporación del público transforma la evaluación del avión: a las prestaciones de vuelo se suman la comodidad, el ruido y la regularidad que los viajeros esperan de una línea aérea.
+- **23 de mayo de 1978:** un aparato de la variante D sufre un incendio durante pruebas previas a la entrega y efectúa un aterrizaje de emergencia; mueren dos tripulantes. No era un vuelo regular de pasajeros, pero el accidente agrava la situación del programa.
+- **1 de junio de 1978:** concluyen los vuelos programados con pasaje, tras una carrera de apenas unos meses. El cierre de esa actividad no significa la desaparición inmediata de todos los ejemplares ni el final de cualquier utilización experimental de la familia.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
-El balance inmediato fue paradójico: el Tu-144 alcanzó el hito de ser el primer avión supersónico de pasajeros en servicio comercial, pero no logró consolidar el transporte de pasajeros. Antes de su retirada acumuló apenas 102 vuelos comerciales (103 según otro recuento), 55 de ellos con pasajeros. El Concorde, que había iniciado <a href="https://www.efemeridesdeaviacion.com/evento/1976/01/21/concorde-primeros-vuelos-comerciales.html" style="color: #315fea; text-decoration: none;">su propio servicio de pasajeros el 21 de enero de 1976</a>, tomó la delantera en el mercado supersónico y lo mantuvo hasta 2003.
 
-La experiencia soviética demostró que la velocidad supersónica por sí sola no bastaba: la fiabilidad, el ruido en cabina, el consumo de combustible y la economía de la ruta decidieron el resultado. La retirada de 1978 cerró el primer capítulo del servicio comercial supersónico y dejó lecciones que citarían los estudios posteriores sobre vuelo de alta velocidad.
+El balance más citado contabiliza 102 vuelos comerciales, de los cuales 55 transportaron pasajeros. Algunas síntesis ofrecen un total de 103; la diferencia se conserva como discrepancia de recuento y no como dos cantidades sumables. La explotación quedó muy lejos de convertirse en una red estable de rutas supersónicas.
+
+Las dificultades de fiabilidad y el gasto de combustible limitaron las posibilidades del proyecto. Los testimonios reunidos por Radio Free Europe/Radio Liberty describen también una cabina ruidosa y poco confortable. Esas observaciones permiten entender la distancia entre una demostración de velocidad y un producto útil para el viajero, sin atribuir la retirada a una sola causa ni presentar una relación directa entre popularidad y seguridad.
+
+La suspensión del pasaje tampoco debe extenderse automáticamente a la carga o a los ensayos. Las fuentes distinguen actividades posteriores con aparatos modificados, aunque sus resúmenes no siempre delimitan igual qué vuelos cuentan como comerciales. La comparación pertinente es entre formas de explotación concretas, no entre fechas de retirada utilizadas sin explicar su alcance.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
-El Tu-144 fue un logro tecnológico notable que demostró la capacidad de la ingeniería soviética para alcanzar velocidades supersónicas en la aviación civil. Aunque su carrera comercial fue breve, sentó precedentes en aerodinámica de ala en delta, materiales y control de vuelo a alta velocidad.
 
-Su legado continuó en los años noventa: la NASA empleó una unidad modificada, el Tu-144LL, como laboratorio volante supersónico en la investigación del vuelo de alta velocidad. Los ejemplares conservados se exhiben en museos —el CCCP-77106, el avión de esta efeméride, se encuentra en el Museo Central de la Fuerza Aérea de Mónino— y el Tu-144 permanece como símbolo de la era supersónica junto al Concorde.
+El ejemplar inaugural se conserva en el museo aeronáutico de Mónino, adonde llegó en 1980. Otro Tu-144 forma parte de la exposición del Technik Museum Sinsheim, que permite observar materialmente las soluciones de aquella generación supersónica.
+
+La investigación posterior tuvo un propósito diferente del servicio de línea. La National Aeronautics and Space Administration (NASA) (Administración Nacional de Aeronáutica y el Espacio) participó junto a socios rusos en la utilización del Tu-144LL como laboratorio volante. La agencia documenta 27 vuelos de investigación entre noviembre de 1996 y abril de 1999, dedicados a temperaturas, acústica, comportamiento aerodinámico y cualidades de manejo. Esa colaboración convirtió una antigua herramienta de rivalidad en fuente compartida de datos, sin que significara reabrir el transporte comercial de pasajeros.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
 <div class="references">
-  <ul>
-    <li><a href="https://en.wikipedia.org/wiki/Tupolev_Tu-144" style="color: #315fea; text-decoration: none;">Wikipedia (inglés) — Tupolev Tu-144, sección de historial operativo</a></li>
-    <li><a href="https://www.thisdayinaviation.com/26-december-1975/" style="color: #315fea; text-decoration: none;">This Day in Aviation (Bryan R. Swopes) — 26 December 1975: ficha técnica y operativa detallada del Tu-144S CCCP-77106</a></li>
-    <li><a href="https://web.archive.org/web/20111026172537/http://www.nasa.gov/centers/dryden/news/FactSheets/FS-062-DFRC.html" style="color: #315fea; text-decoration: none;">NASA Dryden Flight Research Center — The Tu-144LL: A Supersonic Flying Laboratory (ficha archivada)</a></li>
-    <li><a href="https://www.rferl.org/a/flight-of-the-concordski/29685450.html" style="color: #315fea; text-decoration: none;">Radio Free Europe/Radio Liberty — Flight of the «Concordski»</a></li>
-    <li><a href="https://aeronavesyaviacion.com/tupolev-tu-144/" style="color: #315fea; text-decoration: none;">Aeronaves y Aviación — Todo sobre el Tupolev Tu-144</a></li>
-    <li><a href="https://aircomment.info/el-legado-del-tu-144-supersonico-records-y-vuelos-historicos/" style="color: #315fea; text-decoration: none;">Air Comment — El legado del Tu-144</a></li>
-    <li><a href="https://www.xataka.com/otros/asi-era-avion-supersonico-tu-144-concorde-union-sovietica" style="color: #315fea; text-decoration: none;">Xataka — Así era el avión supersónico Tu-144</a></li>
-  </ul>
+<ul>
+<li><a href="https://www.thisdayinaviation.com/26-december-1975/" style="color: #315fea; text-decoration: none;">This Day in Aviation — Bryan R. Swopes: 26 December 1975; entrada en servicio, identificación y características del CCCP-77106.</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Tupolev_Tu-144" style="color: #315fea; text-decoration: none;">Wikipedia, edición inglesa — Tupolev Tu-144: historial operativo, variantes y discrepancias de recuento.</a></li>
+<li><a href="https://www.rferl.org/a/flight-of-the-concordski/29685450.html" style="color: #315fea; text-decoration: none;">Radio Free Europe/Radio Liberty — Tony Wesolowsky: Flight Of The Concordski (2018), utilizado con contraste de fechas y unidades de recuento.</a></li>
+<li><a href="https://www.nasa.gov/image-article/patch-tu-144ll-flying-laboratory/" style="color: #315fea; text-decoration: none;">NASA — Patch: Tu-144LL Flying Laboratory (2017); objetivos y cronología de los 27 vuelos de investigación.</a></li>
+<li><a href="https://www.technik-museum.de/en/discover/exhibits/tupolev-tu-144/" style="color: #315fea; text-decoration: none;">Technik Museum Sinsheim — Tupolev Tu-144; conservación y exposición del aparato.</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Tupolev_TU-144_(6060104119).jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — Fotografía de clipperarctic: Tupolev TU-144 (6060104119).jpg; licencia CC BY-SA 2.0.</a></li>
+</ul>
+</div>
+
+<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
+<div class="note-box">
+<p><strong>Nota aclaratoria:</strong> La prioridad de diciembre de 1975 corresponde al correo y la carga; no al transporte regular de pasajeros. Swopes y el resumen de Wikipedia coinciden en 102 vuelos totales y 55 con pasaje, mientras el historial operativo de esta última conserva también 103. Radio Free Europe/Radio Liberty denomina a los 55 «ida y vuelta» y sitúa el accidente de pruebas en junio: no se adopta esa unidad de recuento ni ese mes frente al 23 de mayo documentado en otras fuentes. La página de Swopes escribe 2 de junio para el siniestro parisino, aunque su propia referencia remite al 3; se adopta el día 3. La imagen muestra el CCCP-77110, no el aparato inaugural. La fecha de 2011 de la ficha digital no acredita cuándo fue tomada la fotografía histórica. El recorte se conserva bajo CC BY-SA 2.0, no como dominio público.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 17:07:00 CST
-- **Fuentes primarias/institucionales consultadas:** NASA Dryden Flight Research Center (ficha del Tu-144LL) y *This Day in Aviation* (ficha técnica de Bryan R. Swopes).
-- **Fuentes secundarias de contraste:** Wikipedia (EN), Radio Free Europe / Radio Liberty, *Aeronaves y Aviación*, *Air Comment* y *Xataka*.
-- **Discrepancias resueltas:** Se distinguió el inicio del servicio comercial con correo y carga (26 de diciembre de 1975) del comienzo de los vuelos con pasajeros (1 de noviembre de 1977); se consignó el rango de `102–103` vuelos comerciales totales (`55` con pasaje), la capacidad de hasta `120` plazas del Tu-144S y su crucero de Mach `2,07` (máxima de Mach `2,35`).
-- **Nivel de confianza:** Alto
+- **Timestamp de verificación:** 2026-12-14 12:25:10 CST
+- **Fuentes primarias/institucionales consultadas:** NASA; Technik Museum Sinsheim.
+- **Fuentes secundarias de contraste:** Bryan R. Swopes; Wikipedia (EN); Radio Free Europe/Radio Liberty; ficha fotográfica de Commons.
+- **Discrepancias resueltas:** 102/103 vuelos, unidad del recuento de pasajeros y fechas de accidentes, detallados en la nota aclaratoria.
+- **Nivel de confianza:** Alto para fecha, servicio, ruta y ejemplar; reservas explícitas sobre los recuentos globales.
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
