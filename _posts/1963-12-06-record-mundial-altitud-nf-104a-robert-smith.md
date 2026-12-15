@@ -80,7 +80,7 @@ El accidente de Yeager del 10 de diciembre transformó el programa: tras la inve
 
 ## Legado
 
-Los 120.800 pies de Smith siguen siendo la mayor altitud alcanzada por el NF-104A y el récord no oficial de Estados Unidos en despegue desde tierra. El récord oficial de la categoría lo extendería después la Unión Soviética con el MiG-25 de Alexander Fedotov, que en 1977 llegó a 123.524 pies, ya con instrumentos sellados de la FAI.
+Los 120.800 pies de Smith siguen siendo la mayor altitud alcanzada por el NF-104A y el récord no oficial de Estados Unidos en despegue desde tierra. En 1977, el <a href="https://www.efemeridesdeaviacion.com/evento/1977/08/31/fedotov-record-altitud-mig25-e266m.html" style="color: #315fea; text-decoration: none;">récord de altitud de Alexandr Fedotov en el E-266M</a>, una variante experimental y aligerada del MiG-25, quedó registrado por la FAI en 37.650 metros.
 
 El avión del récord, el 56-0760, sobrevive expuesto sobre un pedestal frente a la escuela de pilotos de prueba de la base, donde sigue inspirando a los alumnos. Smith, director del programa y autor del manual de vuelo del NF-104A, quedó asociado para siempre a la cumbre de un avión que, por unos minutos, fue una nave espacial.
 
