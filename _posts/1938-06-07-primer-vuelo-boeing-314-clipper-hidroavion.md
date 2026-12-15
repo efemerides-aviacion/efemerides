@@ -184,14 +184,14 @@ El Boeing 314 Clipper es recordado como un icono de la "Edad de Oro de la Aviaci
   <p><strong>2. El mismo día (7 de junio de 1938):</strong> El mismo día que el Clipper voló por primera vez en Seattle, el prototipo del <strong>Douglas DC-4E</strong> también realizó su primer vuelo en California. Aunque el DC-4E no entró en producción, sus innovaciones influyeron en el DC-4, el avión que eventualmente reemplazó al Clipper en la posguerra.</p>
   <p><strong>3. La muerte de Eddie Allen:</strong> Eddie Allen, el piloto del primer vuelo del Clipper, falleció trágicamente el 18 de febrero de 1943 mientras pilotaba el segundo prototipo del Boeing B-29 Superfortress, que se estrelló cerca de Seattle. Fue uno de los pilotos de pruebas más respetados de la historia de Boeing.</p>
   <p><strong>4. Por qué no sobrevive ningún Clipper:</strong> Tras la guerra, los Clippers se volvieron obsoletos rápidamente debido a la llegada de aviones terrestres más rápidos y eficientes (Lockheed Constellation, Douglas DC-4). La mayoría fueron desguazados entre 1946 y 1951. El último Clipper superviviente, el "California Clipper", fue desguazado en 1951 en Baltimore. El "Honolulu Clipper" (prototipo) se hundió frente a Samoa en 1945.</p>
-  <p><strong>5. Relación con otras efemérides:</strong> la <a href="https://www.efemeridesdeaviacion.com/evento/1934/12/30/primer-vuelo-martin-m130.html" style="color: #315fea; text-decoration: none;">efeméride del primer vuelo del Martin M-130</a> amplía el contexto del predecesor del Clipper en la flota de Pan Am.</p>
+  <p><strong>5. El predecesor en Pan American:</strong> el <a href="https://www.efemeridesdeaviacion.com/evento/1934/12/20/primer-vuelo-martin-m130.html" style="color: #315fea; text-decoration: none;">Martin M-130</a> había abierto la ruta postal transpacífica de Pan Am en noviembre de 1935, antes de la llegada del Boeing 314.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 19:04:53 CST  
+- **Timestamp de verificación:** 2026-12-15 14:27:30 CST
 - **Fuentes primarias/institucionales consultadas:** HistoryLink, Airways Magazine, Wikipedia (EN/ES), San Diego Air & Space Museum, Boeing
 - **Discrepancias resueltas:** Confirmación de la fecha del primer vuelo (7 de junio de 1938). Verificación de las especificaciones técnicas (envergadura 46,33 m, autonomía 5.633 km). Aclaración de las modificaciones posteriores (de deriva única a triple deriva). Adición de párrafo introductorio en la sección de especificaciones técnicas.
 - **Nivel de confianza:** Alto
