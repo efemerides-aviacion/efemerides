@@ -69,7 +69,7 @@ Los escuadrones de caza alemanes desarrollaron una fuerte identidad visual y de 
 - **31 de julio de 1917:** Pilotando un Albatros D.V, ataca y derriba un R.E.8 británico sobre Flandes. La victoria se convierte en su primer derribo confirmado.
 - **14 de agosto de 1917:** Obtiene una segunda victoria cerca de Ypres.
 - **Diciembre de 1917:** Pasa posteriormente al Jasta 4, otra unidad asociada con el Jagdgeschwader 1 y el «Circo Volante».
-- **21 de abril de 1918:** La muerte de Manfred von Richthofen marca profundamente a la unidad y a sus antiguos compañeros.
+- **21 de abril de 1918:** La <a href="https://www.efemeridesdeaviacion.com/evento/1918/04/21/muerte-manfred-von-richthofen-fokker-dr1.html" style="color: #315fea; text-decoration: none;">muerte de Manfred von Richthofen</a> deja al Jagdgeschwader 1 sin su jefe.
 - **1918:** Meyer Baldó acumula nuevas victorias confirmadas y no confirmadas, y más tarde se desempeña como instructor de pilotos de caza.
 - **Para ampliar su trayectoria biográfica:** puede consultarse la <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/04/21/nacimiento-carlos-meyer-baldo.html" style="color: #315fea; text-decoration: none;">efeméride del nacimiento de Carlos Meyer Baldó</a>.
 

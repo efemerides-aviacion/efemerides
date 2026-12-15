@@ -32,7 +32,7 @@ image: 1896-04-26-nacimiento-ernst-udet.webp
 - **Servicio militar:** Luftstreitkräfte (1914-1919), Luftwaffe (1934-1941)
 - **Rango:** Generaloberst (Coronel General)
 - **Unidades en la Primera Guerra Mundial:** FA 68, FA(A) 206, KEK Habsheim, Jastas 4, 11, 15 y 37
-- **Mandos:** Jasta 37 (noviembre de 1917-marzo de 1918); Jasta 11 interinamente (abril-mayo de 1918); Jasta 4 (mayo-noviembre de 1918)
+- **Mandos:** Jasta 37 (noviembre de 1917-marzo de 1918); Jasta 11 como jefe suplente (desde el 24 de marzo de 1918); Jasta 4 (mayo-noviembre de 1918)
 - **Victorias confirmadas:** 62 derribos; el piloto alemán con más victorias entre los supervivientes de la guerra
 - **Condecoraciones:** Pour le Mérite (abril de 1918); Cruz de Hierro de 1.ª y 2.ª Clase; Cruz de Caballero de la Cruz de Hierro (4 de julio de 1940); Cruz Hanseática
 - **Papel en la Segunda Guerra Mundial:** Generalluftzeugmeister, jefe de adquisiciones y suministros de la Luftwaffe
@@ -68,7 +68,7 @@ La figura del as se consolidó en Alemania como héroe nacional: Richthofen (80 
 - **Agosto de 1917:** ingresa en el Jagdstaffel 11 de Manfred von Richthofen, el «Circo Volante».
 - **Noviembre de 1917:** asume el mando del Jagdstaffel 37.
 - **Marzo de 1918:** recibe la Pour le Mérite (el «Blue Max»), máxima condecoración militar prusiana.
-- **Abril-mayo de 1918:** asume interinamente el Jagdstaffel 11 tras la muerte de Richthofen; el 22 de mayo pasa a mandar el Jagdstaffel 4.
+- **24 de marzo-22 de mayo de 1918:** es nombrado jefe suplente del Jagdstaffel 11 el 24 de marzo, antes de la <a href="https://www.efemeridesdeaviacion.com/evento/1918/04/21/muerte-manfred-von-richthofen-fokker-dr1.html" style="color: #315fea; text-decoration: none;">muerte de Richthofen el 21 de abril de 1918</a>, que deja al Jagdgeschwader 1 sin su comandante. El 22 de mayo pasa a mandar el Jagdstaffel 4.
 - **11 de noviembre de 1918:** fin de la guerra; es el as alemán superviviente con mejor palmarés.
 - **1921-1926:** funda Udet Flugzeugbau GmbH en Múnich (aviones ligeros U 1-U 10 y el entrenador U 12 «Flamingo», estrenado el 7 de abril de 1925); la empresa se liquida el 24 de agosto de 1926.
 - **Años veinte y treinta:** piloto acrobático de fama mundial, con giras por Europa, América del Norte y del Sur.

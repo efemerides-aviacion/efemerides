@@ -70,6 +70,7 @@ La figura del as nació durante la Gran Guerra: pilotos como Oswald Boelcke, Man
 - **1 de julio de 1917:** pasa al escuadrón de élite de Manfred von Richthofen, el Jagdstaffel 11 (Jasta 11).
 - **31 de julio de 1917:** logra su <a href="https://www.efemeridesdeaviacion.com/evento/1917/07/31/carlos-meyer-baldo-primer-derribo.html" style="color: #315fea; text-decoration: none;">primer derribo confirmado: un R.E.8 británico sobre Flandes, Bélgica</a>.
 - **Diciembre de 1917:** transferido al Jagdstaffel 4, también parte del «Circo Volante».
+- **21 de abril de 1918:** se produce la <a href="https://www.efemeridesdeaviacion.com/evento/1918/04/21/muerte-manfred-von-richthofen-fokker-dr1.html" style="color: #315fea; text-decoration: none;">muerte de Manfred von Richthofen</a>, jefe del Jagdgeschwader 1 en el que sirve Meyer Baldó.
 - **28 de junio de 1918:** derriba el SPAD S.XIII del as francés René Montrion.
 - **15-18 de julio de 1918:** derriba otro SPAD S.XIII y un Sopwith Camel; con este último alcanza su cuarta victoria confirmada.
 - **19 de septiembre de 1918:** enviado como instructor a la Escuela de Escuadrones de Caza Nr. II en Nivelles, Bélgica.
