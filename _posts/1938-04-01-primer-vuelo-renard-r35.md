@@ -57,7 +57,7 @@ El prototipo despertó la misma fascinación que otros grandes aviones de la ép
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Consecuencias e Impacto
 
-- **Pérdida del primer avión comercial presurizado:** El accidente impidió que Bélgica entrara en la historia como pionera en vuelos presurizados. Este hito sería logrado un año después por el Boeing 307 Stratoliner (1939).
+- **Pérdida del primer avión comercial presurizado:** El accidente impidió que Bélgica entrara en la historia como pionera en vuelos presurizados. Este hito sería logrado nueve meses después por el Boeing 307 Stratoliner (31 de diciembre de 1938).
 - **Fin del programa:** SABENA canceló el encargo y no se construyeron más ejemplares.
 - **Repercusión en la industria belga:** Renard, pese a sus diseños innovadores, no logró consolidarse. La ocupación alemana en 1940 puso fin definitivo a su producción.
 
@@ -85,8 +85,8 @@ El Renard R-35 es recordado como el primer avión comercial diseñado específic
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:00:40 CST
+- **Timestamp de verificación:** 2026-12-16 08:04:58 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/FR), Sandglass Patrol, FNAR  
-- **Discrepancias resueltas:** Se confirmó la fecha exacta del accidente (1 de abril de 1938) y la matrícula (OO-ARM). No se encontraron fuentes que indiquen la hora precisa del siniestro.  
+- **Discrepancias resueltas:** Se confirmó la fecha exacta del accidente (1 de abril de 1938) y la matrícula (OO-ARM). No se encontraron fuentes que indiquen la hora precisa del siniestro. Se corrigió la atribución temporal del primer vuelo del Boeing 307 Stratoliner (31 de diciembre de 1938, no 1939).  
 - **Nivel de confianza:** Alto  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO].”
