@@ -11,8 +11,8 @@ image: 1912-03-01-primer-salto-en-paracaidas-desde-avion.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1912-03-01-primer-salto-en-paracaidas-desde-avion.webp" alt="Albert Berry realiza el primer salto en paracaídas desde avión, 1912">
-  <figcaption class="post-caption">Albert Berry realiza el primer salto en paracaídas desde avión, biplano Benoist de Tony Jannus, Jefferson Barracks, 1 marzo 1912 (Missouri Historical Society).</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1912-03-01-primer-salto-en-paracaidas-desde-avion.webp" alt="Albert Berry en su salto con paracaídas desde un biplano Benoist, 1912">
+  <figcaption class="post-caption">Albert Berry en su salto con paracaídas desde un biplano Benoist de Tony Jannus, Jefferson Barracks, 1 marzo 1912 (Missouri Historical Society).</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 <!-- ## Resumen Ejecutivo -->
@@ -48,6 +48,7 @@ El salto fue ampliamente difundido en prensa y considerado un acto de audacia, r
 - **1911:** Posible salto de Grant Morton desde un Wright Model B en California (no documentado oficialmente).  
 - **1912, 1 marzo:** Salto de Albert Berry en Jefferson Barracks, Missouri.  
 - **1912–1913:** Experimentos posteriores consolidan el uso del paracaídas en aviación.  
+- **1914, 1 enero:** El propio Tony Jannus, al mando de un Benoist XIV, inaugura la <a href="https://www.efemeridesdeaviacion.com/evento/1914/01/01/primera-aerolinea-st-petersburg-tampa.html" style="color: #315fea; text-decoration: none;">St. Petersburg–Tampa Airboat Line</a>, primera aerolínea con horario publicado.  
 - **Décadas siguientes:** El paracaídas se convierte en equipo estándar de emergencia y en disciplina deportiva.  
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
