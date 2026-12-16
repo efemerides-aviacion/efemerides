@@ -105,10 +105,9 @@ Después de la travesía se retiró el equipo especial y La Guacamaya fue vendid
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-09 11:52:00 CST
+- **Timestamp de verificación:** 2026-12-16 09:05:48 CST
 - **Fuentes primarias/institucionales consultadas:** CAA de Nueva Zelanda; MD Helicopters; Museo Nacional de la Fuerza Aérea de EE. UU.; Sikorsky / Lockheed Martin.  
 - **Fuentes secundarias de contraste:** Aviación Civil Venezuela; El País; Huelva Información; Vanderkrogt.  
 - **Discrepancias resueltas:** El País anunció el plan para el día 9; la llegada ocurrió el 16. La hora final aparece como 17:15 o 17:20; se omite.  
 - **Nivel de confianza:** Medio  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
----
