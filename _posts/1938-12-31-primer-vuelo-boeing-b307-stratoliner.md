@@ -11,8 +11,8 @@ image: 1938-12-31-primer-vuelo-boeing-b307-stratoliner.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1938-12-31-primer-vuelo-boeing-b307-stratoliner.webp" alt="Prototipo del Boeing Model 307 Stratoliner matrícula NX19901 en plataforma de Seattle con las cubiertas motrices abiertas en diciembre de 1938">
-  <figcaption class="post-caption">Prototipo Boeing 307 Stratoliner (NX19901) en plataforma de Seattle antes de su estreno aéreo el 31 de diciembre de 1938. Fuente: <a href="https://www.historylink.org/File/3544" style="color: #315fea; text-decoration: none;">Archivo Boeing vía HistoryLink</a>.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1938-12-31-primer-vuelo-boeing-b307-stratoliner.webp" alt="Prototipo del Boeing Model 307 Stratoliner, matrícula NX19901, sobrevolando Boeing Field durante su vuelo inaugural del 31 de diciembre de 1938">
+  <figcaption class="post-caption">Prototipo Boeing 307 Stratoliner (NX19901) en su vuelo inaugural desde Boeing Field, Seattle, el 31 de diciembre de 1938. Fuente: <a href="https://www.historylink.org/File/3544" style="color: #315fea; text-decoration: none;">Archivo Boeing vía HistoryLink</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -27,11 +27,11 @@ image: 1938-12-31-primer-vuelo-boeing-b307-stratoliner.webp
 
 ## Datos verificados del evento
 - **Fecha y lugar:** 31 de diciembre de 1938; Boeing Field, Seattle, Washington, Estados Unidos.
-- **Aeronave:** Prototipo Boeing Model 307 Stratoliner (n.º de serie 1994, NX19901); designación militar posterior: C-75.
+- **Aeronave:** Prototipo Boeing Model 307 Stratoliner (n.º de serie 1994, NX19901); designación militar posterior del modelo: C-75.
 - **Tripulación del estreno:** Edmund T. «Eddie» Allen (comandante), Julius A. Barr (copiloto), Earl Ferguson, Harry West y Arthur Gaylord.
 - **Vuelo inaugural:** 42 minutos bajo lluvia entre Seattle, Tacoma y Everett, hasta 1.219 metros (4.000 pies) y 282 km/h (175 mph).
 - **Propulsión y dimensiones:** Cuatro motores radiales Wright R-1820 Cyclone de 1.100 hp (820 kW); envergadura de 32,7 metros, longitud de 22,7 metros y peso bruto de 19.051 a 20.412 kilogramos.
-- **Capacidad y prestaciones:** 33 pasajeros y 5 tripulantes (con ingeniero de vuelo); crucero de ~354 km/h, máxima de 396 km/h y techo operativo de 6.096 metros con cabina a 2.438 metros.
+- **Capacidad y prestaciones:** 33 pasajeros y 5 tripulantes (con ingeniero de vuelo); crucero de ~354 km/h, máxima de 396 km/h y vuelo a 6.096 metros con cabina presurizada a 2.438 metros.
 - **Producción total:** 10 unidades (1 prototipo, 3 para Pan Am, 5 para TWA y 1 para Howard Hughes).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -40,10 +40,10 @@ image: 1938-12-31-primer-vuelo-boeing-b307-stratoliner.webp
 Hacia el cierre de los años treinta, las aerolíneas estadounidenses habían consolidado las rutas transcontinentales con bimotores metálicos como el <a href="https://www.efemeridesdeaviacion.com/evento/1935/12/17/primer-vuelo-douglas-dc3.html" style="color: #315fea; text-decoration: none;">Douglas DC-3</a>, pero el viaje comercial seguía confinado entre 2.400 y 3.000 metros de altitud. Por encima de esa franja, la falta de oxígeno obligaba a usar mascarillas o exponía a los viajeros al mal de altura, mientras volar bajo implicaba atravesar tormentas, formación de hielo y sacudidas constantes que alargaban los trayectos.
 
 ### Entorno social
-Tanto Pan American Airways —interesada en enlazar Miami con América Latina en menor tiempo— como Transcontinental & Western Air (TWA), que aspiraba a reducir drásticamente las travesías de costa a costa entre Nueva York y Los Ángeles, reclamaban un cuatrimotor terrestre más práctico y asequible que el complejo Douglas DC-4E. Boeing respondió al reto con una cabina amplia —cuyos interiores para TWA fueron concebidos junto al diseñador industrial Raymond Loewy— dotada de literas nocturnas, vestidores y asientos reclinables para convertir los viajes largos en desplazamientos serenos y previsibles incluso durante el invierno norteamericano.
+Tanto Pan American Airways —interesada en enlazar Miami con América Latina en menor tiempo— como Transcontinental & Western Air (TWA), que aspiraba a reducir drásticamente las travesías de costa a costa entre Nueva York y Los Ángeles, reclamaban un cuatrimotor convencional de pista firme más práctico y asequible que el complejo Douglas DC-4E. Boeing respondió al reto con una cabina amplia —cuyos interiores para TWA fueron concebidos junto al diseñador industrial Raymond Loewy— dotada de literas nocturnas, vestidores y asientos reclinables para convertir los viajes largos en desplazamientos serenos y previsibles incluso durante el invierno norteamericano.
 
 ### Entorno tecnológico
-Para contener costes y plazos, el equipo de ingeniería de Seattle reaprovechó las alas, el tren de aterrizaje, los cuatro propulsores radiales y las superficies de cola derivadas del <a href="https://www.efemeridesdeaviacion.com/evento/1935/07/28/primer-vuelo-boeing-b17-flying-fortress.html" style="color: #315fea; text-decoration: none;">Boeing Model 299 (B-17 Flying Fortress)</a>, acoplándolos a un fuselaje totalmente nuevo de sección circular y 3,5 metros de diámetro construido para resistir la diferencia de presión interna. Dos compresores accionados por los motores y un regulador patentado por Boeing mantenían un ambiente equivalente a 2.438 metros mientras la aeronave volaba a 6.096 metros. La complejidad de gobernar cuatro plantas motrices, el sistema de presurización y los mandos asistidos hidráulicamente justificó además incorporar un ingeniero de vuelo dedicado en la cabina de mando.
+Para contener costes y plazos, el equipo de ingeniería de Seattle reaprovechó las alas, el tren de aterrizaje, las superficies de cola derivadas del <a href="https://www.efemeridesdeaviacion.com/evento/1935/07/28/primer-vuelo-boeing-b17-flying-fortress.html" style="color: #315fea; text-decoration: none;">Boeing Model 299 (B-17 Flying Fortress)</a>, junto con sus cuatro motores radiales, acoplándolos a un fuselaje totalmente nuevo de sección circular y 3,5 metros de diámetro construido para resistir la diferencia de presión interna. Dos compresores accionados por los motores y un regulador patentado por Boeing mantenían un ambiente equivalente a 2.438 metros mientras la aeronave volaba a 6.096 metros. La complejidad de gobernar cuatro plantas motrices, el sistema de presurización y los mandos asistidos hidráulicamente justificó además incorporar un ingeniero de vuelo dedicado en la cabina de mando.
 
 ### Entorno cultural
 La promesa de volar «sobre el clima» en la subestratosfera encendió la imaginación pública en el umbral de la Segunda Guerra Mundial; el propio Presidente de Boeing, Claire L. Egtvedt, proclamó entonces que la subestratosfera pasaba de terreno místico a realidad cotidiana. Un año antes, el ejército estadounidense había probado la presurización con éxito en el prototipo experimental Lockheed XC-35, y en Europa el ambicioso <a href="https://www.efemeridesdeaviacion.com/evento/1938/04/01/primer-vuelo-renard-r35.html" style="color: #315fea; text-decoration: none;">Renard R-35 belga</a> había perecido en su estreno de abril de 1938. En paralelo, el propio Eddie Allen acababa de estrenar para Boeing el gigantesco hidroavión <a href="https://www.efemeridesdeaviacion.com/evento/1938/06/07/primer-vuelo-boeing-314-clipper-hidroavion.html" style="color: #315fea; text-decoration: none;">Boeing 314 Clipper</a>, consolidando a la casa de Seattle como referente del transporte aéreo de gran radio.
@@ -51,7 +51,7 @@ La promesa de volar «sobre el clima» en la subestratosfera encendió la imagin
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
-- **1937:** Pan American Airways formula el pedido inicial del nuevo cuatrimotor presurizado y poco después se suma TWA, lo que lleva a Boeing a lanzar en Seattle la fabricación de un primer lote de diez células aprovechando utillaje común con el programa B-17.
+- **1937:** Pan American Airways formula el pedido inicial del nuevo cuatrimotor presurizado y poco después se suma TWA, lo que lleva a Boeing a lanzar en Seattle la fabricación de un primer lote de diez células aprovechando componentes ya probados del programa B-17.
 - **30–31 de diciembre de 1938:** Apenas un día después de salir de fábrica y realizar un breve salto de rodaje, el prototipo NX19901 efectúa el 31 de diciembre su primer vuelo formal de 42 minutos desde Boeing Field bajo lluvia y techo nuboso bajo; Allen califica su comportamiento de «admirable».
 - **18 de marzo de 1939:** Durante su decimonoveno vuelo de ensayo, con técnicos de la aerolínea neerlandesa KLM y de la autoridad aeronáutica holandesa a bordo, el NX19901 entra en pérdida y barrena cerca de Alder (Washington) y sufre rotura estructural de alas y cola durante la recuperación; mueren sus diez ocupantes, incluido Julius Barr.
 - **Junio de 1939–marzo de 1940:** Tras el informe de la Junta de Seguridad Aérea, Boeing crea un grupo ampliado de aerodinámica bajo Eddie Allen, entrega en julio el aparato especial de Howard Hughes y rediseña el empenaje con una gran aleta dorsal estabilizadora; el 13 de marzo de 1940 obtiene el certificado ATC 719 para los S-307 de Pan Am, seguido del ATC 726 para los SA-307B de TWA.
@@ -96,9 +96,9 @@ Solo sobrevive completo un ejemplar: el antiguo *Clipper Flying Cloud* de Pan Am
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-29 10:40:00 CST  
+- **Timestamp de verificación:** 2026-12-16 07:09:46 CST  
 - **Fuentes primarias/institucionales consultadas:** The Boeing Company (*History Chronology* y *Select Products*), Smithsonian National Air and Space Museum (ficha `A19730267000` y ensayo *Making the Modern Airliner*).  
-- **Fuentes secundarias de contraste:** HistoryLink.org (ensayos `3544`, `2230`, `3598` y `3740`), *This Day in Aviation* (citas de Associated Press del 31-12-1938).  
-- **Discrepancias resueltas:** Designación oficial *Model 307* frente al uso informal «B-307», velocidad máxima (`396 km/h` según NASM frente a crucero de `~354 km/h`) y matiz de primacía frente al XC-35 y al Renard R-35.  
+- **Fuentes secundarias de contraste:** HistoryLink.org (ensayos `3544`, `2230`, `3598` y `3740`), *This Day in Aviation* (citas de Associated Press del 31-12-1938), Museum of Flight (archivos de Julius A. Barr).  
+- **Discrepancias resueltas:** Designación oficial *Model 307* frente al uso informal «B-307»; motores: 1.000 hp (Boeing) frente a 1.100 (AP/TDIA) y 1.220 (HistoryLink); velocidad máxima 396 km/h (NASM) frente a 388 km/h (TDIA); amerizaje de 2002: fallo de motor (HL `3544`) frente a agotamiento de combustible (HL `3740`, NTSB); primacía frente al XC-35 y al Renard R-35.  
 - **Nivel de confianza:** Alto  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
