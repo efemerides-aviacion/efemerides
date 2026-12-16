@@ -12,12 +12,13 @@ image: 1943-01-01-fundacion-escuadron-vf-17-jolly-rogers.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1943-01-01-fundacion-escuadron-vf-17-jolly-rogers.webp" alt="Formación de Vought F4U-1A Corsair del VF-17 en vuelo; el avión número 29 muestra la calavera y las tibias cruzadas en el carenado">
-  <figcaption class="post-caption">Cuatro Vought F4U-1A Corsair del VF-17 en vuelo, probablemente sobre Bougainville a comienzos de marzo de 1944. El avión n.º 29 (BuNo 55995), pilotado por Ira C. Kepford, muestra la insignia Jolly Rogers en el carenado del motor. La ficha naval identifica el registro como 80-G-217817. Wikimedia Commons la identifica como obra federal de dominio público y le aplica Public Domain Mark 1.0. <a href="https://upload.wikimedia.org/wikipedia/commons/1/19/Vought_F4U-1A_Corsairs_of_VF-17_in_flight%2C_circa_in_March_1944_%2880-G-217817%29.jpg" style="color: #315fea; text-decoration: none;">Archivo de imagen</a> · <a href="https://commons.wikimedia.org/wiki/File:Vought_F4U-1A_Corsairs_of_VF-17_in_flight,_circa_in_March_1944_(80-G-217817).jpg" style="color: #315fea; text-decoration: none;">ficha y estado de derechos en Wikimedia Commons</a> · <a href="https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/80-G-217000/80-G-217817.html" style="color: #315fea; text-decoration: none;">ficha del NHHC</a>.</figcaption>
+  <figcaption class="post-caption">Cuatro F4U-1A Corsair del VF-17 en vuelo, circa marzo de 1944, posterior a la fundación; el n.º 29, de Ira Kepford, muestra la calavera y las tibias cruzadas. Fuente: <a href="https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/80-G-217000/80-G-217817.html" style="color: #315fea; text-decoration: none;">NHHC</a>.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
+
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-  <p>El 1 de enero de 1943, la Armada de los Estados Unidos estableció el Fighter Squadron 17 (VF-17), una unidad de caza que pronto sería conocida como los Jolly Rogers. Bajo el mando del comandante Tom Blackburn, recibió los Vought F4U Corsair y adoptó una bandera negra con calavera blanca y tibias cruzadas como emblema pirata. La insignia distinguió a la unidad durante la Segunda Guerra Mundial y sobrevivió a su designación inicial. El registro oficial muestra que VF-17 pasó a llamarse VF-5B y luego VF-61; VF-84 y VF-103 fueron escuadrones distintos que adoptaron después el emblema y la tradición, sin heredar el linaje del VF-17.</p>
+  <p>El 1 de enero de 1943, la Armada de los Estados Unidos estableció el Fighter Squadron 17 (VF-17), una unidad de caza que pronto sería conocida como los Jolly Rogers. Bajo el mando del Teniente Comandante Tom Blackburn, recibió los Vought F4U Corsair y adoptó una bandera negra con calavera blanca y tibias cruzadas como emblema pirata. La insignia distinguió a la unidad durante la Segunda Guerra Mundial y sobrevivió a su designación inicial. El registro oficial muestra que VF-17 pasó a llamarse VF-5B y luego VF-61; VF-84 y VF-103 fueron escuadrones distintos que adoptaron después el emblema y la tradición, sin heredar el linaje del VF-17.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -26,7 +27,7 @@ image: 1943-01-01-fundacion-escuadron-vf-17-jolly-rogers.webp
 - **Unidad:** Fighter Squadron 17 (VF-17), Armada de los Estados Unidos
 - **Apodo y emblema:** Jolly Rogers; bandera negra con calavera y tibias cruzadas blancas
 - **Aeronave asociada durante la guerra:** Vought F4U Corsair
-- **Comandante:** comandante Tom Blackburn
+- **Comandante:** Teniente Comandante Tom Blackburn
 - **Redesignaciones de la misma unidad:** VF-17 → VF-5B (1946) → VF-61 (1948)
 - **Desestablecimiento de VF-61:** 1959
 
@@ -40,7 +41,7 @@ El VF-17 refleja la expansión naval, la llegada del F4U y la búsqueda de ident
 
 ### Entorno social
 
-La historia institucional de VFA-103 atribuye a Tom Blackburn el propósito de dar al escuadrón un nombre y un símbolo que fortalecieran el orgullo de unidad. Los Jolly Rogers expresaron ese espíritu de cuerpo, distinto del linaje administrativo registrado por la Armada.
+La historia institucional de VFA-103 atribuye al VF-17 el origen de la tradición Jolly Rogers, cuyo emblema empezó a volar en enero de 1943. Los Jolly Rogers expresaron ese espíritu de cuerpo, distinto del linaje administrativo registrado por la Armada.
 
 La creación del VF-17 tuvo lugar mientras la Armada estadounidense ampliaba sus fuerzas aéreas para combatir en el Pacífico. La nueva unidad se organizó alrededor del F4U Corsair, un caza monomotor de ala baja diseñado por Vought. Su silueta de ala de gaviota invertida y su potente motor radial lo distinguían de otros aviones embarcados de la época. El Corsair acabaría siendo uno de los cazas navales más reconocibles de la guerra, aunque los problemas iniciales de visibilidad y aterrizaje llevaron a que el VF-17 operara desde bases terrestres en lugar de permanecer embarcado como se había previsto.
 
@@ -108,9 +109,9 @@ La calavera y las tibias cruzadas siguen apareciendo en los aviones de VFA-103, 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-31 14:43:09 CST  
+- **Timestamp de verificación:** 2026-12-16 16:39:10 CST  
 - **Fuentes primarias/institucionales consultadas:** Naval History and Heritage Command; Naval Air Force Atlantic; National Air and Space Museum; Wikimedia Commons (estado de derechos de la fotografía).  
-- **Fuentes secundarias de contraste:** Rick Llinares, Naval Aviation News.  
+- **Fuentes secundarias de contraste:** Rick Llinares, Naval Aviation News; Wikipedia (artículo VF-61, contraste de graduación y fecha de redesignación).  
 - **Nivel de confianza:** Alto para fecha y linajes; medio para detalles de la elección original del emblema.  
-- **Discrepancias resueltas:** prevalece la fecha de aprobación del NHHC (11-10-1995) frente a la fecha resumida por la historia de VFA-103 (01-10-1995).  
+- **Discrepancias resueltas:** adopción de la insignia por VF-103: prevalece 11-10-1995 (NHHC) sobre 01-10-1995 (historia de VFA-103); redesignación VF-5B → VF-61: prevalece 28-07-1948 (Naval Aviation News y entradas del listado de linajes) sobre 28-04-1948 (narrativa del OPNAVINST 5030.4G); graduación de Tom Blackburn al fundar el VF-17: teniente comandante (fichas fotográficas del NHHC) sobre «Commander» (Naval Aviation News).  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
