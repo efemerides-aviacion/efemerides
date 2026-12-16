@@ -57,7 +57,7 @@ El prototipo despertó la misma fascinación que otros grandes aviones de la ép
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Consecuencias e Impacto
 
-- **Pérdida del primer avión comercial presurizado:** El accidente impidió que Bélgica entrara en la historia como pionera en vuelos presurizados. Este hito sería logrado nueve meses después por el Boeing 307 Stratoliner (31 de diciembre de 1938).
+- **Pérdida del primer avión comercial presurizado:** El accidente impidió que Bélgica entrara en la historia como pionera en vuelos presurizados. Este hito sería logrado nueve meses después por el <a href="https://www.efemeridesdeaviacion.com/evento/1938/12/31/primer-vuelo-boeing-b307-stratoliner.html" style="color: #315fea; text-decoration: none;">Boeing 307 Stratoliner</a> (31 de diciembre de 1938).
 - **Fin del programa:** SABENA canceló el encargo y no se construyeron más ejemplares.
 - **Repercusión en la industria belga:** Renard, pese a sus diseños innovadores, no logró consolidarse. La ocupación alemana en 1940 puso fin definitivo a su producción.
 
@@ -85,7 +85,7 @@ El Renard R-35 es recordado como el primer avión comercial diseñado específic
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-16 08:04:58 CST
+- **Timestamp de verificación:** 2026-12-16 08:27:20 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/FR), Sandglass Patrol, FNAR  
 - **Discrepancias resueltas:** Se confirmó la fecha exacta del accidente (1 de abril de 1938) y la matrícula (OO-ARM). No se encontraron fuentes que indiquen la hora precisa del siniestro. Se corrigió la atribución temporal del primer vuelo del Boeing 307 Stratoliner (31 de diciembre de 1938, no 1939).  
 - **Nivel de confianza:** Alto  

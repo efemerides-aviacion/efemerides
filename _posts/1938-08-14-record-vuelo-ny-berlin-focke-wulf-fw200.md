@@ -41,7 +41,7 @@ En el Berlín de 1938, el doble vuelo del Condor fue recibido como demostración
 
 ### Entorno tecnológico
 
-Mientras las líneas británicas y estadounidenses confiaban el océano a grandes hidroaviones cuadrimotores, pesados y lentos, Kurt Tank apostó por un avión de línea de ala baja totalmente metálico y con tren de ruedas, capaz de crucero sobre los 3.000 metros y de mantener el vuelo con dos motores. El Fw 200 fue, hasta la llegada del Boeing 307 y del DC-4, el avión de línea más moderno del mundo, y su versión S-1 demostró que la ruta atlántica podía volarse con un aparato de serie aligerado de pasaje y cargado de combustible.
+Mientras las líneas británicas y estadounidenses confiaban el océano a grandes hidroaviones cuadrimotores, pesados y lentos, Kurt Tank apostó por un avión de línea de ala baja totalmente metálico y con tren de ruedas, capaz de crucero sobre los 3.000 metros y de mantener el vuelo con dos motores. El Fw 200 fue, hasta la llegada del <a href="https://www.efemeridesdeaviacion.com/evento/1938/12/31/primer-vuelo-boeing-b307-stratoliner.html" style="color: #315fea; text-decoration: none;">Boeing 307</a> y del DC-4, el avión de línea más moderno del mundo, y su versión S-1 demostró que la ruta atlántica podía volarse con un aparato de serie aligerado de pasaje y cargado de combustible.
 
 ### Entorno cultural
 
@@ -87,7 +87,7 @@ En la historia del transporte aéreo, el doble vuelo del Brandenburg se recuerda
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-07 12:00:40 CST
+- **Timestamp de verificación:** 2026-12-16 08:37:42 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN), This Day in Aviation
 - **Discrepancias resueltas:** la duración del vuelo de regreso figura como 19 horas y 47 minutos en Wikipedia (EN), 19 horas y 55 minutos en Wikipedia (ES) y 19 horas y 56 minutos en This Day in Aviation; el cuerpo redacta «poco menos de veinte horas» y el abanico de cifras consta en Datos verificados. El aeropuerto de salida en Berlín figura como Staaken en las fuentes del vuelo récord y como Tempelhof en algunas recopilaciones; se adopta Staaken para la ida, según Wikipedia y This Day in Aviation. La fecha del vuelo Berlín-Hanoi varía entre fuentes (20 y 28 de noviembre de 1938); se redactó sin día exacto.
 - **Nivel de confianza:** Alto
