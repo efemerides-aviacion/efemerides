@@ -111,10 +111,9 @@ Semanas antes del sobrevuelo, el plebiscito de diciembre de 1957 había prolonga
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-17 11:01:35 CST
+- **Timestamp de verificación:** 2026-12-17 11:21:42 CST
 - **Fuentes primarias/institucionales consultadas:** Fundación Empresas Polar; *The Guardian* (hemeroteca); FAV-CLUB (testimonio); Aviación Civil Venezuela / Organización Rescate Humboldt
 - **Fuentes secundarias de contraste:** *El Impulso*; Defensa.com; Misrevistas / EnElTapete; Wikipedia en español
 - **Discrepancias resueltas:** véase la nota: hora 05:00–07:00, Vampire/Venom, Boca de Río/El Libertador, bajas, número de aviadores y grado de Trejo
 - **Nivel de confianza:** Medio
-- **Derechos de la imagen:** ilustración generada con IA; recreación no documental; sin fuente externa, excepción autorizada para este post
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
