@@ -1,11 +1,21 @@
 # Documento Maestro de Plantillas de Efemérides de Aviación
-> Última actualización: 2026-12-12  
-> Versión: v2.30
+> Última actualización: 2026-12-17  
+> Versión: v2.31
 > Corrección del 23-11-2026 (errata sobre la v2.27, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## Nota sobre esta versión
+
+**Novedad de la v2.31.** Decisión del editor del 17-12-2026: se separa la información pública del
+pie de foto de las operaciones de producción. El pie acredita la fuente y aclara la relación
+histórica cuando sea necesario para no inducir a error; no informa de recortes, encuadre,
+redimensionado, remuestreo, optimización, compresión, conversión, exportación ni diferencias de
+peso o bytes. Si una transformación pudiera hacer pasar una imagen por evidencia de algo no
+acreditado, se evita esa falsa apariencia con una etiqueta general de ilustración/recreación o no se
+usa la imagen. La autorización de recreaciones sigue siendo específica y no se amplía por esta regla.
+Sin cambios de linter ni efecto retroactivo. En paralelo: Formato v2.29, Manual v1.29 e Instrucciones
+de Procesar v2.22.
 
 **Novedad de la v2.30.** Orden del editor del 12-12-2026: se precisa el ámbito de la regla de
 unicidad de URL (apartado de enlaces cruzados y regla maestra 5) —rige para los enlaces que apuntan
@@ -582,7 +592,16 @@ Las imágenes se entregan al **tamaño de casa**, único desde la v2.22:
 
 Si la toma es menor, **se amplía** hasta esas cotas con remuestreo de calidad (Lanczos) y un unsharp ligero, para no entregar una imagen blanda. Ampliar no inventa detalle óptico que no estaba; evita el desenfoque del estirado. Si la toma es mayor, se reduce al estándar. La conversión a WebP (quality 90-92, method 6) y el remuestreo los aplica **el editor**, a quien corresponde el encuadre (v2.24).
 
-**No se menciona la resolución en el post:** es nota de trabajo y pertenece al chat (regla maestra 8). La advertencia de imagen representativa, cuando proceda, sigue rigiéndose por la sección «Pie de foto: reglas obligatorias».
+**No se mencionan en el post la resolución ni las operaciones de producción:** recorte, encuadre,
+redimensionado, remuestreo, optimización, compresión, conversión de formato, exportación ni diferencias
+de peso o bytes entre versiones. Son detalles de trabajo y no requieren pie ni nota pública. La
+verificación técnica y cualquier incidencia que afecte la decisión se resuelven en el flujo de trabajo.
+El pie sí acredita la fuente y aclara la relación histórica cuando haga falta para no inducir a error
+(p. ej., imagen anterior/posterior, representativa o de un tipo similar). Una recreación autorizada
+se identifica como ilustración/recreación no documental; esta regla no autoriza nuevas recreaciones.
+Una transformación que pueda aparentar evidencia histórica no acreditada se rotula de forma general
+como ilustración/recreación no documental, si está autorizada y esa aclaración basta; de lo contrario,
+no se usa.
 
 Queda derogada la fórmula de la v2.9–v2.13 «las imágenes no se amplían / resolución nativa». El 678 que figuraba como alto del encabezado era errata; el alto canónico es **675**.
 
@@ -850,11 +869,16 @@ Usar cuando la efeméride conmemore un récord o caso histórico de supervivenci
 
 ## Pie de foto: reglas obligatorias
 
-El pie de foto debe responder, cuando sea posible, a esta lógica:
-1. qué muestra la imagen;
-2. cuándo fue tomada;
-3. qué relación tiene con el hecho;
-4. de dónde procede.
+El pie de foto debe identificar qué muestra la imagen y acreditar su procedencia. La fecha y la
+relación con el hecho se incluyen cuando se conocen y son necesarias para que el lector no confunda
+una imagen representativa, anterior o posterior con una fotografía del momento exacto.
+
+El pie no describe operaciones de producción (recorte, encuadre, retoque técnico, restauración,
+redimensionado, optimización, conversión o exportación), ni informa de que el archivo final difiera
+en peso o bytes del original. Si una alteración material pudiera inducir a tomar la imagen por
+registro documental, se usa —si está autorizado— una etiqueta general como «ilustración» o
+«recreación no documental», sin enumerar el procedimiento; si no basta para evitar el engaño, no se
+publica esa imagen.
 
 ### Modelos válidos
 

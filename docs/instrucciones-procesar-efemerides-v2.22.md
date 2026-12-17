@@ -1,7 +1,8 @@
 # Documento de Instrucciones Editoriales para Procesar Efemérides de Aviación
-> Novedad de la v2.21 (2026-12-12): se precisa que la regla de unicidad de URL rige para los enlaces cruzados entre efemérides y que la fuente del `<figcaption>` repetida en `## Referencias Verificadas` no es duplicación. Sin cambio de procedimiento, sin auditorías nuevas y sin efecto retroactivo. En paralelo: Formato v2.28, Manual v1.28 y Plantilla v2.30.
+> Novedad de la v2.22 (2026-12-17): el checklist separa la revisión técnica de la imagen de la información para lectores; recorte, encuadre, exportación y optimización no requieren nota pública. El pie acredita fuente y fidelidad histórica; las incidencias se comunican al editor por chat. Sin auditorías nuevas ni efecto retroactivo. En paralelo: Formato v2.29, Manual v1.29 y Plantilla v2.31.
+> Novedad anterior v2.21 (2026-12-12): se precisa que la regla de unicidad de URL rige para los enlaces cruzados entre efemérides y que la fuente del `<figcaption>` repetida en `## Referencias Verificadas` no es duplicación.
 > Última actualización: 2026-12-12  
-> Versión: v2.21
+> Versión: v2.22
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
 > Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
 > Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se unifican las reglas permanentes de workspace, verificación de commits y purga: copia única de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), uso de `en-proceso/post/` y `en-proceso/img/` para **altas y correcciones**, cotejo obligatorio en tres pasos de cada SHA comunicado (micro-puerta de cierre; nunca cerrar solo por aviso del editor) y purga por lista blanca tras cada publicación verificada, incluidas las descargas de búsqueda de imagen.
@@ -514,7 +515,7 @@ cotejo de contenido e imagen: 27–28-08-2026, KAL 007 y Varig 254; tres pasos:
 ## CHECKLIST FINAL
 - [ ] El hecho principal está verificado.
 - [ ] La imagen es correcta o se explicó al editor, por chat, por qué no pudo usarse la solicitada.
-- [ ] El `<figcaption>` acredita la fuente de la imagen **con el enlace al archivo de origen**, que es el que el editor usa para descargarla y encuadrarla; se comunicaron por chat las cotas y la orientación del original. El encuadre y la conversión a 1.200 × 675 son del editor: no se entrega recorte propio ni se persigue que el archivo propio coincida con el suyo.
+- [ ] El `<figcaption>` acredita la fuente de la imagen **con el enlace al archivo de origen**, que es el que el editor usa para descargarla y encuadrarla; se comunicaron por chat las cotas y la orientación del original. El encuadre y la conversión a 1.200 × 675 son del editor: no se entrega recorte propio ni se persigue que el archivo propio coincida con el suyo. Recorte, retoque técnico, restauración, redimensionado, remuestreo, optimización, compresión, conversión y exportación no se explican en el post; las incidencias se comunican por chat. El pie aclara la relación histórica solo cuando sea necesario para no inducir a error.
 - [ ] El post está limpio: no menciona el borrador preliminar, sus errores, enlaces caídos ni el entorno técnico.
 - [ ] Se verificó la coherencia entre fecha, título, nombre de archivo y YAML **sin dejar constancia de ello en el post**.
 - [ ] «Discrepancias resueltas» contiene divergencias reales entre fuentes, no trámites del procedimiento.

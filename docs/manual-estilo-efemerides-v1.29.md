@@ -1,8 +1,9 @@
 # Manual de Estilo de Efemérides
-> Edición consolidada: 2026-12-12  
-> Versión: v1.28  
+> Edición consolidada: 2026-12-17  
+> Versión: v1.29  
 > Erratas: 2026-11-20, la cifra del censo (§ 38) distingue los 759 posts del corpus de los 760 `.md` de `_posts/`  
-> Novedad de la v1.28 (2026-12-12): el ámbito de la regla de unicidad de URL se limita a los enlaces cruzados entre efemérides; la acreditación de la fuente en el `<figcaption>` y su presencia en `## Referencias Verificadas` no es duplicación (§ 6.3 y § 6.4). Sin efecto retroactivo. En paralelo: Instrucciones de Formato v2.28, Plantilla Maestra v2.30 e Instrucciones de Procesar v2.21.
+> Novedad de la v1.29 (2026-12-17): se separa la atribución y fidelidad histórica de la imagen de las operaciones rutinarias de producción. El pie no informa de recortes, retoques técnicos, restauración, exportación u optimización; solo aclara la relación histórica cuando sea necesario y usa una etiqueta general de ilustración/recreación no documental cuando una imagen autorizada pueda confundirse con evidencia. Sin efecto retroactivo. En paralelo: Formato v2.29, Plantilla Maestra v2.31 e Instrucciones de Procesar v2.22.
+> Novedad anterior v1.28 (2026-12-12): el ámbito de la regla de unicidad de URL se limita a los enlaces cruzados entre efemérides; la acreditación de la fuente en el `<figcaption>` y su presencia en `## Referencias Verificadas` no es duplicación (§ 6.3 y § 6.4). Sin efecto retroactivo.
 
 ---
 
@@ -431,11 +432,12 @@ Museum of Flying y NASM insertos en prosa.
 ### 7.1 Principio de prioridad
 La imagen sugerida por el editor/usuario es prioritaria si puede verificarse y descargarse.
 
-### 7.2 Transparencia técnica
-Si el origen bloquea la descarga:
-- explicarlo;
-- no ocultarlo;
-- no sustituir silenciosamente.
+### 7.2 Comunicación de incidencias al editor
+Si el origen bloquea la descarga, informar al editor por chat y no sustituir silenciosamente una
+imagen concreta solicitada. Esta incidencia pertenece al flujo de trabajo: no se relata en el post.
+El pie no describe operaciones rutinarias de producción (recorte, encuadre, retoque técnico,
+restauración, redimensionado, remuestreo, optimización, compresión, conversión o exportación), ni
+requiere explicar diferencias de peso o bytes entre versiones.
 
 ### 7.3 Identidad del sujeto retratado
 Antes de descargar o enlazar una imagen debe confirmarse que el sujeto que aparece
@@ -443,12 +445,14 @@ en ella es el de la efeméride, contrastando la ficha de origen y, cuando sea
 posible, la propia imagen. La verificación del enlace no sustituye a la del
 contenido (§ 8.6).
 
-### 7.4 Exactitud del pie de foto
-El pie debe indicar si la imagen es:
-- exacta del hecho;
-- posterior;
-- anterior;
-- representativa de un aparato similar.
+### 7.4 Fidelidad histórica del pie de foto
+El pie acredita la fuente y describe qué muestra. Aclara si la imagen es anterior, posterior o
+representativa —y no del momento exacto— cuando esa distinción sea necesaria para no inducir a error.
+No se exige consignar que la imagen fue recortada, encuadrada, retocada técnicamente, restaurada,
+redimensionada, convertida, comprimida u optimizada. Cuando una alteración material pudiera
+confundirse con evidencia documental, se evita esa falsa apariencia con una etiqueta general de
+«ilustración» o «recreación no documental», solo si está autorizada y basta para aclararlo; si no,
+no se usa la imagen.
 
 ### 7.5 Cuando se pide solo una figura
 Responder únicamente con el `<figure>` exacto.
@@ -461,8 +465,11 @@ de `nacimiento`; orden del editor del 19-10-2026, Plantilla v2.22, regla maestra
 `<figcaption>` el enlace al archivo de origen**, del que el editor se sirve para descargarlo; comunica
 además por chat las cotas y la orientación del original, y no entrega recorte propio ni persigue que su
 archivo coincida con el del editor. Se permite ampliar con remuestreo de calidad (Lanczos) y unsharp ligero. WebP
-(quality 90-92, method 6) a esas cotas. El nombre de archivo de la imagen es el del post. **No se menciona la resolución en el post**: es nota de trabajo y
-pertenece al chat (§ 9.1). Queda derogado «no se amplían / resolución nativa». El 678 era errata.
+(quality 90-92, method 6) a esas cotas. El nombre de archivo de la imagen es el del post. **No se
+mencionan en el post la resolución ni las operaciones de producción**: recorte, encuadre,
+redimensionado, remuestreo, optimización, compresión, conversión de formato o exportación; tampoco
+se explica una diferencia de peso o bytes entre original y archivo final. Son detalles de trabajo.
+Queda derogado «no se amplían / resolución nativa». El 678 era errata.
 
 ### 7.7 Fuentes limpias con licencia, preferentes
 Cuando la misma imagen existe en una copia realojada con marca de agua y en un

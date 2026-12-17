@@ -1,11 +1,20 @@
 # Instrucciones de formato de salida para efemérides
-> Última actualización: 2026-12-12  
-> Versión: v2.28
+> Última actualización: 2026-12-17  
+> Versión: v2.29
 > Corrección del 23-11-2026 (errata sobre la v2.26, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## NOTA SOBRE ESTA VERSIÓN
+
+**Novedad de la v2.29 (2026-12-17).** El pie de foto acredita la fuente y aclara la relación
+histórica solo cuando haga falta para no inducir a error. No narra operaciones de producción ni
+requiere informar de recorte, encuadre, retoque técnico, restauración, redimensionado, optimización,
+compresión, conversión, exportación o diferencias de peso/bytes. Si una alteración material pudiera
+presentar como evidencia algo no acreditado, se evita esa falsa apariencia con una etiqueta general
+de ilustración/recreación no documental —solo cuando esté autorizada y sea suficiente— o no se usa
+la imagen. No amplía la autorización para generar imágenes. Sin cambios de linter ni efecto retroactivo.
+En paralelo: Plantilla Maestra v2.31, Manual de Estilo v1.29 e Instrucciones de Procesar v2.22.
 
 **Novedad de la v2.28.** Orden del editor del 12-12-2026: se precisa el **ámbito de la regla de
 unicidad de URL** y se declara expresamente que la acreditación de la fuente de la imagen **no es
@@ -324,11 +333,16 @@ Si una fuente usa variantes de nombre, apellido, matrícula o designación:
 ## FIGURAS, PIE DE FOTO E IMÁGENES
 
 ### 1) Pie de foto
-Debe indicar claramente:
-- qué muestra la imagen;
-- si corresponde o no al hecho exacto;
-- fecha o periodo, si se conoce;
-- fuente.
+Debe identificar qué muestra la imagen y acreditar su fuente. Se indica fecha o periodo y si es
+exacta, anterior, posterior o representativa cuando esa información sea necesaria para no inducir a
+error sobre su relación con el hecho.
+
+El pie no explica cómo se produjo el archivo final: no se añade una nota por recorte, encuadre,
+retoque técnico, restauración, redimensionado, remuestreo, optimización, compresión, conversión de
+formato, exportación ni por diferencias de peso o bytes entre versiones. Si una alteración material
+pudiera hacer pasar la imagen por evidencia histórica no acreditada, se usa, cuando esté autorizada
+y baste para evitar el engaño, una etiqueta general de «ilustración» o «recreación no documental»;
+no se enumeran las operaciones. Si la etiqueta no basta, no se usa la imagen.
 
 ### 2) Cuando el usuario pide una imagen concreta
 Si la imagen señalada por el usuario no puede descargarse por 403, anti-bot, Cloudflare o restricción similar:
