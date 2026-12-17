@@ -82,7 +82,7 @@ El aterrizaje del 4 de octubre de 1930 selló la conversión del campo de tierra
 
 Aquel terreno costero inaugurado un sábado de octubre de 1930 se convirtió en la principal puerta aérea internacional de Venezuela.
 
-- **El aeropuerto.** Entre 1940 y 1945, Pan American hizo entrega de los aeropuertos de Maiquetía, Maturín y Maracaibo; el aeródromo de aquel aterrizaje es hoy el aeropuerto Internacional de Maiquetía «Simón Bolívar», heredero directo de la franja de la familia Luy.
+- **El aeropuerto.** Entre 1940 y 1945, Pan American hizo entrega de los aeropuertos de Maiquetía, Maturín y Maracaibo; el aeródromo de aquel aterrizaje es hoy el <a href="https://www.efemeridesdeaviacion.com/fundacion/1945/01/01/inauguracion-aeropuerto-internacional-maiquetia.html" style="color: #315fea; text-decoration: none;">aeropuerto Internacional de Maiquetía «Simón Bolívar»</a>, heredero directo de la franja de la familia Luy.
 - **El método.** La fórmula de Pan American —escalas sobre el agua donde no había pistas y campos de tierra donde el tráfico los exigía, como el de La Guaira— se convirtió en el patrón de las rutas aéreas comerciales entre Estados Unidos y la Sudamérica de entreguerras.
 - **La fecha.** La reseña oficial del aeropuerto conserva el 4 de octubre de 1930 como la fecha del hecho, la piedra inaugural del vuelo civil internacional venezolano.
 
@@ -111,7 +111,7 @@ Aquel terreno costero inaugurado un sábado de octubre de 1930 se convirtió en 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-18 14:26:56 CST.
+- **Timestamp de verificación:** 2026-12-17 08:33:31 CST.
 - **Fuentes primarias/institucionales consultadas:** INAC, «Historia de la Aviación en Venezuela» (2016); reseña del Aeropuerto de Maiquetía «Simón Bolívar»; Museo del Transporte de Caracas (2014).
 - **Fuentes secundarias de contraste:** Prodavinci (Olivar, 2021); Motum Magazine (2026); cronología de maiquetia.blogspot.com (2010).
 - **Discrepancias resueltas:** (1) INAC: inicio de servicio el 6-05-1930 (aún escalas sobre el agua); primer aterrizaje regular en el campo, el 4-10-1930 (reseña). (2) arriendo Luy: 19-08-1930 vs. 1933 vs. «años veinte»; se adopta 1930. (3) recomendación de Cabo Blanco: 1929 (vuelo de Lindbergh del 26-09-1929) vs. 1928; se adopta 1929.
