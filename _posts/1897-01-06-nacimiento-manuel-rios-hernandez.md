@@ -6,7 +6,7 @@ categories: [nacimiento]
 author: Enrique Pomares
 pais: Venezuela
 operator: Escuela de Aviación Militar de Maracay
-excerpt: "Huérfano de niño, recogido por un sacerdote y sin partida de nacimiento localizable. En 1921 fue el primer venezolano en volar solo sobre su país; diez años después murió en el lago de Valencia."
+excerpt: "Manuel Simón Ríos, nacido en Altagracia de Orituco, fue el primer piloto venezolano en volar solo en el país. Formó pilotos y murió en un accidente sobre el lago de Valencia."
 image: 1897-01-06-nacimiento-manuel-rios-hernandez.webp
 redirect_from:
   - /nacimiento/1897/01/06/manuel-rios-hernandez.html
@@ -14,15 +14,15 @@ redirect_from:
 
 <figure>
     <img class="post-image" src="{{ site.baseurl }}/assets/img/1897-01-06-nacimiento-manuel-rios-hernandez.webp" alt="Retrato fotográfico en sepia de un joven oficial venezolano con guerrera de cuello alto, hombreras con dos estrellas, alas de piloto sobre el pecho izquierdo y correaje cruzado">
-  <figcaption class="post-caption">Manuel Simón Ríos Hernández con uniforme de Teniente de la Aviación Militar venezolana: las dos estrellas de las hombreras corresponden a ese grado, que obtuvo en marzo de 1924 y conservó hasta su ascenso a Capitán en junio de 1928. Sobre el pecho izquierdo lleva las alas de piloto aviador. Fuente: <a href="https://radio.otilca.org/manuel-rios-primer-piloto-venezolano-en-surcar-el-cielo-del-pais/" style="color: #315fea; text-decoration: none;">Otilca Radio</a>.</figcaption>
+  <figcaption class="post-caption">Retrato de Manuel Simón Ríos Hernández con uniforme de Teniente. Imagen reproducida de la publicación <a href="https://favgrupo.blogspot.com/2023/08/precursores-de-la-aviacion-venezolana_27.html" style="color: #315fea; text-decoration: none;">Precursores de la Aviación Militar Venezolana</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 6 de enero de 1897 nació en Altagracia de Orituco, estado Guárico, Manuel Simón Ríos Hernández. Quedó huérfano siendo niño, lo recogió un sacerdote que lo llevó a Caracas, y ese acto de caridad acabó conduciéndolo a la Academia Militar y, de allí, a la primera promoción de la Escuela de Aviación Militar de Maracay.</p>
-<p>El 15 de abril de 1921 se convirtió en el primer venezolano que voló sin compañía por el cielo de su país. Fue instructor de quienes vinieron después, participó en la primera misión de combate de la aviación venezolana y murió en un accidente en el lago de Valencia el 24 de abril de 1931, a los treinta y cuatro años. Llevan su nombre una base aérea, una plaza en su pueblo natal y el plan de estudios de los futuros oficiales aviadores.</p>
+<p>Manuel Simón Ríos Hernández nació en Altagracia de Orituco, Guárico, el 6 de enero de 1897. Se incorporó a la formación de pilotos en Maracay en 1921 y su libreta registra el primer vuelo solo de un venezolano en el país. La fecha del hito se conserva según ese documento, aunque otras fuentes señalan el día anterior.</p>
+<p>Luego fue instructor, participó en la primera acción de combate de la aviación militar venezolana y murió en un accidente en el lago de Valencia el 24 de abril de 1931. Su nombre perdura en una base aérea, una plaza de su pueblo y el plan de estudios de los oficiales aviadores.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -67,26 +67,14 @@ En la Venezuela de los años veinte el aviador era una figura popular, casi de l
 
 ## Desarrollo Cronológico
 
-La secuencia recorre desde su nacimiento hasta los homenajes póstumos.
+Su trayectoria enlazó el servicio en el Ejército con el aprendizaje de vuelo, la instrucción y las primeras operaciones de la aviación militar venezolana.
 
-- **6 de enero de 1897:** nace en Altagracia de Orituco, estado Guárico, según su biógrafo Francisco Alcides Jaime.
-- **Primeros años:** queda huérfano y un sacerdote se hace cargo de él y lo lleva a Caracas, donde recibe educación formal.
-- **Década de 1910:** ingresa en la Academia Militar y egresa como oficial del Ejército.
-- **17 de abril de 1920:** se crea la <a href="https://www.efemeridesdeaviacion.com/fundacion/1920/04/17/fundacion-escuela-aviacion-militar-venezuela.html" style="color: #315fea; text-decoration: none;">Escuela de Aviación Militar</a> en Maracay.
-- **22 de mayo de 1920:** llega la <a href="https://www.efemeridesdeaviacion.com/evento/1920/05/22/mision-instructores-franceses-eam-venezolana.html" style="color: #315fea; text-decoration: none;">misión de instructores franceses</a> que formará a la primera promoción.
-- **27 de enero de 1921:** ingresa en el curso de pilotaje procedente del Ejército, con el grado de Subteniente. Comparte aula con los civiles Miguel Rodríguez, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1897/05/15/nacimiento-vicente-landaeta-gil.html" style="color: #315fea; text-decoration: none;">Vicente Landaeta Gil</a> y Prisco Heuer Lares.
-- **15 de abril de 1921:** realiza el <a href="https://www.efemeridesdeaviacion.com/evento/1921/04/15/primer-vuelo-manuel-rios.html" style="color: #315fea; text-decoration: none;">primer vuelo solo de un venezolano</a> por el cielo nacional, a bordo de un Caudron G.3.
-- **24 de junio de 1921:** sobrevuela el Campo de Carabobo al cumplirse un siglo de la batalla, primer piloto venezolano en hacerlo.
-- **20 de septiembre de 1921:** obtiene el Diploma de Piloto Aviador tras la ruta Maracay-Villa de Cura-Maracay, junto a Francisco Leonardi, Julio Fortoul y Miguel Rodríguez.
-- **19 de diciembre de 1923:** participa en una exhibición aérea por el aniversario de la Causa Rehabilitadora.
-- **Marzo de 1924:** asciende a Teniente.
-- **28 de octubre de 1924:** es designado para integrar la misión venezolana que viaja al Perú por el centenario de la batalla de Ayacucho. Pilota un avión peruano en la parada aérea de Lima, con lo que se convierte en el primer venezolano que vuela en otro país, y recibe la Orden del Sol del Perú. En la misma delegación viaja el Teniente <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/04/21/nacimiento-carlos-meyer-baldo.html" style="color: #315fea; text-decoration: none;">Carlos Meyer Baldó</a>.
-- **1927:** realiza vuelos de navegación por el interior del país sin instrumentos, mérito por el que será el primer aviador venezolano condecorado con la Orden del Libertador.
-- **Abril de 1928:** integra la escuadrilla de Caudron C.60 que cubre la ruta Maracay-Calabozo-San Fernando de Apure-Barinas-Barquisimeto-San Carlos-Maracay.
-- **21 de junio de 1928:** asciende a Capitán.
-- **Agosto de 1929:** participa en la primera misión de combate de la aviación militar venezolana, en una escuadrilla de Breguet 19 enviada a Cumaná contra los rebeldes desembarcados del vapor *Falke*.
-- **1930:** forma parte de una escuadrilla que sobrevuela buena parte del occidente del país en una navegación de nueve horas y media.
-- **24 de abril de 1931:** muere al caer su avión en el lago de Valencia. En el accidente fallece también el mecánico y radiotelegrafista Arturo Betancourt; sobrevive herido el copiloto, Subteniente José A. Monsalve.
+- **6 de enero de 1897–1919:** nace en Altagracia de Orituco, según su biógrafo Francisco Alcides Jaime. La crónica del municipio cuenta que quedó huérfano y fue llevado a Caracas por un sacerdote, aunque no se ha localizado la documentación civil o parroquial de su nacimiento. En 1919 egresó de la Academia Militar como Subteniente y sirvió en el Regimiento de Infantería Bolívar.
+- **1920–27 de enero de 1921:** Venezuela creó en Maracay la <a href="https://www.efemeridesdeaviacion.com/fundacion/1920/04/17/fundacion-escuela-aviacion-militar-venezuela.html" style="color: #315fea; text-decoration: none;">Escuela de Aviación Militar</a> y organizó la <a href="https://www.efemeridesdeaviacion.com/evento/1920/05/22/mision-instructores-franceses-eam-venezolana.html" style="color: #315fea; text-decoration: none;">misión francesa</a> para instruir a pilotos y mecánicos. Ríos ingresó en el curso de pilotaje como oficial procedente del Ejército; entre sus compañeros civiles estuvieron Miguel Rodríguez y <a href="https://www.efemeridesdeaviacion.com/nacimiento/1897/05/15/nacimiento-vicente-landaeta-gil.html" style="color: #315fea; text-decoration: none;">Vicente Landaeta Gil</a>.
+- **15 de abril–20 de septiembre de 1921:** la libreta de vuelo de Ríos fecha el <a href="https://www.efemeridesdeaviacion.com/evento/1921/04/15/primer-vuelo-manuel-rios.html" style="color: #315fea; text-decoration: none;">vuelo solo</a> en esa fecha. En septiembre recibió el Diploma de Piloto Aviador tras completar la ruta Maracay–Villa de Cura–Maracay. Fuentes secundarias sitúan el vuelo el día 14; el telegrama ministerial del 15 dice que ocurrió «ayer», mientras la libreta registra el 15.
+- **1923–1928:** comenzó a instruir vuelo en 1923, ascendió a Teniente en marzo de 1924 y viajó al Perú para las celebraciones del centenario de Ayacucho. En Lima pilotó un avión peruano; en la delegación también participó el Teniente <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/04/21/nacimiento-carlos-meyer-baldo.html" style="color: #315fea; text-decoration: none;">Carlos Meyer Baldó</a>. En 1928 Ríos integró vuelos de navegación por el interior y fue ascendido a Capitán el 21 de junio.
+- **12 de agosto de 1929–1930:** participó en la misión de combate de la aviación militar enviada a Cumaná durante la rebelión del vapor *Falke*. Al año siguiente integró vuelos de navegación de largo alcance por el occidente venezolano.
+- **24 de abril de 1931 y después:** murió al caer su avión en el lago de Valencia; el mecánico Arturo Betancourt también perdió la vida y el Subteniente José A. Monsalve sobrevivió con heridas. Su compañero de promoción, <a href="https://www.efemeridesdeaviacion.com/accidente/1931/02/04/vicente-landaeta-gil-fallece.html" style="color: #315fea; text-decoration: none;">Vicente Landaeta Gil</a>, había muerto en otro accidente ese mismo año. La memoria de Ríos permanece en una base aérea, una plaza en Altagracia de Orituco y una promoción de oficiales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -96,7 +84,7 @@ La secuencia recorre desde su nacimiento hasta los homenajes póstumos.
 
 **De alumno a instructor.** Hacia 1923 Ríos ya enseñaba a volar. Ese tránsito, rápido y casi inevitable en una institución tan joven, es lo que permitió que la escuela dejara de depender de los instructores franceses.
 
-**El bautismo de fuego.** La escuadrilla de Breguet 19 enviada a Cumaná en agosto de 1929, en la que Ríos voló como gregario bajo el mando del Capitán instructor Gastón Lafannechere, constituyó la primera acción bélica de la aviación militar venezolana. Nueve años después del primer vuelo de instrucción, el arma entraba en combate.
+**El bautismo de fuego.** La escuadrilla de Breguet 19 enviada a Cumaná en agosto de 1929, en la que Ríos voló como gregario bajo el mando del Capitán instructor Gastón Lafannechere, constituyó la primera acción bélica de la aviación militar venezolana. La <a href="https://www.efemeridesdeaviacion.com/evento/1929/08/13/bautismo-de-fuego-de-la-aviacion-militar-venezolana.html" style="color: #315fea; text-decoration: none;">campaña aérea de Cumaná</a> marcó ese bautismo de fuego.
 
 **El precio.** La muerte de Ríos en 1931, con treinta y cuatro años, no fue excepcional. La aviación de aquellos años mataba a sus pioneros con una regularidad sombría: apenas tres meses antes había muerto <a href="https://www.efemeridesdeaviacion.com/accidente/1931/02/04/vicente-landaeta-gil-fallece.html" style="color: #315fea; text-decoration: none;">Vicente Landaeta Gil</a>, compañero suyo de la primera promoción.
 
@@ -119,6 +107,7 @@ Hay algo elocuente en que el hombre cuya partida de nacimiento nadie ha logrado 
     <li><a href="http://lavozdeoritucohistorialocal.blogspot.com/2023/05/capitan-manuel-rios-resumen-biografico.html" style="color: #315fea; text-decoration: none;">Carlos A. López Garcés, cronista municipal de Altagracia de Orituco: «Capitán Manuel Ríos, resumen biográfico», con la constancia de la ausencia de acta de nacimiento y partida de bautismo</a></li>
     <li><a href="https://radio.otilca.org/manuel-rios-primer-piloto-venezolano-en-surcar-el-cielo-del-pais/" style="color: #315fea; text-decoration: none;">Otilca Radio: «Manuel Ríos, primer piloto venezolano en surcar el cielo del país»</a></li>
     <li><a href="https://webdealta.info/?p=6755" style="color: #315fea; text-decoration: none;">Web de Alta: crónica del aniversario de la hazaña del Capitán Manuel Ríos</a></li>
+    <li><a href="https://favgrupo.blogspot.com/2023/08/precursores-de-la-aviacion-venezolana_27.html" style="color: #315fea; text-decoration: none;">Arturo Soto Loreto, «Precursores de la Aviación Militar Venezolana»: reproducción de la libreta de vuelo y retrato de Manuel Ríos</a></li>
     <li><a href="http://personajesdelorituco.blogspot.com/2006/04/manuel-simn-ros.html" style="color: #315fea; text-decoration: none;">Personajes del Orituco: ficha biográfica de Manuel Simón Ríos</a></li>
     <li><a href="http://cuandovenezuelaestababiengobernada.blogspot.com/2015/12/aniversario-de-la-aviacion-venezolana.html" style="color: #315fea; text-decoration: none;">Transcripción del oficio del Director de la Escuela de Aviación comunicando el primer vuelo solo, y relación de los alumnos del primer curso de 1921</a></li>
     <li><a href="http://amilitarusb.blogspot.com/p/primera-etapa.html" style="color: #315fea; text-decoration: none;">Cronología de la Aviación Militar Venezolana: adquisición del Caudron G.3 en 1920</a></li>
@@ -128,7 +117,7 @@ Hay algo elocuente en que el hombre cuya partida de nacimiento nadie ha logrado 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <div class="note-box">
-<p><strong>Nota aclaratoria sobre la fecha del primer vuelo:</strong> la mayoría de las fuentes secundarias sitúan el primer vuelo en solitario el 14 de abril de 1921. La efeméride correspondiente de este archivo adopta el 15 de abril sobre la base de la libreta de vuelo del propio piloto, citada por el Coronel (AV) José Luis Ochoa Vargas. Se mantiene aquí esa fecha por coherencia documental, dejando constancia de la divergencia.</p>
+<p><strong>Nota aclaratoria sobre la fecha del primer vuelo:</strong> se adopta el 15 de abril de 1921 conforme a la fecha registrada en la libreta de vuelo de Ríos, documento oficial reproducido en imagen por el Coronel (AV) José Luis Ochoa Vargas en «Precursores de la Aviación Militar Venezolana». Algunas fuentes secundarias indican el 14 de abril; también lo hace un telegrama ministerial fechado el 15 que comunica que el vuelo ocurrió «ayer». Se conserva el dato de la libreta y se deja constancia de la divergencia documental.</p>
 <p><strong>Nota aclaratoria sobre la fecha de nacimiento:</strong> el cronista municipal de Altagracia de Orituco hace constar que el acta de nacimiento no figura en los libros del Registro Civil de 1897 ni de 1899 —los de 1896 y 1898 están extraviados— y que tampoco existe partida de bautismo entre 1896 y 1903. La fecha del 6 de enero de 1897 procede del biógrafo Francisco Alcides Jaime y es la que han adoptado unánimemente las fuentes posteriores, incluida la Fuerza Aérea Venezolana. Algunas referencias aisladas dan 1898 como año de nacimiento.</p>
 <p><strong>Nota sobre la primacía en la aviación venezolana:</strong> Ríos Hernández fue el primer venezolano en volar solo <em>en el cielo de su país</em>. El primer venezolano en obtener el brevet de piloto fue <a href="https://www.efemeridesdeaviacion.com/nacimiento/1886/01/23/nacimiento-luis-camilo-ramirez-rivas.html" style="color: #315fea; text-decoration: none;">Luis Camilo Ramírez Rivas</a>, que lo consiguió en Francia en 1913 y combatió en la Primera Guerra Mundial. Son dos primacías distintas y compatibles: una corresponde a la formación en el extranjero y la otra al nacimiento de la aviación militar dentro de Venezuela.</p>
 </div>
@@ -137,7 +126,7 @@ Hay algo elocuente en que el hombre cuya partida de nacimiento nadie ha logrado 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-01 15:58:33 CST
+- **Timestamp de verificación:** 2026-12-18 15:27:07 CST
 - **Fuentes primarias/institucionales consultadas:** crónica municipal de Altagracia de Orituco (López Garcés, con verificación del Registro Civil y libros parroquiales); oficio del Director de la Escuela de Aviación Militar.
 - **Fuentes secundarias de contraste:** Otilca Radio; Web de Alta; Personajes del Orituco.
 - **Discrepancias resueltas:** fórmula «primer venezolano en volar solo en el cielo nacional» (colisión con Ramírez Rivas); fecha del primer vuelo (se adopta el 15 de abril por la libreta de vuelo); ausencia de registro civil y eclesiástico del nacimiento.
