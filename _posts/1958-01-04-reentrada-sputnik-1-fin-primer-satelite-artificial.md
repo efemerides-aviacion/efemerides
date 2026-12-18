@@ -12,7 +12,7 @@ image: 1958-01-04-reentrada-sputnik-1-fin-primer-satelite-artificial.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1958-01-04-reentrada-sputnik-1-fin-primer-satelite-artificial.webp" alt="Esfera metálica del Sputnik 1, con tornillos visibles y los anclajes de sus antenas, en una sala de museo en penumbra">
-  <figcaption class="post-caption">Ejemplar de reserva del Sputnik 1, construido para volar, en el Cosmosphere de Hutchinson (Kansas, Estados Unidos), el 7 de diciembre de 2008, cincuenta años después de la misión. Foto de <a href="https://www.flickr.com/people/94661162@N00" style="color: #315fea; text-decoration: none;">Joanna Poe</a> en <a href="https://commons.wikimedia.org/wiki/File:Kansas_Cosmosphere_Sputnik_1_2008.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, con licencia <a href="https://creativecommons.org/licenses/by-sa/2.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 2.0</a>; recortada del original.</figcaption>
+  <figcaption class="post-caption">Sputnik 1 en la Cosmosphere de Hutchinson, Kansas; foto de Joanna Poe, tomada el 7 de diciembre de 2008, <a href="https://commons.wikimedia.org/wiki/File:Kansas_Cosmosphere_Sputnik_1_2008.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/2.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 2.0</a>; recortada del original.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
@@ -72,7 +72,7 @@ La misión tuvo dos fases: la de la radio, que siguieron oyentes de medio mundo,
 
 ## Consecuencias e Impacto
 
-La duración completa del vuelo ofrecía el dato para el que se había concebido la esfera: de ella podía deducirse la densidad de las capas altas de la atmósfera. En Estados Unidos, la caída llegó cuando el país aún no había puesto nada en órbita. El 6 de diciembre, un cohete Vanguard se había elevado apenas un metro sobre su plataforma de Cabo Cañaveral antes de desintegrarse en llamas ante la prensa. El Ejército rescató entonces su proyecto Explorer, y un Juno 1 colocó en órbita el Explorer 1 el 31 de enero de 1958, veintisiete días después de la reentrada. El 29 de julio, el presidente Eisenhower firmó la ley que creó la National Aeronautics and Space Administration (<a href="https://www.efemeridesdeaviacion.com/fundacion/1958/07/29/fundacion-nasa.html" style="color: #315fea; text-decoration: none;">NASA</a>) (Administración Nacional de Aeronáutica y del Espacio).
+La duración completa del vuelo ofrecía el dato para el que se había concebido la esfera: de ella podía deducirse la densidad de las capas altas de la atmósfera. En Estados Unidos, la caída llegó cuando el país aún no había puesto nada en órbita. El 6 de diciembre, un cohete Vanguard se había elevado apenas un metro sobre su plataforma de Cabo Cañaveral antes de desintegrarse en llamas ante la prensa. El Ejército rescató entonces su proyecto Explorer, y un Juno 1 colocó en órbita el Explorer 1 el 31 de enero de 1958, veintisiete días después de la reentrada. El 29 de julio, el Presidente Eisenhower firmó la ley que creó la National Aeronautics and Space Administration (<a href="https://www.efemeridesdeaviacion.com/fundacion/1958/07/29/fundacion-nasa.html" style="color: #315fea; text-decoration: none;">NASA</a>) (Administración Nacional de Aeronáutica y del Espacio).
 
 En la Johns Hopkins, Guier y Weiffenbach demostraron con sus grabaciones que una sola pasada bastaba para obtener la órbita completa. El 17 de marzo de 1958, Frank McClure, director del centro de investigación del laboratorio, les preguntó si podían invertir el cálculo y hallar la posición del receptor conociendo la órbita. De esa pregunta nació el sistema Transit, pensado para los submarinos Polaris de la Marina estadounidense.
 
@@ -97,7 +97,7 @@ La esfera que voló se perdió en la reentrada, pero en las colecciones espacial
     <li><a href="https://cosmo.org/explore/attractions/hall-of-space-museum/" style="color: #315fea; text-decoration: none;">Cosmosphere — Hall of Space Museum, galería «Redstone, Sputnik, Kennedy» (ejemplar de reserva del Sputnik 1).</a></li>
     <li><a href="https://aerospace.org/article/brief-history-gps" style="color: #315fea; text-decoration: none;">The Aerospace Corporation — «A Brief History of GPS» (de Transit al GPS).</a></li>
     <li><a href="https://www.russianspaceweb.com/sputnik_mission.html" style="color: #315fea; text-decoration: none;">RussianSpaceWeb (Anatoly Zak) — «Sputnik's mission» (fin de las emisiones y reentradas de la etapa central y del satélite).</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Sputnik_1" style="color: #315fea; text-decoration: none;">Wikipedia en inglés — «Sputnik 1».</a></li>
+    <li><a href="https://www.nasa.gov/history/65-years-ago-sputnik-ushers-in-the-space-age/" style="color: #315fea; text-decoration: none;">NASA Johnson Space Center — «65 Years Ago: Sputnik Ushers in the Space Age» (señales de radio, fin de las emisiones y reentrada).</a></li>
   </ul>
 </div>
 
@@ -110,9 +110,9 @@ La esfera que voló se perdió en la reentrada, pero en las colecciones espacial
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-15 14:53:03 CST
-- **Fuentes primarias/institucionales consultadas:** NASA History Office; Johns Hopkins Applied Physics Laboratory; Smithsonian National Air and Space Museum; Cosmosphere
-- **Fuentes secundarias de contraste:** The Aerospace Corporation; RussianSpaceWeb; Wikipedia
+- **Timestamp de verificación:** 2026-12-18 10:44:11 CST
+- **Fuentes primarias/institucionales consultadas:** NASA History Office; NASA Johnson Space Center; Johns Hopkins Applied Physics Laboratory; Smithsonian National Air and Space Museum; Cosmosphere
+- **Fuentes secundarias de contraste:** The Aerospace Corporation; RussianSpaceWeb
 - **Discrepancias resueltas:** fecha local del lanzamiento y cifras de la órbita inicial, véase la nota aclaratoria.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
