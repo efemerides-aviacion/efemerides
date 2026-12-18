@@ -1,8 +1,9 @@
 # Documento de Instrucciones Editoriales para Procesar Efemérides de Aviación
+> Novedad de la v2.23 (2026-12-18): cada corrección incorporada a un post publicado exige renovar el timestamp tras verificar el cambio, dependencias directas y controles aplicables; el sello no implica reauditoría integral. Aplicación prospectiva, sin barrido masivo. En paralelo: Formato v2.30, Manual v1.30 y Plantilla v2.32.
 > Novedad de la v2.22 (2026-12-17): el checklist separa la revisión técnica de la imagen de la información para lectores; recorte, encuadre, exportación y optimización no requieren nota pública. El pie acredita fuente y fidelidad histórica; las incidencias se comunican al editor por chat. Sin auditorías nuevas ni efecto retroactivo. En paralelo: Formato v2.29, Manual v1.29 y Plantilla v2.31.
 > Novedad anterior v2.21 (2026-12-12): se precisa que la regla de unicidad de URL rige para los enlaces cruzados entre efemérides y que la fuente del `<figcaption>` repetida en `## Referencias Verificadas` no es duplicación.
-> Última actualización: 2026-12-12  
-> Versión: v2.22
+> Última actualización: 2026-12-18  
+> Versión: v2.23
 > Corrección del 23-11-2026 (errata sobre la v2.19, sin cambio de versión; §7.1.6 del Estado): la referencia al dominio del sitio pasa a `www.efemeridesdeaviacion.com`, conforme a la Fase 2 de migración (§8.4). Sin cambio de regla: la sonda de red del entorno del investigador sigue sin ser medio de verificación en producción.
 > Actualización del 03-12-2026 (sin cambio de versión; §7.1.6 del Estado): se añade en «Correcciones sobre posts ya publicados» la regla de lectura obligatoria de los `[AVISO]` del linter antes de dar por saneado un post, con su casilla en el `CHECKLIST FINAL`.
 > Actualización del 06-12-2026 (sin cambio de versión; §7.1.6 del Estado): se unifican las reglas permanentes de workspace, verificación de commits y purga: copia única de `corpus/` en `/home/user/` (copia temporal de `eco7.py` en `/tmp` con borrado inmediato y sincronización in situ tras cada commit), uso de `en-proceso/post/` y `en-proceso/img/` para **altas y correcciones**, cotejo obligatorio en tres pasos de cada SHA comunicado (micro-puerta de cierre; nunca cerrar solo por aviso del editor) y purga por lista blanca tras cada publicación verificada, incluidas las descargas de búsqueda de imagen.
@@ -461,6 +462,8 @@ posteriores al commit de la efeméride nueva, con mensaje que lista los archivos
 y el cambio; nunca mezclados con el commit de incorporación de una efeméride.
 Práctica consolidada el 14 de agosto de 2026 (posts de los hermanos Wright).
 
+**Timestamp en correcciones publicadas (18-12-2026).** Renovar el sello después de verificar la modificación y dependencias directas, sin atribuirle valor de reauditoría total; si el control queda bloqueado, no adelantarlo. Aplicación prospectiva a cambios efectivamente incorporados.
+
 **Lectura obligatoria de avisos en saneamientos (03-12-2026).** Un post **no se da por saneado con avisos sin leer**: en toda corrección o saneamiento se ejecutan y se leen todos los `[AVISO]` emitidos por el linter, no solo el veredicto `APROBADO`. Un veredicto estructural limpio no sustituye la revisión de coherencia entre el pie de foto, la nota aclaratoria y los datos verificados.
 
 **Revisión de contenido y enlaces externos en saneamientos (03-12-2026).** Todo saneamiento incluye además: (1) **lectura íntegra del post** para contrastar hecho, fecha, protagonista, aeronave/matrícula y cifras clave contra fuentes actuales, corrigiendo datos erróneos, imprecisos o desactualizados; y (2) **comprobación viva de las URLs externas** de `## Referencias Verificadas` y `<figcaption>`, sustituyendo cualquier enlace roto por una referencia activa.
@@ -565,6 +568,7 @@ cotejo de contenido e imagen: 27–28-08-2026, KAL 007 y Varig 254; tres pasos:
 | v2.16 | 2026-10-19 | Tamaño de casa único 1.200 × 675 para todas las categorías en el apartado «Tamaño de casa» y en el checklist final; derogada la distinción por categoría. Se incorpora el reparto del recorte con el editor cuando el original no lo admite sin degradación. Alineado con Plantilla Maestra v2.22, regla maestra 12. |
 | v2.15 | 2026-10-02 | Flujo de commit alineado con Formato v2.20 y Plantilla v2.21: dos bloques en chat, tabla file-a-file fuera del mensaje, sin TXT y sin prohibición de mencionar la imagen; se mantiene la exclusión de cambios internos del flujo. |
 | v2.19 | 2026-11-14 | Barrido obligatorio de enlaces recíprocos en cada alta: medición del corpus por repertorio declarado, presentación medida de candidatos —también cuando el resultado es cero—, anclaje sobre el sintagma descriptivo, commit de corrección propio posterior al alta y exclusión del contador R4. Se añade la comprobación al checklist final. |
+| v2.23 | 2026-12-18 | Timestamp renovado tras verificar cada corrección incorporada a un post publicado; alcance proporcional, sin equivaler a reauditoría total ni ordenar un barrido masivo. |
 
 
 ---
@@ -578,9 +582,9 @@ Todo post debe conservar un divisor `<hr>` antes de cada sección principal, des
 La regla limita la repetición de la misma URL en los enlaces cruzados, no la cantidad absoluta de enlaces pertinentes, y no se aplica a la fuente de la imagen acreditada en el pie y consignada en la lista de referencias. Pueden utilizarse varios enlaces cruzados distintos cuando aporten valor. Nunca debe enlazarse una efeméride consigo misma.
 
 ### Timestamp
-El `Timestamp de verificación` debe generarse dinámicamente al concluir el procesamiento, reflejando la fecha y hora local exactas. No se deben reutilizar timestamps.
+En cada alta, el `Timestamp de verificación` se genera al concluir el procesamiento, con fecha y hora local exactas. En cada corrección incorporada a un post publicado se renueva después de verificar la modificación, sus dependencias directas, ejecutar los controles aplicables y releer el archivo final. La revisión es proporcional: el sello no equivale a una reauditoría completa del post. Si la comprobación está pendiente o bloqueada, no se actualiza el timestamp; se comunica el bloqueo al editor. No se renueva recursivamente por el hecho de escribir el propio campo.
 
-La «hora local» es siempre la del editor (`America/Mexico_City`), nunca la del entorno de trabajo: los entornos sandbox operan en UTC y la salida directa de `date` provoca desfases de seis o siete horas. El sello se toma con `TZ=America/Mexico_City date '+%Y-%m-%d %H:%M:%S CST'` tras la última edición del post. La hora de los eventos narrados dentro del contenido (por ejemplo, expresiones en tiempo Zulú en efemérides espaciales) es independiente de este sello de control y no lo condiciona. *(Regla incorporada el 14 de septiembre de 2026, tras el alta 1893-09-20.)*
+La «hora local» es siempre la del editor (`America/Mexico_City`), nunca la del entorno de trabajo: los entornos sandbox operan en UTC y la salida directa de `date` provoca desfases de seis o siete horas. El sello se toma con `TZ=America/Mexico_City date '+%Y-%m-%d %H:%M:%S CST'` después de la última edición y de los controles de la corrección. La hora de los eventos narrados dentro del contenido es independiente de este sello. Alcance prospectivo desde el 18-12-2026: se aplica a futuras correcciones de posts existentes, sin barrido masivo de los que no cambien ni reapertura de cierres.
 
 ### Imágenes y notas
 Una imagen representativa debe identificarse como tal. Las notas y metadatos deben tratar únicamente aspectos históricos, técnicos o documentales; no deben describir cambios internos del flujo editorial ni sustituciones realizadas durante el trabajo. *(Ampliado en la v2.3: véase «Principio de documento limpio».)*

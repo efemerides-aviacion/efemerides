@@ -1,11 +1,14 @@
 # Instrucciones de formato de salida para efemérides
-> Última actualización: 2026-12-17  
-> Versión: v2.29
+> Última actualización: 2026-12-18  
+> Versión: v2.30
 > Corrección del 23-11-2026 (errata sobre la v2.26, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## NOTA SOBRE ESTA VERSIÓN
+
+**Novedad de la v2.30 (2026-12-18).** Se establece que toda corrección incorporada a un post publicado renueva su timestamp después de verificar el cambio y sus dependencias directas; el sello no implica una reauditoría integral ni activa una actualización masiva del corpus. Aplicación prospectiva a correcciones desde esta fecha. En paralelo: Manual v1.30, Plantilla Maestra v2.32 e Instrucciones de Procesar v2.23.
+
 
 **Novedad de la v2.29 (2026-12-17).** El pie de foto acredita la fuente y aclara la relación
 histórica solo cuando haga falta para no inducir a error. No narra operaciones de producción ni
@@ -447,6 +450,14 @@ Inmediatamente después de `## Referencias Verificadas` y antes de `## Metadatos
 ---
 
 ## METADATOS DE CONTROL
+
+### Timestamp de verificación en correcciones de posts publicados
+
+Cada cambio que se incorpore a un post ya publicado —aunque sea puntual y afecte solo texto, enlaces, referencias, imagen, pie, texto alternativo, YAML o metadatos— exige renovar el `Timestamp de verificación` al cerrar la corrección. Antes de sellarlo, se verifica el cambio y sus dependencias directas, se ejecutan los controles aplicables y se relee el archivo final. El sello se genera una sola vez, con la hora local del editor, después de la última edición y de esos controles.
+
+El alcance de la comprobación es proporcional al cambio: renovar el timestamp **no afirma que se haya reauditado íntegramente todo el contenido histórico**. Si el cambio afecta o pone en duda otras afirmaciones, se amplía la revisión en esa medida. Si la verificación queda bloqueada o pendiente, no se adelanta el timestamp: se informa el impedimento al editor. La actualización del propio campo timestamp, como parte del cierre, no desencadena una renovación recursiva.
+
+**Alcance prospectivo:** desde el 18-12-2026, la regla rige para las correcciones que se incorporen en adelante, también en posts publicados anteriormente. No ordena modificar timestamps en bloque ni reabre cierres de posts que no se estén corrigiendo.
 
 ### El borrador aportado por el editor no se cita en el post
 
@@ -1030,3 +1041,15 @@ la gramática, la naturalidad y la relación histórica exigen revisión humana.
 
 Plantilla Maestra v2.29, Instrucciones de Procesar v2.20, `tools/efemerides-linter.sh` y
 `docs/guia-del-linter.md`. Manual de Estilo v1.27: sin cambios.
+
+---
+
+## ACTUALIZACIONES DE FORMATO V2.30 — 2026-12-18
+
+### Renovación del timestamp en correcciones
+
+Toda corrección incorporada a un post publicado renueva el `Timestamp de verificación` al cierre, después de verificar la modificación y sus dependencias directas, ejecutar los controles aplicables y releer el archivo final. La revisión es proporcional: el sello no afirma que se haya reauditado todo el contenido histórico. Si la comprobación queda pendiente, el timestamp no se adelanta. La regla rige prospectivamente desde el 18-12-2026 para futuras correcciones, sin barrido masivo ni reapertura de posts no modificados.
+
+### Alineación
+
+Manual de Estilo v1.30, Plantilla Maestra v2.32 e Instrucciones de Procesar v2.23. No requiere cambios de linter ni auditoría retroactiva del corpus.

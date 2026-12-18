@@ -1,8 +1,9 @@
 # Manual de Estilo de Efemérides
-> Edición consolidada: 2026-12-17  
-> Versión: v1.29  
+> Edición consolidada: 2026-12-18  
+> Versión: v1.30  
 > Erratas: 2026-11-20, la cifra del censo (§ 38) distingue los 759 posts del corpus de los 760 `.md` de `_posts/`  
-> Novedad de la v1.29 (2026-12-17): se separa la atribución y fidelidad histórica de la imagen de las operaciones rutinarias de producción. El pie no informa de recortes, retoques técnicos, restauración, exportación u optimización; solo aclara la relación histórica cuando sea necesario y usa una etiqueta general de ilustración/recreación no documental cuando una imagen autorizada pueda confundirse con evidencia. Sin efecto retroactivo. En paralelo: Formato v2.29, Plantilla Maestra v2.31 e Instrucciones de Procesar v2.22.
+> Novedad de la v1.30 (2026-12-18): se formaliza la renovación del timestamp al cerrar cada corrección incorporada a un post publicado, con verificación proporcional al cambio y sin inferir reauditoría total. Regla prospectiva: no ordena actualizar en bloque posts sin cambios. En paralelo: Formato v2.30, Plantilla v2.32 e Instrucciones de Procesar v2.23.
+> Novedad anterior v1.29 (2026-12-17): se separa la atribución y fidelidad histórica de la imagen de las operaciones rutinarias de producción. El pie no informa de recortes, retoques técnicos, restauración, exportación u optimización; solo aclara la relación histórica cuando sea necesario y usa una etiqueta general de ilustración/recreación no documental cuando una imagen autorizada pueda confundirse con evidencia. Sin efecto retroactivo. En paralelo: Formato v2.29, Plantilla Maestra v2.31 e Instrucciones de Procesar v2.22.
 > Novedad anterior v1.28 (2026-12-12): el ámbito de la regla de unicidad de URL se limita a los enlaces cruzados entre efemérides; la acreditación de la fuente en el `<figcaption>` y su presencia en `## Referencias Verificadas` no es duplicación (§ 6.3 y § 6.4). Sin efecto retroactivo.
 
 ---
@@ -589,6 +590,15 @@ produce, va al chat.*
 
 ## 10. Metadatos de Control
 
+### Timestamp de verificación en correcciones de posts publicados
+
+Cada cambio que se incorpore a un post ya publicado —aunque sea puntual y afecte solo texto, enlaces, referencias, imagen, pie, texto alternativo, YAML o metadatos— exige renovar el `Timestamp de verificación` al cerrar la corrección. Antes de sellarlo, se verifica el cambio y sus dependencias directas, se ejecutan los controles aplicables y se relee el archivo final. El sello se genera una sola vez, con la hora local del editor, después de la última edición y de esos controles.
+
+El alcance de la comprobación es proporcional al cambio: renovar el timestamp **no afirma que se haya reauditado íntegramente todo el contenido histórico**. Si el cambio afecta o pone en duda otras afirmaciones, se amplía la revisión en esa medida. Si la verificación queda bloqueada o pendiente, no se adelanta el timestamp: se informa el impedimento al editor. La actualización del propio campo timestamp, como parte del cierre, no desencadena una renovación recursiva.
+
+**Alcance prospectivo:** desde el 18-12-2026, la regla rige para las correcciones que se incorporen en adelante, también en posts publicados anteriormente. No ordena modificar timestamps en bloque ni reabre cierres de posts que no se estén corrigiendo.
+
+
 ### Fórmula derogada
 **No** debe emplearse ya, en ninguna forma:
 - ~~`borrador preliminar del investigador`~~
@@ -726,6 +736,7 @@ investigador (14 de agosto de 2026).
 - [ ] ¿Ninguna URL se repite dentro de la lista de referencias ni dentro de un mismo pie, sin confundir esa comprobación con la fuente del pie repetida en la lista (§ 6.4)?
 - [ ] ¿Cada dato o episodio aparece en una sola sección fuera del `Resumen Ejecutivo` y el cuerpo narrativo se mantiene dentro de las 1.150–1.550 palabras (§ 5)?
 - [ ] ¿`## Metadatos de Control` usa viñetas telegráficas (≤150 palabras) sin repetir títulos ni descripciones de `## Referencias Verificadas` (§ 10)?
+- [ ] Si se corrigió un post publicado, ¿se renovó el timestamp después de verificar el cambio y sus dependencias directas, sin presentar el sello como reauditoría total? (§ 10)
 
 ---
 
@@ -1159,3 +1170,11 @@ Instrucciones de Procesar v2.19: sin novedad.
 - **Regresión:** 0 cambios de código de salida; los 759 posts del corpus conservan su veredicto y el único
   `FALLECE` del corpus (1886-11-14) ya fallaba con el linter anterior.
 
+
+## 39. Actualización editorial v1.30 — 2026-12-18
+
+### Renovación del timestamp en correcciones de posts publicados
+
+Todo cambio incorporado a un post publicado requiere renovar su timestamp después de revisar la modificación y sus dependencias directas, ejecutar controles aplicables y releer la versión final. La revisión se limita proporcionalmente al cambio y no equivale a reauditar todo el artículo. Si la verificación está bloqueada o pendiente, no se actualiza el sello. La regla aplica a correcciones incorporadas desde el 18-12-2026, sin modificar en bloque posts que no se estén corrigiendo ni reabrir cierres.
+
+Alineación: Instrucciones de Formato v2.30, Plantilla Maestra v2.32 e Instrucciones de Procesar v2.23. No requiere cambio del linter.

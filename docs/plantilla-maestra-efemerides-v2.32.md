@@ -1,11 +1,14 @@
 # Documento Maestro de Plantillas de Efemérides de Aviación
-> Última actualización: 2026-12-17  
-> Versión: v2.31
+> Última actualización: 2026-12-18  
+> Versión: v2.32
 > Corrección del 23-11-2026 (errata sobre la v2.27, sin cambio de versión; §7.1.6 del Estado): el patrón canónico de los enlaces internos pasa a `https://www.efemeridesdeaviacion.com/…`, conforme a la Fase 2 de migración de dominio (§8.4). Solo se sustituye el prefijo; la fecha en barras, el slug sin guion terminal y el orden de categorías del YAML no cambian.
 
 ---
 
 ## Nota sobre esta versión
+
+**Novedad de la v2.32 (2026-12-18).** Regla maestra 18: las correcciones incorporadas a posts publicados renuevan el timestamp tras verificar la modificación y dependencias directas. La verificación es proporcional y no significa reauditoría total. No hay actualización masiva de posts sin cambios. En paralelo: Formato v2.30, Manual v1.30 e Instrucciones de Procesar v2.23.
+
 
 **Novedad de la v2.31.** Decisión del editor del 17-12-2026: se separa la información pública del
 pie de foto de las operaciones de producción. El pie acredita la fuente y aclara la relación
@@ -1985,8 +1988,8 @@ La restricción se refiere a no repetir la misma URL **en los enlaces cruzados e
 ### Consistencia documental
 La fecha del YAML, la fecha del archivo, el título, el tema y la URL pública deben corresponder al mismo hecho. Las discrepancias deben resolverse o quedar explicadas.
 
-### Timestamp dinámico
-Debe reflejar la fecha y hora local exactas de finalización del documento y no puede repetirse entre posts.
+### Regla maestra 18: Timestamp de verificación
+En un alta, refleja la fecha y hora local exactas de finalización del documento y no puede repetirse entre posts. En toda corrección incorporada a un post publicado, se renueva al concluir la verificación del cambio, sus dependencias directas y los controles aplicables. La revisión es proporcional al cambio: el timestamp no afirma que todo el contenido histórico haya sido reauditado. Si la comprobación queda pendiente, no se adelanta el sello. La actualización del timestamp como parte del cierre no genera una renovación recursiva. Vigente prospectivamente para correcciones desde el 18-12-2026; no ordena un barrido del corpus ni reabre posts sin cambios.
 
 ### Imágenes representativas
 El pie debe distinguir entre imagen exacta, imagen anterior, imagen posterior e imagen representativa. Si la fuente bloquea la descarga, se debe informar de manera expresa.
@@ -2126,6 +2129,7 @@ de agosto, levantando parcialmente la moratoria del 21-08.
 | v2.23 | 2026-10-21 | Regla maestra 9 reescrita como «Distancia temporal con el presente»: derogado el cómputo de años transcurridos; el post no consigna la distancia en años con el presente, salvo cuando el aniversario es el asunto de la efeméride y con ancla explícita. No retroactivo: los 98 posts afectados conservan su cifra. Nueva auditoría [AVISO] 12 en el linter. |
 | v2.22 | 2026-10-19 | Regla maestra 12: **tamaño de casa único 1.200 × 675 para todas las categorías**, incluida `nacimiento`; derogado el retrato 800 × 1.000 de la v2.14. Sin cambios en remuestreo, WebP, nombre de archivo ni prohibición de mencionar la resolución. Aplicación hacia delante: no reabre los cierres comunicados; las 103 imágenes de `nacimiento` previas a 800 × 1.000 quedan congeladas y su migración, en todo caso, es una tanda aparte. |
 | v2.21 | 2026-10-02 | Política de commits alineada con Formato v2.20: la Description puede y debe mencionar la imagen conforme al patrón vigente; rutas, bytes, SHAs y blobs permanecen en la tabla file-a-file del chat. Se mantiene la prohibición de relatar cambios internos del flujo. |
+| v2.32 | 2026-12-18 | Regla maestra 18: renovar el timestamp después de verificar cada corrección incorporada a un post publicado; alcance proporcional, sin implicar reauditoría total ni actualización masiva. |
 
 ---
 
