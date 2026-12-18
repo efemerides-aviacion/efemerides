@@ -6,120 +6,117 @@ categories: [accidente]
 author: Enrique Pomares
 pais: Venezuela
 operator: Transaven (Transporte Aéreo Venezolano)
-excerpt: "El 4 de enero de 2008, el vuelo de Transaven entre Maiquetía y Los Roques sufrió una falla de ambos motores. El Let L-410 YV2081 se precipitó al mar Caribe con 14 ocupantes, todos fallecidos. Los restos fueron localizados cinco años después a 974 metros de profundidad."
+excerpt: "El 4 de enero de 2008, el piloto del Let L-410 YV2081 de Transaven informó que ambos motores habían dejado de funcionar durante el vuelo de Maiquetía a Los Roques. Murieron sus 14 ocupantes. El fuselaje fue localizado en 2013 y la investigación no determinó la causa de la pérdida de potencia."
 image: 2008-01-04-accidente-transaven-let410.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/2008-01-04-accidente-transaven-let410.webp" alt="Avión Let L-410 de TRANSAVEN">
-  <figcaption class="post-caption">Let L-410UVP-E3 de Transaven, matrícula YV2081, mucho antes del accidente el 4 de enero de 2008 en la ruta Maiquetía - Los Roques. Fuente: archivo histórico de aviación.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/2008-01-04-accidente-transaven-let410.webp" alt="Let L-410 YV2081 de Transaven, blanco, con dos hélices, estacionado en una plataforma con terreno montañoso detrás">
+  <figcaption class="post-caption">Let L-410 YV2081 de Transaven en Maiquetía, el 6 de diciembre de 2007. Foto de Ulrich F. Hoppe, <a href="https://aviation-safety.net/photos/wiki/2008/20080104_L410_YV2081_18261.jpg" style="color: #315fea; text-decoration: none;">Aviation Safety Network</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 4 de enero de 2008, el vuelo chárter de Transaven operado por un Let L-410UVP-E3 (matrícula YV2081) desapareció en el mar Caribe cuando cubría la ruta Maiquetía - Los Roques. A las 09:38, el piloto Esteban Bessil reportó falla en ambos motores cuando volaba a 910 metros (3.000 pies) de altitud, a 30 km (16 millas náuticas) de la costa del archipiélago. Anunció que intentaría amarizar lo más cerca posible de la isla. Poco después se perdió el contacto. A bordo viajaban 14 personas (12 pasajeros y 2 tripulantes), todas fallecidas. El único cuerpo recuperado fue el del copiloto Osmel Avila Otamendi, hallado por pescadores el 12 de enero. Los restos del avión fueron localizados el 20 de junio de 2013 por el buque estadounidense Sea Scout a 974 metros (3.200 pies) de profundidad, 9 km al sur de Los Roques. La investigación de la JIAAC concluyó que el combustible era suficiente y las condiciones meteorológicas no contribuyeron; la causa exacta del fallo de motores no fue determinada en el informe final.</p>
+<p>El 4 de enero de 2008, un Let L-410 de Transaven que volaba de Maiquetía a Los Roques informó a las 09:38 que ambos motores habían dejado de funcionar. El piloto comunicó que descendía a 3.000 pies, a 16 millas náuticas del aeródromo, y que intentaría amarizar cerca del archipiélago; fue su último reporte. A bordo iban 14 personas: dos tripulantes y 12 pasajeros. No hubo sobrevivientes y solo se recuperó el cuerpo del copiloto. El fuselaje no se localizó hasta junio de 2013. La investigación venezolana registró deficiencias documentales y recomendó medidas de seguridad, pero no estableció una causa específica para la pérdida de potencia; descartó que el combustible fuera insuficiente o estuviera contaminado y que la meteorología contribuyera.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Datos verificados del evento
-- **Fecha y hora del suceso:** 4 de enero de 2008, 09:42 (hora local)
-- **Lugar:** Mar Caribe, 9-11 km al sur del archipiélago de Los Roques, Venezuela (coordenadas aproximadas: 11°20′N 66°47′W)
-- **Ruta:** Aeropuerto Internacional Simón Bolívar (Maiquetía, Caracas) – Aeropuerto de Los Roques (Gran Roque)
-- **Aeronave:** Let L-410UVP-E3 (fabricado en Checoslovaquia en 1987)
+- **Fecha y hora:** 4 de enero de 2008; impacto estimado cerca de las 09:42 HLV (14:12 UTC)
+- **Lugar:** mar Caribe, al sur del archipiélago de Los Roques, Venezuela
+- **Ruta:** aeropuerto de Maiquetía – aeródromo de Gran Roque
+- **Aeronave:** Let L-410 UVP-E, fabricado en 1987
 - **Matrícula:** YV2081
-- **Número de serie (MSN):** 872015
-- **Horas de vuelo totales:** 6.135 horas
-- **Motores:** Walter M-601E
-- **Operador:** Transaven (Transporte Aéreo Venezolano)
-- **Tripulación:** 2 (piloto y copiloto)
-- **Pasajeros:** 12
-- **Total ocupantes:** 14
-- **Víctimas mortales:** 14
-- **Supervivientes:** 0
-- **Piloto:** Esteban Bessil (venezolano)
-- **Copiloto:** Osmel Alfredo Avila Otamendi, 37 años (venezolano)
-- **Nacionalidad de los pasajeros:** 8 italianos, 3 venezolanos, 1 suizo
-- **Fase del vuelo:** Crucero inicial / descenso (aproximadamente 25-30 minutos después del despegue)
-- **Causa oficial:** Falla de ambos motores; informe final sin declaración de "Causa Probable"
-- **Investigación:** JIAAC Venezuela (Junta Investigadora de Accidentes de Aviación Civil)
-- **Profundidad del hallazgo:** 974 metros (3.200 pies)
-- **Distancia de la costa:** 9 km (6 millas náuticas)
+- **Horas de vuelo:** 6.135,5 al 31 de diciembre de 2007
+- **Motores:** dos Walter M601E
+- **Operador:** Transaven (Transporte Aéreo Venezolano, C. A.)
+- **Ocupantes según manifiesto:** 14 (12 pasajeros y 2 tripulantes); la comunicación inicial a control mencionó 18
+- **Víctimas mortales:** 14; no hubo sobrevivientes
+- **Piloto:** Esteban Bessil, venezolano
+- **Copiloto:** Osmel Alfredo Ávila Otamendi, 37 años, venezolano
+- **Pasajeros:** 8 italianos, 3 venezolanos y 1 suizo
+- **Último reporte:** 09:38 HLV; ambos motores habían dejado de funcionar, a 3.000 pies y 16 millas náuticas del aeródromo
+- **Investigación:** Junta Investigadora de Accidentes de Aviación Civil (JIAAC), expediente 001/2008
+- **Causa:** el informe no determinó la causa de la pérdida de potencia de ambos motores
+- **Restos localizados:** junio de 2013, a unos 974 metros de profundidad
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Contexto Histórico
 
-El accidente de Transaven ocurrió en una de las rutas turísticas más concurridas de Venezuela, que conecta Caracas con el archipiélago de Los Roques, un destino paradisíaco del Caribe. La tragedia se vio agravada por la coincidencia de fechas con <a href="https://www.efemeridesdeaviacion.com/accidente/2013/01/04/accidente-transaereo-bn2a-islander.html" style="color: #315fea; text-decoration: none;">otro accidente ocurrido exactamente cinco años después (el 4 de enero de 2013)</a>, en el que desapareció una avioneta Britten-Norman Islander con el diseñador italiano Vittorio Missoni a bordo, lo que generó especulaciones sobre una "ruta maldita".
+La conexión entre Maiquetía y el aeródromo de Gran Roque cubre unas 82 millas náuticas sobre el Caribe y el plan de vuelo de YV2081 preveía unos treinta minutos de recorrido a 7.000 pies. El trayecto se realizaba como transporte no regular de pasajeros. Los Roques, archipiélago al norte de la costa venezolana, recibía vuelos desde la capital y otros puntos del país.
 
 ### Entorno social
-La ruta Maiquetía – Los Roques era muy frecuentada por turistas nacionales e internacionales, especialmente italianos, debido a la fuerte comunidad ítalo-venezolana. La desaparición del vuelo causó conmoción en ambos países y las autoridades diplomáticas de Roma solicitaron intensificar las labores de búsqueda submarina, mientras los familiares de los pasajeros mantuvieron una larga campaña por el esclarecimiento de los hechos.
+
+A bordo viajaban doce pasajeros: ocho italianos, tres venezolanos y un ciudadano suizo; los dos tripulantes también eran venezolanos. El manifiesto entregado por la empresa daba catorce ocupantes, pero en una comunicación de autorización la tripulación informó dieciocho. En el reporte de emergencia, diez minutos después de la primera comunicación con Gran Roque, comunicó de nuevo que había catorce personas a bordo. La investigación tomó como referencia el manifiesto y el reporte final, que coinciden en doce pasajeros y dos tripulantes.
+
+La búsqueda reunió a organismos venezolanos de salvamento, Protección Civil, la Armada, la Guardia Nacional, bomberos aeronáuticos, voluntarios e IMPARQUES. Las familias mantuvieron durante años su interés en localizar el aparato y recuperar a las víctimas; según la cobertura de El Nacional, algunas contrataron investigadores privados al considerar insuficientes los medios disponibles para rastrear el fondo marino.
 
 ### Entorno tecnológico
-El Let L-410 Turbolet es un bimotor turbohelice de fabricación checa, diseñado para operar en pistas cortas y condiciones adversas. Es ampliamente utilizado en rutas regionales e insulares. El modelo ha sufrido varios accidentes relacionados con fallos de motor y condiciones de hielo. La aeronave siniestrada tenía 21 años de antigüedad en el momento del accidente y acumulaba 6.135 horas de vuelo.
+
+El L-410 es un bimotor turbohélice de transporte regional. El aparato YV2081, fabricado en 1987, llevaba dos motores Walter M601E y tenía capacidad certificada para diecinueve pasajeros, aunque el manifiesto del vuelo registraba doce. Contaba con grabadora de voz de cabina y baliza localizadora submarina. La JIAAC describió los registros de los motores y las hélices como inconsistentes: había números de serie distintos entre bitácoras y documentos, y no obtuvo historial de fábrica para uno de los motores. La investigación señaló que la empresa aún necesitaba aprobación de su programa de mantenimiento; no concluyó que esos problemas documentales causaran la pérdida de potencia.
 
 ### Entorno cultural
-El caso fue ampliamente cubierto por medios nacionales e internacionales. La falta de hallazgos inmediatos (solo se recuperó el cuerpo del copiloto) alimentó teorías y especulaciones durante años. La coincidencia con el accidente de Missoni en 2013, ocurrido el mismo día (4 de enero), reabrió el debate sobre la seguridad aérea en Venezuela.
+
+La desaparición recibió atención en Venezuela, Italia y Suiza por la procedencia de los pasajeros y la incertidumbre sobre el destino del avión. La localización del fuselaje en 2013 se produjo durante una campaña de búsqueda acordada entre Venezuela e Italia. Cinco años antes, las autoridades habían suspendido las labores sin encontrar la aeronave; la recuperación posterior de restos humanos no llegó a realizarse, según la información publicada por el Ministerio Público venezolano.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Desarrollo Cronológico
 
-- **4 de enero de 2008, 09:13:** Despegue del vuelo desde el Aeropuerto Internacional Simón Bolívar de Maiquetía (Caracas) con destino a Los Roques.
-- **09:23:** El piloto se comunica con la torre de control de Maiquetía, reportando una distancia de 45 millas náuticas (83 km) y una altitud de 7.500 pies (2.300 m). Luego cambia a la frecuencia de la torre de Los Roques.
-- **09:38 (25 minutos de vuelo):** El piloto Esteban Bessil reporta a la torre de control de Los Roques que ambos motores han fallado y que se encuentra a 3.000 pies (910 m) de altitud, a 16 millas náuticas (30 km) de la costa. Anuncia que intentará amarizar lo más cerca posible del archipiélago.
-- **09:42:** Se pierde el contacto radial y el avión desaparece del radar.
-- **4 de enero (tarde):** Otro Let L-410 de Transaven sobrevuela el área del presunto accidente. Solo encuentra una mancha de líquido en la superficie del agua (probablemente aceite o combustible) que se disipa rápidamente.
-- **12 de enero de 2008:** Pescadores encuentran el cuerpo de un hombre a 12 km de la costa del estado Falcón (península de Paraguaná). La autopsia confirma que se trata del copiloto Osmel Alfredo Avila Otamendi, de 37 años. También se recupera su chaleco salvavidas.
-- **Abril de 2008:** Un buque de la Armada venezolana, utilizando sonar, identifica un posible resto de aeronave a 300 metros de profundidad. Meses después se recuperan los restos, pero no pertenecen al YV2081.
-- **20 de junio de 2013:** El buque oceanográfico estadounidense "Sea Scout" localiza los restos del YV2081 a 974 metros (3.200 pies) de profundidad, 9 km al sur de Los Roques. El hallazgo fue posible tras un acuerdo entre los gobiernos de Venezuela e Italia.
-- **2013-2020:** La JIAAC publica el informe final del accidente. El informe confirma que el combustible era suficiente para el vuelo y que las condiciones meteorológicas no contribuyeron. Sin embargo, el informe no contiene una declaración de "Causa Probable" (Probable Cause).
+- **4 de enero de 2008, 09:14 HLV (13:44 UTC):** el YV2081 despega de Maiquetía hacia Gran Roque con un plan de vuelo de unos treinta minutos y nivel previsto de 7.000 pies. La investigación no registró anomalías en el ascenso ni en el tramo inicial.
+- **09:26–09:28:** la tripulación informa que ve la barrera sur de Los Roques y establece contacto con la torre de Gran Roque; reporta estar a 45 millas náuticas y 7.000 pies. La torre le transmite la información de pista, viento y presión, y le indica que descienda a discreción.
+- **09:38 HLV (14:08 UTC):** en su último reporte, el piloto comunica que ambos motores han dejado de funcionar y desciende a 3.000 pies y está a 16 millas náuticas del aeródromo; declara emergencia e informa que hay catorce personas a bordo. Añade que intentará amarizar tan cerca del archipiélago como sea posible.
+- **Cerca de las 09:42 HLV (14:12 UTC):** la JIAAC estimó el lugar y la hora del amerizaje a partir del último reporte y de los datos de planeo de emergencia. Calculó unos 3,6 minutos de planeo y un alcance teórico cercano a 5,9 millas náuticas; es una reconstrucción, no una comunicación de la tripulación.
+- **11–13 de enero de 2008:** pescadores avistan el cuerpo del copiloto el día 11; fue recuperado el 13 en la costa de Adícora, estado Falcón. Cerca se encontró un chaleco salvavidas de la aeronave, que la JIAAC identificó como parte de su equipo de emergencia.
+- **Abril de 2008:** una búsqueda con sonar localiza restos que se creen de un avión a unos 300 metros; al recuperarlos se determina que no corresponden al YV2081 y se suspenden las operaciones en esa zona.
+- **19–20 de junio de 2013:** el buque oceanográfico Sea Scout localiza los restos del YV2081 durante una campaña acordada por Venezuela e Italia; el Ministerio Público venezolano comunica el hallazgo al día siguiente. Las fuentes publican cifras distintas para su profundidad y distancia al archipiélago.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Consecuencias e Impacto
 
-- **Debilidades en los protocolos de búsqueda:** La desaparición del avión evidenció carencias en los sistemas de búsqueda y salvamento (SAR) venezolanos. El hallazgo del fuselaje solo fue posible cinco años después gracias a un buque estadounidense.
-- **Tensiones diplomáticas:** El gobierno italiano presionó para que se investigara el accidente, especialmente por la alta cantidad de víctimas italianas. Se denunció que las autoridades venezolanas rechazaron inicialmente la ayuda internacional, retrasando las búsquedas.
-- **Especulaciones y teorías:** La coincidencia de fechas con el accidente de Missoni (4 de enero de 2013) y la falta de información oficial generaron todo tipo de especulaciones, desde fallos mecánicos no detectados hasta hipótesis de sabotaje.
-- **Turismo afectado:** El accidente afectó la imagen de Los Roques como destino turístico seguro. Según reportes de la época, algunos turistas italianos optaron por viajar en barco en lugar de hacerlo por vía aérea.
+- **Combustible:** La JIAAC calculó que los 501 litros suministrados antes del vuelo bastaban para la ruta y descartó contaminación del combustible.
+- **Meteorología:** El informe no registró condiciones adversas y señaló que el tiempo no contribuyó al accidente.
+- **Documentación técnica:** La investigación halló inconsistencias entre registros de motores y hélices, y observó que el programa de mantenimiento de Transaven aún requería aprobación. No estableció que estas deficiencias fueran la causa de la pérdida simultánea de potencia.
+- **Recomendaciones de seguridad:** La JIAAC pidió mejorar la grabación de comunicaciones aire-tierra, contar con un sistema alternativo ante fallos del radar y revisar los antecedentes de certificación de Transaven. También recomendó coordinar mejor la transmisión de los planes de vuelo entre despacho y torre. El informe no formuló una causa probable ni conclusiones causales definitivas. La Junta pidió a los organismos destinatarios informar qué medidas correctivas adoptarían o por qué no aplicarían ninguna.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Legado
 
-El accidente del YV2081 sigue siendo una de las tragedias aéreas más recordadas de Venezuela, ocurrida apenas siete semanas antes del <a href="https://www.efemeridesdeaviacion.com/accidente/2008/02/21/accidente-vuelo-518-santa-barbara-airlines.html" style="color: #315fea; text-decoration: none;">accidente del vuelo 518 de Santa Bárbara Airlines en Mérida</a>. El hallazgo del fuselaje en 2013 cerró parcialmente el duelo de las familias, pero muchas preguntas quedaron sin respuesta, ya que el informe final de la JIAAC no determinó una causa probable para la falla de ambos motores. El avión permanece sumergido a casi 1.000 metros de profundidad, y solo el cuerpo del copiloto fue recuperado. Los restos de las otras 13 víctimas nunca fueron encontrados. La "ruta maldita" de Los Roques, como la llamaron algunos medios, sigue siendo un recordatorio de los desafíos de la seguridad aérea en rutas insulares.
+El hallazgo de 2013 identificó el lugar donde descansaba el fuselaje, durante la campaña que buscaba también al Islander YV2615, desaparecido en Los Roques ese mismo día cinco años después. No permitió recuperar a los otros trece ocupantes ni cerrar la investigación causal. Una crónica de El Nacional de 2017 informó que el avión seguía en el fondo marino y que las familias aún pedían su reflotamiento. La coincidencia de fecha con <a href="https://www.efemeridesdeaviacion.com/accidente/2013/01/04/accidente-transaereo-bn2a-islander.html" style="color: #315fea; text-decoration: none;">la desaparición de otro avión en Los Roques el 4 de enero de 2013</a> dio pie a comparaciones periodísticas, pero no demuestra una relación causal entre ambos accidentes. El expediente de la JIAAC deja como legado operativo sus recomendaciones sobre registro de comunicaciones, respaldo del radar, certificación y coordinación de planes de vuelo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Referencias Verificadas
 <div class="references">
   <ul>
-    <li><a href="https://en.wikipedia.org/wiki/2008_Los_Roques_Archipelago_Transaven_Let_L-410_crash" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – 2008 Los Roques Archipelago Transaven Let L-410 crash</a></li>
-    <li><a href="https://it.wikipedia.org/wiki/Incidente_del_Let_L_410_di_Transaven_del_2008" style="color: #315fea; text-decoration: none;">Wikipedia (IT) – Incidente del Let L 410 di Transaven del 2008</a></li>
-    <li><a href="https://asn.flightsafety.org/asndb/321805" style="color: #315fea; text-decoration: none;">Aviation Safety Network – Let L-410UVP-E3 YV2081</a></li>
-    <li><a href="http://news.bbc.co.uk/hi/spanish/latin_america/newsid_7172000/7172659.stm" style="color: #315fea; text-decoration: none;">BBC Mundo – Reporte inicial del accidente (5 enero 2008)</a></li>
-    <li><a href="https://runrun.es/noticias/75821/la-ruta-maldita-por-tony-bianchi/" style="color: #315fea; text-decoration: none;">Runrun.es – La Ruta Maldita (10 julio 2013)</a></li>
-    <li><a href="https://www.larioja.com/rc/20130620/mundo/hallado-avion-caido-venezuela-201306200336.html" style="color: #315fea; text-decoration: none;">La Rioja – Localizan los restos de un avión que cayó al mar en 2008 (20 junio 2013)</a></li>
-    <li><a href="https://www.telemetro.com/internacionales/2013/06/20/venezuela-avioneta-caida-turistas-italianos/1860084.html" style="color: #315fea; text-decoration: none;">Telemetro – Venezuela halla avioneta caída al mar en 2008 con turistas italianos (20 junio 2013)</a></li>
-    <li><a href="https://www.elnacional.com/2017/11/avion-con-victimas-lleva-mas-anos-sumergido-cerca-los-roques_212997/" style="color: #315fea; text-decoration: none;">El Nacional – Avión con víctimas lleva años sumergido (25 noviembre 2017)</a></li>
+    <li><a href="http://www.mppt.gob.ve/download/139391/" style="color: #315fea; text-decoration: none;">Junta Investigadora de Accidentes de Aviación Civil — Informe final, expediente 001/2008 (hechos, análisis y recomendaciones).</a></li>
+    <li><a href="https://asn.flightsafety.org/asndb/321805" style="color: #315fea; text-decoration: none;">Aviation Safety Network — ficha del Let L-410 YV2081 y registro del informe de la JIAAC.</a></li>
+    <li><a href="http://news.bbc.co.uk/hi/spanish/latin_america/newsid_7172000/7172659.stm" style="color: #315fea; text-decoration: none;">BBC Mundo — reporte inicial del accidente, 5 de enero de 2008.</a></li>
+    <li><a href="https://avherald.com/h?article=464292d6&amp;opt=0" style="color: #315fea; text-decoration: none;">The Aviation Herald — «Crash: Transaven L410 near Los Roques on Jan 4th 2008» (reconstrucción y extractos del informe de la JIAAC).</a></li>
+    <li><a href="https://www.aporrea.org/actualidad/n231174.html" style="color: #315fea; text-decoration: none;">Ministerio Público de Venezuela — comunicado sobre el hallazgo, reproducido por Aporrea, 20 de junio de 2013.</a></li>
+    <li><a href="https://www.larioja.com/rc/20130620/mundo/hallado-avion-caido-venezuela-201306200336.html" style="color: #315fea; text-decoration: none;">EFE, publicado en La Rioja — anuncio del hallazgo del fuselaje, 20 de junio de 2013.</a></li>
+    <li><a href="https://www.elnacional.com/2017/11/avion-con-victimas-lleva-mas-anos-sumergido-cerca-los-roques_212997/" style="color: #315fea; text-decoration: none;">El Nacional — «Avión con 13 víctimas lleva más de 9 años sumergido cerca de Los Roques», 25 de noviembre de 2017.</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> Existe una discrepancia sobre la fecha exacta del accidente: algunas fuentes locales mencionan el 3 de enero, pero los registros internacionales (Wikipedia, ASN, BBC) confirman el 4 de enero de 2008. La cifra de 18 pasajeros mencionada inicialmente por algunas fuentes fue corregida a 14 ocupantes (12 pasajeros + 2 tripulantes). El informe final de la JIAAC no contiene una declaración de "Causa Probable", lo que significa que la causa exacta de la falla de ambos motores no fue determinada oficialmente.</p>
+  <p><strong>Nota aclaratoria:</strong> El informe de la JIAAC diferencia el último reporte, a las 09:38 HLV (14:08 UTC), de la hora y el punto estimados del amerizaje, cerca de las 09:42 HLV (14:12 UTC). La autorización inicial consignó 18 personas, pero el manifiesto y el reporte de emergencia registran 14 ocupantes. Las fuentes también discrepan sobre el sitio y la profundidad del hallazgo de 2013: el Ministerio Público informó 10,2 millas y 975 metros; EFE, unos 9 kilómetros y 900 metros; ASN, seis millas náuticas y 974 metros. El informe de la JIAAC no formula una causa probable para la pérdida de potencia.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 19:27:00 CST  
-- **Fuentes primarias/institucionales consultadas:** JIAAC (resumen en Aviation Safety Network); Wikipedia (EN/IT).
-- **Fuentes secundarias de contraste:** BBC Mundo; Runrun.es; La Rioja (EFE); Telemetro; El Nacional.
-- **Discrepancias resueltas:** Se adopta la fecha del 4 de enero de 2008, el total de 14 ocupantes (12 pasajeros y 2 tripulantes) y la profundidad de 974 metros (3.200 pies) confirmados por ASN.
+- **Timestamp de verificación:** 2026-12-18 13:17:15 CST  
+- **Fuentes primarias/institucionales consultadas:** JIAAC; Ministerio Público de Venezuela; Aviation Safety Network (ficha fotográfica).
+- **Fuentes secundarias de contraste:** BBC Mundo; The Aviation Herald; EFE (La Rioja); El Nacional.
+- **Discrepancias resueltas:** Se adopta el manifiesto y último reporte de emergencia de la JIAAC para establecer 14 ocupantes, frente a los 18 comunicados inicialmente; se distingue la última llamada (09:38 HLV) de la hora estimada del amerizaje (cerca de las 09:42); se conservan como aproximadas las distancias y profundidad del hallazgo por divergencia entre fuentes.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
