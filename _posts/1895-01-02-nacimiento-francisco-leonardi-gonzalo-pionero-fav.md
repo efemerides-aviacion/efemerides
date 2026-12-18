@@ -55,13 +55,13 @@ En ese contexto, la trayectoria de los primeros alumnos debe entenderse como par
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
-- **2 de enero de 1895:** fecha de nacimiento atribuida a Francisco Leonardi Gonzalo por la biografía de Venezuela en Retrospectiva. Esa misma fuente lo ubica en Trujillo; al no existir corroboración independiente suficiente en las fuentes localizadas, el lugar queda sin fijar en esta versión.
-- **17 de abril de 1920:** se firmó el decreto que instituyó la Escuela de Aviación Militar en Maracay y el propósito de instruir pilotos para el Ejército, de acuerdo con el estudio académico de la Universidad de Carabobo. La fecha marca la creación legal, no necesariamente el inicio de las clases ni el acto público de inauguración.
-- **1920:** se organizó la escuela y se dispuso la preparación de alumnos y material de vuelo. El estudio consultado describe la adquisición de Caudron G.3 y G.4 y la contratación de instructores franceses. Los aviones y la misión extranjera aportaron medios para iniciar la formación, mientras la administración permanecía bajo las estructuras militares venezolanas.
-- **Diciembre de 1920:** comenzó la actividad de la escuela en Maracay. La fecha exacta de instalación o inauguración varía según cómo las fuentes distinguen esos actos, por lo que aquí no se equiparan entre sí. Esta diferencia importa para no confundir el decreto creador con la apertura efectiva de las instalaciones.
-- **30 de octubre de 1920:** el instructor francés Robert Petit probó en vuelo un Caudron G.3 durante quince minutos en Maracay, según la reconstrucción del hito en la <a href="https://www.efemeridesdeaviacion.com/evento/1920/10/30/primer-vuelo-caudron-g3-maracay.html" style="color: #315fea; text-decoration: none;">vuelo de prueba del Caudron G.3</a>. Fue una prueba del avión, distinta del vuelo de instrucción de Leonardi en diciembre.
-- **11 de diciembre de 1920:** una biografía secundaria atribuye a Leonardi un vuelo de instrucción como alumno junto al instructor Robert Petit en un Caudron G.3. El estudio académico confirma que fue uno de los primeros alumnos, pero no confirma ese día concreto ni la duración o altura que se han publicado en otros relatos. La afirmación, por ello, queda atribuida y no se presenta con el mismo grado de certeza que la fecha del decreto de creación de la Escuela.
-- **Primeros años de la década de 1920:** Ramos-Rodríguez lo menciona entre quienes obtuvieron diploma y se integraron a la instrucción; la formación local continuó después de la partida de los primeros instructores extranjeros.
+- **2 de enero de 1895:** fecha atribuida a Leonardi por *Venezuela en Retrospectiva*, que lo sitúa en Trujillo; sin corroboración independiente, el lugar no se fija aquí.
+- **17 de abril de 1920:** se decretó la creación en Maracay de la Escuela de Aviación Militar para preparar aviadores del Ejército, según el estudio de la Universidad de Carabobo.
+- **1920:** se organizaron la escuela y su material de vuelo; el estudio describe la adquisición de Caudron G.3 y G.4 y la contratación de instructores franceses.
+- **Diciembre de 1920:** comenzó la actividad docente de la escuela en Maracay. Las fuentes distinguen de forma desigual el decreto, la instalación y la inauguración; no se tratan como un mismo acto.
+- **Octubre–diciembre de 1920:** Robert Petit probó un Caudron G.3 el 30 de octubre; la reconstrucción del <a href="https://www.efemeridesdeaviacion.com/evento/1920/10/30/primer-vuelo-caudron-g3-maracay.html" style="color: #315fea; text-decoration: none;">vuelo de prueba del Caudron G.3</a> indica quince minutos. *Venezuela en Retrospectiva* atribuye a Leonardi un vuelo de instrucción con Petit el 11 de diciembre; el estudio académico confirma que fue alumno pionero, pero no ese vuelo ni su altura o duración. Son episodios distintos y el segundo queda atribuido.
+- **Primeros años de la década de 1920:** Ramos-Rodríguez lo incluye entre quienes obtuvieron diploma y se incorporaron a la instrucción, que continuó tras la partida de los primeros instructores extranjeros.
+- **1935–1945:** *Simple Flying* sitúa bajo Leonardi el paso de Aeropostal a gestión venezolana en 1935. *Venezuela en Retrospectiva* afirma que fue nombrado Director-Gerente el 25 de mayo de 1937, volvió en marzo de 1940 y recibió otro nombramiento el 3 de diciembre de 1943 para 1943–1945. No localicé documentación primaria independiente que confirme las fechas ni resuelva la diferencia; se consignan como datos atribuidos. Los cargos se ejercieron en la aerolínea surgida tras la <a href="https://www.efemeridesdeaviacion.com/fundacion/1929/07/03/fundacion-linea-aeropostal-venezolana.html" style="color: #315fea; text-decoration: none;">fundación de la Línea Aeropostal Venezolana</a> en 1929.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -87,6 +87,7 @@ Persisten vacíos documentales sobre datos personales básicos, en particular el
     <li>Radio Nacional de Venezuela. “Maduro recordó aniversario de la Escuela de Aviación Militar”. 17 de abril de 2018. Fuente institucional sobre el decreto creador y la instalación de la Escuela; no es fuente biográfica de Leonardi. <a href="https://rnv.gob.ve/hoy-se-cumplen-98-anos-de-la-creacion-de-la-escuela-de-aviacion-militar/" style="color: #315fea; text-decoration: none;">Artículo de RNV</a>.</li>
     <li>Manrique, Antonio. “Venezuela en la aviación militar”. <em>Últimas Noticias</em>, 15 de abril de 2025. <a href="https://ultimasnoticias.com.ve/opinion/venezuela-en-la-aviacion-militar/" style="color: #315fea; text-decoration: none;">Artículo</a>.</li>
     <li>“Teniente Coronel (AV) Francisco Leonardi Gonzalo”. <em>Venezuela en Retrospectiva</em>, publicado el 5 de septiembre de 2018, actualizado el 9 de marzo de 2020. Fuente secundaria de la fecha, lugar reportado y cronología individual; las afirmaciones no corroboradas se atribuyen expresamente. <a href="https://venezuelaenretrospectiva.wordpress.com/2018/09/05/teniente-coronel-av-francisco-leonardi-gonzalo/" style="color: #315fea; text-decoration: none;">Biografía y crédito de imagen</a>.</li>
+    <li>Singh, Sumit. “The Story Of Venezuelan Carrier Aeropostal”. <em>Simple Flying</em>, 26 de junio de 2022. Reseña secundaria que sitúa el paso de la gestión de la aerolínea a manos venezolanas bajo Leonardi en 1935; no especifica su nombramiento formal como Director-Gerente. <a href="https://simpleflying.com/aeropostal-venezuela-story/" style="color: #315fea; text-decoration: none;">Artículo</a>.</li>
     <li>Visconti Osorio, Francisco. “Hace un siglo, un día 23 de septiembre, nacieron las alas de Venezuela”. <em>Aporrea</em>, 19 de septiembre de 2020. Relato secundario de la instalación de la escuela y sus primeros vuelos; se usa como contraste cronológico, no como evidencia independiente del nacimiento. <a href="https://www.aporrea.org/actualidad/a295328.html" style="color: #315fea; text-decoration: none;">Artículo</a>.</li>
   </ul>
 </div>
@@ -99,9 +100,9 @@ Persisten vacíos documentales sobre datos personales básicos, en particular el
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-17 15:57:33 CST
+- **Timestamp de verificación:** 2026-12-18 06:16:01 CST
 - **Fuentes primarias/institucionales consultadas:** Academia Militar de la Aviación Bolivariana; Universidad de Carabobo; Radio Nacional de Venezuela.
-- **Fuentes secundarias:** Manrique; Venezuela en Retrospectiva; Visconti Osorio.
+- **Fuentes secundarias:** Manrique; Singh; Venezuela en Retrospectiva; Visconti Osorio.
 - **Discrepancia principal:** lugar de nacimiento no resuelto; se omite.
 - **Nivel de confianza:** Medio
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
