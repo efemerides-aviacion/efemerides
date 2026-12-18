@@ -12,7 +12,7 @@ image: 1937-01-02-manuel-murillo-primer-salto-paracaidas-venezolano.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1937-01-02-manuel-murillo-primer-salto-paracaidas-venezolano.webp" alt="Manuel Murillo Guerrero con su paracaídas, felicitado por Eleazar López Contreras tras el salto de 1937">
-  <figcaption class="post-caption">Manuel Murillo Guerrero, mecánico de tercera, recibe la felicitación del Presidente de la República, General Eleazar López Contreras, después de su salto. Fuente: Delso López Lugo, <a href="https://favclubven.wordpress.com/2026/02/24/el-paracaidismo-militar-en-venezuela-1948-1978/" style="color: #315fea; text-decoration: none;">FAV-CLUB</a>. La publicación no identifica al fotógrafo ni declara una licencia de reutilización para esta fotografía.</figcaption>
+  <figcaption class="post-caption">Manuel Murillo Guerrero, mecánico de tercera, recibe la felicitación presidencial del General Eleazar López Contreras tras su salto. Fuente: Delso López Lugo, <a href="https://favclubven.wordpress.com/2026/02/24/el-paracaidismo-militar-en-venezuela-1948-1978/" style="color: #315fea; text-decoration: none;">FAV-CLUB</a>; fotógrafo y licencia de reutilización no declarados.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
