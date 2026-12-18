@@ -11,8 +11,8 @@ image: 1974-01-02-creacion-baru.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1974-01-02-creacion-baru.webp" alt="North American Rockwell OV-10 Bronco en la Base Aérea Rafael Urdaneta">
-  <figcaption class="post-caption">North American Rockwell OV-10 Bronco, avión de ataque ligero y observación turbohélice, en exhibición a la entrada de la Base Aérea Rafael Urdaneta (BARU), Maracaibo. El Grupo Aéreo de Operaciones Especiales N.º 15 opera este tipo de aeronave desde la base.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1974-01-02-creacion-baru.webp" alt="Aeronaves militares en una plataforma junto a hangares de la Base Aérea Rafael Urdaneta">
+  <figcaption class="post-caption"><a href="https://upload.wikimedia.org/wikipedia/commons/1/14/BASE_%C3%81EREA_RAFAEL_URDANETA_-_MARACAIBO.JPG" style="color: #315fea; text-decoration: none;">Aeronaves militares en la plataforma de la Base Aérea Rafael Urdaneta, Maracaibo</a>. Foto: <a href="https://commons.wikimedia.org/wiki/File:BASE_%C3%81EREA_RAFAEL_URDANETA_-_MARACAIBO.JPG" style="color: #315fea; text-decoration: none;">Ronaldy Lugo</a>, 2013. Licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -112,7 +112,7 @@ Desde su creación jurídica en enero de 1974, la Base Aérea «General Rafael U
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 16:37:00 CST  
+- **Timestamp de verificación:** 2026-12-18 08:37:03 CST  
 - **Fuentes primarias/institucionales consultadas:** Luis Hernán Paredes (*Historia de la Aviación Militar Venezolana*, 1997, p. 74); FAV (*Promociones Egresadas EAM 1921-1970*, p. 28); UMBV / AMAB (*Libro de Promociones 1920-2016*, p. 38).
 - **Fuentes secundarias de contraste:** Museo del Transporte Caracas, La Venciclopedia, Wikipedia (ES), Ejército Bolivariano y Fav Ven (José Luis Ochoa Vargas).
 - **Discrepancias resueltas:** Se adoptó la creación formal del 2 de enero de 1974 por Resolución N.º A-0011 documentada por Paredes frente al año 1971 citado sin fuente en Wikipedia, y se fijó la grafía institucional «Alfonso Lisandro Navarro Villaroel» (una sola erre) de los escalafones de 1970 y 2017 frente a «Villarroel» en crónicas secundarias.
