@@ -12,7 +12,7 @@ image: 2001-01-04-primer-vuelo-lca-caza-ligero-indio-tejas.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/2001-01-04-primer-vuelo-lca-caza-ligero-indio-tejas.webp" alt="Vista frontal del demostrador TD-1 del LCA, de fuselaje blanco y con un ala pintada de verde y otra de naranja, con la matrícula KH 2001 en las compuertas del tren, estacionado en la plataforma de una exhibición aérea">
-  <figcaption class="post-caption">El TD-1, matrícula KH2001, expuesto en tierra durante la feria aeronáutica Aero India, celebrada en Bangalore en febrero de 2007. Fotografía tomada por <a href="https://commons.wikimedia.org/wiki/User:Pradeep.esg" style="color: #315fea; text-decoration: none;">Pradeep.esg</a> y compartida en <a href="https://commons.wikimedia.org/wiki/File:Aero_show_2007_162.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a> con licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 3.0</a>; recortada del original.</figcaption>
+  <figcaption class="post-caption">El demostrador TD-1 (KH 2001) en Aero India, Bangalore, el 10 de febrero de 2007. Foto de <a href="https://commons.wikimedia.org/wiki/User:Pradeep.esg" style="color: #315fea; text-decoration: none;">Pradeep.esg</a>, en <a href="https://commons.wikimedia.org/wiki/File:Aero_show_2007_162.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/3.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -67,7 +67,7 @@ Entre la presentación del TD-1 y su despegue pasaron más de cinco años; el d�
 - **9:15:** Kothiyal pide iniciar las comprobaciones y arranca el motor. El aeródromo solo se ha cerrado al tráfico de 10:00 a 11:00, y la prueba automática de los mandos, que en un prototipo dura entre diez y doce minutos, sigue en curso a las 9:47; un segundo fallo habría obligado a aplazar el vuelo. Al fin se enciende la luz verde.
 - **10:00:** el avión, todo blanco para facilitar su seguimiento óptico, rueda hacia la pista ante miles de personas subidas a los tejados. Cerca de la cabecera falla uno de los dos canales de los frenos eléctricos, y Rajkumar decide seguir, porque el sistema conserva redundancia suficiente.
 - **10:18:** el TD-1 despega. Segundos después, la antena de seguimiento pierde la telemetría, y las dieciséis consolas de la sala de control muestran datos erróneos. Kothiyal informa de que todo va bien, el Mirage de escolta principal lo confirma en formación cerrada y el vuelo continúa: ascenso a 3.000 metros, reducción a velocidad de aproximación y virajes suaves, sin replegar el tren.
-- **10:36:** tras una aproximación directa de diez kilómetros, durante la que se recupera la señal, el avión toma tierra, despliega el paracaídas de frenado y deja la pista. Los trabajadores sacan a hombros a Kothiyal en cuanto baja de la cabina; en la hoja de incidencias escribirá «Nil snags» («sin anomalías»).
+- **10:36:** tras una aproximación directa de diez kilómetros, durante la que se recupera la señal, el avión aterriza, despliega el paracaídas de frenado y deja la pista. Los trabajadores sacan a hombros a Kothiyal en cuanto baja de la cabina; en la hoja de incidencias escribirá «Nil snags» («sin anomalías»).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -100,7 +100,6 @@ El Tejas obtuvo la autorización operativa inicial en dos etapas, en 2011 y 2013
     <li><a href="https://www.rediff.com/news/report/lca1/20030504.htm" style="color: #315fea; text-decoration: none;">Rediff — Fakir Chand, «Vajpayee names LCA as 'Tejas'», 4 de mayo de 2003.</a></li>
     <li><a href="https://www.thehindu.com/news/national/Pokhran-II-delayed-Tejas-project-says-former-scientist/article60452518.ece" style="color: #315fea; text-decoration: none;">The Hindu — Amarnath Tewary, «Pokhran-II delayed Tejas project, says former scientist», 6 de julio de 2016.</a></li>
     <li><a href="https://bangaloremirror.indiatimes.com/bangalore/others/tejas-20-years-of-searing-the-skies/articleshow/80124948.cms" style="color: #315fea; text-decoration: none;">Bangalore Mirror — Hemanth CS, «Tejas: 20 years of searing the skies», 6 de enero de 2021.</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/HAL_Tejas" style="color: #315fea; text-decoration: none;">Wikipedia en inglés — «HAL Tejas».</a></li>
   </ul>
 </div>
 
@@ -113,9 +112,9 @@ El Tejas obtuvo la autorización operativa inicial en dos etapas, en 2011 y 2013
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-15 16:18:42 CST
-- **Fuentes primarias/institucionales consultadas:** Aeronautical Development Agency (sitio actual y archivo de tejas.gov.in); Gallantry Awards del Ministerio de Defensa de la India; Press Information Bureau
-- **Fuentes secundarias de contraste:** Rediff; The Hindu; Bangalore Mirror; Wikipedia
+- **Timestamp de verificación:** 2026-12-18 11:09:04 CST
+- **Fuentes primarias/institucionales consultadas:** Aeronautical Development Agency (sitio actual y archivo de tejas.gov.in); Gallantry Awards del Ministerio de Defensa de la India; Press Information Bureau; Wikimedia Commons
+- **Fuentes secundarias de contraste:** Rediff; The Hindu; Bangalore Mirror
 - **Discrepancias resueltas:** aprobación de la primera fase en abril de 1993 según la ADA y en 1994 según Manas Bihari Verma; se sigue a la ADA.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
