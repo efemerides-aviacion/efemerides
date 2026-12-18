@@ -86,7 +86,7 @@ Su trayectoria enlazó el servicio en el Ejército con el aprendizaje de vuelo, 
 
 **El bautismo de fuego.** La escuadrilla de Breguet 19 enviada a Cumaná en agosto de 1929, en la que Ríos voló como gregario bajo el mando del Capitán instructor Gastón Lafannechere, constituyó la primera acción bélica de la aviación militar venezolana. La <a href="https://www.efemeridesdeaviacion.com/evento/1929/08/13/bautismo-de-fuego-de-la-aviacion-militar-venezolana.html" style="color: #315fea; text-decoration: none;">campaña aérea de Cumaná</a> marcó ese bautismo de fuego.
 
-**El precio.** La muerte de Ríos en 1931, con treinta y cuatro años, no fue excepcional. La aviación de aquellos años mataba a sus pioneros con una regularidad sombría: apenas tres meses antes había muerto <a href="https://www.efemeridesdeaviacion.com/accidente/1931/02/04/vicente-landaeta-gil-fallece.html" style="color: #315fea; text-decoration: none;">Vicente Landaeta Gil</a>, compañero suyo de la primera promoción.
+**El precio.** La muerte de Ríos en 1931, con treinta y cuatro años, no fue excepcional. La aviación de aquellos años mataba a sus pioneros con una regularidad sombría: apenas tres meses antes había muerto Vicente Landaeta Gil, compañero suyo de la primera promoción.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -126,7 +126,7 @@ Hay algo elocuente en que el hombre cuya partida de nacimiento nadie ha logrado 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-18 15:27:07 CST
+- **Timestamp de verificación:** 2026-12-18 15:53:06 CST
 - **Fuentes primarias/institucionales consultadas:** crónica municipal de Altagracia de Orituco (López Garcés, con verificación del Registro Civil y libros parroquiales); oficio del Director de la Escuela de Aviación Militar.
 - **Fuentes secundarias de contraste:** Otilca Radio; Web de Alta; Personajes del Orituco.
 - **Discrepancias resueltas:** fórmula «primer venezolano en volar solo en el cielo nacional» (colisión con Ramírez Rivas); fecha del primer vuelo (se adopta el 15 de abril por la libreta de vuelo); ausencia de registro civil y eclesiástico del nacimiento.
