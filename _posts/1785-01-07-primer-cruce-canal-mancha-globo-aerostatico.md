@@ -6,91 +6,90 @@ categories: [evento]
 author: Enrique Pomares
 pais: Francia / Inglaterra
 operator: Jean Pierre Blanchard y John Jeffries
-excerpt: "El 7 de enero de 1785, el francés Jean Pierre Blanchard y el estadounidense John Jeffries realizaron el primer cruce aéreo del Canal de la Mancha a bordo de un globo de hidrógeno. Partieron de Dover (Inglaterra) y aterrizaron en el bosque de Guînes, cerca de Calais (Francia), tras un vuelo de aproximadamente 2 horas y 30 minutos. Durante la travesía, debieron arrojar lastre, provisiones e incluso parte de su vestimenta para mantenerse en el aire."
+excerpt: "El 7 de enero de 1785, el francés Jean Pierre Blanchard y el estadounidense John Jeffries realizaron el primer cruce aéreo del Canal de la Mancha a bordo de un globo de hidrógeno. Partieron de Dover (Inglaterra) y aterrizaron en el bosque de Guînes, cerca de Calais (Francia), en un vuelo cuya duración consignan de forma distinta las fuentes. Durante la travesía, debieron arrojar lastre, provisiones e incluso parte de su vestimenta para mantenerse en el aire."
 image: 1785-01-07-primer-cruce-canal-mancha-globo-aerostatico.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1785-01-07-primer-cruce-canal-mancha-globo-aerostatico.webp" alt="Jean Pierre Blanchard en globo aerostático">
-  <figcaption class="post-caption">Grabado retrospectivo de Thomas Rowlandson (1794) que muestra el despegue del globo aerostático de Jean-Pierre Blanchard y John Jeffries desde Dover Castle hacia Guînes, el 7 de enero de 1785. Fuente: <a href="https://en.wikipedia.org/wiki/Jean-Pierre_Blanchard" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Jean-Pierre Blanchard</a>.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1785-01-07-primer-cruce-canal-mancha-globo-aerostatico.webp" alt="Grabado del globo de Blanchard y Jeffries sobre el castillo de Dover, con barcos en el Canal">
+  <figcaption class="post-caption">Grabado retrospectivo de la salida de Blanchard y Jeffries desde el castillo de Dover, Inglaterra, catalogado en 1811. Fuente: <a href="https://en.wikipedia.org/wiki/Jean-Pierre_Blanchard#/media/File:BlanchardChannelFlight.jpg" style="color: #315fea; text-decoration: none;">Wikipedia (EN)</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 7 de enero de 1785, Jean-Pierre Blanchard y John Jeffries salieron de Dover en un globo de hidrógeno y alcanzaron la costa francesa. La pérdida de sustentación obligó a desprenderse de carga y ropa antes del aterrizaje cerca de Guînes. Jeffries llevaba una carta de presentación que entregó a las autoridades de Calais. El episodio puso a prueba la aerostación sobre una ruta marítima y mostró cuánto dependía el vuelo del viento, el estado de la envolvente y la gestión del peso.</p>
+<p>El 7 de enero de 1785, el aeronauta francés Jean-Pierre Blanchard y el médico estadounidense John Jeffries partieron de Dover en un globo de hidrógeno y alcanzaron Francia. Sobre el Canal, una pérdida de altura los obligó a arrojar lastre, provisiones, equipo y parte de su ropa. Tras recuperar altitud, descendieron en el bosque de Guînes. Jeffries llevaba una carta dirigida a William Temple Franklin en París y registró observaciones atmosféricas durante el vuelo. La travesía mostró tanto la posibilidad de cruzar por aire una frontera marítima como la fuerte dependencia del viento y de la cuidadosa gestión del peso.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
 
-- **Fecha:** 7 de enero de 1785
-- **Lugar de despegue:** Castillo de Dover, Dover, Inglaterra
-- **Lugar de aterrizaje:** Bosque de Guînes, cerca de Calais, Francia
-- **Trayecto:** Cruce del Canal de la Mancha (37 km / 20 millas náuticas en línea recta)
-- **Protagonistas:** Jean Pierre Blanchard (1753–1809, francés) y John Jeffries (1745–1819, médico estadounidense)
-- **Aeronave:** Globo aerostático de hidrógeno diseñado por Blanchard
-- **Dimensiones del globo:** Diámetro aproximado de 9 metros
-- **Gas de elevación:** Hidrógeno
-- **Barquilla:** Una pequeña cesta de mimbre con velas y remos (que resultaron inútiles)
-- **Tiempo en el aire:** cerca de 150 minutos
-- **Distancia recorrida:** aproximadamente 37 km (20 millas náuticas)
-- **Altitud máxima alcanzada:** estimada en 1.500 metros (5.000 pies)
-- **Resultado inmediato:** Primer cruce aéreo internacional exitoso de la historia
+- **Fecha:** 7 de enero de 1785.
+- **Salida:** Castillo de Dover, Inglaterra.
+- **Llegada:** Bosque de Guînes, cerca de Calais, Francia.
+- **Trayecto:** Del sureste de Inglaterra al norte de Francia, a través del Canal de la Mancha.
+- **Tripulación:** Jean-Pierre Blanchard (1753–1809), aeronauta francés, y John Jeffries (1745–1819), médico estadounidense.
+- **Aeronave:** Globo de hidrógeno de Blanchard, con barquilla y dispositivos de propulsión manual.
+- **Sustentación:** Gas más ligero que el aire; la variación de carga ayudaba a controlar el ascenso y el descenso.
+- **Instrumentos:** Jeffries llevó, entre otros, barómetro y brújula para observar la atmósfera y el rumbo.
+- **Duración:** Jeffries resumió dos horas sobre el mar y 47 minutos sobre tierra; otras fuentes ofrecen cifras diferentes.
+- **Carga:** Lastre, provisiones, equipo y correspondencia; parte de los objetos y prendas se arrojó durante la travesía.
+- **Resultado:** Primer cruce aéreo del Canal y una de las primeras travesías aéreas entre países.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
-Tras los vuelos de demostración, el Canal de la Mancha planteó una prueba distinta: mantener una aeronave sobre el agua y alcanzar una costa sin poder elegir el viento. Los antecedentes parisinos pueden consultarse en la <a href="https://www.efemeridesdeaviacion.com/evento/1783/11/21/primer-vuelo-globo-tripulado.html" style="color: #315fea; text-decoration: none;">el ensayo de los Montgolfier</a> y en la <a href="https://www.efemeridesdeaviacion.com/evento/1783/12/01/primer-vuelo-globo-hidrogeno.html" style="color: #315fea; text-decoration: none;">la experiencia francesa con hidrógeno</a>. Blanchard y Jeffries trasladaron esa experiencia a una ruta marítima.
+
+El Canal planteaba una prueba distinta de las ascensiones de demostración: la tripulación debía permanecer en el aire sobre el agua hasta alcanzar una costa, sin controlar plenamente el viento. Sus antecedentes incluyen <a href="https://www.efemeridesdeaviacion.com/evento/1783/11/21/primer-vuelo-globo-tripulado.html" style="color: #315fea; text-decoration: none;">el vuelo tripulado de los Montgolfier</a> y <a href="https://www.efemeridesdeaviacion.com/evento/1783/12/01/primer-vuelo-globo-hidrogeno.html" style="color: #315fea; text-decoration: none;">la primera ascensión tripulada con hidrógeno</a>, ambos en Francia en 1783.
 
 ### Entorno social
 
-El proyecto combinó la destreza pública de Blanchard con el patrocinio de John Jeffries, médico estadounidense establecido en Londres. La travesía atraía a espectadores de ambos lados del Canal y a una prensa que seguía cada aplazamiento meteorológico. El apoyo de un financiador permitió fabricar una envolvente y preparar provisiones para una ruta que podía terminar en el mar.
+La aerostación era a la vez espectáculo y campo de experimentación. Las ascensiones congregaban espectadores y circulaban en noticias e imágenes; un recorrido entre Inglaterra y Francia prometía una demostración especialmente visible. Blanchard aportaba su experiencia como aeronauta y Jeffries, médico estadounidense establecido en Londres, contribuyó a financiar la empresa y participó en ella. Las cifras publicadas sobre el costo no son uniformes, por lo que no se adopta aquí una cantidad precisa.
+
+La preparación dependía de las condiciones meteorológicas y de un viento favorable. A diferencia de una ascensión sobre tierra, el paso sobre el estrecho dejaba poco margen para un descenso imprevisto. La posibilidad de llegar a Francia dependía tanto del aparato como de las decisiones de sus ocupantes.
 
 ### Entorno tecnológico
 
-El hidrógeno proporcionaba sustentación, pero era inflamable y podía escaparse por costuras o válvulas. La cesta incorporaba velas y remos que no resultaron eficaces para gobernar el rumbo. Los tripulantes dependían de conservar gas, soltar peso cuando la barquilla descendía y aprovechar corrientes favorables.
+El hidrógeno, gas inflamable, podía filtrarse por la envolvente. Jeffries señaló que el tejido se había vuelto permeable en varios puntos por el uso y el transporte. El equilibrio entre el gas, el peso transportado y el lastre condicionaba la altura. La barquilla llevaba dispositivos semejantes a remos o alas, concebidos para ayudar a dirigir el aparato; no resolvían el problema de gobernar el rumbo contra el viento. Durante la emergencia se descartaron junto con otros componentes.
+
+Jeffries llevó instrumentos y tomó observaciones durante el viaje. La presencia de un médico interesado en la atmósfera ofrecía una ocasión de registrar condiciones a distintas alturas, aunque las mediciones disponibles no deben confundirse con un sistema moderno de navegación. La travesía dependía de la lectura del entorno y de la capacidad de aliviar peso cuando el globo descendía.
 
 ### Entorno cultural
 
-La travesía se convirtió en una demostración pública de movilidad entre dos países rivales. Para los contemporáneos, cruzar una frontera por el aire era una novedad diplomática y mediática, no solo una hazaña deportiva. La carta que Jeffries transportaba también dio al viaje un sentido práctico de comunicación.
-
-La participación de un médico junto a un aeronauta ofrecía una oportunidad para observar presión, temperatura y humedad durante un recorrido inusual. Jeffries registró datos en condiciones de frío, humedad y movimiento; los instrumentos de la época no daban una imagen completa, pero el cuaderno permitió contrastar impresiones con mediciones.
-
-Jeffries era un médico estadounidense radicado en Londres y aportó unas 1.500 libras esterlinas para financiar el proyecto, una suma considerable. Sus conocimientos clínicos y su interés por las observaciones atmosféricas hicieron que su participación fuera más que la de un patrocinador: también registró condiciones del vuelo y dejó un relato desde la barquilla.
+El cruce combinaba curiosidad científica, espectáculo y comunicación entre dos países que habían sido rivales. La correspondencia llevada a bordo dio al viaje una dimensión práctica, aunque no era un servicio postal regular. Las representaciones posteriores contribuyeron a fijar la salida de Dover en la memoria visual del acontecimiento. El relato publicado por Jeffries al año siguiente ofrece, además, el punto de vista de un participante y permite distinguir su testimonio de las reconstrucciones posteriores.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
-- **1783–1784:** Blanchard realiza ascensiones en varias ciudades y estudia una ruta a través del Canal; un primer intento no prospera por el viento.
-- **1784:** Jeffries aporta financiación para un nuevo aparato y se incorpora como compañero de viaje. La suma cubre la construcción de una envolvente de mayor capacidad y los preparativos de la expedición.
-- **Enero de 1785:** ambos esperan en Dover una ventana meteorológica favorable. El mal tiempo obliga a aplazar varias veces la salida.
-- **7 de enero, por la mañana:** parten del castillo; el globo gana altura y se dirige hacia la costa francesa. Blanchard advierte después que había olvidado un pañuelo que debía llevar consigo, detalle repetido en relatos del episodio.
-- **Sobre el Canal:** la barquilla pierde sustentación. Los aeronautas arrojan lastre, víveres, libros y parte de sus ropas para evitar caer al mar. Las velas y remos no les permiten elegir una trayectoria precisa.
-- **Llegada a Francia:** al divisar tierra, orientan el globo hacia Guînes y aterrizan en un claro, donde campesinos y autoridades locales los reciben con cautela. Jeffries resumió el último recurso con estas palabras: «No nos quedaba nada más que desprendernos de nuestras propias vestimentas».
-- **Después del aterrizaje:** Jeffries entrega la carta que llevaba desde Inglaterra a las autoridades de Calais; ambos regresan a Dover convertidos en protagonistas de la prensa.
 
-Jeffries describió la decisión de aligerar la cesta como una secuencia de elecciones cada vez más difíciles: primero se soltaron objetos prescindibles y después los alimentos y los libros. Cuando el descenso continuó, ambos se desprendieron de prendas para conservar la sustentación. El episodio del pañuelo olvidado por Blanchard adquirió fama porque contrastaba con el carácter extremo del resto del viaje.
+- **1783:** Las ascensiones tripuladas francesas muestran las posibilidades de los globos de aire caliente y de hidrógeno, antecedentes inmediatos del proyecto.
+- **1784:** Blanchard y Jeffries vuelan juntos en Inglaterra. El médico aporta apoyo económico e interés por las observaciones atmosféricas; después preparan la travesía del Canal.
+- **7 de enero de 1785, salida:** Tras esperar condiciones favorables, parten del castillo de Dover en dirección a Francia. El relato publicado por Jeffries sitúa el despegue a la una de la tarde; el diario reproducido en la misma obra indica la una y cuarto.
+- **Sobre el mar:** Al descender el globo, arrojan sucesivamente lastre, impresos, provisiones, partes del equipo y prendas. También abandonan anclas y cuerdas; se preparan con chalecos de corcho ante la posibilidad de caer al agua. Jeffries describe que recuperan altura antes de alcanzar la costa; no afirma que la barquilla tocara el agua.
+- **Costa francesa y bosque:** Según el relato de Jeffries, cruzan la costa hacia las tres, después de aproximadamente dos horas sobre el mar. Al aproximarse a los árboles de Guînes, arrojan también chalecos de corcho y, según él, orina recogida en vejigas para aliviar peso. Jeffries se agarra a unas ramas; abren la válvula y descienden entre los árboles hasta el suelo.
+- **Después del aterrizaje:** El comandante de Calais los recibe aquella noche, y al día siguiente lo hacen las autoridades civiles. Jeffries conservó una carta de William Franklin para su hijo William Temple Franklin en París y la remitió desde esa ciudad el 11 de enero. La noticia de la travesía circuló a ambos lados del Canal.
+
+El relato de 1786 sitúa la llegada al suelo poco antes de las cuatro, después de unos 47 minutos sobre tierra. El diario impreso en el mismo volumen ofrece otras horas para el contacto con los árboles y el descenso. Esas diferencias impiden presentar una duración única como inequívoca.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
-El cruce dio al vuelo en globo una dimensión internacional y generó un precedente de comunicación transfronteriza. Blanchard recibió una pensión de Luis XVI; Jeffries obtuvo reconocimiento en Inglaterra y Estados Unidos. Las autoridades francesas lo recibieron en Calais y la carta transportada por aire adquirió valor diplomático.
 
-Las dificultades de la travesía expusieron problemas de control, fugas y gestión del peso. Las velas de la barquilla demostraron ser insuficientes para gobernar el rumbo, y las decisiones de los aeronautas dependieron de observar el viento y la altura. Los registros de Jeffries también aportaron observaciones atmosféricas tomadas durante el recorrido, útiles para la historia de la meteorología.
+El vuelo demostró que un globo tripulado podía cruzar el Canal y alcanzar otro país, aunque no permitió convertir esa posibilidad en transporte regular. La travesía dio notoriedad a sus protagonistas y alimentó el interés por la aerostación. En Francia, Blanchard recibió una pensión de Luis XVI; un testimonio contemporáneo de John Quincy Adams también registra un premio económico.
 
-El éxito no eliminó el peligro: mostró qué debía resolverse antes de confiar en globos para recorridos regulares.
+La pérdida de altura expuso los riesgos de transportar una carga limitada sobre el agua. La recuperación antes de la costa dependió, en el relato de Jeffries, de arrojar objetos y ropa. Los mecanismos de propulsión no ofrecían una dirección precisa, y el viento seguía determinando en buena medida la ruta. El éxito, por tanto, no eliminó los problemas de control y seguridad.
 
-La recepción en Francia tuvo un componente oficial: los viajeros fueron identificados por las autoridades, y la misiva británica que Jeffries entregó al gobernador de Calais dio al cruce una dimensión diplomática. La hazaña no transportó pasajeros en un servicio regular, pero hizo imaginable el uso del aire para llevar correspondencia entre territorios separados por agua.
+La carta conservada por Jeffries ilustra el potencial de transportar correspondencia por aire. Su destinatario era William Temple Franklin, no una autoridad de Calais: la documentación conservada permite seguir la misiva hasta París sin convertirla en prueba de una entrega diplomática a la autoridad local.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
-En Dover, una placa recuerda el lugar de partida; en el bosque de Guînes, un obelisco identifica la zona del aterrizaje. Las notas de Jeffries sobre presión, temperatura y humedad continúan siendo una fuente para estudiar la experiencia y las condiciones del viaje.
 
-Blanchard siguió exhibiendo globos en Europa y, en 1793, llevó a cabo una ascensión en Filadelfia ante George Washington. Murió en 1809 tras una caída durante una exhibición en La Haya. Jeffries regresó a Estados Unidos y continuó su carrera médica; sus relatos permiten reconstruir una de las primeras travesías aéreas sobre una frontera marítima. La Fédération Aéronautique Internationale reconoce el cruce como el primero entre dos países.
+En Dover una placa recuerda la partida y en Guînes un monumento conmemora la llegada. Más allá de esos lugares, la publicación de Jeffries conserva tanto observaciones atmosféricas como una narración de las decisiones tomadas a bordo. La comparación de sus horarios con los del diario muestra por qué incluso los testimonios cercanos al suceso requieren lectura crítica.
+
+Blanchard continuó sus exhibiciones en Europa y realizó <a href="https://www.efemeridesdeaviacion.com/evento/1793/01/09/primer-vuelo-globo-estados-unidos.html" style="color: #315fea; text-decoration: none;">una ascensión en Filadelfia en 1793</a>, ante George Washington. Murió en 1809 después de sufrir una caída durante una exhibición en La Haya. Jeffries volvió a Estados Unidos y siguió ejerciendo la medicina. El cruce quedó como un precedente de la navegación aérea entre territorios separados por el mar, no como el inicio inmediato de un servicio comercial.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -98,13 +97,14 @@ Blanchard siguió exhibiendo globos en Europa y, en 1793, llevó a cabo una asce
 
 <div class="references">
   <ul>
-    <li><a href="https://airandspace.si.edu/collection-objects/first-channel-crossing-air/nasm_A19930258000" style="color: #315fea; text-decoration: none;">Smithsonian Air & Space – Crossing the Channel by Balloon</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Jean-Pierre_Blanchard" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Jean-Pierre Blanchard</a></li>
-    <li><a href="https://es.wikipedia.org/wiki/Jean_Pierre_Blanchard" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Jean Pierre Blanchard</a></li>
-    <li><a href="https://www.historyhit.com/1785-english-channel-balloon-crossing/" style="color: #315fea; text-decoration: none;">History Hit – 1785 Balloon Crossing</a></li>
-    <li><a href="https://www.ebsco.com/research-starters/history/first-cross-channel-flight" style="color: #315fea; text-decoration: none;">EBSCO – First Cross-Channel Flight</a></li>
-    <li><a href="https://www.infobae.com/america/mundo/2025/01/08/los-secretos-de-la-primera-hazana-aerea-entre-inglaterra-y-francia/" style="color: #315fea; text-decoration: none;">Infobae – La primera hazaña aérea entre Inglaterra y Francia</a></li>
-    <li><a href="https://www.britannica.com/biography/Jean-Pierre-Francois-Blanchard#ref104835" style="color: #315fea; text-decoration: none;">Encyclopaedia Britannica – Jean-Pierre Blanchard</a></li>
+    <li><a href="https://www.loc.gov/item/33010317/" style="color: #315fea; text-decoration: none;">Library of Congress – John Jeffries, A Narrative of the Two Aerial Voyages (1786)</a></li>
+    <li><a href="https://archive.org/details/narrativeoftwoae00jeff" style="color: #315fea; text-decoration: none;">Internet Archive – Ejemplar digitalizado del relato de Jeffries (1786)</a></li>
+    <li><a href="https://founders.archives.gov/documents/Franklin/01-43-02-0237" style="color: #315fea; text-decoration: none;">Founders Online – Carta de William Franklin a William Temple Franklin</a></li>
+    <li><a href="https://airandspace.si.edu/collection-objects/first-channel-crossing-air/nasm_A19930258000" style="color: #315fea; text-decoration: none;">Smithsonian National Air and Space Museum – First Channel Crossing by Air</a></li>
+    <li><a href="https://dome.mit.edu/entities/archivalmaterial/54229591-11f7-4df2-8026-9b8e1ebf1928" style="color: #315fea; text-decoration: none;">MIT Libraries – An exact representation of Monsr. Blanchard and Doctr. Jeffries</a></li>
+    <li><a href="https://www.primarysourcecoop.org/publications/jqa/document/jqadiaries-v10-1785-01-p000--entry11" style="color: #315fea; text-decoration: none;">Adams Papers – Diario de John Quincy Adams, 21 de enero de 1785</a></li>
+    <li><a href="https://doverhistorian.com/2013/10/10/jean-pierre-blanchard-and-dr-john-jeffries-the-first-aviators-to-cross-the-english-channel/" style="color: #315fea; text-decoration: none;">The Dover Historian – Jean-Pierre Blanchard y John Jeffries</a></li>
+    <li><a href="https://www.jnorman.com/pages/books/39497/john-jeffries/a-narrative-of-the-two-aerial-voyages" style="color: #315fea; text-decoration: none;">Jeremy Norman – A Narrative of the Two Aerial Voyages</a></li>
   </ul>
 </div>
 
@@ -112,19 +112,17 @@ Blanchard siguió exhibiendo globos en Europa y, en 1793, llevó a cabo una asce
 
 <div class="note-box">
   <p><strong>Notas aclaratorias:</strong></p>
-  <p><strong>1. Duración del vuelo:</strong> Algunas fuentes citan la duración del vuelo como "2 horas y 30 minutos"; otras como "2 horas y 35 minutos" o "aproximadamente 3 horas". La cifra de 2 horas y 30 minutos es la más aceptada por los historiadores.</p>
-  <p><strong>2. Distancia recorrida:</strong> La distancia exacta recorrida fue de aproximadamente 37 km (20 millas náuticas), aunque el globo pudo haber recorrido una distancia mayor debido a maniobras y desviaciones.</p>
-  <p><strong>3. La anécdota del pañuelo:</strong> La anécdota del pañuelo olvidado por Blanchard aparece en múltiples relatos, aunque algunos historiadores la consideran una exageración posterior.</p>
-  <p><strong>4. Altitud máxima:</strong> Blanchard y Jeffries no llevaban instrumentos de medición de altitud precisos; la altitud máxima de 1.500 metros (5.000 pies) es una estimación basada en sus descripciones.</p>
+  <p><strong>1. Duración:</strong> El relato de Jeffries calcula 2 horas y 47 minutos entre mar y tierra; el diario incluido en su obra ofrece horas distintas. Algunas fuentes posteriores citan unas 2 horas y 30 minutos. No se ha elegido una cifra única para todas las versiones.</p>
+  <p><strong>2. Distancia y altura:</strong> La cifra de 37 km no demuestra la longitud de la trayectoria real. No se ha corroborado una altitud máxima de 1.500 m para este cruce. La cifra de 9.309 pies citada para Jeffries corresponde al vuelo anterior de 1784, no al de enero de 1785.</p>
+  <p><strong>3. Anécdota:</strong> El supuesto pañuelo olvidado por Blanchard no se ha confirmado en las fuentes consultadas y no se presenta como hecho.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-29 14:33:05 CST
-- **Fuentes primarias/institucionales consultadas:** Smithsonian NASM; Encyclopaedia Britannica; EBSCO; History Hit.
-- **Fuentes secundarias de contraste:** Wikipedia (ES/EN); Infobae.
-- **Discrepancias resueltas:** el aterrizaje se precisa como bosque de Guînes; duración y altura se consignan como aproximadas.
-- **Nivel de confianza:** Alto
+- **Timestamp de verificación:** 2026-12-19 07:35:50 CST
+- **Fuentes primarias/institucionales consultadas:** Jeffries, Library of Congress; Founders Online; Smithsonian; MIT Libraries; Adams Papers.
+- **Fuentes secundarias de contraste:** The Dover Historian; Jeremy Norman.
+- **Discrepancias:** horarios y duración entre relato, diario y fuentes posteriores; destinatario documentado de la carta; atribución de la imagen y altitud del vuelo anterior.
+- **Nivel de confianza:** Alto para el cruce y su secuencia general; limitado para las cifras y anécdotas señaladas en las notas.
 - **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
-
