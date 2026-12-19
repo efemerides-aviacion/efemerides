@@ -77,7 +77,7 @@ El éxito del Bird of Paradise demostró que el Pacífico podía ser cruzado por
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Legado
 
-La hazaña de Maitland y Hegenberger permanece como uno de los hitos fundamentales de la aviación transoceánica. Aunque el Bird of Paradise fue desguazado en 1944 por falta de espacio de almacenamiento durante la Segunda Guerra Mundial, el National Museum of the United States Air Force conserva artefactos de la aeronave, como una rueda de tren de aterrizaje y el taburete que usaba el navegante para tomar alturas con el sextante. En California, la Hegenberger Expressway y la Hegenberger Road de Oakland honran al navegante, mientras que en Milwaukee, la ciudad natal de Maitland, el antiguo aeropuerto Maitland Field recuerda al piloto. El vuelo de 1927 sigue citándose como una de las primeras demostraciones prácticas de navegación de precisión a gran escala, base de la aviación intercontinental moderna.
+La hazaña de Maitland y Hegenberger permanece como uno de los hitos fundamentales de la aviación transoceánica. En 1935, <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">Amelia Earhart voló en solitario desde Hawái hasta California</a>, en sentido inverso al trayecto de la tripulación de 1927. Aunque el Bird of Paradise fue desguazado en 1944 por falta de espacio de almacenamiento durante la Segunda Guerra Mundial, el National Museum of the United States Air Force conserva artefactos de la aeronave, como una rueda de tren de aterrizaje y el taburete que usaba el navegante para tomar alturas con el sextante. En California, la Hegenberger Expressway y la Hegenberger Road de Oakland honran al navegante, mientras que en Milwaukee, la ciudad natal de Maitland, el antiguo aeropuerto Maitland Field recuerda al piloto. El vuelo de 1927 sigue citándose como una de las primeras demostraciones prácticas de navegación de precisión a gran escala, base de la aviación intercontinental moderna.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Referencias Verificadas
@@ -100,7 +100,7 @@ La hazaña de Maitland y Hegenberger permanece como uno de los hitos fundamental
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 10:46:34 CST
+- **Timestamp de verificación:** 2026-12-19 14:31:24 CST  
 - **Fuentes primarias/institucionales consultadas:** National Museum of the U.S. Air Force, Oakland Aviation Museum, Smithsonian Time and Navigation, Air & Space Forces Magazine, Wikipedia (EN)
 - **Discrepancias resueltas:** Se eligió el 29 de junio como fecha de la efeméride; se aclaró la doble denominación institucional Air Service / Army Air Corps; se optó por la distancia de 2.407 millas (3.874 km).
 - **Nivel de confianza:** Alto

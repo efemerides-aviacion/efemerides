@@ -92,7 +92,7 @@ El récord de altitud de Earhart en autogiro es un episodio menos conocido de su
 
 - **Visibilidad para el autogiro:** Aunque el autogiro nunca alcanzó la popularidad del helicóptero, el récord de Earhart ayudó a mantener vivo el interés por esta tecnología.
 
-- **Trayectoria posterior de Earhart:** Earhart continuaría batiendo récords en los años siguientes. El <strong>11 de enero de 1935</strong>, realizó el primer vuelo en solitario desde Hawái a California, a bordo de un Lockheed Vega 5B, cubriendo 2,408 millas (3,875 km) en 18 horas y 15 minutos. Para más información sobre esta travesía, consulte la efeméride dedicada: <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">Primer vuelo en solitario de Amelia Earhart de Hawái a California (11 de enero de 1935)</a>.
+- **Trayectoria posterior de Earhart:** El 11 de enero de 1935, Earhart despegó en un Lockheed Vega 5C para realizar el <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">primer trayecto sin compañía desde Hawái hasta California</a>, de unas 2.408 millas (3.875 km) y aproximadamente 18 horas y 15 minutos.
 
 Hoy, el Pitcairn PCA-2 es recordado como el primer autogiro certificado en Estados Unidos y como la aeronave en la que Earhart añadió otro récord a su legendaria carrera.
 
@@ -125,7 +125,7 @@ Hoy, el Pitcairn PCA-2 es recordado como el primer autogiro certificado en Estad
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 09:35:35 CST  
+- **Timestamp de verificación:** 2026-12-19 14:31:24 CST  
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (Pitcairn PCA-2), Explore PA History, California Revealed, Wikipedia Archive (Canada.ca)
 - **Discrepancias resueltas:**
   - Altitud: 18,415 pies vs 18,400 vs 18,451 → Se optó por 18,415 pies (cifra más documentada, respaldada por el New York Times del 9 de abril de 1931)

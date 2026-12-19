@@ -83,7 +83,7 @@ No batió la marca masculina de Hawks. Earhart lo dijo con claridad a la prensa:
 
 ## Legado
 
-El NR7952 se vendió en 1933 al Franklin Institute de Filadelfia, cuando Earhart pasó a un Vega 5C. El Smithsonian lo adquirió en 1966. Hoy se exhibe en la galería de pioneros del National Air and Space Museum: el mismo aparato del Atlántico y del cruce de costa a costa.
+El NR7952 se vendió en 1933 al Franklin Institute de Filadelfia, cuando Earhart pasó a un Vega 5C. En ese otro avión realizó en 1935 el <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">primer cruce en solitario entre Hawái y California</a>. El Smithsonian adquirió el NR7952 en 1966. Hoy se exhibe en la galería de pioneros del National Air and Space Museum: el mismo aparato del Atlántico y del cruce de costa a costa.
 
 En el registro deportivo de la FAI, el 25 de agosto fija la culminación de aquel vuelo. La marca de distancia femenina de 1932 quedó superada; el hecho que no se diluye es el primero: una mujer, sola, sin escalas, de un océano al otro de los Estados Unidos.
 
@@ -111,7 +111,7 @@ En el registro deportivo de la FAI, el 25 de agosto fija la culminación de aque
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-08-19 16:10:00 CST
+- **Timestamp de verificación:** 2026-12-19 14:31:24 CST  
 - **Fuentes primarias/institucionales consultadas:** FAI, expediente 12342; Smithsonian Institution / National Air and Space Museum, ficha A19670093000 y artículo del 25 de agosto de 2016 (actualizado 2025).
 - **Fuentes secundarias de contraste:** This Day in Aviation; sitio oficial de logros de Amelia Earhart.
 - **Discrepancias resueltas:** destino FAI «New York» frente a Newark; 2.447 frente a 2.477 millas; «tarde» del 24 frente a las 19:26:54 PT; 17 h 7 min en 1932 (artículo NASM) frente a julio de 1933.

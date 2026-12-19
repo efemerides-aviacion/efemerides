@@ -28,7 +28,7 @@ image: 1937-07-02-desaparicion-amelia-earhart.webp
 - **Costo de la búsqueda gubernamental:** El presidente Franklin D. Roosevelt ordenó un despliegue de barcos y aviones de la Armada que costó más de 4.000.000 de dólares de la época
 - **Récord de distancia cubierto en el viaje:** Recorrieron aproximadamente 33.000 kilómetros en un lapso de 30 días, habiendo completado con éxito más de dos tercios de la ruta ecuatorial
 - **Lugar de inicio de la segunda tentativa:** Aeródromo de Oakland, California, despegando oficialmente el 21 de mayo de 1937
-- **Hitos históricos previos de la piloto:** primera mujer que cruzó el Atlántico en solitario en 1932 (véase el Legado); <a href="https://www.efemeridesdeaviacion.com/evento/1932/08/25/amelia-earhart-vuelo-transcontinental-la-nj.html" style="color: #315fea; text-decoration: none;">primera mujer en unir ambas costas de Estados Unidos en solitario y sin escalas</a> (24-25 de agosto de 1932); y primera persona en realizar el trayecto Honolulu-California sin escalas el <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">11 de enero de 1935</a>.
+- **Hitos previos de la piloto:** primera mujer que cruzó el Atlántico en solitario en 1932 (véase el Legado); <a href="https://www.efemeridesdeaviacion.com/evento/1932/08/25/amelia-earhart-vuelo-transcontinental-la-nj.html" style="color: #315fea; text-decoration: none;">primera mujer en unir ambas costas de Estados Unidos en solitario y sin escalas</a> (24-25 de agosto de 1932); y primera persona en volar <a href="https://www.efemeridesdeaviacion.com/evento/1935/01/11/amelia-earhart-primer-vuelo-en-solitario.html" style="color: #315fea; text-decoration: none;">sola y sin escalas de Hawái a California</a> (enero de 1935).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Contexto Histórico
@@ -96,7 +96,7 @@ A casi un siglo de su desaparición, Amelia Earhart permanece como la aviadora m
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 18:29:43 CST
+- **Timestamp de verificación:** 2026-12-19 14:31:24 CST  
 - **Fuentes primarias/institucionales consultadas:** US Navy; bitácoras del guardacostas USCG Itasca (julio de 1937); transmisiones de la Guardia Costera; diseño del Lockheed Model 10E Electra; informes preliminares de TIGHAR en Nikumaroro
 - **Discrepancias resueltas:** desaparición fechada el 2 de julio de 1937 (pérdida operacional) frente a la declaración legal de California del 5 de enero de 1939; se sigue el 2 de julio. Travesía unificada en 33.000 km en 30 días.
 - **Nivel de confianza:** Alto
