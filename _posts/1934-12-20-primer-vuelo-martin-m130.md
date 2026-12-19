@@ -42,7 +42,7 @@ redirect_from:
 
 ## Contexto Histórico
 
-La expansión de <a href="https://www.efemeridesdeaviacion.com/fundacion/1927/03/14/fundacion-pan-american-airways.html" style="color: #315fea; text-decoration: none;">Pan American Airways, constituida en 1927</a>, había comenzado con enlaces mucho más cortos que una travesía del Pacífico. Para prolongarlos hacia Asia no bastaba con aumentar la capacidad de una cabina. El tramo entre California y Hawái exigía una autonomía que debía combinarse con carga útil, comunicaciones y mantenimiento. Cada escala situada más al oeste añadía otra exigencia de preparación. El proyecto era una red de transporte: el avión debía ajustarse a ella y las instalaciones tenían que permitir atenderlo lejos de la fábrica.
+La expansión de <a href="https://www.efemeridesdeaviacion.com/fundacion/1927/03/14/fundacion-pan-american-airways.html" style="color: #315fea; text-decoration: none;">Pan American Airways, constituida en 1927</a>, había comenzado con enlaces mucho más cortos que una travesía del Pacífico, como el <a href="https://www.efemeridesdeaviacion.com/evento/1927/10/19/primer-correo-aereo-pan-american-cayo-hueso-la-habana.html" style="color: #315fea; text-decoration: none;">primer transporte postal de Pan American entre Cayo Hueso y La Habana en 1927</a>. Para prolongarlos hacia Asia no bastaba con aumentar la capacidad de una cabina. El tramo entre California y Hawái exigía una autonomía que debía combinarse con carga útil, comunicaciones y mantenimiento. Cada escala situada más al oeste añadía otra exigencia de preparación. El proyecto era una red de transporte: el avión debía ajustarse a ella y las instalaciones tenían que permitir atenderlo lejos de la fábrica.
 
 ### Entorno social
 
@@ -113,7 +113,7 @@ La memoria del M-130 depende hoy de fotografías, correspondencia, objetos y arc
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-15 14:27:30 CST
+- **Timestamp de verificación:** 2026-12-19 11:30:01 CST  
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM; National Postal Museum; Pan Am Historical Foundation; Flight, transcripción; Library of Congress.
 - **Fuentes secundarias de contraste:** AAHS Journal; Aeroplane Monthly, reproducción; Airways; Wikipedia.
 - **Discrepancias resueltas:** se adopta el 20 frente al 30 de diciembre según la descripción archivística del NASM; véase la nota.
