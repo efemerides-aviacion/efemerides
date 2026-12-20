@@ -1,74 +1,80 @@
 ---
 layout: post
-title: "17 de enero de 1966 | Colisión en maniobra de reabastecimiento entre un B-52G y un KC-135 sobre Palomares"
+title: "17 de enero de 1966 | Colisión en maniobra de reabastecimiento entre un B-52G y un KC-135 cerca de Palomares"
 date: 1966-01-17
 categories: [accidente]
 author: Enrique Pomares
 pais: España
 operator: USAF
-excerpt: "Colisión en maniobra de reabastecimiento entre un B-52G y un KC-135 sobre Palomares, que provocó la caída de cuatro bombas nucleares."
+excerpt: "Colisión en maniobra de reabastecimiento entre un B-52G y un KC-135 cerca de Palomares, que provocó la caída de cuatro bombas termonucleares."
 image: 1966-01-17-colision-b52-reabasteciendo-con-kc135-palomares.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1966-01-17-colision-b52-reabasteciendo-con-kc135-palomares.webp" alt="B-52 repostando con KC-135">
-  <figcaption class="post-caption">Maniobra de reabastecimiento aéreo entre un B-52 Stratofortress y un KC-135 Stratotanker durante Operation Chrome Dome, similar a las aeronaves involucradas en la colisión fatal del 17 de enero de 1966 sobre Palomares que liberó cuatro bombas nucleares." Fecha: Años 1960 (antes de 17/01/1966). Fuente: https://theaviationgeekclub.com/remembering-operation-chrome-dome-the-1960s-airborne-alert-missions-flown-by-b-52-strategic-bombers-armed-with-thermonuclear-weapons/</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1966-01-17-colision-b52-reabasteciendo-con-kc135-palomares.webp" alt="Bomba termonuclear B28 recuperada en el mar tras el accidente de Palomares">
+  <figcaption class="post-caption">Bomba termonuclear B28 recuperada en el mar tras el accidente de Palomares; imagen posterior al choque, representativa. Fuente: <a href="https://commons.wikimedia.org/wiki/File:1966_Palomares_B-52_crash_-_recovered_H-bomb.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a> (Marina de EE. UU.).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 17 de enero de 1966, un bombardero estratégico Boeing B‑52G de la USAF colisionó con un avión cisterna KC‑135 durante una maniobra de reabastecimiento en vuelo sobre Palomares (Almería, España). El accidente provocó la muerte de siete tripulantes y el desprendimiento de cuatro bombas termonucleares B28, dos de las cuales dispersaron plutonio sobre terreno agrícola y habitado. Históricamente se lo conoce como “Incidente de Palomares”, denominación diplomática usada en la época, aunque en realidad fue un accidente fatal con gran repercusión ambiental.</p>
+<p>El 17 de enero de 1966, un bombardero estratégico Boeing B-52G de la Fuerza Aérea de los Estados Unidos (USAF) y un avión cisterna KC-135 chocaron durante una maniobra de reabastecimiento en vuelo a unos 9.450 metros de altitud, sobre el Mediterráneo, cerca del pueblo almeriense de Palomares. Murieron siete tripulantes: cuatro del KC-135 y tres del B-52. El bombardero llevaba cuatro bombas termonucleares B28. Tres cayeron en tierra y dos de ellas detonaron con su explosivo convencional, dispersando plutonio sobre unas 2 km². La cuarta cayó al mar y se recuperó intacta tras 80 días de búsqueda, en la que participó la Marina de los Estados Unidos.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Datos verificados del evento
-- **Fecha del accidente:** 17 de enero de 1966  
-- **Lugar:** Palomares, Almería, España  
-- **Ruta prevista:** Patrulla estratégica del B‑52G en misión de disuasión nuclear  
-- **Designador de vuelo:** [NO CONFIRMADO]  
-- **Aeronave:** Boeing B‑52G Stratofortress y KC‑135 Stratotanker  
-- **Matrícula:** [NO CONFIRMADO]  
-- **Personas a bordo:** 11 (7 en el B‑52G, 4 en el KC‑135)  
-- **Víctimas mortales:** 7 (todos los tripulantes del KC‑135 y 3 del B‑52G)  
-- **Fase de vuelo:** Reabastecimiento en vuelo  
-- **Causa oficial (síntesis):** Colisión durante maniobra de reabastecimiento; desprendimiento de cuatro bombas termonucleares B28, dos con dispersión de plutonio.  
+- **Fecha:** 17 de enero de 1966, hacia las 10:30 hora local.
+- **Lugar:** Mediterráneo, cerca de Palomares (Almería, España).
+- **Aeronaves:** Boeing B-52G Stratofortress, matrícula 58-0256; KC-135 Stratotanker, matrícula 61-0273.
+- **Bases:** el B-52 partió de Seymour Johnson AFB (Carolina del Norte); el KC-135 operaba desde la base aérea de Morón (España).
+- **Operación:** Chrome Dome, misión de alerta aérea nuclear de la Guerra Fría.
+- **Personas a bordo:** 11 (7 en el B-52 y 4 en el KC-135).
+- **Víctimas mortales:** 7 (3 del B-52 y 4 del KC-135); supervivientes: 4 del B-52.
+- **Fase de vuelo:** reabastecimiento en vuelo a 31.000 pies (9.450 m).
+- **Carga nuclear:** cuatro bombas termonucleares B28FI Mod 2 Y1.
+- **Resultado en tierra y mar:** dos bombas detonaron sus explosivos convencionales sin explosión nuclear; la cuarta fue recuperada intacta.
+- **Contaminación:** plutonio dispersado sobre unos 2 km².
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Contexto Histórico
-El accidente se produjo en plena Guerra Fría, cuando la USAF mantenía vuelos estratégicos armados con armas nucleares.
+En plena Guerra Fría, Estados Unidos mantenía bombarderos armados con bombas termonucleares en vuelo casi permanente para disuadir a la Unión Soviética. La política nuclear de la época había empezado con la <a href="https://www.efemeridesdeaviacion.com/evento/1945/07/16/trinity-primera-explosion-nuclear.html" style="color: #315fea; text-decoration: none;">primera explosión nuclear de la historia, la prueba Trinity de 1945</a>. La operación Chrome Dome consistía en patrullas de alerta aérea que llevaban a los bombarderos hacia el este, sobre el Atlántico y el Mediterráneo, hasta las fronteras europeas de la Unión Soviética, antes de regresar a su base. Para completar esas rutas largas, los bombarderos se reabastecían en vuelo sobre territorio europeo. Ese despliegue explica que un choque en el aire pudiera poner en riesgo armas nucleares sobre territorio español.
 
 ### Entorno social
-El incidente generó alarma internacional y preocupación en España por la contaminación nuclear.
+La tripulación del B-52 era de siete personas y la del KC-135, de cuatro. Del primer grupo, tres murieron y cuatro sobrevivieron; del segundo, todos. La base aérea de Morón, en la provincia de Sevilla, queda al sur de España, lo que situaba la maniobra sobre aguas próximas a Almería. El Mayor Larry G. Messinger, piloto del B-52, recordó después que no hubo ninguna señal de peligro antes del choque. En Palomares, un pescador local, Francisco Simó Orts, vio caer la cuarta bomba al mar. Durante años, en España el suceso se conoció como «incidente», término que la Wikipedia en español identifica como eufemismo; la denominación oficial es «accidente».
 
 ### Entorno tecnológico
-La práctica del reabastecimiento en vuelo era rutinaria, pero implicaba riesgos elevados en operaciones prolongadas.
+El reabastecimiento en vuelo consistía en que el KC-135 transfiriera combustible al bombardero a través de una botavara telescópica. La técnica tenía ya más de cuatro décadas, desde la <a href="https://www.efemeridesdeaviacion.com/evento/1923/06/27/primer-reabastecimiento-en-vuelo.html" style="color: #315fea; text-decoration: none;">primera transferencia de combustible con manguera de 1923</a>, y el B-52 era un bombardero de largo alcance cuyo <a href="https://www.efemeridesdeaviacion.com/evento/1952/04/15/primer-vuelo-yb-52-stratofortress.html" style="color: #315fea; text-decoration: none;">prototipo voló por primera vez en 1952</a>. Si el operador de la botavara consideraba peligrosa la proximidad, debía avisar con la orden «Break away»; según el piloto del B-52, esa orden no llegó nunca. En este caso, la boquilla de la botavara golpeó la parte superior del fuselaje del B-52, rompió un larguero y arrancó el ala izquierda. Las bombas eran B28FI Mod 2 Y1, una versión diseñada para resistir un impacto contra el suelo, con un morro amortiguador y un paracaídas en la cola, y un rendimiento de 1,1 megatones. Su explosivo convencional fue el que detonó al impactar contra el terreno de Palomares, lo que dispersó el plutonio sin provocar una explosión nuclear.
 
 ### Entorno cultural
-El accidente marcó la memoria colectiva en España y se convirtió en símbolo de los peligros de la Guerra Fría.
+Palomares era una localidad pequeña del sureste español, con terreno agrícola. El suceso la convirtió en un símbolo de los peligros de la Guerra Fría, aunque el pueblo no tiene hoy ningún monumento que lo recuerde.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Desarrollo Cronológico
-- Maniobra de reabastecimiento en vuelo sobre Palomares.  
-- Colisión entre el B‑52G y el KC‑135.  
-- Desintegración de ambos aparatos y caída de restos sobre tierra y mar.  
-- Desprendimiento de cuatro bombas nucleares B28.  
-- Dos bombas dispersaron plutonio sobre unos 2 km² de terreno agrícola.  
-- Operaciones de limpieza y recuperación prolongadas durante meses.  
+- **17 de enero de 1966, 10:30:** durante el segundo reabastecimiento de la misión, el B-52G y el KC-135 de Morón chocan a 31.000 pies sobre el Mediterráneo. El piloto del B-52 recordó después que su avión se había adelantado un poco al cisterna y que todo se descontroló de repente. El avión cisterna queda destruido y sus cuatro tripulantes mueren.
+- **17 de enero de 1966, tras el choque:** el ala izquierda del bombardero se desprende y el B-52 se desintegra en el aire. Tres de sus siete tripulantes mueren y cuatro sobreviven. Tres bombas caen en tierra cerca de Palomares: dos detonan sus explosivos convencionales y dispersan plutonio, y la tercera se encuentra casi intacta en el lecho de un río en menos de 24 horas. La cuarta cae al mar.
+- **17 de enero de 1966, en el mar:** el pescador Francisco Simó Orts, conocido después como «Paco el de la bomba», ve cómo la bomba entra en el agua. La búsqueda inicial solo encuentra el plato de cola de su paracaídas, lo que lleva a suponer que el viento la arrastró mar adentro.
+- **22 de enero de 1966:** la Fuerza Aérea pide ayuda a la Marina de los Estados Unidos, que forma un grupo asesor técnico. La búsqueda se organiza con un método matemático nuevo, la teoría bayesiana, que asigna probabilidades a cada cuadrícula del mapa y tiene en cuenta el dato del pescador.
+- **17 de marzo de 1966:** el sumergible DSV Alvin localiza la bomba en un cañón submarino de pendiente pronunciada, a unos 780 metros de profundidad, pero se suelta al intentar izarla.
+- **2 de abril de 1966:** el Alvin vuelve a localizarla, esta vez a 880 metros de profundidad.
+- **7 de abril de 1966:** el vehículo CURV-I se enreda en el paracaídas al intentar fijar un cabo a la bomba. Ambos se izan juntos, y el buque USS Petrel sube la bomba a cubierta tras 80 días de búsqueda.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Consecuencias e Impacto
-El accidente reforzó la necesidad de protocolos más estrictos en operaciones nucleares y generó acuerdos bilaterales sobre seguridad aérea.
+La contaminación obligó a una limpieza inmediata. Hasta el 24 de marzo de 1966, Estados Unidos había recogido unos 832 metros cúbicos de tierra contaminada en 5.010 bidones, arado 115 hectáreas de cultivo y quemado 3.700 camiones de vegetación. Para calmar a la opinión pública, el 8 de marzo el ministro español de Información y Turismo, Manuel Fraga, y el embajador estadounidense, Angier Biddle Duke, se bañaron en playas cercanas ante la prensa. En total, unas 1.750 toneladas de suelo radiactivo se retiraron y se enviaron a Estados Unidos para su eliminación.
+
+El suceso también tuvo efectos políticos. España prohibió los vuelos estadounidenses con armas nucleares sobre su territorio, y el accidente, junto al de Thule de 1968, contribuyó al fin de la operación Chrome Dome. La contaminación, sin embargo, persistió. En 2004 Estados Unidos aceptó pagar la descontaminación, y en 2015 ambos países firmaron un compromiso para negociar la limpieza definitiva. Según la Wikipedia en inglés, en 2025 seguían existiendo terrenos contaminados.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Legado
-Recordado como el “Accidente de Palomares”, se convirtió en uno de los accidentes nucleares más graves de la Guerra Fría, con repercusiones políticas y ambientales duraderas.
+Palomares no tiene ningún monumento oficial que conmemore el suceso. La memoria local se conserva sobre todo en una calle que lleva el nombre «17 de enero de 1966». Las carcasas vacías de dos de las bombas se exhiben en el Museo Nacional de Ciencia e Historia Nuclear, en Albuquerque (Nuevo México). En 2009, la revista Time incluyó el accidente entre los peores desastres nucleares del mundo.
+
+Los efectos sobre las personas también perduran. Se han documentado casos de cáncer y otras dolencias entre el personal de la USAF que trabajó en la limpieza, y en 2019 un tribunal de apelación certificó una demanda colectiva de veteranos expuestos al plutonio de Palomares. El buzo Carl Brashear perdió parte de una pierna en un accidente de cubierta durante la recuperación; su historia inspiró la película Men of Honor (2000). En la Wikipedia en español se propone renombrar el artículo como «Accidente de Palomares».
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -78,6 +84,7 @@ Recordado como el “Accidente de Palomares”, se convirtió en uno de los acci
     <li><a href="https://es.wikipedia.org/wiki/Incidente_de_Palomares" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Incidente de Palomares</a></li>
     <li><a href="https://en.wikipedia.org/wiki/1966_Palomares_accident" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – 1966 Palomares accident</a></li>
     <li><a href="https://en.wikipedia.org/wiki/1966_Palomares_B-52_crash" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – 1966 Palomares B-52 crash</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:1966_Palomares_B-52_crash_-_recovered_H-bomb.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons – Imagen de la bomba recuperada (dominio público, Marina de EE. UU.)</a></li>
     <li><a href="https://www.bu.edu/articles/2015/palomares-nuclear-bombs" style="color: #315fea; text-decoration: none;">Boston University – Palomares nuclear bombs</a></li>
     <li><a href="https://scalar.usc.edu/works/brokenarrowproject/1966---palomares-spain-1.1" style="color: #315fea; text-decoration: none;">Broken Arrow Project – Palomares, Spain 1966</a></li>
   </ul>
@@ -86,8 +93,8 @@ Recordado como el “Accidente de Palomares”, se convirtió en uno de los acci
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 11:09:14 CST  
-- **Fuentes primarias/institucionales consultadas:** Wikipedia (ES/EN); Boston University; Broken Arrow Project  
-- **Discrepancias resueltas:** Confirmación del número de víctimas y dispersión de plutonio sobre 2 km² de terreno agrícola.  
-- **Nivel de confianza:** Alto  
+- **Timestamp de verificación:** 2026-12-20 15:09:20 CST
+- **Fuentes primarias/institucionales consultadas:** Wikipedia (ES/EN); Wikimedia Commons (ficha de la imagen, US Navy, dominio público); Boston University; Broken Arrow Project
+- **Discrepancias resueltas:** la altitud del choque figura como 31.000 pies (9.450 m) en la Wikipedia en inglés y como 10.690 m en la española; se consigna la cifra en pies y se señala la discrepancia. La Wikipedia en español indica que «incidente» era un eufemismo y que la denominación oficial es «accidente».
+- **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
