@@ -14,14 +14,14 @@ redirect_from:
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1879-01-12-nacimiento-calbraith-perry-rodgers.webp" alt="Calbraith Perry Rodgers en el Vin Fiz Flyer">
-  <figcaption class="post-caption">Calbraith Perry Rodgers en la cabina del Vin Fiz Flyer, con gafas de aviador y expresión resuelta. Fotografía tomada durante su etapa como pionero de la aviación estadounidense, 1911.</figcaption>
+  <figcaption class="post-caption">Calbraith Perry Rodgers con un puro, fotografía de la colección Cynthia P. Bayne del Museum of Flight, de dominio público. Fuente: <a href="https://digitalcollections.museumofflight.org/nodes/view/25007" style="color: #315fea; text-decoration: none;">The Museum of Flight Digital Collections</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-  <p>Calbraith Perry Rodgers (1879–1912) fue un pionero de la aviación estadounidense. Nacido en una familia de larga tradición naval, quedó parcialmente sordo a causa de una escarlatina infantil, lo que le impidió seguir la carrera militar de sus antepasados. Canalizó su afán de aventura en el deporte y el automovilismo hasta que, en 1911, tomó noventa minutos de clase con Orville Wright y se convirtió en el 49.º piloto licenciado del mundo. Es recordado por la travesía que emprendió el 17 de septiembre de 1911 y culminó el 5 de noviembre: el primer vuelo transcontinental de Estados Unidos.</p>
+  <p>Calbraith Perry Rodgers (1879–1912) fue un pionero de la aviación estadounidense. Nacido en una familia de larga tradición naval, quedó parcialmente sordo a causa de una escarlatina infantil, lo que le impidió seguir la carrera militar de sus antepasados. Canalizó su afán de aventura en el deporte y el automovilismo hasta que, en 1911, tomó noventa minutos de clase con Orville Wright y se convirtió en el 49.º piloto licenciado del mundo. Es recordado por la travesía que emprendió el 17 de septiembre de 1911 y culminó el 5 de noviembre de 1911 en Pasadena, California, como final oficial del recorrido: el primer vuelo transcontinental de Estados Unidos.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -62,7 +62,7 @@ El editor William Randolph Hearst ofreció 50.000 dólares al primer aviador que
 - **17 de septiembre de 1911:** despega de Sheepshead Bay, Nueva York, para intentar ganar el premio de Hearst. Un tren de apoyo lleva mecánicos, repuestos y herramientas para atender las averías.
 - **Septiembre–noviembre de 1911:** el avión sufre accidentes y reparaciones; la falta de una brújula fiable y los retrasos por mantenimiento alargan el recorrido. Rodgers continúa a pesar de quedar fuera del plazo de treinta días.
 - **5 de noviembre de 1911:** llega a Pasadena tras cuarenta y nueve días y más de setenta aterrizajes; alcanza California, aunque queda fuera del plazo del premio.
-- **10 de diciembre de 1911:** en Long Beach, rueda el Vin Fiz hasta el Pacífico, hito final que los relatos del Museum of Flight y del Heinz History Center distinguen de su llegada a Pasadena.
+- **10 de diciembre de 1911:** tras reparar el aparato, Rodgers vuela desde Pasadena hasta Long Beach, aterriza en la playa y el Vin Fiz entra con sus ruedas en el Pacífico.
 - **3 de abril de 1912:** muere en un accidente durante una exhibición en Long Beach, California, tras chocar su avión con aves. Tenía 33 años.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -78,7 +78,7 @@ Tras su muerte, su viuda entregó el Vin Fiz al Smithsonian. La documentación r
 
 El trayecto fue una sucesión de etapas, no un vuelo continuo: el equipo debía encontrar dónde aterrizar, revisar la estructura y organizar cada reanudación. Ese ritmo convirtió al tren de apoyo en un taller móvil y permitió que el aparato siguiera avanzando después de incidentes que, sin asistencia, habrían terminado la expedición.
 
-Las fuentes describen dos hitos distintos: el aterrizaje en Pasadena el 5 de noviembre y el traslado del aparato hasta Long Beach, donde el 10 de diciembre Rodgers lo condujo al agua del Pacífico. Separar la llegada a California del acto final junto al océano evita confundir el término de la travesía con el punto alcanzado semanas después.
+Las fuentes describen dos hitos distintos: el aterrizaje en Pasadena el 5 de noviembre, final oficial del recorrido, y el vuelo hasta Long Beach el 10 de diciembre, donde el aparato entró en el Pacífico. Separar ambos momentos evita confundir el término oficial con la prolongación hasta el océano.
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
@@ -105,10 +105,16 @@ El archivo del Vin Fiz conserva, junto con la historia del piloto, el papel del 
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
+<div class="note-box">
+  <p><strong>Nota aclaratoria:</strong> Las fuentes coinciden en que el 5 de noviembre de 1911 el Vin Fiz aterrizó en Pasadena, final oficial del recorrido según las condiciones del premio Hearst. Rodgers prosiguió hasta el Pacífico: el 10 de diciembre voló hasta la playa de Long Beach y el aparato entró con sus ruedas en el mar. Por eso algunas fuentes sitúan el término de la travesía en Long Beach.</p>
+</div>
+
+<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
+
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-29 16:35:04 CST
+- **Timestamp de verificación:** 2026-12-20 07:46:03 CST
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM; Smithsonian Archives; Museum of Flight Archives; Senator John Heinz History Center; Historical Marker Database
 - **Fuentes secundarias de contraste:** Wright Brothers Aeroplane Company; Wikipedia (EN)
-- **Discrepancias resueltas:** Se corrigieron filiación, parentescos, descendencia, formación aeronáutica y fechas de la travesía y del fallecimiento según las fuentes citadas.
+- **Discrepancias resueltas:** fin de la travesía: Pasadena (5 de noviembre de 1911) o Long Beach (10 de diciembre de 1911); véase nota aclaratoria.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
