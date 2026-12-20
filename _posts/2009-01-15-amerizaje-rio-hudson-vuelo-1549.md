@@ -12,14 +12,14 @@ image: 2009-01-15-amerizaje-rio-hudson-vuelo-1549.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/2009-01-15-amerizaje-rio-hudson-vuelo-1549.webp" alt="Vuelo 1549 de US Airways en el río Hudson">
-  <figcaption class="post-caption">US Airways Vuelo 1549 (Airbus A320-214, matrícula N106US) flotando en el río Hudson tras el amerizaje de emergencia, 15 de enero de 2009. Los pasajeros esperan sobre las alas y los toboganes la llegada de las embarcaciones de rescate. Fuente: <a href="https://www.britannica.com/topic/US-Airways-Flight-1549-incident" style="color: #315fea; text-decoration: none;">Britannica – US Airways Flight 1549 incident</a>.</figcaption>
+  <figcaption class="post-caption">Pasajeros sobre las alas del Airbus A320 de US Airways tras el amerizaje en el río Hudson, 15 de enero de 2009. Fuente: <a href="https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a> (Greg L., <a href="https://creativecommons.org/licenses/by/2.0" style="color: #315fea; text-decoration: none;">CC BY 2.0</a>).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 15 de enero de 2009, el vuelo 1549 de US Airways, un Airbus A320-214 (matrícula N106US), despegó del Aeropuerto LaGuardia de Nueva York con destino a Charlotte (Carolina del Norte). A los pocos minutos, a 2.818 pies (859 m) de altitud, impactó contra una bandada de gansos canadienses, lo que provocó la pérdida total de potencia en ambos motores. El Capitán Chesley "Sully" Sullenberger, de 57 años, y el Primer Oficial Jeffrey Skiles, de 49 años, decidieron amerizar en el río Hudson tras comprobar que era imposible regresar a LaGuardia o alcanzar el aeropuerto de Teterboro (Nueva Jersey). A las 15:30 hora local, la aeronave impactó el agua a 125 nudos (230 km/h) con un ángulo de descenso de -3,4°. Los 155 ocupantes (150 pasajeros y 5 tripulantes) sobrevivieron, con 100 heridos (95 leves y 5 graves). El evento, conocido como el "Milagro del Hudson", es considerado el amerizaje más exitoso de la historia de la aviación comercial.</p>
+<p>El 15 de enero de 2009, el vuelo 1549 de US Airways, un Airbus A320-214, despegó del aeropuerto LaGuardia de Nueva York con destino a Charlotte. Pocos minutos después, a 2.818 pies de altitud, impactó contra una bandada de gansos canadienses y perdió potencia en ambos motores. El Capitán Chesley «Sully» Sullenberger y el Primer Oficial Jeffrey Skiles amerizaron en el río Hudson tras descartar regresar a LaGuardia o llegar a Teterboro. Los 155 ocupantes sobrevivieron; hubo 100 heridos, 95 leves y 5 graves. El suceso, conocido como el «Milagro del Hudson», es considerado el amerizaje más exitoso de la historia de la aviación comercial.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
@@ -31,66 +31,43 @@ image: 2009-01-15-amerizaje-rio-hudson-vuelo-1549.webp
 - **Hora del amerizaje:** 15:30:00 EST (20:30:00 UTC)
 - **Tiempo transcurrido desde el impacto:** menos de 3 minutos
 - **Lugar:** río Hudson, entre Manhattan (Nueva York) y Weehawken (Nueva Jersey)
-- **Coordenadas:** 40°46′10″N 74°00′17″W
 - **Ruta prevista:** LaGuardia (LGA) – Charlotte Douglas (CLT) – Seattle–Tacoma (SEA)
-- **Número de vuelo:** US1549 / AWE1549
-- **Callsign:** CACTUS 1549
-- **Aeronave:** Airbus A320-214
-- **Matrícula:** N106US
-- **Número de serie (MSN):** 1044
-- **Año de fabricación:** 1999 (primer vuelo: 15 de junio de 1999)
-- **Motores:** 2 × CFM International CFM56-5B4/P
-- **Operador:** US Airways
-- **Capitán:** Chesley "Sully" Sullenberger III, 57 años (19.663 horas de vuelo, 4.765 en A320)
-- **Primer oficial:** Jeffrey Skiles, 49 años (15.643 horas de vuelo, 37 en A320)
-- **Auxiliares de vuelo:** Sheila Dail, Donna Dent, Doreen Welsh
-- **Pasajeros:** 150
-- **Tripulación:** 5
-- **Total ocupantes:** 155
+- **Aeronave:** Airbus A320-214, matrícula N106US, fabricado en 1999
+- **Capitán:** Chesley «Sully» Sullenberger III, 57 años
+- **Primer oficial:** Jeffrey Skiles, 49 años
+- **Ocupantes:** 155 (150 pasajeros y 5 tripulantes)
 - **Víctimas mortales:** 0
 - **Heridos:** 100 (95 leves, 5 graves)
+- **Motores:** 2 × CFM International CFM56-5B4/P
 - **Supervivientes:** 155
-- **Causa oficial (NTSB):** Ingestión de aves de gran tamaño en ambos motores, resultando en pérdida casi total de empuje
-- **Aeronave siniestrada:** Preservada en el Carolinas Aviation Museum (Charlotte, NC), renombrado como Sullenberger Aviation Museum en 2022
+- **Causa oficial (NTSB):** ingestión de aves de gran tamaño en ambos motores, con pérdida casi total de empuje
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Contexto Histórico
 
-El amerizaje del vuelo 1549 ocurrió en una de las zonas más densamente pobladas del mundo: el corazón de Manhattan. La combinación de factores (pérdida total de potencia a baja altitud, entorno urbano, temperaturas bajo cero) hacía que las probabilidades de éxito fueran mínimas.
+El amerizaje del vuelo 1549 ocurrió en una de las zonas más densamente pobladas del mundo: el corazón de Manhattan. La combinación de factores (pérdida total de potencia a baja altitud, entorno urbano, temperaturas bajo cero) hacía que las probabilidades de éxito fueran mínimas. En un escenario así, el piloto no puede recuperar el empuje y debe elegir un lugar de aterrizaje en segundos. Los pilotos tenían menos de tres minutos para decidir entre volver a LaGuardia, usar Teterboro o amerizar.
 
 ### Entorno social
-El 15 de enero de 2009 era un día laborable normal en Nueva York. Las temperaturas eran de -7 °C (19 °F) en el aire y 5 °C (41 °F) en el agua. La rápida respuesta de los ferris de NY Waterway, que llegaron en cuestión de minutos, fue crucial. El Gobernador de Nueva York, David Paterson, acuñó el término "Milagro del Hudson" (Miracle on the Hudson). El evento restauró la confianza pública en la seguridad aérea tras años de crisis.
+El 15 de enero de 2009 era un día laborable normal en Nueva York. Las temperaturas eran de -7 °C (19 °F) en el aire y 5 °C (41 °F) en el agua. La rápida respuesta de los ferris de NY Waterway, que llegaron en cuestión de minutos, fue crucial. El Gobernador de Nueva York, David Paterson, acuñó el término «Milagro del Hudson» (Miracle on the Hudson). Sullenberger, de 57 años, tenía 19.663 horas de vuelo, de ellas 4.765 en A320; Skiles, de 49, tenía 15.643 horas y solo 37 en A320. Era su primera asignación juntos. Tras el impacto, los ferris rescataron a los pasajeros de las alas y del agua, y el avión comenzó a hundirse lentamente. El evento restauró la confianza pública en la seguridad aérea tras años de crisis.
 
 ### Entorno tecnológico
-El Airbus A320 fue el primer avión comercial con controles de vuelo fly-by-wire (computarizados). El Capitán Sullenberger señaló que, aunque el sistema fly-by-wire impidió el aterrizaje perfecto (limitó el flare o sustentación final), también permitió a la tripulación concentrarse en la toma de decisiones sin tener que ajustar manualmente la trayectoria de planeo. El APU (unidad de potencia auxiliar) fue activado inmediatamente por Sullenberger, un paso crítico que proporcionó energía eléctrica e hidráulica durante el planeo.
+El Airbus A320 es un avión de fuselaje estrecho y pasillo único, con los dos motores suspendidos bajo las alas. Fue el primer avión comercial con controles de vuelo fly-by-wire (computarizados). El Capitán Sullenberger señaló que, aunque el sistema fly-by-wire impidió el aterrizaje perfecto (limitó el flare o sustentación final), también permitió a la tripulación concentrarse en la toma de decisiones sin tener que ajustar manualmente la trayectoria de planeo. El APU (unidad de potencia auxiliar) fue activado inmediatamente por Sullenberger, un paso crítico que proporcionó energía eléctrica e hidráulica durante el planeo.
 
 ### Entorno cultural
-El suceso alcanzó una enorme proyección internacional e inspiró libros —como la autobiografía de Sullenberger *Highest Duty* (*Sully: Hazaña en el Hudson*)—, documentales y el largometraje *Sully* (2016), dirigido por Clint Eastwood y protagonizado por Tom Hanks, además del episodio «Hudson River Runway» de la serie *Mayday: Catástrofes aéreas*.
+El suceso alcanzó una enorme proyección internacional e inspiró libros —como la autobiografía de Sullenberger *Highest Duty* (*Sully: Hazaña en el Hudson*)—, documentales y el largometraje *Sully* (2016), dirigido por Clint Eastwood y protagonizado por Tom Hanks, además del episodio «Hudson River Runway» de la serie *Mayday: Catástrofes aéreas*. La imagen de los pasajeros sobre las alas es una de las más reproducidas del suceso.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Desarrollo Cronológico
 
-- **Antes del vuelo:** El Capitán Sullenberger y el Primer Oficial Skiles, en su primera asignación juntos, realizan la inspección prevuelo. Skiles acumulaba solo 37 horas en A320.
-- **15:24:56 EST:** Despegue desde la pista 4 del Aeropuerto LaGuardia, con Skiles controlando los mandos.
-- **15:25:51:** La aeronave alcanza 700 pies (210 m) de altitud.
-- **15:26:37:** Sullenberger comenta a Skiles: "Qué vista del Hudson hoy".
-- **15:27:11 EST, a 2.818 pies (859 m):** Impacto con una bandada de gansos canadienses. Ambos motores pierden potencia casi instantáneamente. Los pilotos escuchan fuertes golpes y ven llamas en los motores, seguidas de silencio y olor a combustible.
-- **15:27:33:** Sullenberger asume el control y transmite a control de tráfico aéreo (TRACON): "Cactus 1549, impacto con aves. Hemos perdido empuje en ambos motores. Regresamos a LaGuardia".
-- **15:27:38:** El controlador autoriza la pista 13 de LaGuardia. Sullenberger responde: "Imposible".
-- **15:28:** Sullenberger pregunta por opciones en Nueva Jersey. El controlador sugiere el aeropuerto de Teterboro (Runway 1). Sullenberger inicialmente acepta, pero segundos después responde: "No podemos... Vamos a estar en el Hudson".
-- **15:29:** La aeronave pasa a menos de 900 pies (270 m) sobre el puente George Washington. Sullenberger anuncia por megafonía: "Apriétense para el impacto" (brace for impact).
-- **15:30:00 EST (20:30:00 UTC):** Amerizaje controlado en el río Hudson, a 125 nudos (230 km/h), con un ángulo de descenso de -3,4° y una tasa de descenso de 750 pies por minuto (3,8 m/s). El impacto es descrito por la tripulación como un "aterrizaje duro" con un solo impacto.
-- **Inmediatamente después:** La puerta delantera izquierda no se puede abrir; la tripulación despliega manualmente el tobogán delantero derecho. El tobogán trasero izquierdo es activado accidentalmente por un pasajero o auxiliar, permitiendo la entrada de agua.
-- **15:35:** El primer ferry (NY Waterway) llega al lugar. Le siguen docenas de embarcaciones: ferries, barcos de la Guardia Costera, patrulleras policiales y barcos turísticos.
-- **15:55:** El último pasajero es rescatado de la aeronave, que comienza a hundirse lentamente.
-- **15:58:** Sullenberger, tras recorrer dos veces la cabina para asegurarse de que no quedaba nadie, es el último en abandonar la aeronave.
-- **Enero de 2009 (días siguientes):** La aeronave es izada del río Hudson y transportada para su investigación.
-- **4 de mayo de 2010:** La NTSB publica su informe final (AAR-10/03), identificando la causa probable como "la ingestión de aves de gran tamaño en cada motor". El informe elogió las decisiones de la tripulación y rechazó la simulación que sugería que podrían haber regresado a LaGuardia.
-- **2011:** La célula del N106US es trasladada por carretera hasta el museo aeronáutico de Charlotte.
-- **2016:** Llega a los cines la adaptación cinematográfica *Sully* sobre el amerizaje y la investigación posterior.
-- **2022:** El museo de Charlotte adopta el nombre de Sullenberger Aviation Museum en homenaje al comandante del vuelo.
+- **15:24:56 EST:** despegue desde la pista 4 del aeropuerto LaGuardia, con Skiles a los mandos. Antes, Sullenberger y Skiles realizan la inspección prevuelo. A las 15:25:51 la aeronave alcanza 700 pies (210 m) de altitud, y a las 15:26:37 Sullenberger comenta a Skiles: «Qué vista del Hudson hoy».
+- **15:27:11 EST, a 2.818 pies (859 m):** impacto con una bandada de gansos canadienses. Un caso comparable es el de <a href="https://www.efemeridesdeaviacion.com/accidente/2008/11/10/accidente-vuelo-4102-ryanair-ciampino.html" style="color: #315fea; text-decoration: none;">el vuelo 4102 de Ryanair</a>, que el 10 de noviembre de 2008 perdió empuje en ambos motores tras cruzar una bandada de estorninos en Roma Ciampino. Ambos motores pierden potencia casi instantáneamente; los pilotos ven llamas en los motores, seguidas de silencio y olor a combustible.
+- **15:27:33 a 15:28:** Sullenberger asume el control y transmite a control de tráfico aéreo: «Cactus 1549, impacto con aves. Hemos perdido empuje en ambos motores. Regresamos a LaGuardia». El controlador autoriza la pista 13 de LaGuardia y, después, sugiere Teterboro. Sullenberger responde «Imposible» y, tras pensarlo, decide: «Vamos a estar en el Hudson».
+- **15:29:** la aeronave pasa a menos de 900 pies (270 m) sobre el puente George Washington. Sullenberger anuncia por megafonía: «Apriétense para el impacto».
+- **15:30:00 EST (20:30:00 UTC):** amerizaje controlado en el río Hudson, a 125 nudos (230 km/h), con un ángulo de descenso de -3,4° y una tasa de 750 pies por minuto (3,8 m/s). La tripulación describe el impacto como un «aterrizaje duro». La puerta delantera izquierda no se puede abrir; la tripulación despliega manualmente el tobogán delantero derecho. Otros aterrizajes forzosos sin motores tienen un precedente: el <a href="https://www.efemeridesdeaviacion.com/accidente/2001/08/24/accidente-vuelo-236-air-transat-lajes.html" style="color: #315fea; text-decoration: none;">vuelo 236 de Air Transat</a> planeó 19 minutos hasta Lajes (Azores) el 24 de agosto de 2001, y el <a href="https://www.efemeridesdeaviacion.com/accidente/2019/08/15/accidente-vuelo-178-ural-airlines.html" style="color: #315fea; text-decoration: none;">vuelo 178 de Ural Airlines</a> aterrizó en un maizal con 233 personas a bordo el 15 de agosto de 2019.
+- **15:35 a 15:58:** llegan ferris, barcos de la Guardia Costera y patrulleras. El último pasajero sale a las 15:55 y Sullenberger, tras recorrer dos veces la cabina, es el último en abandonar la aeronave.
+- **4 de mayo de 2010:** la NTSB publica su informe final (AAR-10/03), que atribuye la causa probable a aves de gran tamaño absorbidas por cada motor. El informe elogia las decisiones de la tripulación y rechaza la simulación que sugería un regreso a LaGuardia.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -105,7 +82,7 @@ El suceso alcanzó una enorme proyección internacional e inspiró libros —com
 
 ## Legado
 
-El Airbus A320 N106US se exhibe en el **Sullenberger Aviation Museum** (anteriormente Carolinas Aviation Museum) en Charlotte, Carolina del Norte, junto a los motores originales y el tobogán utilizado en la evacuación. El avión conserva las marcas del impacto y los daños del agua, como testimonio de uno de los momentos más extraordinarios de la historia de la aviación. El Capitán Sullenberger, retirado en 2010, se convirtió en asesor de seguridad aérea, conferenciante y autor. El accidente sigue siendo el amerizaje más exitoso de un avión comercial sin víctimas mortales, un récord que perdura hasta hoy.
+El Airbus A320 N106US se exhibe en el **Sullenberger Aviation Museum** (anteriormente Carolinas Aviation Museum) en Charlotte, Carolina del Norte, junto a los motores originales y el tobogán utilizado en la evacuación. El avión conserva las marcas del impacto y los daños del agua, como testimonio de uno de los momentos más extraordinarios de la historia de la aviación. Su traslado por carretera al museo tuvo lugar en 2011, y en 2022 el museo cambió su nombre en honor al comandante. El Capitán Sullenberger, retirado en 2010, se convirtió en asesor de seguridad aérea, conferenciante y autor. Sin víctimas mortales, el accidente sigue siendo el referente de los amerizajes de aviones comerciales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -116,6 +93,7 @@ El Airbus A320 N106US se exhibe en el **Sullenberger Aviation Museum** (anterior
     <li><a href="https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Vuelo 1549 de US Airways</a></li>
     <li><a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR1003.pdf" style="color: #315fea; text-decoration: none;">NTSB – Informe oficial AAR-10/03 (4 mayo 2010)</a></li>
     <li><a href="https://aviation-safety.net/wikibase/321581" style="color: #315fea; text-decoration: none;">Aviation Safety Network – US Airways 1549</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:US_Airways_Flight_1549_(N106US)_after_crashing_into_the_Hudson_River_(crop_1).jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons – US Airways Flight 1549 (N106US) after crashing into the Hudson River (crop 1)</a></li>
     <li><a href="https://www.britannica.com/topic/US-Airways-Flight-1549-incident" style="color: #315fea; text-decoration: none;">Britannica – US Airways Flight 1549 incident</a></li>
     <li><a href="https://skybrary.aero/bookshelf/ntsb-aircraft-accident-report-aar-1003-a320-ditching-hudson-river-after-bird-strike" style="color: #315fea; text-decoration: none;">SKYbrary – NTSB Report AAR-10/03</a></li>
   </ul>
@@ -130,7 +108,7 @@ El Airbus A320 N106US se exhibe en el **Sullenberger Aviation Museum** (anterior
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 14:11:11 CST  
+- **Timestamp de verificación:** 2026-12-20 13:21:50 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/ES), NTSB (informe oficial AAR-10/03), Aviation Safety Network, Britannica, SKYbrary
 - **Discrepancias resueltas:** Número de ocupantes (155, no 153); duración del vuelo (5 minutos, no 6); responsable de apertura de puerta trasera (no confirmado, se omite)
 - **Nivel de confianza:** Alto
