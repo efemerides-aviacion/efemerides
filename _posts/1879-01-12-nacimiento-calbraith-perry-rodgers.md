@@ -31,39 +31,39 @@ redirect_from:
 - **Fecha de nacimiento:** 12 de enero de 1879  
 - **Lugar de nacimiento:** Pittsburgh, Pensilvania, Estados Unidos  
 - **Padres:** Capitán Calbraith Perry Rodgers Sr. y Maria Holmes Chambers Rodgers  
-- **Familia:** Bisnieto del Comodoro Matthew Calbraith Perry y sobrino bisnieto del Comodoro Oliver Hazard Perry; nieto por vía paterna del Comodoro John Rodgers  
-- **Formación:** Educado en casa y después en la Mercersburg Academy, en Pensilvania; no cursó estudios universitarios  
-- **Pasión por la aviación:** Despertada en junio de 1911 al visitar a su primo John Rodgers en la fábrica de la Wright Company, en Dayton, Ohio; recibió noventa minutos de lecciones de vuelo de Orville Wright  
-- **Licencia:** Examen superado el 7 de agosto de 1911 en Huffman Prairie; fue el **49.º piloto** licenciado por la Federación Aeronáutica Internacional  
+- **Familia:** bisnieto del Comodoro Matthew Calbraith Perry, sobrino bisnieto del Comodoro Oliver Hazard Perry y nieto por vía paterna del Comodoro John Rodgers  
+- **Formación:** educado en casa y después en la Mercersburg Academy, en Pensilvania; no cursó estudios universitarios  
+- **Pasión por la aviación:** despertada en junio de 1911 al visitar a su primo John Rodgers en la fábrica de la Wright Company, en Dayton, Ohio; recibió noventa minutos de lecciones de vuelo de Orville Wright  
+- **Licencia:** examen superado el 7 de agosto de 1911 en Huffman Prairie; fue el **49.º piloto** licenciado por la Federación Aeronáutica Internacional  
 - **Esposa:** Mabel Avis Graves, con la que se casó en 1906; el matrimonio no tuvo hijos  
-- **Estatura:** 1,93 m (6 pies y 4 pulgadas), lo que le valió ser considerado el aviador «más grande» de su tiempo  
+- **Estatura:** 1,93 m (6 pies y 4 pulgadas)  
 - **Fecha de fallecimiento:** 3 de abril de 1912, en Long Beach, California, en un accidente aéreo  
 - **Sepultura:** Cementerio de Allegheny, Pittsburgh  
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
-Rodgers creció entre dos tradiciones que no llegó a heredar de forma directa. Su padre, oficial de caballería, murió antes de que él naciera; la familia materna lo crió en Pittsburgh y en Havre de Grace. Una escarlatina infantil le dañó la audición y frustró su expectativa de seguir una carrera militar, pero no su gusto por la velocidad y los desafíos.
+Rodgers creció entre dos tradiciones que no llegó a heredar de forma directa. Su padre, capitán del ejército, murió pocos meses antes de que él naciera. La familia materna lo crió en Pittsburgh y en Havre de Grace, Maryland. Una escarlatina contraída en 1885 le dejó sordo de un oído y con la audición mermada en el otro, lo que le impidió seguir la tradición naval familiar, pero no su gusto por la velocidad y los desafíos.
 
 ### Entorno social
-En la juventud navegó, practicó la hípica y se interesó por los automóviles. La aviación llegó cuando ya era adulto, en un periodo en que los exhibicionistas y las carreras aéreas atraían a inversores, fabricantes y multitudes. Su éxito posterior no dependió solo de pilotar: necesitó patrocinio, personal de mantenimiento y una red ferroviaria capaz de llevar herramientas y repuestos a través del país.
+En la juventud navegó, practicó la hípica y se interesó por los automóviles. En 1902 se trasladó con su madre y su hermana a Nueva York, donde ingresó en el New York Yacht Club; además de navegar, montaba en motocicleta y conducía automóviles. La aviación llegó cuando ya era adulto, en un periodo en que los exhibicionistas y las carreras aéreas atraían a inversores, fabricantes y multitudes. Su éxito posterior no dependió solo de pilotar: necesitó patrocinio, personal de mantenimiento y una red ferroviaria capaz de llevar herramientas y repuestos a través del país.
 
 ### Entorno tecnológico
-En 1911, el Wright Model EX combinaba una estructura de madera con recubrimiento de tela; era ligero, pero vulnerable a fallas y daños de aterrizaje. Una travesía continental exigía más que autonomía: había que localizar terrenos aptos, conseguir combustible, reparar piezas y seguir una ruta sin instrumentos modernos de navegación. La tripulación de apoyo que acompañó a Rodgers resolvía parte de esos problemas desde un tren que avanzaba por tierra.
+En 1911, el Wright Model EX era un biplano de cuatro cilindros y 35 caballos de potencia, con una estructura de madera y recubrimiento de tela; era ligero, pero vulnerable a fallas y daños de aterrizaje. Una travesía continental exigía más que autonomía: había que localizar terrenos aptos, conseguir combustible, reparar piezas y seguir una ruta sin instrumentos modernos de navegación. La tripulación de apoyo que lo acompañó resolvía parte de esos problemas desde un tren que avanzaba por tierra.
 
 ### Entorno cultural
-El editor William Randolph Hearst ofreció 50.000 dólares al primer aviador que cruzara Estados Unidos en menos de treinta días. El desafío mezclaba deporte, prensa y publicidad, y convirtió una expedición peligrosa en un acontecimiento nacional. Rodgers obtuvo el respaldo de Armour & Company, que promocionaba una bebida de uva llamada Vin Fiz; el nombre comercial pasó al avión y acompañó la cobertura periodística del vuelo.
+El editor William Randolph Hearst ofreció 50.000 dólares al primer aviador que cruzara Estados Unidos en menos de treinta días. El desafío mezclaba deporte, prensa y publicidad, y convirtió una expedición peligrosa en un acontecimiento nacional. Rodgers obtuvo el respaldo de Armour & Company, que promocionaba una bebida de uva llamada Vin Fiz; el nombre comercial pasó al avión y acompañó la cobertura periodística del vuelo. El patrocinio costeó un tren de tres vagones (dormitorio, comedor y taller con repuestos), pintado de blanco para que resultara más fácil de localizar. Rodgers pagaba 70 dólares semanales a Charlie Taylor, técnico de los Wright, que seguía el Vin Fiz en tren y realizaba el mantenimiento. La travesía transportó además la primera valija de correo aéreo transcontinental de Estados Unidos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
 - **Agosto de 1911:** participa en el Chicago International Aviation Meet, establece varias marcas y gana 11.285 dólares en premios.
 - **10 de septiembre de 1911:** compra a la Wright Company un biplano Model EX de cuatro cilindros y 35 caballos. Armour & Company patrocina la expedición y aporta el nombre Vin Fiz.
-- **17 de septiembre de 1911:** despega de Sheepshead Bay, Nueva York, para intentar ganar el premio de Hearst. Un tren de apoyo lleva mecánicos, repuestos y herramientas para atender las averías.
-- **Septiembre–noviembre de 1911:** el avión sufre accidentes y reparaciones; la falta de una brújula fiable y los retrasos por mantenimiento alargan el recorrido. Rodgers continúa a pesar de quedar fuera del plazo de treinta días.
-- **5 de noviembre de 1911:** llega a Pasadena tras cuarenta y nueve días y más de setenta aterrizajes; alcanza California, aunque queda fuera del plazo del premio.
-- **10 de diciembre de 1911:** tras reparar el aparato, Rodgers vuela desde Pasadena hasta Long Beach, aterriza en la playa y el Vin Fiz entra con sus ruedas en el Pacífico.
-- **3 de abril de 1912:** muere en un accidente durante una exhibición en Long Beach, California, tras chocar su avión con aves. Tenía 33 años.
+- **17 de septiembre de 1911:** despega de Sheepshead Bay, Nueva York, a las 4:30 de la tarde, para intentar ganar el premio de Hearst. Un tren de apoyo lleva mecánicos, repuestos y herramientas para atender las averías. Llega a Chicago, única escala obligatoria del reto, el 8 de octubre, y su llegada atrae la atención nacional.
+- **Septiembre–noviembre de 1911:** el avión sufre accidentes y reparaciones, entre ellos uno en Compton tras salir de Pasadena el 12 de noviembre; la falta de una brújula fiable y los retrasos por mantenimiento alargan el recorrido. Rodgers continúa a pesar de quedar fuera del plazo de treinta días.
+- **5 de noviembre de 1911:** llega a Pasadena, California, a las 4:04 de la tarde, ante unas 20.000 personas. Tras cuarenta y nueve días y unas setenta paradas, alcanza California, aunque queda fuera del plazo del premio por 19 días.
+- **10 de diciembre de 1911:** tras reparar el aparato, Rodgers vuela desde Pasadena hasta Long Beach, aterriza en la playa ante una multitud de unas 50.000 personas y el Vin Fiz entra con sus ruedas en el Pacífico. Así se completa el primer vuelo transcontinental de este a oeste.
+- **3 de abril de 1912:** muere en un accidente durante una exhibición en Long Beach, California, al chocar con una bandada de aves. Tenía 33 años y había completado la travesía cuatro meses antes. El avión era un Model B de repuesto que llevaba en el tren de apoyo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -72,13 +72,8 @@ La <a href="https://www.efemeridesdeaviacion.com/evento/1911/11/05/vin-fiz-prime
 
 Rodgers no cumplió la condición de treinta días y perdió el premio, pero la prensa siguió la aventura hasta el Pacífico. La llegada de multitudes a Pasadena convirtió el vuelo en un espectáculo nacional y afianzó la idea del avión como medio capaz de conectar costas, aun cuando la infraestructura de transporte aéreo regular todavía no existía.
 
-Tras su muerte, su viuda entregó el Vin Fiz al Smithsonian. La documentación reunida por el Museo Nacional del Aire y el Espacio conserva recortes, fotografías y folletos que permiten reconstruir la expedición y su recepción pública.
+Tras su muerte, su viuda entregó el Vin Fiz al Smithsonian. La documentación reunida por el Museo Nacional del Aire y el Espacio conserva recortes, fotografías y folletos que permiten reconstruir la expedición y su recepción pública. El trayecto fue una sucesión de etapas, no un vuelo continuo: el equipo debía encontrar dónde aterrizar, revisar la estructura y organizar cada reanudación.
 
-
-
-El trayecto fue una sucesión de etapas, no un vuelo continuo: el equipo debía encontrar dónde aterrizar, revisar la estructura y organizar cada reanudación. Ese ritmo convirtió al tren de apoyo en un taller móvil y permitió que el aparato siguiera avanzando después de incidentes que, sin asistencia, habrían terminado la expedición.
-
-Las fuentes describen dos hitos distintos: el aterrizaje en Pasadena el 5 de noviembre, final oficial del recorrido, y el vuelo hasta Long Beach el 10 de diciembre, donde el aparato entró en el Pacífico. Separar ambos momentos evita confundir el término oficial con la prolongación hasta el océano.
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
@@ -112,7 +107,7 @@ El archivo del Vin Fiz conserva, junto con la historia del piloto, el papel del 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-20 07:46:03 CST
+- **Timestamp de verificación:** 2026-12-20 10:04:11 CST
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM; Smithsonian Archives; Museum of Flight Archives; Senator John Heinz History Center; Historical Marker Database
 - **Fuentes secundarias de contraste:** Wright Brothers Aeroplane Company; Wikipedia (EN)
 - **Discrepancias resueltas:** fin de la travesía: Pasadena (5 de noviembre de 1911) o Long Beach (10 de diciembre de 1911); véase nota aclaratoria.
