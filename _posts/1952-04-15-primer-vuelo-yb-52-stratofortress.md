@@ -68,7 +68,7 @@ Los dos prototipos iniciales (XB-52 `49-230` y YB-52 `49-231`) incorporaban una 
 
 ## Consecuencias e Impacto
 
-La excelente respuesta de mando demostrada por el YB-52 el 15 de abril de 1952 llevó a la Fuerza Aérea a ordenar su producción a gran escala antes incluso de que concluyera el programa de ensayos. Capaz de volar a más de 1.000 km/h a cotas de 15.000 metros y de reabastecerse en el aire mediante los nuevos aviones cisterna a reacción Boeing KC-135 Stratotanker derivados del <a href="https://www.efemeridesdeaviacion.com/evento/1954/07/15/primer-vuelo-boeing-367-80-dash80.html" style="color: #315fea; text-decoration: none;">prototipo Boeing 367-80</a>, el Stratofortress demostró su alcance global en enero de 1957 durante <a href="https://www.efemeridesdeaviacion.com/evento/1957/01/18/operacion-power-flite.html" style="color: #315fea; text-decoration: none;">la Operación Power Flite</a>, cuando tres B-52B circunnavegaron el globo sin escalas empleando 45 horas y 19 minutos.
+La excelente respuesta de mando demostrada por el YB-52 el 15 de abril de 1952 llevó a la Fuerza Aérea a ordenar su producción a gran escala antes incluso de que concluyera el programa de ensayos. Capaz de volar a más de 1.000 km/h a cotas de 15.000 metros y de reabastecerse en el aire mediante los nuevos aviones cisterna a reacción Boeing KC-135 Stratotanker derivados del <a href="https://www.efemeridesdeaviacion.com/evento/1954/07/15/primer-vuelo-boeing-367-80-dash80.html" style="color: #315fea; text-decoration: none;">prototipo Boeing 367-80</a>, el Stratofortress demostró su alcance global en enero de 1957 durante <a href="https://www.efemeridesdeaviacion.com/evento/1957/01/18/operacion-power-flite.html" style="color: #315fea; text-decoration: none;">la Operación Power Flite</a>, cuando tres B-52B circunnavegaron el globo sin escalas empleando 45 horas y 19 minutos. El B-52 de producción fue el bombardero de la alerta aérea nuclear Chrome Dome, y uno de sus accidentes más conocidos ocurrió en <a href="https://www.efemeridesdeaviacion.com/accidente/1966/01/17/colision-b52-reabasteciendo-con-kc135-palomares.html" style="color: #315fea; text-decoration: none;">Palomares (Almería) en 1966</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -100,7 +100,7 @@ El prototipo YB-52 `49-231` acumuló más de 780 horas de vuelos de ensayo antes
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 08:05:00 CST  
+- **Timestamp de verificación:** 2026-12-20 15:29:05 CST  
 - **Fuentes primarias/institucionales consultadas:** National Museum of the United States Air Force, Boeing Historical Archives, HistoryLink.org  
 - **Fuentes de contraste:** This Day in Aviation, Wikipedia (EN)  
 - **Discrepancias resueltas:** se explica por qué el segundo prototipo YB-52 (`49-231`) voló cinco meses y medio antes que el primer prototipo XB-52 (`49-230`).  
