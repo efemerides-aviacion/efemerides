@@ -78,7 +78,7 @@ La tripulación era turca, y las víctimas en tierra eran residentes de Dacha-Su
 
 - **Factores señalados:** captura de una senda falsa de 9°, llegada a la interceptación a una altitud excesiva, alertas del EGPWS desatendidas y go-around iniciado a 58 pies.
 
-- **Recomendaciones (13 en total):**
+- **Recomendaciones (13 en el informe, agrupadas por destinatario):**
 
     - A las aerolíneas: vigilar distancia y altitud en los puntos de referencia, no iniciar el go-around por debajo de la altura de decisión sin referencia visual, y reforzar el CRM.
     - Al control de tránsito aéreo: informar de desviaciones significativas de altitud respecto de la carta, cuando haya equipo disponible.
@@ -133,7 +133,7 @@ El accidente fue el más mortífero en Kirguistán desde el del vuelo Aseman 689
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-20 14:31:22 CST
+- **Timestamp de verificación:** 2026-12-20 14:43:21 CST
 - **Fuentes primarias/institucionales consultadas:** informe final del MAK (leído completo), ficha oficial del MAK, Aviation Week, Aviation Herald, ASN, Wikipedia, Admiral Cloudberg, Aero Pacific y 24.kg (solo título).
 - **Discrepancias resueltas:** heridos 36 graves (MAK); fatiga no atribuida por el MAK (sustituida por estrés, jornada y noche); altitud de la carta 2.008 pies (MAK); 38 edificios (MAK).
 - **Nivel de confianza:** Alto para los datos atribuidos al MAK; medio para los demás.
