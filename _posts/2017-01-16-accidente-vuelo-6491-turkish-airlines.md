@@ -12,116 +12,92 @@ image: 2017-01-16-accidente-vuelo-6491-turkish-airlines.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/2017-01-16-accidente-vuelo-6491-turkish-airlines.webp" alt="Boeing 747-412F TC-MCL de ACT Airlines">
-  <figcaption class="post-caption">Boeing 747-412F (TC-MCL) de ACT Airlines en el aeropuerto de Maastricht Aachen. Este avión se estrelló cinco días después de que se tomara la foto, cuando realizaba el vuelo 6491 de Turkish Airlines. Fuente: <a href="https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_6491" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Turkish Airlines Flight 6491</a>.</figcaption>
+  <figcaption class="post-caption">Boeing 747-412F TC-MCL de ACT Airlines en Maastricht Aachen, 11 de enero de 2017, cinco días antes del accidente. Fuente: <a href="https://commons.wikimedia.org/wiki/File:ACT_Airlines_Boeing_747-412F_(TC-MCL)_11_January_2017.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a> (Kelvin Jahae, <a href="https://creativecommons.org/licenses/by-sa/2.0" style="color: #315fea; text-decoration: none;">CC BY-SA 2.0</a>).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 16 de enero de 2017, el vuelo 6491 de Turkish Airlines Cargo, operado por ACT Airlines (MyCargo Airlines) con un Boeing 747-412F matrícula TC-MCL, se estrelló durante la aproximación al aeropuerto de Manas en Bishkek, Kirguistán. La aeronave impactó contra la aldea de Dacha-Suu, destruyendo aproximadamente 43 viviendas. Las cuatro personas a bordo (tres pilotos y un técnico de carga) fallecieron, junto con 35 residentes en tierra, totalizando 39 víctimas. La investigación determinó que la tripulación capturó una falsa senda de planeo del ILS (9° en lugar de 3°), ignoró las alertas del sistema GPWS y realizó un go-around demasiado tarde, a solo 58 pies sobre el nivel del suelo. La fatiga y la presión operativa fueron factores contribuyentes.</p>
+<p>El 16 de enero de 2017, el vuelo 6491 de Turkish Airlines Cargo, operado por ACT Airlines (MyCargo Airlines) con un Boeing 747-412F matrícula TC-MCL, se estrelló durante la aproximación al aeropuerto de Manas en Bishkek, Kirguistán. La aeronave impactó contra la aldea de Dacha-Su, dañando o destruyendo 38 edificios. Los cuatro ocupantes fallecieron, junto con 35 residentes en tierra, totalizando 39 víctimas. La investigación determinó que la tripulación capturó una falsa senda de planeo del ILS (9° en lugar de 3°), ignoró las alertas del sistema GPWS y realizó un go-around demasiado tarde, a solo 58 pies sobre el nivel del suelo. El estrés de la tripulación, una jornada de más de 11 horas y la noche fueron factores contribuyentes, según el MAK.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Datos verificados del evento
-
 - **Fecha del accidente:** 16 de enero de 2017
-- **Lugar:** Aldea de Dacha-Suu, distrito de Alamüdün, a aproximadamente 1.5 km al oeste del aeropuerto de Manas, Bishkek, Kirguistán (coordenadas: 43°02′52″N 74°28′16″E)
-- **Ruta prevista:** Aeropuerto Internacional de Hong Kong (HKG) – Aeropuerto de Manas, Bishkek (FRU) – Aeropuerto de Estambul Atatürk (ISL)
-- **Carga:** 85,618 kg (incluyendo 73,186 kg de equipaje, 12,432 kg de piezas de automóviles, textiles y productos electrónicos)
-- **Designador de vuelo:** TK6491 (IATA) / THY6491 (ICAO)
-- **Aeronave:** Boeing 747-412F (carguero)
-- **Número de serie (MSN):** 35274
-- **Número de línea (Line Number):** 1395
+- **Lugar:** aldea de Dacha-Su, junto al aeropuerto internacional de Manas, Bishkek, Kirguistán
+- **Ruta:** Hong Kong (HKG) – Bishkek, Manas (FRU) – Estambul Atatürk (ISL)
+- **Aeronave:** Boeing 747-412F (carguero), fabricado en febrero de 2003, número de serie 32897
 - **Matrícula:** TC-MCL
-- **Año de fabricación:** 2003 (primer vuelo: 12 de febrero de 2003)
-- **Motores:** 4 × Pratt & Whitney PW4062
-- **Horas de vuelo acumuladas:** 66,089 horas (en el momento del accidente)
-- **Ciclos de vuelo:** 9,660 ciclos
-- **Propietario:** ACT Airlines (MyCargo Airlines), operando bajo wet lease para Turkish Airlines Cargo
-- **Personas a bordo:** 4 (tres pilotos, un técnico de carga)
-- **Víctimas mortales:** 39 (4 a bordo + 35 en tierra)
-- **Heridos en tierra:** Aproximadamente 15-20
-- **Viviendas destruidas:** 43
-- **Fase de vuelo:** Aproximación final / go-around
-- **Causa oficial:** Captura de falsa senda de planeo del ILS (9° en lugar de 3°), falta de perfil de aproximación estable, respuesta inadecuada a las alertas del GPWS, go-around iniciado demasiado tarde. Factores contribuyentes: fatiga de la tripulación y presión operativa.
+- **Operador:** ACT Airlines (MyCargo Airlines), por cuenta de Turkish Cargo, con el código de vuelo TK6491
+- **Personas a bordo:** 4 (dos pilotos y dos técnicos de carga)
+- **Carga:** 85.618 kg (informe del MAK)
+- **Víctimas mortales:** 39 (4 a bordo y 35 en tierra)
+- **Heridos graves:** 36, todos en tierra (informe del MAK)
+- **Edificios destruidos o dañados:** 38 (informe del MAK)
+- **Causa (informe final del MAK, 2020):** pérdida de control de la aproximación, con maniobra de frustrada tardía
+- **Factores contribuyentes:** captura de una senda falsa (9°), estrés psicoemocional de la tripulación, jornada de trabajo superior a 11 horas y vuelo nocturno
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Contexto Histórico
-
-El accidente del vuelo TK6491 ocurrió en el contexto de las operaciones de carga aérea internacional, un sector con menor visibilidad mediática que la aviación comercial de pasajeros, pero con riesgos operativos específicos, incluyendo horarios nocturnos, fatiga de tripulaciones y presión por cumplir tiempos de tránsito.
+El accidente del vuelo TK6491 ocurrió en el sector de carga aérea internacional, con menor visibilidad mediática que la aviación de pasajeros. En ese sector, los vuelos nocturnos y las jornadas largas son habituales, y el aterrizaje de un carguero depende de la misma cadena de ayudas y procedimientos que cualquier avión comercial.
 
 ### Entorno social
 
-Kirguistán, un país de aproximadamente 6 millones de habitantes en Asia Central, no estaba acostumbrado a desastres aéreos de esta magnitud. La aldea de Dacha-Suu, ubicada en la ruta de aproximación al aeropuerto de Manas, albergaba a familias de bajos recursos. El impacto destruyó 43 viviendas y causó una conmoción nacional. El gobierno kirguiso declaró luto nacional el 17 de enero de 2017.
+Kirguistán no había vivido un desastre aéreo de estas dimensiones en casi una década. El accidente ocurrió de madrugada, cuando la mayoría de las personas duerme y con niebla densa. El aeropuerto de Manas es el principal aeropuerto internacional de Bishkek, la capital del país. La aldea de Dacha-Su quedó más allá del extremo de la pista 26. El impacto dañó o destruyó 38 edificios y causó una conmoción nacional, según el informe del MAK. En el sector de carga, ACT suele operar por cuenta de las divisiones de carga de otras aerolíneas, y a veces pintaba sus aviones con sus libreas.
 
 ### Entorno tecnológico
 
-El Boeing 747-412F era un carguero de última generación equipado con sistemas avanzados de navegación, incluyendo ILS (Instrument Landing System) y GPWS (Ground Proximity Warning System). Sin embargo, el accidente demostró que estos sistemas no son infalibles: el ILS del aeropuerto de Manas, debido a la topografía local, podía generar falsas sendas de planeo en frecuencias armónicas (9°, 15°, etc.), un fenómeno conocido por los pilotos locales pero no por tripulaciones extranjeras. El GPWS emitió alertas de "SINK RATE", "PULL UP" y "TOO LOW TERRAIN", pero fueron ignoradas.
+El Boeing 747-412F estaba equipado con ILS (Instrument Landing System) y EGPWS, el sistema de aviso de proximidad al terreno. El ILS guía al avión con una senda de planeo de 3°, pero su señal puede producir capturas falsas a 6° y 9°. La pista 26 de Manas estaba aprobada para aproximaciones CAT II, con un alcance visual mínimo (RVR) de 350 metros, según el MAK. En Manas, el avión capturó una senda de 9° cerca del umbral, y el piloto automático siguió esa señal sin que la tripulación la cuestionara. En modo LAND 3 el avión usa tres pilotos automáticos redundantes, apto para CAT III. Según el MAK, faltó una alerta roja que advirtiera a la tripulación de la captura falsa, y el EGPWS emitió avisos GLIDESLOPE que la tripulación no atendió. Según Wikipedia, la FAA sostuvo que el avión cumplía los requisitos de certificación, mientras que el MAK consideró que el sistema automático necesitaba cambios.
 
 ### Entorno cultural
 
-La tripulación estaba compuesta por ciudadanos turcos, mientras que las víctimas en tierra eran en su mayoría kirguisas. Esto generó tensiones diplomáticas iniciales, aunque Turquía ofreció asistencia inmediata en la investigación y compensaciones a las familias afectadas. Turkish Airlines, una aerolínea con alta reputación internacional, sufrió un daño significativo en su imagen, aunque la operación estaba subcontratada a ACT Airlines (MyCargo Airlines).
+La tripulación era turca, y las víctimas en tierra eran residentes de Dacha-Su. La investigación fue dirigida por el Comité Interestatal de Aviación (MAK), un organismo intergubernamental de los países de la CEI. Durante la investigación, el partido opositor Ata-Meken acusó al Presidente Atambáyev de probable contrabando en la carga. El partido fue demandado por difamación, y la investigación sobre la propiedad de la carga quedó suspendida sin resultados públicos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Desarrollo Cronológico
 
-- **16 de enero de 2017, aproximadamente 07:00 hora local (01:00 UTC):** El vuelo TK6491 se aproxima en medio de una densa niebla helada al aeropuerto de Manas, Bishkek, tras despegar de Hong Kong. La tripulación acumula una prolongada jornada de servicio nocturno.
-
-- **07:15 hora local (01:15 UTC):** El controlador de tránsito aéreo autoriza la aproximación ILS categoría II a la pista 26 del aeropuerto de Manas con alcance visual en pista (RVR) reducido por niebla.
-
-- **Durante la aproximación:** Al llegar alta y rápida al punto de interceptación, la aeronave sobrepasa el lóbulo principal de 3° y el piloto automático captura a las 07:16:29 una **falsa senda de planeo** armónica de 9° generada por el transmisor ILS.
-
-- **07:16:34–07:16:50:** El sistema GPWS emite avisos de «Sink Rate» y «Pull Up», mientras dos de los tres receptores de piloto automático se desconectan por discrepancia de señal; la tripulación continúa descendiendo entre la niebla sin verificar la altitud respecto a la distancia DME.
-
-- **Altura crítica (07:16:51):** A solo **58 pies (18 metros) de radioaltímetro**, los pilotos pulsan el interruptor TO/GA para iniciar un motor y al aire (*go-around*), pero a esa cota y con alto régimen de descenso el Boeing 747 ya no dispone de margen físico para evitar el contacto con el suelo.
-
-- **07:17:00 hora local (01:17 UTC):** El carguero toca brevemente el terreno más allá del extremo occidental de la pista 26, atraviesa el vallado perimetral y se estrella a unos 250 km/h contra la aldea colindante de Dacha-Suu, destruyendo unas 38–43 viviendas.
-
-- **17 de enero de 2017 – marzo de 2020:** Kirguistán declara duelo nacional y el Comité Interestatal de Aviación (MAK / IAC) analiza las cajas negras y presenta el informe definitivo en el que vincula el siniestro con la entrada tardía en la senda de planeo y la captura de un lóbulo falso de 9° sin supervisión cruzada de altitud y distancia.
+- **16 de enero de 2017, 03:12 (hora de Hong Kong):** el vuelo sale de Hong Kong con dos horas de retraso, con escala de repostaje y relevo de tripulación en Bishkek. Al momento del accidente, la jornada de trabajo superaba las 11 horas.
+- **Antes de la aproximación:** al acercarse a Bishkek, el avión llega alto respecto de la carta de aproximación. El controlador autoriza descender a FL060 en el punto TOKPA y aproximación ILS a la pista 26.
+- **07:15:31 a 07:15:52 hora local:** el avión pasa la baliza exterior a 3.400 pies, mientras la carta fija 2.008 pies en ese punto. Veintiún segundos después, el piloto automático captura una senda de planeo de unos 9° a unos 1,1 nm del umbral. La senda correcta es de 3°. El MAK señala que la tripulación sabía que el avión estaba más alto de lo requerido.
+- **Tras la captura:** a los 6 segundos aparece el modo LAND 3. A los 15 segundos, el piloto automático muestra el aviso FMA FAULT 2 y pasa a seguir una senda inercial de 3°. La alerta EGPWS «Glideslope» se activa cinco veces desde 300 pies.
+- **Altura de decisión (99 pies):** al llegar a 100 pies, el primer oficial anuncia «minimums». No hay contacto visual con la pista. El comandante inicia el go-around a 58 pies sobre el terreno, demasiado tarde para evitar el impacto.
+- **Impacto:** el avión toca el terreno en las inmediaciones de la aldea de Dacha-Su, al otro lado del extremo de la pista, y se estrella contra las viviendas.
+- **Después del accidente:** Kirguistán declara día de luto nacional el 17 de enero de 2017. El MAK publica el informe preliminar el 24 de marzo de 2017, con recomendaciones de seguridad. Concluye la investigación el 17 de febrero de 2020 y publica el informe final el 3 de marzo de 2020, que atribuye el accidente a la falta de control de la aproximación por parte de la tripulación.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Consecuencias e Impacto
 
-- **Pérdida total de la aeronave:** El Boeing 747-412F TC-MCL quedó completamente destruido. ACT Airlines perdió uno de sus principales activos operativos.
+- **Víctimas:** 39 fallecidos: los cuatro tripulantes y 35 residentes de la zona más allá de la pista 26.
 
-- **Víctimas:** 39 fallecidos (4 tripulantes + 35 residentes de Dacha-Suu). Entre los tripulantes se encontraba el Capitán Hatice Kübra Yiğit, una de las pocas mujeres piloto de Boeing 747 en Turquía, con 5,500 horas de vuelo.
+- **Causa según el informe final del MAK (marzo de 2020):** pérdida de control de la tripulación sobre la posición respecto de la senda de planeo durante la aproximación automática, de noche y en condiciones aptas para CAT II. La maniobra de frustrada no se ejecutó a tiempo y el avión impactó contra el terreno a unos 930 m del extremo de la pista activa.
 
-- **Hallazgos de la investigación (CIAA):**
+- **Factores señalados:** captura de una senda falsa de 9°, llegada a la interceptación a una altitud excesiva, alertas del EGPWS desatendidas y go-around iniciado a 58 pies.
 
-    1. **Causa directa:** La tripulación inició el descenso desde demasiada altitud y el piloto automático enganchó un **lóbulo espurio de 9°** en vez de la pendiente nominal de 3° del ILS de la pista 26.
-    2. **Aproximación inestable:** La aeronave descendió con una velocidad vertical excesiva (más de 2.000 pies por minuto) durante la aproximación final sin que los pilotos verificaran la relación altitud-distancia en las tablas de la carta.
-    3. **Desatención a las alertas del GPWS:** El sistema emitió avisos de descenso excesivo y proximidad al terreno antes del impacto, sin que se ejecutara de inmediato la maniobra de escape.
-    4. **Motor y al aire tardío:** La orden de abortar el aterrizaje se aplicó a solo 58 pies de altura sobre el terreno, insuficiente para detener la inercia de descenso del carguero.
-    5. **Factores contribuyentes:** El cansancio acumulado en la operación nocturna, la escasa visibilidad por niebla engelante y la falta de comprobación cruzada del paso por el punto de interceptación (FAP).
+- **Recomendaciones (13 en total):**
 
-- **Recomendaciones de la CIAA:**
-
-    - A la CIAA y a la OACI: Revisar las cartas de aproximación ILS para aeropuertos con topografía compleja, incluyendo advertencias explícitas sobre falsas sendas de planeo.
-    - A Turkish Airlines y ACT Airlines: Reforzar los programas de gestión de la fatiga (FRMS) y el entrenamiento en respuesta a alertas del GPWS.
-    - A la DGCA de Turquía: Exigir auditorías más estrictas a las aerolíneas que operan bajo wet lease.
+    - A las aerolíneas: vigilar distancia y altitud en los puntos de referencia, no iniciar el go-around por debajo de la altura de decisión sin referencia visual, y reforzar el CRM.
+    - Al control de tránsito aéreo: informar de desviaciones significativas de altitud respecto de la carta, cuando haya equipo disponible.
+    - A Boeing y la FAA: mejorar la captura de la senda, añadir una alerta ante captura falsa y revisar la lógica del piloto automático.
+    - A las autoridades de Kirguistán: analizar las construcciones cerca de los aeródromos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Legado
 
-El accidente del vuelo TK6491 es el peor desastre aéreo en la historia de Kirguistán y uno de los accidentes de carga más mortíferos del siglo XXI.
+El accidente fue el más mortífero en Kirguistán desde el del vuelo Aseman 6895 en 2008.
 
-- **Cambios en cartas de aproximación:** La OACI emitió directrices para que todos los aeropuertos con riesgo de falsas sendas de planeo incluyan advertencias explícitas en sus cartas de aproximación ILS.
+- **Memorial:** un año después se inauguró un monumento en el lugar del accidente, con una conmemoración a la que asistieron residentes de Dacha-Su y funcionarios del gobierno.
 
-- **Entrenamiento en respuesta a GPWS:** Las aerolíneas de carga y pasajeros reforzaron los simuladores de vuelo para entrenar a las tripulaciones en respuestas inmediatas a alertas de "PULL UP", sin intentar diagnosticar la causa antes de ejecutar el procedimiento.
+- **Conmemoración oficial:** en el aniversario, el parlamento guardó un minuto de silencio, y los hijos de las víctimas se reunieron con el primer ministro Sooronbay Jeenbekov.
 
-- **Gestión de la fatiga:** El accidente impulsó la implementación de sistemas FRMS (Fatigue Risk Management Systems) más rigurosos en el sector de carga aérea, donde los horarios nocturnos y las largas jornadas son comunes.
+- **Nueva investigación:** en 2022 el presidente creó una comisión pública, que en noviembre de 2022 concluyó que el avión no transportaba mercancía ilegal.
 
-- **Compensaciones:** Turkish Airlines y ACT Airlines establecieron un fondo de compensación para las familias de las víctimas en tierra, pagando aproximadamente 1.5 millones de dólares en total.
-
-- **Memorial:** En la aldea de Dacha-Suu se erigió un monumento en memoria de las 39 víctimas. Cada 16 de enero, residentes y familiares realizan una ceremonia de recordación.
-
-- **Legado de la capitana Hatice Kübra Yiğit:** Su nombre es recordado en Turquía como símbolo de las mujeres pioneras en la aviación de carga. Una beca de estudios aeronáuticos fue creada en su memoria.
+- **Reasentamiento pendiente:** los residentes de Dacha-Su denunciaron el abandono del gobierno, y el problema del reasentamiento no quedó resuelto.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -129,14 +105,15 @@ El accidente del vuelo TK6491 es el peor desastre aéreo en la historia de Kirgu
 
 <div class="references">
   <ul>
+    <li><a href="https://mak-iac.org/upload/iblock/e3a/report_tc-mcl_eng.pdf" style="color: #315fea; text-decoration: none;">MAK (IAC) – Final Report Boeing 747-412F TC-MCL (informe final, 119 págs.)</a></li>
+    <li><a href="https://mak-iac.org/en/rassledovaniya/boeing-747-412f-tc-mcl-16-01-2017/" style="color: #315fea; text-decoration: none;">MAK (IAC) – Boeing 747-412F TC-MCL 16.01.2017 (ficha oficial del caso)</a></li>
     <li><a href="https://en.wikipedia.org/wiki/Turkish_Airlines_Flight_6491" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Turkish Airlines Flight 6491</a></li>
-    <li><a href="https://es.wikipedia.org/wiki/Vuelo_6491_de_MyCargo_Airlines" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Vuelo 6491 de MyCargo Airlines</a></li>
-    <li><a href="https://aviation-safety.net/database/record.php?id=20170116-0" style="color: #315fea; text-decoration: none;">Aviation Safety Network – Turkish Airlines Flight 6491</a></li>
-    <li><a href="https://www.bbc.com/news/world-asia-38633526" style="color: #315fea; text-decoration: none;">BBC News – Turkish cargo plane crash in Kyrgyzstan kills 32</a></li>
-    <li><a href="https://www.aljazeera.com/news/2017/1/16/turkish-cargo-boeing-747-crashes-in-kyrgyzstan" style="color: #315fea; text-decoration: none;">Al Jazeera – Turkish cargo Boeing 747 crashes in Kyrgyzstan</a></li>
-    <li><a href="https://www.reuters.com/article/us-kyrgyzstan-crash-idUSKBN15109J" style="color: #315fea; text-decoration: none;">Reuters – Kyrgyzstan crash probe focuses on pilot error, weather</a></li>
-    <li><a href="https://simpleflying.com/turkish-cargo-flight-6491-crash/" style="color: #315fea; text-decoration: none;">Simple Flying – Turkish Cargo Flight TK6491 Crash: What Happened?</a></li>
-    <li><a href="https://www.flightglobal.com/accidents/pilots-captured-false-glideslope-before-bishkek-747-crash/125997.article" style="color: #315fea; text-decoration: none;">FlightGlobal – Pilots captured false glideslope before Bishkek 747 crash</a></li>
+    <li><a href="https://aviation-safety.net/database/record.php?id=20170116-0" style="color: #315fea; text-decoration: none;">Aviation Safety Network – Turkish Airlines Flight 6491 (registro 20170116-0)</a></li>
+    <li><a href="https://avherald.com/h?amp=&article=4a38d07d%2F0001&opt=0" style="color: #315fea; text-decoration: none;">Aviation Herald – Crash: MyCargo B744 at Bishkek on Jan 16th 2017 (resumen del informe final del MAK)</a></li>
+    <li><a href="https://aviationweek.com/business-aviation/safety-ops-regulation/turkish-crew-starts-descent-too-late-leading-crash" style="color: #315fea; text-decoration: none;">Aviation Week – Turkish Crew Starts Descent Too Late, Leading To Crash In Kyrgyzstan (Roger Cox, 15-jul-2020)</a></li>
+    <li><a href="https://medium.com/@admiralcloudberg/matter-over-mind-the-crash-of-turkish-airlines-flight-6491-f9cf6926f2d" style="color: #315fea; text-decoration: none;">Admiral Cloudberg – Matter over Mind: The crash of Turkish Airlines flight 6491</a></li>
+    <li><a href="https://aeropacific.blogspot.com/2017/03/russia-requests-747-autopilot-changes.html" style="color: #315fea; text-decoration: none;">Aero Pacific Flightlines – Russia requests 747 autopilot changes after Bishkek crash (27-mar-2017)</a></li>
+    <li><a href="https://web.archive.org/web/20170117152310/http://www.eng.24.kg/community/183729-news24.html" style="color: #315fea; text-decoration: none;">24.kg (archivo) – «January 17 declared day of mourning» (17-ene-2017)</a></li>
   </ul>
 </div>
 
@@ -145,10 +122,10 @@ El accidente del vuelo TK6491 es el peor desastre aéreo en la historia de Kirgu
 <div class="note-box">
   <p><strong>Notas aclaratorias:</strong></p>
   <ul>
-    <li>El vuelo era operado por ACT Airlines bajo la marca "MyCargo Airlines", pero utilizaba el código de vuelo de Turkish Airlines (TK) bajo un contrato de wet lease.</li>
-    <li>La cifra de víctimas varía ligeramente entre fuentes (entre 37 y 39). El informe oficial de la CIAA confirma 39: 4 a bordo y 35 en tierra.</li>
-    <li>El aeropuerto de Manas también es conocido como Aeropuerto Internacional de Bishkek (código FRU).</li>
-    <li>La falsa senda de planeo del ILS a 9° fue generada por la reflexión de la señal en las montañas cercanas al aeropuerto, un fenómeno conocido localmente pero no adecuadamente documentado en las cartas de navegación internacionales.</li>
+    <li>La aeronave figuraba como MyCargo Airlines; el vuelo usaba el código TK de Turkish Airlines.</li>
+    <li>Las 39 víctimas corresponden a 4 personas a bordo y 35 en tierra, según el informe del MAK.</li>
+    <li>El aeropuerto de Manas tiene el código FRU.</li>
+    <li>La falsa senda de planeo de 9° corresponde a una señal lateral (sidelobe) del ILS, que se reproduce a múltiplos de 3° sobre la senda real.</li>
   </ul>
 </div>
 
@@ -156,12 +133,8 @@ El accidente del vuelo TK6491 es el peor desastre aéreo en la historia de Kirgu
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 09:22:05 CST  
-- **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/ES), Aviation Safety Network, BBC News, Al Jazeera, Reuters, Simple Flying, FlightGlobal
-- **Discrepancias resueltas:**
-  - Víctimas: 39 confirmadas por el informe final de la CIAA (4 a bordo + 35 en tierra).
-  - Operador: ACT Airlines (MyCargo Airlines) operando bajo wet lease para Turkish Airlines Cargo.
-  - Altura del go-around: 58 pies sobre el nivel del suelo, confirmado por el FDR.
-  - Duración de las alertas del GPWS: 17 segundos antes del impacto.
-- **Nivel de confianza:** Alto
+- **Timestamp de verificación:** 2026-12-20 14:31:22 CST
+- **Fuentes primarias/institucionales consultadas:** informe final del MAK (leído completo), ficha oficial del MAK, Aviation Week, Aviation Herald, ASN, Wikipedia, Admiral Cloudberg, Aero Pacific y 24.kg (solo título).
+- **Discrepancias resueltas:** heridos 36 graves (MAK); fatiga no atribuida por el MAK (sustituida por estrés, jornada y noche); altitud de la carta 2.008 pies (MAK); 38 edificios (MAK).
+- **Nivel de confianza:** Alto para los datos atribuidos al MAK; medio para los demás.
 - **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]."
