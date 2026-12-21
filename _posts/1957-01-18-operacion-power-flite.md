@@ -6,34 +6,35 @@ categories: [evento]
 author: Enrique Pomares
 pais: Estados Unidos
 operator: United States Air Force — 93rd Bombardment Wing, Strategic Air Command
-excerpt: "Cinco Boeing B-52B despegaron de Castle y tres completaron la circunnavegación del planeta en 45 horas y 19 minutos, con cuatro reabastecimientos en vuelo."
+excerpt: "Cinco Boeing B-52B despegaron de Castle y tres completaron la circunnavegación del planeta en 45 horas y 19 minutos, apoyados por aviones cisterna KC-97 en una misión histórica de alcance intercontinental."
 image: 1957-01-18-operacion-power-flite.webp
 ---
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1957-01-18-operacion-power-flite.webp" alt="Tres bombarderos Boeing B-52B Stratofortress alineados en la plataforma de una base aérea, con personal militar y vehículos alrededor y montañas al fondo">
-  <figcaption class="post-caption">Los tres Boeing B-52B Stratofortress del 93.º Ala de Bombardeo que completaron la Operación Power Flite, fotografiados tras el vuelo. Imagen posterior al hito recordado. Fuente: Agencia de Investigación Histórica de la Fuerza Aérea de los Estados Unidos, Base Aérea Maxwell, Alabama.</figcaption>
+  <figcaption class="post-caption">Tres Boeing B-52B de la 93.ª Ala de Bombardeo, en una plataforma. Imagen de archivo; fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/3/33/B-52-castleafb-1957.jpg" style="color: #315fea; text-decoration: none;">USAF Historical Research Agency</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 18 de enero de 1957, tres bombarderos octomotores <strong>Boeing B-52B Stratofortress</strong> del 93.º Ala de Bombardeo tomaron tierra en la base aérea de March (California) después de culminar la primera circunnavegación sin escalas ejecutada por aviones de reacción. Habían despegado cuarenta y cinco horas y diecinueve minutos antes de la base aérea de Castle (California) dentro de la <strong>Operación Power Flite</strong>, reduciendo a menos de la mitad el tiempo invertido ocho años atrás por el B-50A de pistón <em>Lucky Lady II</em>.</p>
-<p>Partieron cinco aparatos —tres principales y dos de reserva—: uno de los titulares se desvió a Labrador al no poder repostar por formación de hielo en el receptáculo, y uno de los reservas se retiró sobre el norte de África conforme al plan. Los tres restantes recorrieron <strong>24.325 millas (39.147 km)</strong> a una media de 859 km/h gracias a cuatro reabastecimientos en vuelo desde aviones cisterna Boeing KC-97 Stratofreighter, demostrando que el Mando Aéreo Estratégico (SAC) podía alcanzar cualquier punto del globo sin escalas intermedias.</p>
+<p>El 18 de enero de 1957, tres Boeing B-52B Stratofortress del 93rd Bombardment Wing aterrizaron en March Air Force Base, California, al término de la Operación Power Flite. La formación había partido de Castle dos días antes y completó una circunnavegación sin escalas de 24.325 millas en 45 horas y 19 minutos, la primera realizada por aviones de reacción.</p>
+<p>El despliegue había comenzado con cinco bombarderos: La Vittoria, uno de los tres aparatos principales, tuvo que desviarse a Goose Bay al quedar bloqueado por hielo su receptáculo de reabastecimiento; además, uno de los reservas se retiró sobre el norte de África. Los tres restantes concluyeron el recorrido con apoyo de cisternas KC-97. La proeza mostró el alcance intercontinental del SAC y obtuvo reconocimiento para el ala y sus aviadores.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
 
-- **Fechas y denominación:** del 16 al 18 de enero de 1957; *Operation Power Flite*.
-- **Salida y llegada:** despegue de Castle Air Force Base (Merced, California) el 16 de enero a las 13:00 PST; aterrizaje en March Air Force Base (Riverside, California) el 18 de enero a partir de las 10:19 PST, con los tres aparatos separados por intervalos de ochenta segundos.
-- **Unidad y mando en vuelo:** 93rd Bombardment Wing (Heavy), 15th Air Force, Strategic Air Command (SAC); misión comandada por el Mayor General Archie J. Old Jr. (comandante de la 15.ª Fuerza Aérea), embarcado en el avión guía.
-- **Aeronaves que completaron la vuelta al mundo (3 de 5 despegadas):** el avión guía Boeing B-52B-35-BO `53-0394` *Lucky Lady III* (al mando del Teniente Coronel James H. Morris, quien había sido copiloto del *Lucky Lady II* en 1949), acompañado por los B-52B `53-0384` (Capitán Charles E. Fink) y `53-0396` (Comandante de aeronave Capitán [Mayor] Salvador E. Felices / equipo del 93.º Ala).
-- **Abandonos durante la ruta:** el B-52B titular `53-0397` *La Victoria* (Mayor George C. Kalebaugh) se desvió a Goose Bay (Labrador) por engelamiento en el receptáculo de repostaje, y el reserva `53-0398` (Teniente Coronelalle / reserva programada) se separó según lo previsto sobre el norte de África para aterrizar en RAF Brize Norton (Inglaterra).
-- **Tripulantes, distancia y duración:** veintisiete tripulantes en los tres bombarderos que completaron la misión (nueve por avión); 24.325 millas (39.147 km) recorridas en **45 horas y 19 minutos** (velocidad media aproximada de 534 mph / 859 km/h) con cuatro reabastecimientos desde cisternas de pistón Boeing KC-97.
-- **Distinciones:** *Distinguished Flying Cross* impuesta en la plataforma de March por el General Curtis E. LeMay a los veintisiete aviadores y Trofeo Mackay de 1957 otorgado al 93.º Ala de Bombardeo.
+
+- **Fechas y denominación:** 16–18 de enero de 1957; *Operation Power Flite*.
+- **Ruta y culminación:** cinco B-52B despegaron de Castle; tres aterrizaron en March tras 45 horas y 19 minutos.
+- **Unidad y mando:** 93rd Bombardment Wing (Heavy), SAC; el Mayor General Archie J. Old Jr. comandó la misión desde el avión guía.
+- **Avión guía:** *Lucky Lady III*, al mando del Teniente Coronel James H. Morris.
+- **Incidencias:** *La Vittoria* se desvió a Goose Bay por hielo en el receptáculo; un reserva se separó sobre el norte de África y aterrizó en Inglaterra. AFGSC señala que el comandante del avión -398, *Lonesome George*, fue entrevistado tras la misión; no lo asigna al reserva retirado en Inglaterra.
+- **Alcance y apoyo:** 24.325 millas (39.147 km), con cisternas Boeing KC-97; las fuentes difieren en el recuento de los puntos de reabastecimiento.
+- **Reconocimientos:** los veintisiete aviadores recibieron la *Distinguished Flying Cross*; el 93rd Bombardment Wing obtuvo el Trofeo Mackay de 1957.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -43,11 +44,11 @@ La Operación Power Flite fue concebida por el General <a href="https://www.efem
 
 ### Entorno social
 
-En enero de 1957, ocho meses antes del lanzamiento del Sputnik 1, el equilibrio estratégico descansaba por entero en los bombarderos intercontinentales. La guerra psicológica exigía hacer visible el alcance real de las alas pesadas del SAC, razón por la cual la Fuerza Aérea convocó a la prensa en el aterrizaje de March y promovió ese mismo año el estreno cinematográfico de *Bombers B-52* (Warner Bros., protagonizada por Karl Malden y Natalie Wood). Frente al entusiasmo mediático, el General Old resumió el espíritu de la fuerza al declarar en la pista que el vuelo había sido «simplemente una misión rutinaria de adiestramiento del Mando Aéreo Estratégico».
+En enero de 1957, el equilibrio estratégico descansaba por entero en los bombarderos intercontinentales. La guerra psicológica exigía hacer visible el alcance real de las alas pesadas del SAC, razón por la cual la Fuerza Aérea convocó a la prensa en el aterrizaje de March y promovió ese mismo año el estreno cinematográfico de *Bombers B-52* (Warner Bros., protagonizada por Karl Malden y Natalie Wood). Frente al entusiasmo mediático, el General Old resumió el espíritu de la fuerza al declarar en la pista que el vuelo había sido «simplemente una misión rutinaria de adiestramiento del Mando Aéreo Estratégico». En octubre, el lanzamiento soviético del Sputnik 1 amplió la competencia a la órbita terrestre; su primera misión concluyó tres meses después, con la <a href="https://www.efemeridesdeaviacion.com/espacial/1958/01/04/reentrada-sputnik-1-fin-primer-satelite-artificial.html" style="color: #315fea; text-decoration: none;">reentrada y desintegración del Sputnik 1 el 4 de enero de 1958</a>.
 
 ### Entorno tecnológico
 
-Cinco años después del <a href="https://www.efemeridesdeaviacion.com/evento/1952/04/15/primer-vuelo-yb-52-stratofortress.html" style="color: #315fea; text-decoration: none;">vuelo inaugural del prototipo YB-52</a>, el B-52B llevaba apenas dieciocho meses operativo en el 93.º Ala de Castle. Impulsado por ocho turborreactores Pratt & Whitney J57-P-19W, su radio de acción autónomo rondaba los 11.900 kilómetros, por lo que una circunnavegación exigía cuatro encuentros con aviones cisterna. Ahí residía el mayor desafío técnico de 1957: los únicos nodrizas disponibles en número suficiente eran los cuatrimotores de pistón Boeing KC-97 Stratofreighter, mucho más lentos y de menor techo operativo. Para transferir el combustible mediante pértiga (*flying boom*), ambos aviones debían descender a cotas medias e iniciar un picado suave —la maniobra llamada *tobogganing*— en la que el KC-97 aceleraba al límite de sus motores radiales mientras el B-52 volaba cerca de su velocidad de pérdida.
+Cinco años después del <a href="https://www.efemeridesdeaviacion.com/evento/1952/04/15/primer-vuelo-yb-52-stratofortress.html" style="color: #315fea; text-decoration: none;">vuelo inaugural del prototipo YB-52</a>, el B-52B llevaba apenas dieciocho meses operativo en el 93.º Ala de Castle. Impulsado por ocho turborreactores Pratt & Whitney J57-P-19W, su radio de acción autónomo rondaba los 11.900 kilómetros, por lo que una circunnavegación exigía varios encuentros con aviones cisterna. Ahí residía el mayor desafío técnico de 1957: los únicos nodrizas disponibles en número suficiente eran los cuatrimotores de pistón Boeing KC-97 Stratofreighter, mucho más lentos y de menor techo operativo. Para transferir el combustible mediante pértiga (*flying boom*), ambos aviones debían descender a cotas medias e iniciar un picado suave —la maniobra llamada *tobogganing*— en la que el KC-97 aceleraba al límite de sus motores radiales mientras el B-52 volaba cerca de su velocidad de pérdida.
 
 ### Entorno cultural
 
@@ -57,13 +58,13 @@ El bautizo del avión guía como *Lucky Lady III* cerraba deliberadamente una tr
 
 ## Desarrollo Cronológico
 
-- **29 de junio de 1955:** el 93.º Ala de Bombardeo en Castle Air Force Base se convierte en la primera unidad operativa de la USAF equipada con el Boeing B-52 Stratofortress.
-- **16 de enero de 1957 (13:00 PST):** despegan de Castle cinco B-52B —tres titulares y dos reservas acompañantes— con rumbo este hacia la costa atlántica de Norteamérica.
-- **Primer reabastecimiento (Terranova / Atlántico Norte):** sobre el sector oriental de Canadá, el aparato titular `53-0397` sufre bloqueo por hielo en el receptáculo de la pértiga, no logra trasvasar combustible y se desvía sin percances a la base de Goose Bay (Labrador), siendo relevado en la formación por uno de los reservas.
-- **Segundo reabastecimiento (Casablanca, Marruecos):** tras cruzar el Atlántico, los cuatro bombarderos repostan sobre el norte de África; cumplido su cometido de cobertura, el segundo avión de reserva se separa conforme al plan de operaciones y aterriza en RAF Brize Norton (Reino Unido).
-- **Tercer reabastecimiento (Dhahran, Arabia Saudí) y ejercicio en Ceilán:** los tres B-52B continúan sobre el Mediterráneo y Oriente Medio, repostan sobre la península arábiga, bordean el subcontinente indio y efectúan un lanzamiento simulado de armamento frente a Ceilán antes de sobrevolar la península malaya.
-- **Cuarto reabastecimiento (Manila y Guam):** tras el último trasvase de combustible desde los KC-97 en el Pacífico occidental, la formación emprende el tramo final hacia la costa californiana, donde el mal tiempo en Castle aconseja desviar la recepción oficial a March Air Force Base.
-- **18 de enero de 1957 (10:19 PST):** el *Lucky Lady III* (`53-0394`) toca pista en March tras 45 horas y 19 minutos en el aire, seguido con ochenta segundos de separación por sus dos puntos; en la misma plataforma, el General Curtis LeMay condecora a los veintisiete tripulantes.
+
+- **7 de enero de 1957:** el mando del 93rd Bomb Wing selecciona cinco tripulaciones para la operación. El Mayor General Archie J. Old Jr. asume el mando de misión y el Teniente Coronel James H. Morris queda al frente del B-52 guía, *Lucky Lady III*.
+- **16 de enero (13:00 PST):** cinco B-52B salen de Castle Air Force Base, California, con dos aparatos de reserva junto a los tres principales. Los KC-97 asignados a la ruta forman el apoyo de reabastecimiento para el recorrido intercontinental.
+- **Atlántico norte:** *La Vittoria*, uno de los aparatos principales, sufre primero un problema en un tren auxiliar; el mecanismo se retrae más tarde. Sobre Terranova, el hielo bloquea su receptáculo de reabastecimiento y los cisternas no pueden transferir combustible. El avión se desvía con el grupo de KC-97 a Goose Bay, Labrador.
+- **Norte de África:** el segundo aparato de reserva se separa de la formación y aterriza en Inglaterra, según lo previsto. Los tres bombarderos restantes prosiguen hacia África y Arabia Saudí, donde reciben apoyo de cisternas en la ruta hacia el golfo Pérsico.
+- **Sudeste asiático y Pacífico:** las tripulaciones simulan un lanzamiento de bombas sobre un cruce ferroviario en Malaya. Después continúan hacia los encuentros de reabastecimiento descritos por AFGSC sobre Filipinas y Guam; el relato oficial menciona asimismo apoyo de KC-97 en el Pacífico occidental. Las fuentes difieren en cómo contabilizan los puntos o encuentros de repostaje, por lo que aquí no se fija una cifra única.
+- **18 de enero:** los tres B-52 aterrizan en March Air Force Base, California, tras 45 horas y 19 minutos de vuelo. El *Lucky Lady III* toca pista a las 10:19 PST; los otros dos llegan con ochenta segundos de separación. El General Curtis E. LeMay recibe a los veintisiete aviadores y les impone la *Distinguished Flying Cross*.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -77,9 +78,10 @@ Al mismo tiempo, las dificultades del vuelo —la retirada de un bombardero titu
 
 ## Legado
 
+
 Con la llegada del *Lucky Lady III* a March se cerró la era de las grandes circunnavegaciones demostrativas de posguerra: a partir de entonces, los vuelos intercontinentales de veinticuatro a cuarenta horas con múltiples repostajes pasaron a formar parte de las alertas en el aire (*Chrome Dome*) y de las operaciones cotidianas del Mando Aéreo Estratégico.
 
-Aunque ninguno de los ejemplares de la serie B-52B que protagonizaron la misión se conserva completo —retirados a mediados de los años sesenta en Davis-Monthan o desguazados posteriormente—, la familia Stratofortress en su variante B-52H prolongó su servicio operativo muchas décadas después de aquella primera vuelta al mundo a reacción.
+Aunque ninguno de los ejemplares de la serie B-52B que protagonizaron la misión se conserva completo —retirados a mediados de los años sesenta en Davis-Monthan o desguazados posteriormente—, la familia Stratofortress en su variante B-52H prolongó su servicio operativo muchas décadas después de aquella primera vuelta al mundo a reacción. La hazaña quedó como muestra pública del alcance global que ofrecía la combinación de bombarderos y cisternas.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -87,26 +89,28 @@ Aunque ninguno de los ejemplares de la serie B-52B que protagonizaron la misión
 
 <div class="references">
   <ul>
-    <li><a href="https://www.thisdayinaviation.com/16-january-1957/" style="color: #315fea; text-decoration: none;">This Day in Aviation — «16–18 January 1957: Operation Power Flite» (aparatos, tripulaciones y reabastecimientos)</a></li>
-    <li><a href="https://web.archive.org/web/20100907070919/http://www.airforcehistory.hq.af.mil/PopTopics/ladies.htm" style="color: #315fea; text-decoration: none;">Air Force History Support Office — «Lucky Ladies»: relación histórica oficial de las tres circunnavegaciones</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Operation_Power_Flite" style="color: #315fea; text-decoration: none;">Wikipedia (EN) — Operation Power Flite</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress" style="color: #315fea; text-decoration: none;">Wikipedia (EN) — Boeing B-52 Stratofortress</a></li>
+    <li><a href="https://www.maxwell.af.mil/News/Display/Article/3803294/june-doctrine-paragon-operation-power-flite/" style="color: #315fea; text-decoration: none;">LeMay Center, Maxwell AFB — «June Doctrine Paragon: Operation Power Flite» (misión, duración y mando)</a></li>
+    <li><a href="https://www.afgsc.af.mil/Portals/51/Docs/AFD-140115-024.pdf?ver=2015-12-15-161407-357" style="color: #315fea; text-decoration: none;">Air Force Global Strike Command — «Saving the B-52: Operation Power Flite» (historia oficial de SAC; aeronaves, desvíos y apoyo)</a></li>
+    <li><a href="https://web.archive.org/web/20100907070919/http://www.airforcehistory.hq.af.mil/PopTopics/ladies.htm" style="color: #315fea; text-decoration: none;">Air Force History Support Office — «Lucky Ladies» (historia de las circunnavegaciones)</a></li>
+    <li><a href="https://www.thisdayinaviation.com/16-january-1957/" style="color: #315fea; text-decoration: none;">This Day in Aviation — «16–18 January 1957: Operation Power Flite» (cronología secundaria y datos de aeronaves)</a></li>
+    <li><a href="https://afhistory.org/january-18-1957-2/" style="color: #315fea; text-decoration: none;">Air Force Historical Foundation — «January 18, 1957» (resumen y recuento alternativo de reabastecimientos)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:B-52-castleafb-1957.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — «B-52-castleafb-1957.jpg» (ficha de la fotografía y procedencia declarada)</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> Conviene precisar tres aspectos que las crónicas resumidas suelen simplificar. Primero, de Castle despegaron cinco B-52B (tres titulares y dos reservas) y fueron tres los que completaron la vuelta al mundo tras desviarse un titular a Goose Bay por hielo y retirarse un reserva en Brize Norton según el plan. Segundo, el aterrizaje del 18 de enero tuvo lugar en March Air Force Base (Riverside) debido a la meteorología en Castle. Tercero, la velocidad media aparece citada entre 525 y 537 mph según el redondeo empleado sobre las 24.325 millas y las 45 horas y 19 minutos; algunas fuentes secundarias intercambian las matrículas de los reservas y titulares entre la serie <code>53-0384</code>, <code>53-0394</code>, <code>53-0396</code>, <code>53-0397</code> y <code>53-0398</code>.</p>
+  <p><strong>Nota aclaratoria:</strong> Las fuentes publicadas discrepan en el recuento de reabastecimientos: la Air Force Historical Foundation señala tres, This Day in Aviation cuatro y el LeMay Center cinco. También difieren algunas asignaciones de matrículas y tripulaciones. La historia oficial de AFGSC confirma la salida de cinco B-52, el desvío de <em>La Vittoria</em>, la retirada de un reserva y la llegada de tres aparatos a March; no se ofrece una nómina completa de matrículas y tripulantes.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 09:54:00 CST
-- **Fuentes primarias/institucionales consultadas:** Air Force History Support Office (`Lucky Ladies`) y archivo fotográfico de la Air Force Historical Research Agency (Maxwell AFB).
-- **Fuentes secundarias de contraste:** This Day in Aviation (`16–18 January 1957`) y Wikipedia (`Operation Power Flite`).
-- **Discrepancias resueltas:** Se precisa el despegue de cinco aparatos frente a los tres que completaron la circunnavegación, la base de llegada en March AFB, los cuatro reabastecimientos desde KC-97 y el rango de velocidad media (534 mph).
+- **Timestamp de verificación:** 2026-12-21 06:45:29 CST
+- **Fuentes primarias/institucionales consultadas:** LeMay Center (Maxwell AFB), Air Force Global Strike Command y Air Force History Support Office.
+- **Fuentes secundarias de contraste:** This Day in Aviation (`16–18 January 1957`) y Air Force Historical Foundation (`January 18, 1957`).
+- **Discrepancias resueltas:** La Air Force Historical Foundation cuenta tres reabastecimientos, This Day in Aviation cuatro y el LeMay Center cinco; se omiten matrículas no corroboradas.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».
