@@ -1,136 +1,110 @@
 ---
 layout: post
-title: "22 de enero de 1592 | Nacimiento de Pierre Gassendi, pionero en la medición de la velocidad del sonido"
+title: "22 de enero de 1592 | Nacimiento de Pierre Gassendi, filósofo y científico"
 date: 1592-01-22
 categories: [nacimiento]
 author: Enrique Pomares
 pais: Francia
 operator: No aplica
-excerpt: "Pierre Gassendi, sacerdote, filósofo, astrónomo y matemático francés, realizó uno de los primeros intentos cuantitativos de medir la velocidad del sonido, obteniendo un valor de 478 m/s y sentando las bases para la acústica moderna, un parámetro fundamental siglos después para la aviación supersónica."
+excerpt: "Pierre Gassendi, sacerdote y filósofo natural francés del siglo XVII, impulsó la observación empírica, renovó el atomismo epicúreo y estudió fenómenos astronómicos y físicos, incluida la propagación del sonido."
 image: 1592-01-22-nacimiento-pierre-gassendi.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1592-01-22-nacimiento-pierre-gassendi.webp" alt="Retrato de Pierre Gassendi">
-  <figcaption class="post-caption">Retrato del sacerdote, filósofo, astrónomo y matemático francés Pierre Gassendi (1592-1655), pionero en la medición de la velocidad del sonido y renovador del atomismo epicúreo. Fuente: dominio público.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1592-01-22-nacimiento-pierre-gassendi.webp" alt="Retrato al óleo de Pierre Gassendi con vestimenta negra, cuello blanco y barba corta">
+  <figcaption class="post-caption">Retrato retrospectivo de Pierre Gassendi, atribuido a Louis-Édouard Rioult y pintado casi dos siglos después de su muerte. Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/c/c8/PierreGassendi.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, dominio público.</figcaption>
 </figure>
-
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>Pierre Gassendi nació en Champtercier, Provenza, en 1592. Fue sacerdote, filósofo, astrónomo y matemático; renovó el atomismo y defendió que las teorías debían contrastarse con observaciones. En la década de 1630 estudió la propagación del sonido mediante disparos de cañón y mantuvo una controversia epistolar con Descartes. Sus registros acústicos, su observación del tránsito de Mercurio y sus escritos sobre Epicuro muestran la amplitud de su trabajo, situado entre la tradición filosófica y la ciencia experimental del siglo XVII.</p>
+  <p>Pierre Gassendi nació en Champtercier, Provenza, y llegó a ser una de las figuras francesas más versátiles de la filosofía natural del siglo XVII. Sacerdote, astrónomo y matemático, defendió que el estudio de la naturaleza debía apoyarse en observaciones discutibles y revisables, no solo en la autoridad de los comentaristas clásicos. Su recuperación del atomismo epicúreo buscó conciliar una explicación material de los fenómenos con la doctrina cristiana. Observó el cielo con instrumentos telescópicos, trabajó sobre el movimiento y ensayó una estimación temprana de la rapidez del sonido. Ese trabajo no fue aeronáutico: su relación con la aviación es posterior y conceptual, pues el vuelo supersónico depende de comparar la velocidad de una aeronave con la del sonido en el aire.</p>
 </div>
-
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Datos verificados del evento
 
-- **Fecha de nacimiento:** 22 de enero de 1592
-- **Lugar:** Champtercier, Provenza, Francia
-- **Fallecimiento:** 24 de octubre de 1655 (63 años), París, Francia
-- **Profesiones:** Sacerdote católico, filósofo, astrónomo, matemático
-- **Contribuciones científicas:**
-  - Primeros intentos de medición cuantitativa de la velocidad del sonido (aproximadamente 478 m/s)
-  - Conclusión de que la velocidad del sonido no depende de la frecuencia
-  - Observación y publicación del tránsito de Mercurio en 1631
-  - Defensa y renovación del atomismo epicúreo
-- **Influencia intelectual:** Crítico de Descartes, figura central en los círculos científicos franceses del siglo XVII
+- **Nacimiento:** 22 de enero de 1592, Champtercier, Provenza, Reino de Francia.
+- **Nombre:** Pierre Gassend; la forma «Gassendi» y la latina *Petrus Gassendus* se difundieron en sus escritos y en la tradición académica.
+- **Nacionalidad:** francesa.
+- **Identidad profesional:** sacerdote católico, filósofo natural, astrónomo y matemático.
+- **Formación:** estudios de filosofía y teología en Provenza; doctorado en teología por la Universidad de Avignon.
+- **Campos de trabajo:** astronomía observacional, física del movimiento, filosofía de la naturaleza e historia de la filosofía antigua.
+- **Orientación filosófica:** atomismo inspirado en Epicuro y escepticismo moderado, articulados con su fe cristiana.
+- **Entorno institucional:** capítulo catedralicio de Digne, universidad y redes eruditas francesas; también enseñó matemáticas en París.
+- **Escritos conocidos:** *Exercitationes paradoxicae* (1624), *Institutio astronomica* (1647) y estudios sobre Epicuro.
+- **Alcance aeronáutico:** ninguno directo; su interés para la historia del vuelo se limita a la evolución de las ideas sobre la velocidad del sonido.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
-La vida de Pierre Gassendi transcurrió durante una reorganización del saber europeo: crecían la observación instrumental y la discusión sobre qué podía considerarse evidencia. Las universidades aún enseñaban a través de autoridades clásicas, mientras nuevos registros astronómicos y físicos ponían a prueba esas explicaciones.
+
+Gassendi trabajó cuando la filosofía natural europea empezaba a combinar el estudio de textos antiguos con registros hechos mediante instrumentos y experimentos. El cambio no fue una sustitución instantánea de la enseñanza escolástica: coexistían las universidades tradicionales, las instituciones eclesiásticas, los mecenas y las redes de correspondencia. En ese paisaje, discutir cómo se conocía un fenómeno era tan importante como proponer una explicación. La observación podía corregir una predicción, pero también dependía de la calidad del aparato, de la posición del observador y de cómo se describían los resultados.
 
 ### Entorno social
 
-Francia estuvo marcada por conflictos confesionales y por la consolidación de la monarquía. Como sacerdote, Gassendi buscó una posición compatible con la fe y con la filosofía natural; esa combinación le permitió participar en debates que solían enfrentar a teólogos y defensores de nuevas teorías. Su carrera pasó de la docencia provincial a instituciones de París, donde entró en contacto con mecenas y estudiosos de varios países.
+La carrera de Gassendi se desarrolló entre el clero, la enseñanza y la investigación. Su condición de sacerdote no lo apartó de la filosofía natural; le dio un lugar institucional y, al mismo tiempo, hizo necesario explicar cómo una filosofía materialista podía convivir con la doctrina católica. Los cargos eclesiásticos, la docencia y el apoyo de patronos sostenían la actividad intelectual en una época sin laboratorios públicos ni empleos científicos autónomos. Las relaciones con estudiosos de Provenza y París ampliaron el alcance de sus observaciones y escritos. La correspondencia servía para intercambiar argumentos, comunicar fenómenos observados en distintos lugares y someter interpretaciones a la crítica de lectores con intereses diferentes.
 
 ### Entorno tecnológico
 
-Telescopios, microscopios y relojes ampliaban lo que podía observarse, aunque su precisión seguía siendo limitada. El trabajo científico dependía de comparar registros, repetir observaciones y reconocer los márgenes de error, prácticas que Gassendi aplicó a distintos fenómenos. No existían aún laboratorios estandarizados ni cronómetros portátiles de precisión; los investigadores adaptaban instrumentos cotidianos a preguntas nuevas.
+Los telescopios de comienzos del siglo XVII abrían nuevas posibilidades para estudiar el cielo, pero ofrecían campos de visión estrechos y una calidad óptica desigual. La proyección de la imagen solar sobre una superficie permitía registrar un tránsito sin mirar directamente al Sol; los dibujos y las notas escritas ayudaban a comparar la observación con cálculos astronómicos. Para la física terrestre también se adaptaban objetos existentes —cañones, distancias medidas en el terreno, relojes corrientes— a preguntas que aún no tenían aparatos especializados. La ausencia de cronómetros de precisión y de protocolos experimentales uniformes imponía límites: el tiempo de reacción del observador y las condiciones atmosféricas podían desplazar una estimación. Reconocer esas limitaciones formaba parte de la práctica, no anulaba su valor.
 
 ### Entorno cultural
 
-La llamada República de las Letras conectaba a estudiosos mediante cartas, libros y controversias. Gassendi intercambió ideas con Galileo, Kepler, Hobbes y Descartes; su defensa del atomismo antiguo ofrecía una alternativa a la explicación cartesiana de la materia. En lugar de rechazar toda la tradición, intentó recuperar a Epicuro y Lucrecio con argumentos compatibles con la teología cristiana.
+La autoridad de Aristóteles seguía ordenando gran parte de la enseñanza universitaria, mientras el atomismo de Epicuro se asociaba con frecuencia a materialismo y ateísmo. Gassendi no adoptó esa doctrina sin cambios: reinterpretó sus elementos físicos y éticos para hacerlos compatibles con la existencia de Dios y la inmortalidad del alma. Su escepticismo tampoco significaba renunciar a conocer la naturaleza; proponía moderar las pretensiones de certeza y evaluar las hipótesis frente a la experiencia. El intercambio con contemporáneos como Marin Mersenne y René Descartes hizo visibles esas diferencias. La discusión pasó por cartas, objeciones y respuestas, dentro de una cultura letrada que difundía libros y debates entre ciudades europeas.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Desarrollo Cronológico
-- **22 de enero de 1592:** nace en Champtercier, Provenza, hijo de Antoine Gassend y Françoise Fabry.
-- **1609–1617:** estudia en Digne y Aix-en-Provence, recibe formación teológica, se ordena sacerdote y obtiene el doctorado.
-- **1617–1622:** enseña en Aix; comienza a publicar críticas al aristotelismo que dominaba la enseñanza universitaria.
-- **1624:** aparecen sus *Exercitationes paradoxicae adversus Aristoteleos*, obra que cuestiona la autoridad de la escolástica.
-- **1631:** observa el tránsito de Mercurio y publica su registro, apoyando la astronomía basada en observaciones verificables. La fecha del fenómeno había sido calculada por Kepler, pero la observación de Gassendi permitió contrastar la predicción.
-- **1634–1636:** realiza en Digne pruebas acústicas y después discute sus conclusiones con Descartes por correspondencia.
-- **1645–1646:** obtiene una cátedra de matemáticas en el Collège Royal de París, institución que hoy se conoce como Collège de France.
-- **1647:** publica *Institutio astronomica*, una introducción a la astronomía de su tiempo.
-- **1649:** da a conocer *De vita, moribus, et doctrina Epicuri*, defensa histórica y filosófica de Epicuro.
-- **24 de octubre de 1655:** muere en París; fue enterrado en la iglesia de Saint-Nicolas-des-Champs.
 
-### El ensayo de Digne
+Su trayectoria transcurrió entre la formación provenzal, la filosofía, la observación astronómica y la investigación física.
 
-Para comparar la propagación del sonido, Gassendi observaba el destello de un cañón y tomaba nota del intervalo hasta oír la detonación desde una posición separada. El montaje era sencillo y dependía de la vista, el oído y una medida temporal imprecisa; aun así, convertía una impresión cotidiana en una pregunta susceptible de cálculo.
-
-La diferencia entre el relámpago luminoso y el estampido permitía estimar un tiempo de recorrido. La distancia entre observadores debía conocerse, y las condiciones del aire podían afectar el resultado. Gassendi no contaba con un reloj moderno; recurrió a los recursos disponibles y expuso las limitaciones de la experiencia.
-
-En cartas posteriores examinó si los tonos agudos y graves viajaban de manera distinta. Su discusión con Descartes muestra cómo una observación podía entrar en conflicto con una explicación filosófica y obligar a precisar qué afirmaba realmente el experimento.
-
-La carrera de Gassendi combinó responsabilidades eclesiásticas con investigación y docencia. Su traslado a París no eliminó el contacto con la Provenza: mantuvo correspondencia con estudiosos de distintas ciudades y revisó sus argumentos a partir de lecturas y observaciones. La trayectoria muestra que los experimentos del periodo dependían tanto de instrumentos modestos como de redes que permitían discutirlos.
+- **1609–1617:** Gassendi estudió filosofía y teología en Aix-en-Provence y Avignon. Obtuvo el doctorado teológico y fue ordenado sacerdote; en Aix eligió la cátedra de filosofía en vez de la de teología. Sus labores docentes y eclesiásticas le dieron una base para investigar y sostener correspondencia con estudiosos.
+- **1624:** publicó *Exercitationes paradoxicae adversus Aristoteleos*, obra nacida de sus objeciones a la enseñanza escolástica. No intentó borrar todo el conocimiento antiguo: discutió la pretensión de tratar como indiscutibles explicaciones que no se contrastaban con los fenómenos. El libro lo situó en el debate sobre los límites de la autoridad filosófica.
+- **7 de noviembre de 1631 y 1632:** observó el tránsito de Mercurio que Johannes Kepler había calculado. Gassendi proyectó la imagen del Sol para seguir el paso del planeta y comunicó sus observaciones; la publicación de 1632 permitió comparar el registro con la predicción y con las anotaciones de otros observadores.
+- **1635:** ensayó una estimación de la rapidez del sonido con disparos de artillería. Comparó el destello visible con el momento en que se oía el estampido a distancia y calculó aproximadamente 478 metros por segundo. La cifra quedó sobreestimada por las limitaciones del cronometraje humano; también sostuvo que el tono no cambiaba la rapidez de propagación.
+- **1645–1648:** aceptó la cátedra de matemáticas del Collège Royal de París, donde enseñó astronomía. La mala salud lo llevó a dejar la docencia y volver a Provenza; el episodio muestra que la investigación dependía tanto de nombramientos y patronazgo como de la capacidad física para sostener una carrera académica.
+- **1647–1649:** publicó trabajos de astronomía y filosofía epicúrea, entre ellos *Institutio astronomica* y comentarios a Diógenes Laercio. En esas obras dio forma pública a décadas de estudio, combinando exposición de autores antiguos, crítica filosófica y discusión de conocimientos naturales.
+- **24 de octubre de 1655:** murió en París tras una enfermedad pulmonar. Su proyecto filosófico quedó incompleto en algunos aspectos, pero sus manuscritos y libros siguieron circulando; la edición póstuma de sus escritos amplió el acceso a su sistema durante la segunda mitad del siglo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Consecuencias e Impacto
-El trabajo de Gassendi aportó un ejemplo temprano de física experimental: una magnitud natural podía estimarse mediante distancia, observación y registro, aun cuando el resultado necesitara correcciones posteriores. En el siglo XVIII, la Academia de Ciencias francesa retomó mediciones de este tipo con mejores instrumentos.
 
-Su defensa de la observación influyó en pensadores y naturalistas posteriores, entre ellos Robert Boyle y otros partidarios de la filosofía mecánica. La importancia no consistió en ofrecer una cifra definitiva, sino en mostrar que una cuestión sobre el sonido podía someterse a prueba y discusión pública.
-
-La acústica terminó siendo relevante para la aeronáutica cuando las velocidades de los aviones se compararon con la propagación local del sonido. Esa relación se expresa hoy mediante el número Mach y exige considerar temperatura y presión, no una cifra universal. En 1947, el Bell X-1 de Chuck Yeager superó por primera vez Mach 1 en vuelo nivelado. La conexión es conceptual y posterior: Gassendi no investigó aeronaves ni anticipó su diseño.
+La contribución de Gassendi estuvo menos en fijar una constante precisa que en tratar una percepción cotidiana como una magnitud susceptible de estimación. La cifra obtenida resultó alta, pero su planteamiento ayudó a separar la rapidez del sonido de la impresión inmediata que produce y a formular preguntas comprobables sobre la propagación y el tono. Investigadores posteriores mejoraron las mediciones al reducir los errores de cronometraje y estandarizar los instrumentos. Como referencia, Britannica cifra en 331,29 m/s la velocidad del sonido en aire a 0 °C, valor revisado en 1986; cambia con la temperatura. Así se consolidó una magnitud que, siglos después, adquiriría importancia práctica en la aeronáutica: la velocidad local del sonido sirve de referencia para describir el régimen de vuelo. En 1947, el <a href="https://www.efemeridesdeaviacion.com/evento/1947/10/14/primer-vuelo-supersonico-bell-x1-glamorous-glennis.html" style="color: #315fea; text-decoration: none;">Bell X-1 de Chuck Yeager</a> superó Mach 1 en vuelo nivelado. El vínculo con Gassendi es contextual, no causal: un informe histórico-técnico de SUPAERO incluye su estimación entre los antecedentes sobre la velocidad del sonido y trata después el vuelo del X-1; esto no implica que el experimento de Gassendi influyera en el programa del X-1.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Legado
-Gassendi dejó una obra que enlaza filosofía antigua y ciencia moderna. Al defender el atomismo epicúreo dentro de un marco cristiano, contribuyó a que la discusión sobre la materia dejara de depender exclusivamente de la autoridad aristotélica.
 
-La insistencia en contrastar argumentos con fenómenos medibles se integró en el empirismo europeo y en la práctica científica posterior. En 1738, la Academia de Ciencias de Francia publicó nuevas mediciones acústicas que se acercaron mucho más al valor aceptado posteriormente, continuidad metodológica distinta de la cifra obtenida en Digne.
+Gassendi dejó un modo de hacer filosofía natural que combinaba lectura rigurosa, observación y cautela ante las explicaciones absolutas. Su interpretación cristiana del atomismo volvió discutible una tradición que se había asociado con irreligión y contribuyó a mantenerla dentro de los debates europeos. El *Syntagma philosophicum*, publicado póstumamente en 1658, reunió una parte sustancial de su sistema y preservó su diálogo con Epicuro, la escolástica y la filosofía moderna.
 
-La memoria de sus trabajos también se conserva en instituciones y topónimos: su nombre figura entre los científicos homenajeados en París y designa un cráter lunar situado en el borde del Mare Humorum.
-
-La controversia con Descartes tampoco se redujo a un desacuerdo personal. En ella se enfrentaban dos modos de justificar el conocimiento: partir de principios racionales generales o someter explicaciones a la experiencia sensible. Gassendi no rechazaba las matemáticas; insistía en que las hipótesis sobre la naturaleza debían responder ante lo que los observadores podían registrar.
+Su influencia no fue una línea única ni exclusiva: las ideas atomistas circularon por redes de lectores y fueron retomadas, con diferencias, por pensadores posteriores como Robert Boyle. El nombre de Gassendi permanece ligado a la historia de la filosofía y de la astronomía, pero su experimento acústico también recuerda que las preguntas que más tarde importaron a la aviación se formularon primero en otros campos y con instrumentos muy distintos.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Referencias Verificadas
-
 <div class="references">
   <ul>
-    <li><a href="https://es.wikipedia.org/wiki/Pierre_Gassendi" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Pierre Gassendi</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Pierre_Gassendi" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Pierre Gassendi</a></li>
-    <li><a href="https://www.britannica.com/biography/Pierre-Gassendi" style="color: #315fea; text-decoration: none;">Encyclopaedia Britannica – Pierre Gassendi</a></li>
-    <li><a href="https://plato.stanford.edu/entries/gassendi/" style="color: #315fea; text-decoration: none;">Stanford Encyclopedia of Philosophy – Pierre Gassendi</a></li>
-    <li><a href="https://galileo.library.rice.edu/Catalog/NewFiles/gassendi.html" style="color: #315fea; text-decoration: none;">The Galileo Project – Pierre Gassendi</a></li>
-    <li><a href="https://www.lindahall.org/about/news/scientist-of-the-day/pierre-gassendi/" style="color: #315fea; text-decoration: none;">Linda Hall Library – Pierre Gassendi</a></li>
-    <li><a href="https://www.britannica.com/science/acoustics/Measuring-the-speed-of-sound" style="color: #315fea; text-decoration: none;">Encyclopaedia Britannica – Acoustics: Measuring the Speed of Sound</a></li>
-    <li><a href="https://www.ipm.org/show/amomentofscience/2019-09-16/measuring-the-speed-of-sound" style="color: #315fea; text-decoration: none;">A Moment of Science (Indiana Public Media) – Measuring the Speed of Sound</a></li>
+    <li><a href="https://es.wikipedia.org/wiki/Pierre_Gassendi" style="color: #315fea; text-decoration: none;">Wikipedia (ES) — «Pierre Gassendi».</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Pierre_Gassendi" style="color: #315fea; text-decoration: none;">Wikipedia (EN) — «Pierre Gassendi».</a></li>
+    <li><a href="https://www.britannica.com/biography/Pierre-Gassendi" style="color: #315fea; text-decoration: none;">Encyclopaedia Britannica — «Pierre Gassendi».</a></li>
+    <li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Gassendi/" style="color: #315fea; text-decoration: none;">MacTutor History of Mathematics, University of St Andrews — «Pierre Gassendi».</a></li>
+    <li><a href="https://plato.stanford.edu/entries/gassendi/" style="color: #315fea; text-decoration: none;">Stanford Encyclopedia of Philosophy — «Pierre Gassendi».</a></li>
+    <li><a href="https://galileo.library.rice.edu/Catalog/NewFiles/gassendi.html" style="color: #315fea; text-decoration: none;">The Galileo Project, Rice University — ficha biográfica y científica de Gassendi.</a></li>
+    <li><a href="https://www.lindahall.org/about/news/scientist-of-the-day/pierre-gassendi/" style="color: #315fea; text-decoration: none;">Linda Hall Library — «Pierre Gassendi».</a></li>
+    <li><a href="https://www.britannica.com/science/acoustics/Measuring-the-speed-of-sound" style="color: #315fea; text-decoration: none;">Encyclopaedia Britannica — «Acoustics: Measuring the Speed of Sound».</a></li>
+    <li><a href="https://www.ipm.org/show/amomentofscience/2019-09-16/measuring-the-speed-of-sound" style="color: #315fea; text-decoration: none;">Indiana Public Media, A Moment of Science — «Measuring the Speed of Sound».</a></li>
+    <li><a href="https://www.daedalum.org/docs/Sound_Barrier_Survey.pdf" style="color: #315fea; text-decoration: none;">Robin Moret, SUPAERO — *Through the Sound Barrier: A Historical and Technical Survey* (PIR Report, 2000).</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:PierreGassendi.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons — «PierreGassendi.jpg» (Louis-Édouard Rioult; pintura en dominio público).</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
-<div class="note-box">
-  <p><strong>Notas aclaratorias:</strong></p>
-  <p><strong>1. Relevancia para la aviación:</strong> Aunque Pierre Gassendi no estuvo vinculado directamente con la aviación, sus experimentos pioneros sobre la velocidad del sonido sentaron las bases para un concepto fundamental en la aerodinámica. La relación entre la velocidad de una aeronave y la velocidad del sonido (número Mach) es esencial para el diseño de aviones subsónicos, transónicos y supersónicos. El valor moderno de la velocidad del sonido, medido en 1986, es de <strong>331,20 m/s a 0 °C</strong> (1.087,3 ft/s).</p>
-  <p><strong>2. Discrepancia en el valor medido:</strong> Gassendi obtuvo una velocidad de aproximadamente 478 m/s, superior al valor real (331 m/s). Esta discrepancia se debe a la imprecisión de los métodos de medición de la época, especialmente en la medición del tiempo. Sin embargo, el mérito de Gassendi fue demostrar que la velocidad del sonido era finita y podía ser medida cuantitativamente.</p>
-  <p><strong>3. Gassendi y Descartes:</strong> La correspondencia entre Gassendi y Descartes sobre la naturaleza del sonido y la velocidad de propagación es un hito en la historia de la ciencia. Mientras que Gassendi defendía un enfoque empírico, Descartes era más racionalista. Esta controversia refleja la tensión entre dos corrientes fundamentales de la filosofía moderna.</p>
-  <p><strong>4. La velocidad del sonido y el número Mach:</strong> El número Mach (M) se define como la relación entre la velocidad de un objeto y la velocidad del sonido en el medio circundante. Un avión que vuela a Mach 1 está viajando a la velocidad del sonido. El primer avión en superar Mach 1 en vuelo nivelado fue el Bell X-1 pilotado por Chuck Yeager el 14 de octubre de 1947.</p>
-</div>
-
-<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
-
 ## Metadatos de Control
-
-- **Timestamp de verificación:** 2026-09-29 14:33:00 CST
-- **Fuentes primarias/institucionales consultadas:** Wikipedia (ES/EN), Encyclopaedia Britannica, Stanford Encyclopedia of Philosophy, The Galileo Project, Linda Hall Library
-- **Discrepancias resueltas:** Confirmación de la fecha de nacimiento (22 de enero de 1592) en fuentes primarias. Ampliación del contexto histórico y los detalles experimentales sobre la medición de la velocidad del sonido.
-- **Nivel de confianza:** Alto
-- **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
+- **Timestamp de verificación:** 2026-12-21 14:35:14 CST
+- **Fuentes primarias/institucionales consultadas:** Wikimedia Commons; Stanford Encyclopedia of Philosophy; The Galileo Project (Rice); MacTutor (St Andrews); Linda Hall Library.
+- **Fuentes secundarias de contraste:** Encyclopaedia Britannica; Wikipedia (ES/EN); Indiana Public Media; informe PIR de SUPAERO.
+- **Nivel de confianza:** Alto para fechas y trayectoria, contrastadas en fuentes biográficas institucionales; medio para cifras y detalles del ensayo acústico del siglo XVII.
+- **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».
