@@ -7,11 +7,11 @@ author: Enrique Pomares
 pais: Chile
 operator: Fuerza Aérea de Chile (FACh)
 excerpt: "El anfibio Catalina n.º 405 Manutara enlazó por primera vez por aire Chile continental con Rapa Nui, tras partir de La Serena la noche del 19 de enero de 1951."
-image: manutara-despegue-la-serena-1951-mnae-p103.jpg
+image: 1951-01-20-vuelo-manutara-isla-de-pascua.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/manutara-despegue-la-serena-1951-mnae-p103.jpg" alt="El Catalina Manutara despega de La Serena ante una multitud, rumbo a Rapa Nui, en enero de 1951">
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1951-01-20-vuelo-manutara-isla-de-pascua.webp" alt="El Catalina Manutara despega de La Serena ante una multitud, rumbo a Rapa Nui, en enero de 1951">
   <figcaption class="post-caption">Despegue del Manutara desde La Serena con destino a Rapa Nui. Imagen reproducida de la monografía <em>El avión Consolidated PBY Catalina en Chile</em>, p. 103, Museo Nacional Aeronáutico y del Espacio–DGAC (2025). La página no indica crédito fotográfico individual para esta imagen. <a href="https://museoaeronautico.dgac.gob.cl/wp-content/uploads/2025/10/Monografia-2025-web-8.pdf#page=103" style="color: #315fea; text-decoration: none;">Consultar monografía</a>.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -98,7 +98,7 @@ Las conmemoraciones de la Fuerza Aérea mantienen el hecho en la memoria institu
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-21 11:33:25 CST
+- **Timestamp de verificación:** 2026-12-21 12:00:26 CST
 - **Fuentes primarias/institucionales consultadas:** Fuerza Aérea de Chile; Museo Nacional Aeronáutico y del Espacio-DGAC; Servicio Nacional del Patrimonio Cultural.
 - **Fuentes secundarias de contraste:** Instituto de Investigaciones Histórico Aeronáuticas de Chile; Asociación de Pilotos Comerciales en Retiro de Chile; LAAHS.
 - **Discrepancias resueltas:** Distancia publicada; véase nota aclaratoria.
