@@ -12,7 +12,7 @@ image: 1957-01-18-operacion-power-flite.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1957-01-18-operacion-power-flite.webp" alt="Tres bombarderos Boeing B-52B Stratofortress alineados en la plataforma de una base aérea, con personal militar y vehículos alrededor y montañas al fondo">
-  <figcaption class="post-caption">Tres Boeing B-52B de la 93.ª Ala de Bombardeo, en una plataforma. Imagen de archivo; fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/3/33/B-52-castleafb-1957.jpg" style="color: #315fea; text-decoration: none;">USAF Historical Research Agency</a>.</figcaption>
+  <figcaption class="post-caption">Tres B-52B de la 93.ª Ala de Bombardeo tras su vuelo récord alrededor del mundo, preparándose para partir hacia Castle AFB, según <a href="https://commons.wikimedia.org/wiki/File:B-52-castleafb-1957.jpg" style="color: #315fea; text-decoration: none;">Commons</a>. Fuente: <a href="https://upload.wikimedia.org/wikipedia/commons/3/33/B-52-castleafb-1957.jpg" style="color: #315fea; text-decoration: none;">USAF Historical Research Agency</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -108,7 +108,7 @@ Aunque ninguno de los ejemplares de la serie B-52B que protagonizaron la misión
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-21 06:45:29 CST
+- **Timestamp de verificación:** 2026-12-21 07:19:03 CST
 - **Fuentes primarias/institucionales consultadas:** LeMay Center (Maxwell AFB), Air Force Global Strike Command y Air Force History Support Office.
 - **Fuentes secundarias de contraste:** This Day in Aviation (`16–18 January 1957`) y Air Force Historical Foundation (`January 18, 1957`).
 - **Discrepancias resueltas:** La Air Force Historical Foundation cuenta tres reabastecimientos, This Day in Aviation cuatro y el LeMay Center cinco; se omiten matrículas no corroboradas.
