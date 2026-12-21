@@ -48,7 +48,7 @@ El logro fue ampliamente difundido en prensa y reforzó la imagen de la aviació
 - **1947:** Lucky Lady II establece récord de altitud para su clase.  
 - **1949, 26 feb:** Despegue desde Carswell AFB.  
 - **1949, 2 mar:** Aterrizaje tras circunnavegación sin escalas.  
-- **1950s:** El reabastecimiento aéreo se integra en operaciones estratégicas con B-52.  
+- **1950s:** El reabastecimiento aéreo se integra en operaciones estratégicas con B-52; en 1957, tres B-52B completaron una circunnavegación sin escalas durante la <a href="https://www.efemeridesdeaviacion.com/evento/1957/01/18/operacion-power-flite.html" style="color: #315fea; text-decoration: none;">Operación Power Flite</a>.  
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Consecuencias e Impacto
@@ -82,7 +82,7 @@ Lucky Lady II es recordada como pionera en vuelos de largo alcance, y su misión
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:00:50 CST
+- **Timestamp de verificación:** 2026-12-21 07:34:33 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia EN/ES, FAI.org, Aviación Digital, Microsiervos, HistoryNet  
 - **Discrepancias resueltas:** Debate sobre definición de “sin escalas” y comparación con vuelos previos.  
 - **Nivel de confianza:** Alto  
