@@ -85,7 +85,7 @@ Yale Alumni Magazine lo llamó el hombre que «encogió el mundo»: la clase tur
 
 El impacto de Trippe en la aviación comercial es incalculable. Pan Am, bajo su liderazgo, estableció los estándares de la industria: desde los menús a bordo hasta la uniformidad de los pilotos, pasando por la navegación y la seguridad. Pan Am fue la primera aerolínea en introducir el sistema de reservas electrónicas y fue pionera en la formación de tripulaciones.
 
-La influencia de Trippe se extendió más allá de su aerolínea. Su insistencia en que Boeing construyera el 747 llevó a la compañía a arriesgar su futuro en un avión que, en ese momento, parecía demasiado grande. El éxito del 747 cambió la industria para siempre, haciendo posible el transporte aéreo masivo.
+La influencia de Trippe se extendió más allá de su aerolínea. Su insistencia en que Boeing construyera el 747 llevó a la compañía a arriesgar su futuro en un avión que, en ese momento, parecía demasiado grande. El éxito del <a href="https://www.efemeridesdeaviacion.com/evento/1970/01/22/primer-vuelo-comercial-b747.html" style="color: #315fea; text-decoration: none;">747</a> cambió la industria para siempre, haciendo posible el transporte aéreo masivo.
 
 En el ámbito geopolítico, Pan Am fue una herramienta de la política exterior estadounidense. Trippe mantuvo estrechas relaciones con gobiernos de todo el mundo, y Pan Am fue considerada la «aerolínea de bandera» no oficial de Estados Unidos.
 
