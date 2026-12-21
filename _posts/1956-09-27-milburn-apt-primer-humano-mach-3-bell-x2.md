@@ -38,7 +38,7 @@ image: 1956-09-27-milburn-apt-primer-humano-mach-3-bell-x2.webp
 
 ## Contexto Histórico
 
-El Bell X-2 nació en 1945 como un proyecto conjunto de Bell Aircraft Corporation, las Fuerzas Aéreas del Ejército estadounidense y el National Advisory Committee for Aeronautics (NACA) para investigar la barrera térmica y las leyes de estabilidad entre Mach 2 y Mach 3. Si el Bell X-1 había superado Mach 1 en 1947 y el Douglas D-558-II Skyrocket había rebasado Mach 2 en 1953, el X-2 debía adentrarse en un régimen donde el calentamiento aerodinámico superaba los 200 °C y la inercia de un fuselaje largo y pesado prevalecía sobre unas superficies aerodinámicas cada vez menos eficaces.
+El Bell X-2 nació en 1945 como un proyecto conjunto de Bell Aircraft Corporation, las Fuerzas Aéreas del Ejército estadounidense y el National Advisory Committee for Aeronautics (NACA) para investigar la barrera térmica y las leyes de estabilidad entre Mach 2 y Mach 3. El X-1 había abierto su campaña de ensayos con el <a href="https://www.efemeridesdeaviacion.com/evento/1946/01/19/primer-vuelo-planeo-bell-x1.html" style="color: #315fea; text-decoration: none;">primer vuelo en planeo del Bell XS-1</a> en 1946 y superó Mach 1 en 1947; el Douglas D-558-II Skyrocket rebasó Mach 2 en 1953. El X-2 debía adentrarse en un régimen donde el calentamiento aerodinámico superaba los 200 °C y la inercia de un fuselaje largo y pesado prevalecía sobre unas superficies aerodinámicas cada vez menos eficaces.
 
 ### Entorno social
 
@@ -105,7 +105,7 @@ En la ingeniería aeronáutica, los manuales de mecánica del vuelo explican el 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-28 08:07:37 CST  
+- **Timestamp de verificación:** 2026-12-21 10:12:54 CST  
 - **Fuentes primarias/institucionales consultadas:** NASA (`Bell X-2 Starbuster`, Fact Sheet `FS-2003-06-0079 DFRC`, Monograph 18) y Edwards Air Force Base (`Starbuster: 55 years ago Capt. Mel Apt conquered Mach 3`).
 - **Fuentes secundarias de contraste:** This Day in Aviation (`27 September 1956`).
 - **Discrepancias resueltas:** Uniformidad en Mach 3,196 (2.094 mph); se consigna el valor instrumentado de 65.589 pies (19.992 m) junto con el redondeo institucional de 65.500 pies explicado en la nota aclaratoria.
