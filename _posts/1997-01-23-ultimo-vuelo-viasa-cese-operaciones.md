@@ -6,120 +6,115 @@ categories: [evento]
 author: Enrique Pomares
 pais: Venezuela
 operator: Viasa (Venezolana Internacional de Aviación Sociedad Anónima)
-excerpt: "El 23 de enero de 1997, Viasa, la aerolínea bandera de Venezuela, realizó su último vuelo y cesó operaciones tras 37 años de historia, víctima de una aguda crisis financiera y del fracaso de su privatización en manos de Iberia."
+excerpt: "El 23 de enero de 1997, Viasa suspendió definitivamente sus operaciones tras 36 años y dos meses de trayectoria. El cierre puso fin a la histórica aerolínea de bandera venezolana, arrastrada por pérdidas persistentes y el colapso de su privatización bajo gestión de Iberia."
 image: 1997-01-23-ultimo-vuelo-viasa-cese-operaciones.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1997-01-23-ultimo-vuelo-viasa-cese-operaciones.webp" alt="DC-10 de Viasa en Zurich, 1996">
-  <figcaption class="post-caption">Uno de los McDonnell Douglas DC-10-30 de Viasa, como el que operó el último vuelo de la aerolínea. Esta fotografía fue tomada en el aeropuerto de Zúrich (Suiza) en febrero de 1996. Fuente: archivo histórico de aviación.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1997-01-23-ultimo-vuelo-viasa-cese-operaciones.webp" alt="McDonnell Douglas DC-10-30 matrícula YV-137C de Viasa en el aeropuerto de Zúrich, 2 de octubre de 1995">
+  <figcaption class="post-caption">McDonnell Douglas DC-10-30 YV-137C de Viasa en el aeropuerto de Zúrich, el 2 de octubre de 1995. Foto: <a href="https://commons.wikimedia.org/wiki/File:VIASA_DC-10-30;_YV-137C@ZRH;02.10.1995_(8352861435).jpg" style="color: #315fea; text-decoration: none;">Aero Icarus, CC BY-SA 2.0, Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 23 de enero de 1997, la aerolínea bandera de Venezuela, Viasa (Venezolana Internacional de Aviación Sociedad Anónima), realizó su último vuelo y cesó todas sus operaciones. El vuelo VA3735, un chárter operado por un McDonnell Douglas DC-10, cubrió la ruta Billund (Dinamarca) – Porlamar (Venezuela), marcando el fin de 37 años de historia de una aerolínea que conectó a Venezuela con cuatro continentes. El cierre fue el desenlace de una profunda crisis financiera, con pérdidas acumuladas que superaban los 188 millones de dólares, y del fracaso del proceso de privatización iniciado en 1991, cuando el consorcio liderado por Iberia adquirió el 60% de la compañía.</p>
+<p>El 23 de enero de 1997, a las 16:00 hora local (20:00 GMT), Venezolana Internacional de Aviación Sociedad Anónima (Viasa) detuvo de forma repentina sus operaciones regulares e internacionales. Con esa decisión culminaron 36 años y dos meses de existencia institucional desde noviembre de 1960, cuando la empresa nació para proyectar al exterior la conectividad aérea de Venezuela. La parálisis sobrevino tras la ruptura entre el socio operador español Iberia y el Estado venezolano por el financiamiento del déficit acumulado, agravada por el rechazo sindical a un ajuste laboral y la retención policial de dos directivos en Caracas. Fuentes aeronáuticas posteriores identifican el chárter VA3735, entre Billund y Porlamar en un McDonnell Douglas DC-10-30, como su vuelo final.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
-- **Fecha del último vuelo y cese de operaciones:** 23 de enero de 1997
-- **Último vuelo:** VA3735, operación chárter
-- **Ruta:** Billund (BLL), Dinamarca – Porlamar (PMV), Venezuela
-- **Aeronave:** McDonnell Douglas DC-10 (modelo DC-10-30)
-- **Fundación:** 21 de noviembre de 1960
-- **Años de operación:** 37
-- **Sede central:** Caracas, Venezuela (Torre Viasa)
-- **Accionistas al cese:** Iberia (45%), Banco Provincial (15%), Estado venezolano a través del Fondo de Inversiones de Venezuela - FIV (40%)
-- **Deuda aproximada:** 151 millones de dólares con Iberia; pérdidas acumuladas estimadas entre 144 y 188 millones de dólares
-- **Plantilla afectada:** Aproximadamente 2.400 trabajadores (822 de ellos personal de tierra) [NO CONFIRMADO: la cifra varía entre 2.250 y 2.400 según las fuentes]
-- **Pasajeros afectados:** Alrededor de 1.500 pasajeros quedaron varados en el aeropuerto de Maiquetía el día del cese
+
+- **Fecha y hora del cese:** 23 de enero de 1997, 16:00 hora local (20:00 GMT).
+- **Último vuelo atribuido:** VA3735 (chárter), Billund (BLL), Dinamarca – Porlamar (PMV), Venezuela [NO CONFIRMADO en despachos contemporáneos; citado en fuentes retrospectivas].
+- **Aeronave atribuida:** McDonnell Douglas DC-10-30 (matrícula sin confirmar).
+- **Fundación e inicio comercial:** 21 de noviembre de 1960; primer vuelo comercial el 2 de abril de 1961.
+- **Trayectoria:** 36 años y dos meses desde su fundación (35 años y nueve meses desde su primer vuelo).
+- **Sede central:** Torre Viasa, Caracas, Venezuela.
+- **Flota al cierre:** 10 reactores (cinco DC-10 y cinco Boeing 727).
+- **Capital reportado en 1997:** Iberia (45 %), Fondo de Inversiones de Venezuela (FIV) (40 %) y Banco Provincial (15 %).
+- **Pérdidas y deuda declaradas:** 30 millones de dólares en 1996; entre 144 y 188 millones acumulados; crédito reclamado por Iberia entre 150 y 160 millones.
+- **Impacto inmediato:** nueve vuelos cancelados en Maiquetía, unos 1.500 viajeros varados y entre 2.250 y 2.666 trabajadores afectados [NO CONFIRMADO].
+- **Liquidación:** aprobada en asamblea extraordinaria el 20 de febrero de 1997.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
 
-Viasa fue la aerolínea bandera de Venezuela durante 37 años, símbolo de modernidad y conexión internacional en una época dorada de la aviación venezolana.
+La crisis que precipitó el cierre de Viasa se gestó a lo largo de tres décadas y media de cambios en el modelo aerocomercial venezolano. Su <a href="https://www.efemeridesdeaviacion.com/fundacion/1960/11/21/fundacion-viasa.html" style="color: #315fea; text-decoration: none;">fundación el 21 de noviembre de 1960</a> respondió a la necesidad de agrupar bajo una sociedad mixta los servicios exteriores de la estatal <a href="https://www.efemeridesdeaviacion.com/fundacion/1929/07/03/fundacion-linea-aeropostal-venezolana.html" style="color: #315fea; text-decoration: none;">Línea Aeropostal Venezolana (LAV)</a> y la privada <a href="https://www.efemeridesdeaviacion.com/fundacion/1943/05/13/fundacion-avensa.html" style="color: #315fea; text-decoration: none;">Aerovías Venezolanas Sociedad Anónima (Avensa)</a>, operando desde el <a href="https://www.efemeridesdeaviacion.com/fundacion/1945/01/01/inauguracion-aeropuerto-internacional-maiquetia.html" style="color: #315fea; text-decoration: none;">aeropuerto de Maiquetía</a>. Desde sus orígenes, la proyección atlántica dependió de alianzas europeas: primero con <a href="https://www.efemeridesdeaviacion.com/fundacion/1919/10/07/fundacion-klm-aerolinea-mas-antigua-en-operacion.html" style="color: #315fea; text-decoration: none;">Koninklijke Luchtvaart Maatschappij (KLM)</a> y más tarde con <a href="https://www.efemeridesdeaviacion.com/fundacion/1927/06/28/fundacion-iberia-aerolinea-mas-antigua-espana.html" style="color: #315fea; text-decoration: none;">Iberia, Compañía Aérea de Transportes</a>, que terminaría asumiendo el control operativo tras la privatización de 1991.
 
 ### Entorno social
-Venezuela vivió en las décadas de 1960 y 1970 un auge económico impulsado por los altos precios del petróleo. Viasa se convirtió en un orgullo nacional, llevando el tricolor venezolano a destinos como Madrid, París, Londres, Frankfurt, Roma, Ámsterdam, Nueva York, Miami y Tokio. Para generaciones de venezolanos e inmigrantes europeos que llegaron al país en esos años, "viasar" se convirtió en sinónimo de volar con estilo y confianza. Sin embargo, el declive económico de la década de 1980 y las políticas de ajuste estructural del FMI afectaron gravemente la viabilidad de la aerolínea.
+
+Durante la expansión petrolera de los años sesenta y setenta, Venezuela consolidó una clase media viajera y vínculos estrechos con comunidades inmigrantes europeas que sostenían un intenso tráfico intercontinental. El deterioro económico iniciado en la década de 1980, la caída superior al 40 % del tráfico aéreo en 1983 y las reformas fiscales impulsadas desde 1989 junto con el Fondo Monetario Internacional (FMI) transformaron ese panorama. La quiebra de Aeropostal en octubre de 1994 anticipó la fragilidad de las aerolíneas estatales en un mercado liberalizado, mientras dentro de Viasa crecía la tensión entre una dirección orientada al recorte de costos y sindicatos reacios a ceder condiciones salariales.
 
 ### Entorno tecnológico
-Viasa operó una de las flotas más modernas de América del Sur. En los años 60 contó con Convair 880 (el avión comercial más rápido de su época), DC-8 y DC-9. En los años 70 incorporó Boeing 747 y DC-10, y en los 80 añadió el Airbus A300. Sin embargo, mantener una flota diversa y de largo radio era extremadamente costoso, especialmente tras las crisis del petróleo de 1973 y 1979.
+
+A lo largo de su trayectoria, la compañía renovó continuamente su parque para sostener rutas transatlánticas, norteamericanas y regionales. Arrancó en 1961 con el Convair 880 y el arrendamiento del <a href="https://www.efemeridesdeaviacion.com/evento/1958/05/30/primer-vuelo-mc-donell-douglas-dc8.html" style="color: #315fea; text-decoration: none;">Douglas DC-8</a>, complementados después por el <a href="https://www.efemeridesdeaviacion.com/evento/1965/02/25/primer-vuelo-douglas-dc-9.html" style="color: #315fea; text-decoration: none;">Douglas DC-9</a> para enlaces de medio alcance. En los años setenta dio el salto al fuselaje ancho mediante un <a href="https://www.efemeridesdeaviacion.com/evento/1969/02/09/boeing-747-primer-vuelo.html" style="color: #315fea; text-decoration: none;">Boeing 747</a> alquilado a KLM en 1972 y la incorporación del <a href="https://www.efemeridesdeaviacion.com/evento/1970/08/29/primer-vuelo-dc10.html" style="color: #315fea; text-decoration: none;">McDonnell Douglas DC-10</a>. En 1987 sumó ejemplares del <a href="https://www.efemeridesdeaviacion.com/evento/1972/10/28/primer-vuelo-airbus-a300.html" style="color: #315fea; text-decoration: none;">Airbus A300</a>, y tras 1991 Iberia transfirió unidades del <a href="https://www.efemeridesdeaviacion.com/evento/1962/11/27/boeing-727-rollout.html" style="color: #315fea; text-decoration: none;">Boeing 727</a>. Esa diversidad técnica elevó los costos de mantenimiento y repuestos, sobre todo después de las crisis energéticas de 1973 y 1979.
 
 ### Entorno cultural
 
-Viasa trascendió lo empresarial para instalarse en la cultura venezolana. Llevar el tricolor por medio mundo la volvió orgullo nacional, al punto que entre los venezolanos y los inmigrantes europeos de las décadas de 1960 y 1970 "viasar" se volvió sinónimo de volar, y su cierre en 1997 dejó una nostalgia que aún perdura.
+Más allá de su papel comercial, Viasa ocupó un espacio singular en la identidad cotidiana del país. La cola naranja con la bandera venezolana en aeropuertos europeos y estadounidenses proyectó una imagen de modernidad, y el verbo coloquial «viasar» llegó a usarse popularmente como sinónimo de viajar en avión con comodidad y prestigio. También las tragedias marcaron ese vínculo colectivo, como el <a href="https://www.efemeridesdeaviacion.com/accidente/1969/03/16/accidente-vuelo-viasa-742.html" style="color: #315fea; text-decoration: none;">siniestro del vuelo 742 en Maracaibo en 1969</a>. Para mediados de los años noventa, sin embargo, el entusiasmo de las primeras décadas había cedido ante el escepticismo frente al desempeño de la gestión privatizada.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
-- **21 de noviembre de 1960:** <a href="https://www.efemeridesdeaviacion.com/fundacion/1960/11/21/fundacion-viasa.html" style="color: #315fea; text-decoration: none;">Fundación de Viasa</a> por el gobierno de Rómulo Betancourt, fusionando las rutas internacionales de LAV y Avensa.
-- **2 de abril de 1961:** Primer vuelo comercial: Caracas – Ámsterdam con escalas en Azores, Lisboa, Madrid y Roma, operado con un DC-8 de KLM.
-- **1961-1975:** Época de expansión y rentabilidad. Viasa se convierte en la aerolínea con más destinos internacionales de América Latina.
-- **1975:** Nacionalización. Comienza el declive financiero, aunque el Estado venezolano inyecta capital para mantenerla a flote.
-- **1975-1976:** Viasa registra su primera pérdida anual, debido al alza del combustible y disputas laborales.
-- **1991, agosto:** Privatización. Iberia adquiere el 45% de las acciones por aproximadamente 11.500 millones de pesetas (unos 145,5 millones de dólares por el 60% del capital total). Iberia había enterrado ya 36.000 millones de pesetas en la compañía desde entonces, sin ver nunca un beneficio.
-- **1996:** Viasa proyectaba una pérdida de 18 millones de dólares, que finalmente se elevó a 30 millones.
-- **Noviembre de 1996:** Iberia propone un plan de viabilidad que incluye congelación salarial, reducción del 15-20% de la plantilla y una inyección de capital por parte del socio estatal venezolano (23,1 millones de dólares). El plan es rechazado por los sindicatos y los pilotos.
-- **22 de enero de 1997:** Dos ejecutivos de Iberia son retenidos brevemente por la policía política venezolana (DISIP) al intentar abordar un vuelo a Madrid, acusados de perjudicar el patrimonio nacional. El presidente de Viasa, José Campins, califica el hecho como "terrorismo".
-- **23 de enero de 1997, 16:00 horas (hora local):** La junta directiva de Viasa, controlada por Iberia, ordena la cancelación de todas las operaciones. Nueve vuelos son suspendidos en el aeropuerto de Maiquetía, dejando varados a unos 1.500 pasajeros.
-- **23 de enero de 1997:** El vuelo chárter VA3735 (Billund-Porlamar) se convierte en el último vuelo operado por Viasa.
-- **8 de febrero de 1997:** Asamblea de accionistas. Iberia se niega a seguir inyectando capital y el Estado venezolano tampoco aporta fondos.
-- **Marzo de 1997:** Se acuerda la liquidación definitiva de la compañía.
-
-### Entorno político y empresarial
-La historia de Viasa estuvo marcada por cambios de propiedad:
-- **1960-1975:** Empresa mixta con participación estatal mayoritaria (51%) y privada (49%).
-- **1975:** Nacionalizada por el gobierno de Carlos Andrés Pérez debido a dificultades financieras.
-- **1991:** Privatizada en el marco de las reformas neoliberales. Un consorcio liderado por Iberia (45%) y el Banco Provincial (15%) adquirió el 60% de las acciones, manteniendo el Estado venezolano el 40% restante.
+- **2 de abril de 1961:** inicia sus vuelos comerciales entre Caracas y Ámsterdam (escalas en Santa María, Lisboa, Madrid y Roma; regreso por Curazao, Bogotá y Lima) en un DC-8 de KLM. Ese año ingresa como 89.º miembro de la Asociación Internacional de Transporte Aéreo (IATA); en 1963 acuerda rutas atlánticas con Iberia y KLM. Tras su nacionalización a mediados de los setenta, registra su primer déficit fiscal en 1975–1976.
+- **9 de agosto de 1991:** el Estado adjudica el 60 % por 145,5 millones de dólares —45 % a Iberia y 15 % al Banco Provincial— tras retirarse KLM, Northwest y Mercantil. El plan inicial reservaba 20 % al Estado y 20 % a los trabajadores, aunque en 1997 el FIV figuraba con el 40 %.
+- **Noviembre de 1996:** ante pérdidas anuales muy superiores a lo previsto, la dirección propone congelar salarios, recortar cerca del 18 % de la plantilla, ahorrar 9 millones de dólares y capitalizar la empresa (23,1 millones del FIV frente a 25,1 millones de Iberia). Sindicatos y Estado rechazan el plan.
+- **22 de enero de 1997:** la Dirección de los Servicios de Inteligencia y Prevención (DISIP) retiene en Maiquetía a dos ejecutivos de Iberia —Javier Abollado y Juan Vergara— antes de volar a Madrid. El Presidente de Viasa, José Campins, lo califica de «terrorismo» y «un atropello»; el ministro José Andueza niega la detención.
+- **23 de enero de 1997:** liberados ambos ejecutivos sin cargos, la junta controlada por Iberia decreta el cese a media tarde, paralizando nueve vuelos. Fuentes aeronáuticas posteriores sitúan ese día el chárter VA3735 (Billund–Porlamar) como última operación.
+- **8 de febrero de 1997:** fracasa la junta de rescate. El FIV y Hacienda descartan más fondos públicos, mientras Iberia aguarda aval de la Comisión Europea (CE) para su saneamiento y exige garantías sobre su crédito.
+- **20 de febrero de 1997:** la asamblea extraordinaria aprueba la liquidación amistosa mediante procedimiento de atraso —con unos 85 vuelos y 17.500 pasajeros semanales interrumpidos—; Iberia ofrece condonar 30 millones y se pacta un fondo laboral de 20 millones junto con el Banco Provincial y el FIV.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
 
-- **Impacto social y laboral:** 2.400 trabajadores perdieron sus empleos de forma abrupta. Muchos pilotos y sobrecargos se enteraron del cierre por los medios de comunicación.
-- **Pérdida de conectividad internacional:** Venezuela quedó sin aerolínea bandera, lo que afectó su presencia internacional y el turismo receptivo. Otras aerolíneas (Iberia, Air France, American Airlines) absorbieron parte de las rutas, pero a precios más elevados.
-- **Crisis diplomática:** El cierre generó tensiones entre los gobiernos de Venezuela y España. El gobierno venezolano culpó a Iberia de la quiebra, mientras que Iberia señaló la falta de apoyo del socio estatal.
-- **Consecuencias legales:** Años después, en 2007, la Fiscalía General de Venezuela solicitó el inicio de un juicio contra los primeros sospechosos de la quiebra de Viasa.
+La paralización dejó sin empleo a más de dos mil trabajadores —respaldados por el fondo laboral pactado en febrero para salarios atrasados— y privó a Venezuela de aerolínea de bandera. American Airlines, United Airlines y Avensa junto con Servivensa absorbieron los vuelos diarios a Miami, mientras mermaba la oferta directa a Europa. El mercado terminó reordenándose en torno a aerolíneas privadas como <a href="https://www.efemeridesdeaviacion.com/fundacion/1991/10/18/constitucion-laser-airlines.html" style="color: #315fea; text-decoration: none;">LASER Airlines</a> —constituida en 1991 sin relación societaria con Viasa— y, desde 2004, la estatal <a href="https://www.efemeridesdeaviacion.com/evento/2022/09/16/conviasa-primer-vuelo-tripulacion-femenina-venezuela.html" style="color: #315fea; text-decoration: none;">Conviasa</a>.
+
+Caracas y Madrid intercambiaron reproches sobre una empresa con 50 millones de dólares en hipotecas sobre cinco aeronaves y acreedores locales como Corpoven. En el ámbito penal, el 13 de diciembre de 2007 el Ministerio Público (MP) acusó por presunta quiebra fraudulenta a varios exdirectivos —entre ellos Alberto Poletto, Presidente del FIV en 1997, y José María Nogueroles—, y en febrero de 2008 se ordenó la captura del expresidente de Iberia Xabier de Irala. En mayo de 2013, un tribunal absolvió a cinco acusados, fallo apelado por la Fiscalía.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
 
-A pesar de su trágico final, Viasa permanece en la memoria colectiva de Venezuela como un símbolo de la época dorada de la aviación nacional. Su nombre sigue siendo evocado con nostalgia por generaciones de viajeros. La "Torre Viasa" en Caracas, su antigua sede, sigue en pie como un recordatorio de lo que fue la aerolínea de las siete estrellas. El verbo "viasar" se mantiene en el habla popular venezolana como sinónimo de viajar en avión con estilo. Viasa es, además, un caso de estudio en escuelas de negocios y aviación sobre los riesgos de la privatización mal gestionada y la importancia del apoyo estatal sostenido a las aerolíneas de bandera.
+Con el paso del tiempo, Viasa permanece instalada en la memoria colectiva venezolana como emblema de la era de mayor conectividad internacional del país. El recuerdo de su servicio a bordo, la vigencia popular del verbo «viasar» y la silueta de la antigua Torre Viasa, próxima a la plaza Morelos en Caracas, siguen evocando aquel ciclo comercial que no volvió a replicarse con la misma escala.
+
+En el ámbito académico y aeronáutico, su cierre suele estudiarse como advertencia sobre las privatizaciones que mezclan control mayoritario extranjero, participación estatal minoritaria sin consenso estratégico, pasivos heredados y conflictividad laboral sin mecanismos efectivos de arbitraje. La desaparición de la compañía también dejó abierta una lección sobre la vulnerabilidad de las aerolíneas bandera cuando el soporte financiero y la viabilidad operativa dejan de alinearse.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Referencias Verificadas
+
 <div class="references">
   <ul>
-    <li><a href="https://es.wikipedia.org/wiki/Viasa_(aerol%C3%ADnea)" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Viasa (aerolínea)</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/Viasa" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – Viasa</a></li>
-    <li><a href="https://ipsnoticias.net/1997/01/venezuela-iberia-cancela-operaciones-en-viasa/" style="color: #315fea; text-decoration: none;">IPS Noticias – Venezuela: Iberia cancela operaciones en VIASA (23 enero 1997)</a></li>
-    <li><a href="https://elpais.com/diario/1997/01/24/economia/854060406_850215.html" style="color: #315fea; text-decoration: none;">El País – Iberia decide que su filial venezolana Viasa deje de volar (24 enero 1997)</a></li>
-    <li><a href="https://simpleflying.com/venezuela-viasa-privatization-failure/" style="color: #315fea; text-decoration: none;">Simple Flying – Why Venezuela's Attempt To Privatize VIASA Failed</a></li>
-    <li><a href="https://www.flightglobal.com/viasa-future-looks-bleak/1365.article" style="color: #315fea; text-decoration: none;">FlightGlobal – Viasa future looks bleak (1 marzo 1997)</a></li>
-    <li><a href="https://www.airwaysmag.com/new-post/viasas-first-commercial-flight" style="color: #315fea; text-decoration: none;">Airways – VIASA Completes First Commercial Flight (2 abril 1961)</a></li>
-    <li><a href="https://www.claviationgroup.com/post/60-años-del-primer-vuelo-de-viasa-un-tiempo-que-pasó-volando" style="color: #315fea; text-decoration: none;">CL Aviation Group – 60 años del primer vuelo de Viasa</a></li>
-    <li><a href="https://www.travelweekly.com/Travel-News/Airline-News/Viasa-Is-Unlikely-to-Resume-Service-Airline-Observers-Say" style="color: #315fea; text-decoration: none;">Travel Weekly – Viasa Is Unlikely to Resume Service</a></li>
+    <li><a href="https://ipsnoticias.net/1997/01/venezuela-iberia-cancela-operaciones-en-viasa/" style="color: #315fea; text-decoration: none;">IPS Noticias – Venezuela: Iberia cancela operaciones en VIASA (23 de enero de 1997)</a></li>
+    <li><a href="https://elpais.com/diario/1997/01/24/economia/854060406_850215.html" style="color: #315fea; text-decoration: none;">El País – Iberia decide que su filial venezolana Viasa deje de volar (24 de enero de 1997)</a></li>
+    <li><a href="https://ipsnoticias.net/1997/02/venezuela-asamblea-decidio-liquidacion-de-viasa/" style="color: #315fea; text-decoration: none;">IPS Noticias – Venezuela: Asamblea decidió liquidación de VIASA (20 de febrero de 1997)</a></li>
+    <li><a href="https://www.travelweekly.com/Travel-News/Airline-News/Viasa-Is-Unlikely-to-Resume-Service-Airline-Observers-Say" style="color: #315fea; text-decoration: none;">Travel Weekly – Viasa is unlikely to resume service, airline observers say (26 de febrero de 1997)</a></li>
+    <li><a href="https://www.flightglobal.com/ops-safety/1997/03/viasa-future-looks-bleak/" style="color: #315fea; text-decoration: none;">FlightGlobal / Airline Business – Viasa future looks bleak (1 de marzo de 1997)</a></li>
+    <li><a href="https://elpais.com/diario/1991/08/10/economia/681775203_850215.html" style="color: #315fea; text-decoration: none;">El País – Iberia consigue el control de la aerolínea venezolana Viasa por 15.500 millones de pesetas (10 de agosto de 1991)</a></li>
+    <li><a href="https://www.elconfidencial.com/mercados/fondos-de-inversion/2008-02-14/venezuela-dicta-orden-de-prision-para-xabier-de-irala-presidente-de-bbk-por-la-quiebra-de-la-aerolinea-viasa_832108/" style="color: #315fea; text-decoration: none;">El Confidencial / EFE – Venezuela dicta orden de prisión para Xabier de Irala por la quiebra de Viasa (14 de febrero de 2008)</a></li>
+    <li><a href="https://2001online.com/sucesos/ministerio-publico-apelara-absolucion-de-cinco-personas-por-caso-viasa" style="color: #315fea; text-decoration: none;">2001 / Prensa MP – Ministerio Público apelará absolución de cinco personas por caso Viasa (19 de mayo de 2013)</a></li>
+    <li><a href="https://www.airwaysmag.com/new-post/viasas-first-commercial-flight" style="color: #315fea; text-decoration: none;">Airways – Viasa completes first commercial flight (2 de abril de 2024)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:VIASA_DC-10-30;_YV-137C@ZRH;02.10.1995_(8352861435).jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons – File:VIASA DC-10-30; YV-137C@ZRH;02.10.1995 (8352861435).jpg (Aero Icarus, CC BY-SA 2.0)</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> No se ha podido confirmar la matrícula específica del DC-10 que operó el último vuelo VA3735 (Billund-Porlamar). Algunas fuentes mencionan que el último servicio regular de DC-10 de Viasa fue operado por la matrícula YV-139C el 18 de enero de 1997, pero no se especifica si esa misma aeronave realizó el chárter final del 23 de enero. Tampoco se ha encontrado una fotografía específica de ese avión en ese vuelo. La imagen utilizada en esta efeméride corresponde a otro DC-10 de la flota de Viasa en fecha anterior (Zúrich, 1996) y se incluye a título ilustrativo. Las cifras de empleados afectados varían según la fuente (entre 2.250 y 2.400); se ha optado por la horquilla más amplia. La deuda con Iberia (151 millones de dólares) y las pérdidas acumuladas (144-188 millones) están documentadas en fuentes periodísticas de la época.</p>
+  <p><strong>Nota aclaratoria:</strong> El designador chárter VA3735 (Billund–Porlamar) no aparece en los despachos contemporáneos de enero a marzo de 1997 consultados (<em>IPS</em>, <em>El País</em>, <em>Travel Weekly</em> y <em>FlightGlobal</em>); proviene de literatura aeronáutica retrospectiva (<em>Airways</em>, 2024) y no existe confirmación de la matrícula concreta que habría operado esa rotación. Asimismo, varias crónicas hablan de «37 años» de historia, aunque del 21 de noviembre de 1960 al 23 de enero de 1997 transcurrieron 36 años y dos meses (35 años y nueve meses desde el vuelo inaugural). Existen también divergencias publicadas sobre la plantilla afectada (2.250 en <em>Travel Weekly</em>, unos 2.400 en <em>IPS</em> de febrero y 2.666 en <em>IPS</em> de enero), la deuda reclamada por Iberia (entre 150 y 160 millones de dólares) y el destino del 40 % restante tras la venta de 1991 (inicialmente 20 % Estado y 20 % trabajadores según <em>El País</em>, frente al 40 % atribuido al FIV en 1997). La asamblea que decidió la liquidación amistosa tuvo lugar el 20 de febrero de 1997, no en marzo. La fotografía muestra al DC-10-30 YV-137C en Zúrich en octubre de 1995, no el aparato del vuelo final.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 10:01:52 CST  
-- **Fuentes primarias/institucionales consultadas:** Wikipedia (ES/EN), IPS Noticias, El País, Simple Flying, FlightGlobal, Airways, CL Aviation Group, Travel Weekly
-- **Discrepancias resueltas:** Se ha confirmado el número de vuelo (VA3735) y la ruta (Billund-Porlamar). No se ha podido confirmar la matrícula del DC-10 específico del último vuelo, por lo que se omite. Las cifras de empleados se presentan como [NO CONFIRMADO] por la variación entre fuentes. Se ha añadido información detallada sobre la privatización y las pérdidas económicas.
+
+- **Timestamp de verificación:** 2026-12-22 07:19:25 CST
+- **Fuentes primarias/institucionales consultadas:** IPS Noticias (1997), El País (1991 y 1997), Travel Weekly (1997), FlightGlobal / Airline Business (1997), El Confidencial / EFE (2008), 2001 / Prensa MP (2013), Airways (2024) y Wikimedia Commons.
+- **Discrepancias resueltas:** se corrigió la duración a 36 años y dos meses (frente a «37 años») y la liquidación al 20 de febrero de 1997 (frente a marzo); se marcaron como [NO CONFIRMADO] VA3735 (sin matrícula verificada) y la horquilla laboral; se consignaron las diferencias de deuda y reparto del 40 % restante.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
