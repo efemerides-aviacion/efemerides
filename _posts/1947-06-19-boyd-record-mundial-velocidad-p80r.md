@@ -78,7 +78,7 @@ Aunque el registro permaneció vigente apenas nueve semanas antes de ser batido 
 
 ## Legado
 
-El Coronel Albert G. Boyd (1906–1976), ascendido posteriormente a mayor general, quedó reconocido como el artífice de los ensayos en vuelo modernos de la Fuerza Aérea estadounidense. Desde la jefatura de pruebas en Wright Field y más tarde al frente de la base de Edwards, seleccionó en el verano de 1947 al entonces Capitán Charles E. «Chuck» Yeager para pilotar el avión cohete Bell X-1 y formó a una generación de aviadores de ensayo entre los que figuraron Pete Everest, Bob Hoover, Fred Ascani y Tex Johnston. El monoplaza *Racey* con el que cruzó por primera vez la frontera de los mil kilómetros por hora se conserva hoy expuesto en Dayton como testimonio de los albores de la era del reactor.
+El Coronel Albert G. Boyd (1906–1976), ascendido posteriormente a mayor general, quedó reconocido como el artífice de los ensayos en vuelo modernos de la Fuerza Aérea estadounidense. Desde la jefatura de pruebas en Wright Field y más tarde al frente de la base de Edwards, seleccionó en el verano de 1947 al entonces Capitán Charles E. «Chuck» Yeager para pilotar el avión cohete Bell X-1 y formó a una generación de aviadores de ensayo entre los que figuraron Pete Everest, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1922/01/24/nacimiento-bob-hoover-piloto-de-pilotos.html" style="color: #315fea; text-decoration: none;">Bob Hoover</a>, Fred Ascani y Tex Johnston. El monoplaza *Racey* con el que cruzó por primera vez la frontera de los mil kilómetros por hora se conserva hoy expuesto en Dayton como testimonio de los albores de la era del reactor.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -103,7 +103,7 @@ El Coronel Albert G. Boyd (1906–1976), ascendido posteriormente a mayor genera
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 07:34:50 CST  
+- **Timestamp de verificación:** 2026-12-22 09:17:00 CST  
 - **Fuentes primarias/institucionales consultadas:** National Museum of the United States Air Force (ficha del Lockheed P-80R 44-85200)  
 - **Fuentes de contraste:** This Day in Aviation, Simbólico de Caza, Wikipedia (EN)  
 - **Discrepancias resueltas:** se consignan las variantes de redondeo del promedio oficial (623,73 mph / 623,753 mph / 623,8 mph) y se precisa que la planta motriz empleaba inyección de agua-metanol en un Allison J33 sobre la célula XP-80B 44-85200.  
