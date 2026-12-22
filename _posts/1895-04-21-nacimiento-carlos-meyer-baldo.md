@@ -95,7 +95,7 @@ Tras la derrota y unos años en la inestable República de Weimar —su padre ha
 
 ## Consecuencias e Impacto
 
-Meyer Baldó quedó fijado como el único as de caza venezolano de la Primera Guerra Mundial: cuatro derribos confirmados, dos Cruces de Hierro y una herida en combate en julio de 1917 de la que se recuperó para seguir volando. Su consecuencia más duradera está en Venezuela: su experiencia de guerra, actualizada en Estados Unidos, se transfirió a la naciente Aviación Militar como inspector e instructor desde 1931, pese a las objeciones por haber servido a una potencia extranjera, llevar más de una década sin volar y chocar con el Tratado de Versalles. Ese puente entre el «Circo Volante» y Maracay lo convirtió en el eslabón vivo entre la aviación de combate europea y la fuerza aérea de su país natal.
+Meyer Baldó quedó fijado como el único as de caza venezolano de la Primera Guerra Mundial —a diferencia de su compatriota <a href="https://www.efemeridesdeaviacion.com/nacimiento/1886/01/23/nacimiento-luis-camilo-ramirez-rivas.html" style="color: #315fea; text-decoration: none;">Luis Camilo Ramírez Rivas</a>, que combatió en la infantería de la Legión Extranjera francesa y obtuvo su brevet de piloto militar en 1919—: cuatro derribos confirmados, dos Cruces de Hierro y una herida en combate en julio de 1917 de la que se recuperó para seguir volando. Su consecuencia más duradera está en Venezuela: su experiencia de guerra, actualizada en Estados Unidos, se transfirió a la naciente Aviación Militar como inspector e instructor desde 1931, pese a las objeciones por haber servido a una potencia extranjera, llevar más de una década sin volar y chocar con el Tratado de Versalles. Ese puente entre el «Circo Volante» y Maracay lo convirtió en el eslabón vivo entre la aviación de combate europea y la fuerza aérea de su país natal.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -137,7 +137,7 @@ Su memoria perdura en la Fuerza Aérea Venezolana a través de varios reconocimi
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-01 15:58:29 CST
+- **Timestamp de verificación:** 2026-12-22 06:04:46 CST
 - **Fuentes primarias/institucionales consultadas:** BBC Mundo; Wikipedia (ES); EcuRed; Aviación Civil Venezuela.
 - **Fuentes secundarias de contraste:** Early Birds of Aviation; Condecoraciones de Venezuela; Venezolanos Ilustres.
 - **Discrepancias resueltas:** cifra de victorias (4 confirmadas y 3 no confirmadas según BBC y Wikipedia ES); nombre de pila (Carlos/Karl); rango en Venezuela (teniente, no capitán), que da el grado a la condecoración.

@@ -52,7 +52,7 @@ La contratación de una misión francesa reflejaba la influencia cultural y mili
 ## Desarrollo Cronológico
 
 - **1912:** Primeras exhibiciones aéreas en Venezuela por el aviador estadounidense Frank Boland, sin continuidad institucional.
-- **1919:** El agregado militar francés en Caracas recomienda al gobierno venezolano el desarrollo de la aviación marítima, señalando su utilidad para la vigilancia del extenso litoral venezolano.
+- **1919:** El agregado militar francés en Caracas —en el marco del acercamiento castrense posterior a la Gran Guerra, en la que habían servido voluntarios venezolanos como <a href="https://www.efemeridesdeaviacion.com/nacimiento/1886/01/23/nacimiento-luis-camilo-ramirez-rivas.html" style="color: #315fea; text-decoration: none;">Luis Camilo Ramírez Rivas</a>— recomienda al gobierno venezolano el desarrollo de la aviación marítima, señalando su utilidad para la vigilancia del extenso litoral venezolano.
 - **17 de abril de 1920:** El gobierno dispone crear en Maracay una escuela militar de vuelo y le asigna 350.000 bolívares.
 - **1920, 22 de mayo:** El Ministro de Guerra y Marina comunica al Ministro de Relaciones Exteriores la instrucción presidencial de solicitar a Francia, por vía diplomática, la contratación de una misión de instructores aeronáuticos franceses. La misión debía incluir jefe piloto, instructores, mecánicos y personal especializado en hidroaviones.
 - **21 de junio de 1920:** Se publica el reglamento orgánico del plantel, con cursos de pilotaje, mecánica, observación y fotografía aérea.
@@ -118,7 +118,7 @@ Más de un siglo después, la institución aérea autónoma constituida en 1946 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-03 14:54:57 CST  
+- **Timestamp de verificación:** 2026-12-22 06:04:46 CST
 - **Fuentes primarias/institucionales consultadas:** UCAB; Forum PAGES 14-18; Infodefensa; Valores Patrios; Últimas Noticias.
 - **Discrepancias resueltas:** Se distinguen gestión diplomática (22 de mayo) e instalación (10 de diciembre), se coteja la composición variable de la misión y se adopta «David López Henríquez» según la fuente documental.
 - **Nivel de confianza:** Alto

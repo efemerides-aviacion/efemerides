@@ -69,7 +69,7 @@ La memoria institucional suele reunir bajo la idea de «nacimiento» varios hito
 - **11 de diciembre de 1920:** se realizan vuelos de instrucción con alumnos, según las cronologías consultadas.
 - **19 de diciembre de 1920:** se celebra la inauguración oficial anunciada por las autoridades; esta ceremonia no debe confundirse con la creación jurídica de abril ni con la instalación del día 10.
 
-La secuencia hace visible el alcance del decreto: creó una escuela de aviación militar subordinada a la estructura del Ejército. Las fechas de octubre y diciembre deben entenderse como referencias a gestiones de apertura y puesta en marcha, no como nuevas fechas de creación legal. La organización autónoma de las Fuerzas Aéreas corresponde a un proceso jurídico posterior, iniciado en 1946 y desarrollado orgánicamente en 1947. Las fuentes no permiten convertir la ceremonia de diciembre en una segunda creación legal.
+Antes de aquel decreto, la experiencia de venezolanos formados en el exterior —como <a href="https://www.efemeridesdeaviacion.com/nacimiento/1886/01/23/nacimiento-luis-camilo-ramirez-rivas.html" style="color: #315fea; text-decoration: none;">Luis Camilo Ramírez Rivas</a>, brevetado en Francia antes de la Gran Guerra— había puesto de relieve la ausencia de instrucción local. La secuencia hace visible el alcance del decreto: creó una escuela de aviación militar subordinada a la estructura del Ejército. Las fechas de octubre y diciembre deben entenderse como referencias a gestiones de apertura y puesta en marcha, no como nuevas fechas de creación legal. La organización autónoma de las Fuerzas Aéreas corresponde a un proceso jurídico posterior, iniciado en 1946 y desarrollado orgánicamente en 1947. Las fuentes no permiten convertir la ceremonia de diciembre en una segunda creación legal.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -108,7 +108,7 @@ La Escuela fundada por el Decreto N.º 127 constituye el antecedente institucion
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-05 11:12:32 CST  
+- **Timestamp de verificación:** 2026-12-22 06:04:46 CST
 - **Fuentes primarias/institucionales consultadas:** Ministerio del Despacho de la Presidencia; Radio Nacional de Venezuela (referencia; HTTP 200, lectura pendiente).
 - **Fuentes secundarias de contraste:** Fundación Arquitectura y Ciudad; Defensa.com; Aporrea; Aviación Civil Venezuela.
 - **Discrepancias resueltas:** se separan creación (17 de abril), instalación (10 de diciembre) e inauguración (19 de diciembre); el Decreto N.º 127 destinó la Escuela al servicio del Ejército.

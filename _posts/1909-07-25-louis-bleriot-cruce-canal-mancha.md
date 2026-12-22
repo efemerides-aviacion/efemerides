@@ -77,7 +77,7 @@ La secuencia permite comprender el cruce sin imponer un huso horario o un cronom
 El resultado tuvo una traducción industrial más concreta que las grandes predicciones formuladas por la prensa.
 
 - **Pedidos:** aumentó la demanda del XI, que fue producido en distintas variantes por la firma, fabricantes autorizados y otros constructores.
-- **Difusión del pilotaje:** el modelo fue utilizado por numerosos aviadores y escuelas, favoreciendo una experiencia compartida de mantenimiento y manejo.
+- **Difusión del pilotaje:** el modelo fue utilizado por numerosos aviadores y escuelas —entre quienes se formaron bajo la enseñanza de Blériot, según la reseña de la FSALE, figuró el pionero venezolano <a href="https://www.efemeridesdeaviacion.com/nacimiento/1886/01/23/nacimiento-luis-camilo-ramirez-rivas.html" style="color: #315fea; text-decoration: none;">Luis Camilo Ramírez Rivas</a>—, favoreciendo una experiencia compartida de mantenimiento y manejo.
 - **Visibilidad de las travesías:** el éxito ayudó a desplazar la atención desde los circuitos sobre un mismo campo hacia el enlace entre puntos separados por obstáculos.
 
 No se presenta al XI como el primer avión de producción masiva de cualquier procedencia ni al viaje como una travesía transoceánica: ambas fórmulas exceden lo demostrado.
@@ -113,7 +113,7 @@ El centenario organizado por el museo en 2009 vinculó esos objetos con fotograf
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
+- **Timestamp de verificación:** 2026-12-22 06:04:46 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** Arts et Métiers; Smithsonian NASM; Library of Congress.
 - **Fuentes secundarias de contraste:** This Day in Aviation; Flight por reproducción.
 - **Discrepancias resueltas:** Distancia y cronometraje: variantes atribuidas, sin resolución artificial.
