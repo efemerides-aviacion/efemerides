@@ -98,11 +98,17 @@ El vuelo París–Hanói–París de enero de 1932 ocupó un lugar destacado en 
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
+<div class="note-box">
+  <p><strong>Nota aclaratoria:</strong> Las fuentes publicadas presentan tres divergencias relevantes sobre el tramo de regreso. En primer lugar, la fecha de salida desde el aeródromo de Bạch Mai (Hanói) figura como el 20 de enero de 1932 en <em>Flight</em>, <em>L'Express du Midi</em> y los matasellos postales de la época, frente al jueves 21 de enero a las 06:40 hora local consignado en <em>Aviafrance</em> y la prensa indochina; al restar el desfase horario de Indochina (GMT+7), ese despegue corresponde exactamente a las 23:40 GMT del 20 de enero, lo que explica la doble datación. En segundo lugar, el intervalo entre las 23:40 GMT del 20 de enero y el aterrizaje en Le Bourget a las 03:55 GMT del 24 de enero arroja 76 horas y 15 minutos, cifra prácticamente coincidente con los 3 días, 4 horas y 17 minutos (76 h 17 min) de <em>Aviafrance</em> e <em>Indochina Philately</em>; la prensa francesa de los días inmediatos (<em>Le Petit Parisien</em>) y crónicas posteriores (<em>Air Journal</em>) redondearon la marca a unas 77 horas, mientras que <em>Flight</em> recogió 3 días, 5 horas y 40 minutos. Por último, el ejemplar F-AKEZ montaba el motor V-12 Hispano-Suiza 12Nb de 650 CV; la mención a un motor de «18 cilindros en W» en el artículo de <em>Flight</em> del 5 de febrero de 1932 constituye una errata de época.</p>
+</div>
+
+<hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-22 10:51:00 CST  
+- **Timestamp de verificación:** 2026-12-22 11:09:15 CST  
 - **Fuentes primarias/institucionales consultadas:** *Le Petit Parisien* (BnF/Gallica), Agence Mondial (BnF/Gallica vía Wikimedia Commons).
 - **Fuentes secundarias de contraste:** This Day in Aviation (reproduce *Flight* y *L'Express du Midi*), Air Journal, Aviafrance, Albin Denis, Wonders of World Aviation, Indochina Philately, SICP, Centennial of Flight.
-- **Discrepancias resueltas:** salida de regreso el 20 de enero (*Flight*, matasellos) frente al 21 de enero a las 06:40 local (20 ene 23:40 GMT); duración de 76 h 17 min, ~77 h o 3 d 5 h 40 min; motor V-12 Hispano-Suiza 12Nb frente a «W-18» en *Flight*.
+- **Discrepancias resueltas:** fecha de salida desde Hanói (huso horario), duración del tramo de regreso y configuración del motor; véase la *Nota aclaratoria*.
 - **Nivel de confianza:** Alto
 - **Cláusula final:** "Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]".
