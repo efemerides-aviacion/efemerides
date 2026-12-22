@@ -36,9 +36,15 @@ Uso:
   python3 tools/eco7.py <post.md> [--corpus DIR]
 
   <post.md>   post a auditar (dentro o fuera del corpus)
-  --corpus    directorio del corpus (por defecto <raíz-del-repo>/_posts)
+  --corpus    directorio del corpus (por defecto <raíz-del-repo>/_posts);
+              rechaza rutas que contengan un componente «en-proceso»
 
-El post auditado se excluye del corpus. La salida es determinista (orden
+El post auditado se excluye del corpus por nombre base (basename), lo que
+permite auditar un archivo individual desde en-proceso/post/ contra el único
+corpus/ de la sesión sin duplicarlo ni generar auto-ecos. Para tandas
+multi-post (donde varios candidatos pueden ecoarse entre sí), usar una copia
+temporal fuera del workspace (`mktemp -d /tmp/eco7-XXXXXX` con
+`trap 'rm -rf "$TMP_ECO"' EXIT`). La salida es determinista (orden
 alfabético de gramos). Calibración exigida por el estado: los dos posts
 1924-09-28 (circunnavegación y Lagreze) dan 0 ecos.
 """
@@ -47,6 +53,7 @@ from __future__ import annotations
 import argparse
 import glob
 import os
+from pathlib import Path
 import re
 import sys
 
@@ -374,8 +381,32 @@ def main() -> int:
         print(f"ERROR: no existe {target}", file=sys.stderr)
         return 2
 
-    corpus = [p for p in sorted(glob.glob(os.path.join(args.corpus, "*.md")))
-              if os.path.abspath(p) != target]
+    target_real = os.path.realpath(target)
+    for t_cand in (target, target_real):
+        t_parts = Path(t_cand).parts
+        for idx, part in enumerate(t_parts):
+            if part.startswith("sesion-efemerides-") and "en-proceso" in t_parts[idx + 1:]:
+                print(
+                    f"ERROR: el post auditado reside dentro de una carpeta de sesión ({args.post}). "
+                    "en-proceso/ debe ubicarse fuera de la sesión (/home/user/en-proceso/post/).",
+                    file=sys.stderr,
+                )
+                return 2
+
+    corpus_abs = os.path.abspath(args.corpus)
+    corpus_real = os.path.realpath(args.corpus)
+    if "en-proceso" in Path(corpus_abs).parts or "en-proceso" in Path(corpus_real).parts:
+        print(
+            f"ERROR: --corpus no puede apuntar dentro de 'en-proceso/' ({args.corpus}). "
+            "Use el único corpus/ de la sesión o una copia temporal en /tmp eliminada al terminar.",
+            file=sys.stderr,
+        )
+        return 2
+
+    target_name = os.path.basename(target)
+    all_corpus = sorted(glob.glob(os.path.join(args.corpus, "*.md")))
+    corpus = [p for p in all_corpus if os.path.basename(p) != target_name]
+    excluded_count = len(all_corpus) - len(corpus)
     if not corpus:
         print("ERROR: corpus vacío", file=sys.stderr)
         return 2
@@ -408,6 +439,7 @@ def main() -> int:
     name = os.path.basename(target)
     print(f"ECO7 {name}")
     print(f"  corpus: {len(corpus)} posts")
+    print(f"  autoexclusión: {excluded_count} entrada(s) con nombre {target_name}")
     print(f"  gramos únicos: {len(tgrams)} (narrativos: {len(narr)}; "
           f"excluidos 100% no-narrativos: {len(nonnarr)})")
     print(f"  narrativos: exclusivos {len(unique)} | comunes a >=2 posts "

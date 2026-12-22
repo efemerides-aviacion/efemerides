@@ -1,5 +1,6 @@
 # Guía del validador estructural de efemérides
-> Última actualización: 2026-12-12 (auditoría 20: URL repetida dentro de un mismo compartimento —lista de referencias o un mismo pie de foto—; alineación con Formato v2.28, Manual v1.28, Plantilla v2.30 y Procesar v2.21; filtro `[AVISO]`, no retroactivo y sin efecto en el veredicto. Censo sobre los `823` posts del HEAD `be1b7eb3`: `0` posts con URL repetida en la lista, `0` con URL repetida en un mismo pie y `0` diferencias de código de salida entre los linters anterior y nuevo; la prueba sintética de control —un `<li>` duplicado— sí dispara el aviso con su URL.)
+> Última actualización: 2026-12-22 (guardia operativa de layout de workspace en `tools/efemerides-linter.sh`, alineación de cabecera con `v2.32`/`v1.30`/`v2.23`/`v2.30`; en entorno limpio o fuera de `/home/user` no imprime salida extra ni altera el recuento de `[OK]` ni el código de salida).
+> Actualización anterior: 2026-12-12 (auditoría 20: URL repetida dentro de un mismo compartimento —lista de referencias o un mismo pie de foto—; alineación con Formato v2.28, Manual v1.28, Plantilla v2.30 y Procesar v2.21; filtro `[AVISO]`, no retroactivo y sin efecto en el veredicto. Censo sobre los `823` posts del HEAD `be1b7eb3`: `0` posts con URL repetida en la lista, `0` con URL repetida en un mismo pie y `0` diferencias de código de salida entre los linters anterior y nuevo; la prueba sintética de control —un `<li>` duplicado— sí dispara el aviso con su URL.)
 > Actualización anterior: 2026-12-07 (auditoría 19: texto ancla de enlaces cruzados; filtro `[AVISO]` no retroactivo y sin efecto en el veredicto. En el HEAD `f0144b55d48234ceff3ed497706dafecbb0f4534` —807 posts— el filtro señala 40 candidatos en 31 posts, incluidos 3 anclas exactamente «ver efeméride» en 2 posts. Se retiró la asociación metatextual con la línea completa que señalaba falsamente `RB-45C`; ese post ya no recibe el aviso. Son candidatos heurísticos, no infracciones confirmadas; regresión de 8 posts (incluido ese control): 0 diferencias de código de salida.)
 > Actualización anterior: 2026-12-02 (auditorías 15–18: separación tras `<hr>`, posición de la nota, enlace de fuente en el pie y texto plano en el YAML; detalle y cifras en «Auditoría 15–18».)
 > Actualización anterior: 2026-11-25 (orden del editor: la **auditoría 11** de enlaces internos deja de limitarse a la forma de la URL y verifica además categoría —incluidas las **categorías dobles**, `/espacial/accidente/…`—, fecha y existencia del destino, mediante `tools/verifica-enlaces.py`, que debe copiarse junto al linter; el autoenlace y la fecha con guiones se siguen comprobando en el propio script para los posts aún no publicados, y si falta el verificador, `python3` o el corpus la auditoría se degrada a la comprobación anterior con un `[AVISO]`. No añade comprobaciones: en la fotografía del corpus de trabajo (774 posts, 1.592 enlaces internos distintos, de ellos 9 de categoría doble) el recuento de `[OK]` por post y los **códigos de salida son idénticos** a los de la versión anterior —0 diferencias en los 771 posts—, de modo que la comprobación **no es retroactiva** ni reabre cierres. El único post que falla en ese corpus (`1886-11-14`, con las H2 normativas ausentes) ya fallaba antes,
@@ -412,3 +413,20 @@ enmienda**, con el efecto esperado en `1911-11-30-primer-presidente-en-vuelo.md`
 lista y el pie de foto en línea 15 recibe el nuevo `[AVISO]` sobre `presidente Francisco`. La
 norma **no es retroactiva**: los 80 posts previos quedan congelados hasta que se revisen por
 otro motivo.
+
+## Guardia de layout de workspace (2026-12-22)
+
+Para evitar la creación accidental de `en-proceso/` dentro de `sesion-efemerides-XXXXXX/` o
+la duplicación del directorio `_posts/` bajo `/home/user/` (`docs/protocolo-continuidad-sesiones.md`,
+§ 7), `tools/efemerides-linter.sh` ejecuta antes del veredicto las comprobaciones siguientes:
+
+1. **Ruta del post auditado (`[FALLECE]`):** si la ruta resuelta coincide con
+   `*/sesion-efemerides-*/en-proceso/*`, falla en cualquier sistema operativo.
+2. **Solo cuando existe `/home/user` (silencioso en macOS y CI):**
+   - `[FALLECE]` si existe algún `/home/user/sesion-efemerides-*/en-proceso`.
+   - `[FALLECE]` si `find /home/user -maxdepth 4 -type d -name '_posts' ! -path '*/.git/*' ! -path '*/node_modules/*'` devuelve más de un directorio.
+   - `[AVISO]` si hay archivos o carpetas distintos de `post` e `img` directamente en `/home/user/en-proceso/`.
+   - `[AVISO]` si quedan directorios residuales `/tmp/eco7-*` sin eliminar.
+
+En un workspace limpio no imprime líneas adicionales (`0` cambios en el recuento de `[OK]` y
+`0` cambios en los códigos de salida) y respeta `--solo-rangos` a través de `fail()`.

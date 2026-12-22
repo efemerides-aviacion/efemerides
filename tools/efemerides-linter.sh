@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # ============================================================================
 # efemerides-linter.sh — Validador estructural de posts de efemérides
-# Normas auditadas: Plantilla Maestra v2.30 · Manual de Estilo v1.28 ·
-# Instrucciones de Procesar v2.21 · Instrucciones de Formato v2.28 ·
+# Normas auditadas: Plantilla Maestra v2.32 · Manual de Estilo v1.30 ·
+# Instrucciones de Procesar v2.23 · Instrucciones de Formato v2.30 ·
 # anexo y registro de excepciones de rangos/tratamientos.
 # auditorías [AVISO] 15 (línea en blanco tras el <hr>), 16 (posición de la nota aclaratoria), 17
 # (enlace a la fuente en el pie de foto), 18 (`excerpt` y demás claves del YAML en texto plano) y 19
@@ -102,6 +102,10 @@
 #  RB-45C. En HEAD f0144b55d482 (807 posts), 40 candidatos en 31 posts —no son infracciones
 #  confirmadas—; regresión de salida en muestra de 8 posts, incluido ese control: 0 diferencias.
 #  El bloque no llama a fail() ni modifica FAILS.
+# guardia operativa de layout de workspace añadida el 2026-12-22 (orden del editor: evitar repetir
+#  en-proceso/ dentro de sesion-efemerides-*/ o copias duplicadas de _posts/ en /home/user/):
+#  en entorno limpio (o fuera de /home/user) no imprime nada ni altera el recuento de [OK] ni el
+#  código de salida; respeta --solo-rangos a través de fail().
 # Uso:   efemerides-linter.sh /ruta/al/post.md [ruta/al/directorio/img]
 # Salidas: las comprobaciones estructurales imprimen [OK]/[FALLECE]; las heurísticas, [AVISO]. Exit 0 = aprobado.
 # ============================================================================
@@ -1321,6 +1325,46 @@ else
     printf '           · línea %s, %s: «%s»\n' "$a_ln" "$a_reason" "$a_anchor"
   done <<< "$ANCHOR_WARN"
   printf '           El aviso no juzga la naturalidad, la gramática ni la relación histórica y no computa como fallo.\n'
+fi
+
+# ---------------------------------------- Guardia de layout de workspace
+# En entorno limpio o fuera de /home/user no imprime nada (0 efecto en [OK] o exit).
+FILE_DIR=$(CDPATH= cd -- "$(dirname -- "$FILE")" 2>/dev/null && pwd || dirname -- "$FILE")
+FILE_ABS="${FILE_DIR}/$(basename -- "$FILE")"
+case "$FILE_ABS" in
+  */sesion-efemerides-*/en-proceso/*)
+    fail "Layout prohibido: el post está dentro de sesion-efemerides-*/en-proceso/ (debe residir en /home/user/en-proceso/post/)" ;;
+esac
+if [ -d /home/user ]; then
+  for bad_ep in /home/user/sesion-efemerides-*/en-proceso; do
+    if [ -e "$bad_ep" ] || [ -L "$bad_ep" ]; then
+      fail "Layout prohibido: existe $bad_ep (en-proceso/ debe ir en /home/user/en-proceso/, fuera de la carpeta de sesión)"
+    fi
+  done
+  POSTS_DIRS=$(find /home/user -maxdepth 4 -type d -name '_posts' ! -path '*/.git/*' ! -path '*/node_modules/*' 2>/dev/null | sort || true)
+  if [ -n "$POSTS_DIRS" ]; then
+    N_POSTS_DIRS=$(printf '%s\n' "$POSTS_DIRS" | wc -l | tr -d ' ')
+    if [ "$N_POSTS_DIRS" -gt 1 ]; then
+      POSTS_FLAT=$(tr '\n' ' ' <<<"$POSTS_DIRS")
+      fail "Layout prohibido: se detectaron $N_POSTS_DIRS directorios _posts/ en /home/user/ (copia única obligatoria): ${POSTS_FLAT}"
+    fi
+  fi
+  if [ -d /home/user/en-proceso ]; then
+    EP_STRAY=$(find /home/user/en-proceso -mindepth 1 -maxdepth 1 ! -name post ! -name img 2>/dev/null | sort || true)
+    if [ -n "$EP_STRAY" ]; then
+      EP_FLAT=$(tr '\n' ' ' <<<"$EP_STRAY")
+      printf '[AVISO]   Layout: elemento(s) fuera de post/ e img/ en /home/user/en-proceso/: %s\n' "$EP_FLAT"
+    fi
+  fi
+  TMP_ECO_LEFT=""
+  for t_eco in /tmp/eco7-*; do
+    if [ -e "$t_eco" ] || [ -L "$t_eco" ]; then
+      TMP_ECO_LEFT="${TMP_ECO_LEFT} ${t_eco}"
+    fi
+  done
+  if [ -n "$TMP_ECO_LEFT" ]; then
+    printf '[AVISO]   Layout: temporal(es) residual(es) en /tmp sin purgar:%s\n' "$TMP_ECO_LEFT"
+  fi
 fi
 
 # ------------------------------------------------------------------ Veredicto
