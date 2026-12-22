@@ -42,7 +42,7 @@ La constitución se produjo en un sector aéreo venezolano que ya tenía una lar
 
 ### Entorno social
 
-El año estuvo marcado por cambios en la propiedad de las empresas del sector. En agosto, la adjudicación de la privatización de VIASA al consorcio encabezado por Iberia ocupó la información económica. La oferta comprendía el 60 % del capital, repartido entre la aerolínea española y el Banco Provincial. Era una operación distinta de la creación de LASER: no acredita relación societaria entre ambas ni permite presentar a la recién constituida como sucesora de VIASA.
+El año estuvo marcado por cambios en la propiedad de las empresas del sector. En agosto, la adjudicación de la privatización de VIASA —aerolínea que <a href="https://www.efemeridesdeaviacion.com/evento/1997/01/23/ultimo-vuelo-viasa-cese-operaciones.html" style="color: #315fea; text-decoration: none;">cesaría operaciones en enero de 1997</a>— al consorcio encabezado por Iberia ocupó la información económica. La oferta comprendía el 60 % del capital, repartido entre la aerolínea española y el Banco Provincial. Era una operación distinta de la creación de LASER: no acredita relación societaria entre ambas ni permite presentar a la recién constituida como sucesora de VIASA.
 
 Ese contraste ayuda a situar la escala del acontecimiento. Mientras una compañía internacional establecida cambiaba de accionistas, otra entidad ingresaba en el registro mercantil. Una compraventa de acciones y una constitución empresarial podían coincidir en el mismo escenario económico sin responder al mismo proyecto ni producir servicios nuevos de inmediato.
 
@@ -105,7 +105,7 @@ Otro hito fue la incorporación al programa IOSA, que Aviación News situó en 2
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-09 08:38:30 CST
+- **Timestamp de verificación:** 2026-12-22 08:13:56 CST
 - **Fuentes primarias/institucionales consultadas:** LASER Airlines; Tribunal Supremo de Justicia; IATA; Código de Comercio.
 - **Fuentes secundarias de contraste:** El País; Aviación News; Justia.
 - **Nivel de confianza:** Alto para la fecha registral publicada y el inicio comercial; no se atribuyen operaciones a la jornada de constitución.

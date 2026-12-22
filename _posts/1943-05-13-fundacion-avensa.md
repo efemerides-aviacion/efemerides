@@ -76,7 +76,7 @@ La aerolínea se volvió emblema de la Venezuela petrolera que se modernizaba. E
 - **1964:** Incorpora su primer reactor, el Sud Aviation Caravelle, iniciando la era del jet en Venezuela.
 - **1976:** El Estado venezolano adquiere las acciones de Pan Am, nacionalizando completamente la aerolínea.
 - **1990/1991:** Moderniza su flota con la introducción de los Boeing 757-200 y 737-300.
-- **1998:** Retoma vuelos internacionales con un DC-10-30 a Madrid, tras la quiebra de VIASA.
+- **1998:** Retoma vuelos internacionales con un DC-10-30 a Madrid, tras <a href="https://www.efemeridesdeaviacion.com/evento/1997/01/23/ultimo-vuelo-viasa-cese-operaciones.html" style="color: #315fea; text-decoration: none;">el cese de operaciones de VIASA en enero de 1997</a>.
 - **2002:** Se declara en quiebra. La eficiencia de Santa Bárbara Airlines y la crisis económica del país llevan al cese de la mayoría de sus operaciones.
 - **31 de diciembre de 2004:** Cesa completamente sus operaciones.
 
@@ -137,7 +137,7 @@ Su legado perdura en la memoria de quienes volaron en sus modernos aviones y en 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 12:34:42 CST
+- **Timestamp de verificación:** 2026-12-22 08:13:56 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (ES/EN), El Espectador de Caracas, Otilca Radio, y el documento suministrado por Enrique Pomares.
 - **Discrepancias resueltas:** Se ha confirmado que el apoyo inicial también incluyó a Mexicana de Aviación, tal como se menciona en el documento de Enrique Pomares y en fuentes académicas.
 - **Nivel de confianza:** Alto
