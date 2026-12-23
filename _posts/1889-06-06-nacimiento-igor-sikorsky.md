@@ -73,7 +73,7 @@ La aportación de Sikorsky al ala fija no fue un récord, sino la demostración 
 
 - **El bombardero como arma autónoma:** la serie Ilya Muromets, con más de setenta ejemplares, formó el primer escuadrón de bombardeo pesado de la historia y operó sobre el frente oriental entre 1914 y 1917.
 - **Los Clippers del Pacífico:** los anfibios S-38 —uno de ellos efectuó en 1930 el <a href="https://www.efemeridesdeaviacion.com/evento/1930/10/04/primer-aterrizaje-servicio-regular-sikorsky-s-38-campo-aviacion-la-guaira.html" style="color: #315fea; text-decoration: none;">primer aterrizaje de servicio regular en La Guaira</a>— y los hidroaviones S-40 y S-42 abrieron las rutas de Pan American por el Caribe y el Pacífico.
-- **La fórmula del helicóptero:** el VS-300 combinó rotor principal único, rotor de cola compensador y control por inclinación del disco, esquema adoptado por casi todos los fabricantes posteriores, sobre los principios de articulación que había resuelto <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/09/21/nacimiento-juan-de-la-cierva.html" style="color: #315fea; text-decoration: none;">Juan de la Cierva</a> en 1922.
+- **La fórmula del helicóptero:** el VS-300 combinó rotor principal único, rotor de cola compensador y control por inclinación del disco, esquema adoptado por casi todos los fabricantes posteriores, sobre los <a href="https://www.efemeridesdeaviacion.com/evento/1923/01/31/primer-circuito-cerrado-autogiro-c-4.html" style="color: #315fea; text-decoration: none;">principios de articulación</a> que había resuelto <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/09/21/nacimiento-juan-de-la-cierva.html" style="color: #315fea; text-decoration: none;">Juan de la Cierva</a> en 1922.
 - **Un uso civil:** Sikorsky concibió el helicóptero sobre todo como herramienta de salvamento; las evacuaciones médicas de Corea confirmaron su utilidad y multiplicaron los pedidos.
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -108,7 +108,7 @@ Sobrevive también su idea del vuelo vertical como servicio público. Recordaba 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-14 06:26:30 CST
+- **Timestamp de verificación:** 2026-12-23 15:13:45 CST
 - **Fuentes primarias/institucionales consultadas:** Igor I. Sikorsky Historical Archives; National Academy of Engineering; Archivo Histórico Central de Ucrania (partida de nacimiento); Guardia Costera de los Estados Unidos (imagen).
 - **Fuentes secundarias de contraste:** Encyclopaedia Britannica; The Franklin Institute; New York Times (obituario de 1972).
 - **Discrepancias resueltas:** calendario juliano frente a gregoriano en la fecha de nacimiento; alcance exacto de «primer helicóptero» y de «primer cuatrimotor».
