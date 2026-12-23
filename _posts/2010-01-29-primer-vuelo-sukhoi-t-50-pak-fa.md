@@ -85,8 +85,8 @@ El T-50-1, con su numeral 051 y su imprimación gris, sobrevive como la estampa 
 ## Referencias Verificadas
 
 <div class="references"><ul>
-  <li><a href="https://web.archive.org/web/20131111122320/http:/www.sukhoi.org/eng/news/company/?id=5292" style="color: #315fea; text-decoration: none;">Sukhoi Company (JSC) — nota institucional archivada: «The first flight of the PAK FA took place on January 29, 2010 in Komsomolsk-on-Amur», con el parte de la planta KnAAZ</a></li>
-  <li><a href="https://secure.afa.org/edop/2010/PAK-FA%27sFirstFlighton29JAN10REV5.pdf" style="color: #315fea; text-decoration: none;">Air &amp; Space Forces Association / Mitchell Institute — «Russian Federation's 5th Generation Fighter: PAK-FA (T-50) Program», 2 de marzo de 2010: 47 minutos, comunicado de Sukhoi y declaraciones de Mijaíl Pogosián</a></li>
+    <li><a href="https://web.archive.org/web/20110501030735/http:/sukhoi.org/eng/news/company/?id=3143" style="color: #315fea; text-decoration: none;">Sukhoi Company (JSC) — «Sukhoi Company launches flight tests of PAK FA advanced tactical frontline fighter», 29 de enero de 2010; comunicado institucional sobre el vuelo inaugural, sus 47 minutos y las declaraciones de Serguéi Bogdán</a></li>
+  <li><a href="https://www.flightglobal.com/fixed-wing/2010/01/pictures-video-sukhois-pak-fa-fighter-completes-first-flight/" style="color: #315fea; text-decoration: none;">FlightGlobal — «PICTURES &amp; VIDEO: Sukhoi’s PAK FA fighter completes first flight», por Vladimir Karnozov, 29 de enero de 2010; vuelo de 47 minutos, ubicación y piloto</a></li>
   <li><a href="https://web.archive.org/web/2025/https://uacrussia.ru/en/press-center/events/?year=2025&type=dates" style="color: #315fea; text-decoration: none;">Corporación Aeronáutica Unida (UAC) — efeméride del 15.º aniversario en 2025: «the first flying prototype of the Russian fifth-generation multirole fighter T-50/PAK FA took to the air» el 29 de enero de 2010</a></li>
   <li><a href="https://es.wikipedia.org/wiki/Sukhoi_Su-57" style="color: #315fea; text-decoration: none;">Wikipedia (ES) — «Sukhoi Su-57»: origen del programa PAK FA, propuesta T-50, primer vuelo el 29 de enero de 2010 y adopción del nombre oficial en 2017</a></li>
   <li><a href="https://en.wikipedia.org/wiki/Sukhoi_Su-57" style="color: #315fea; text-decoration: none;">Wikipedia (EN) — «Sukhoi Su-57»: designación oficial en agosto de 2017, prototipos T-50, motor izdeliye 30, entrada en servicio en 2020 y objeciones sobre la baja observabilidad</a></li>
@@ -108,7 +108,7 @@ El T-50-1, con su numeral 051 y su imprimación gris, sobrevive como la estampa 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-28 08:07:37 CST  
+- **Timestamp de verificación:** 2026-12-23 11:27:08 CST  
 - **Fuentes primarias/institucionales consultadas:** Sukhoi Company (JSC), Corporación Aeronáutica Unida, Air & Space Forces Association / Mitchell Institute  
 - **Fuentes secundarias de contraste:** Wikipedia (ES y EN), The Moscow Times, Russia Beyond, Airforce Technology, Infodefensa, Wikimedia Commons  
 - **Discrepancias resueltas:** denominación del aparato y de la fuerza aérea en 2010; duración del vuelo (47 frente a 45 minutos); alcance de la baja observabilidad; carácter representativo de la fotografía; véase Nota aclaratoria.  
