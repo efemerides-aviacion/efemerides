@@ -68,7 +68,7 @@ El carácter experimental de STS-1 convirtió a su tripulación en referente de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Legado
-El *Columbia* se perdió trágicamente el 1 de febrero de 2003 durante la reentrada de la misión STS-107 sobre Texas con sus siete tripulantes, un desastre que reveló la vulnerabilidad del escudo térmico frente a desprendimientos de espuma del tanque externo. Pese a aquel desenlace, el vuelo inaugural de abril de 1981 permanece como uno de los mayores hitos de la ingeniería aeroespacial moderna.
+La primera pérdida fatal de un transbordador en vuelo ocurrió en 1986, cuando el <a href="https://www.efemeridesdeaviacion.com/espacial/accidente/1986/01/28/accidente-challenger-sts51l.html" style="color: #315fea; text-decoration: none;">Challenger se desintegró durante el ascenso de la misión STS‑51‑L</a>. El *Columbia* se perdió trágicamente el 1 de febrero de 2003 durante la reentrada de la misión STS-107 sobre Texas con sus siete tripulantes, un desastre que reveló la vulnerabilidad del escudo térmico frente a desprendimientos de espuma del tanque externo. Pese a aquel desenlace, el vuelo inaugural de abril de 1981 permanece como uno de los mayores hitos de la ingeniería aeroespacial moderna.
 
 STS-1 devolvió a Estados Unidos el acceso humano a la órbita tras seis años de interrupción e inauguró treinta años de misiones del programa Space Shuttle (1981–2011). Los nombres de John Young (fallecido en 2018) y Robert Crippen quedaron indisolublemente unidos a la audacia de pilotar por primera vez en órbita el vehículo espacial más complejo construido hasta entonces.
 
@@ -95,7 +95,7 @@ STS-1 devolvió a Estados Unidos el acceso humano a la órbita tras seis años d
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-29 13:47:15 CST
+- **Timestamp de verificación:** 2026-12-23 08:50:08 CST
 - **Fuentes primarias/institucionales consultadas:** NASA (ficha oficial de la misión STS-1 y NASA History), Space.com y Wikipedia (EN/ES).
 - **Discrepancias resueltas:** Precisadas las horas UTC oficiales (12:00:03 UTC y 18:20:57 UTC), distinguido el conteo de 36 órbitas completas frente a la revolución 37 de aterrizaje, aclarada la ausencia de paracaídas de frenado en STS-1 y corregida la referencia biográfica a Robert Crippen.
 - **Nivel de confianza:** Alto
