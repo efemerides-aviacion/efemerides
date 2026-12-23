@@ -11,15 +11,15 @@ image: 1969-01-27-accidente-canberra-bmk8-graterol-bermudez.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1969-01-27-accidente-canberra-bmk8-graterol-bermudez.webp" alt="Recorte de prensa sobre el aterrizaje de emergencia del Canberra FAV 3216 en Paraguaná">
-  <figcaption class="post-caption">Noticia del diario <em>El Nacional</em> sobre el aterrizaje de emergencia del Canberra FAV 3216 en Paraguaná, protagonizado por el Capitán Fernando Graterol Calles y el Sargento Técnico Víctor Bermúdez Mare, inicialmente dados por muertos. Fuente: FAV-CLUB.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1969-01-27-accidente-canberra-bmk8-graterol-bermudez.webp" alt="Recorte de prensa de El Nacional sobre el aterrizaje de emergencia del Canberra 3216; aparece Fernando Graterol Calles">
+  <figcaption class="post-caption">Recorte de prensa de <em>El Nacional</em> con Graterol Calles, reproducido por FAV-CLUB. Fotógrafo no identificado; derechos de reproducción no confirmados. Fuente: <a href="https://favclubven.wordpress.com/wp-content/uploads/2025/08/canberramk8_accidente_270169.jpg" style="color: #315fea; text-decoration: none;">archivo de FAV-CLUB</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 27 de enero de 1969, un bombardero táctico English Electric Canberra B(I).Mk.8 de la Fuerza Aérea Venezolana, siglas 3216, quedó sin propulsión sobre la península de Paraguaná durante un vuelo nocturno de entrenamiento. Con ambas turbinas apagadas y sin posibilidad de reencendido, el Capitán Fernando Graterol Calles decidió no eyectarse —el avión solo tenía asiento lanzable para el piloto y su navegante se negó a saltar— y posó la aeronave en una salina próxima a la playa de Villa Marina. El Canberra capotó y quedó invertido; ambos tripulantes sobrevivieron. El episodio se recuerda en la aviación militar venezolana como «el milagroso caso del Canberra 3216».</p>
+<p>El 27 de enero de 1969, un bombardero táctico English Electric Canberra B(I).Mk.8 de la Fuerza Aérea Venezolana, siglas 3216, quedó sin propulsión sobre la península de Paraguaná durante un vuelo nocturno de entrenamiento. Con ambas turbinas apagadas y sin lograr reencenderlas en vuelo, el Capitán Fernando Graterol Calles decidió no eyectarse —el avión solo tenía asiento lanzable para el piloto y su navegante se negó a saltar— y posó la aeronave en una salina próxima a la playa de Villa Marina. El Canberra capotó y quedó invertido; ambos tripulantes sobrevivieron. El episodio se recuerda en la aviación militar venezolana como «el milagroso caso del Canberra 3216».</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
@@ -48,11 +48,11 @@ Venezuela fue el primer país latinoamericano en operar el English Electric Canb
 
 ### Entorno social
 
-En 1969 el Canberra llevaba ya más de quince años en servicio venezolano. El vuelo del 27 de enero de 1969 era un ejercicio nocturno rutinario del Grupo Aéreo de Bombardeo N.º 13, no una misión de combate. La prensa dio al principio por muertos a los dos tripulantes; el hallazgo de ambos con vida convirtió el caso en noticia nacional.
+En 1969 el Canberra llevaba ya más de quince años en servicio venezolano. El vuelo del 27 de enero de 1969 era un ejercicio nocturno rutinario del Grupo Aéreo de Bombardeo N.º 13, no una misión de combate. El aparato pertenecía al Escuadrón de Bombardeo N.º 39, integrado en ese Grupo. La prensa dio al principio por muertos a los dos tripulantes; el hallazgo de ambos con vida convirtió el caso en noticia nacional.
 
 ### Entorno tecnológico
 
-El B(I).Mk.8 era la versión de intrusión nocturna y ataque, reconocible por su cabina asimétrica con cúpula desplazada a la izquierda. Su limitación más grave quedó expuesta precisamente en este accidente: **solo el piloto disponía de asiento eyectable**. El navegante, para abandonar la aeronave, debía accionar una palanca que hacía estallar los treinta y cuatro pernos explosivos de la puerta de entrada y lanzarse de cabeza por debajo del ala, abriendo el paracaídas de forma manual. Entre las tripulaciones de la unidad se consideraba una maniobra muy peligrosa, por el temor a ser golpeado por el ala.
+El B(I).Mk.8 era la versión de intrusión nocturna y ataque, reconocible por su cabina asimétrica con cúpula desplazada a la izquierda. Su limitación más grave quedó expuesta precisamente en este accidente: **solo el piloto disponía de asiento eyectable**. El navegante, para abandonar la aeronave, debía accionar una palanca que hacía estallar los treinta y cuatro pernos explosivos de la puerta de entrada y lanzarse de cabeza por debajo del ala, abriendo el paracaídas de forma manual. Entre las tripulaciones de la unidad se consideraba una maniobra muy peligrosa, por el temor a ser golpeado por el ala. El modelo también podía llevar un paquete ventral de cuatro cañones Hispano de 20 mm, propio de sus cometidos de interdicción y ataque.
 
 La dotación de navegación tampoco ayudaba: la aeronave contaba únicamente con un ADF, radiogoniómetro automático de comportamiento inestable con mal tiempo. El tren de aterrizaje era hidráulico: con los motores apagados perdía presión si no se bombeaba a mano para bloquear las ruedas principales.
 
@@ -66,19 +66,12 @@ En la unidad se volaba con esa limitación de escape y de ayudas a la navegació
 
 El vuelo nocturno del 27 de enero de 1969 partió de Barquisimeto y se desvió por mal tiempo hasta perder referencias visuales sobre Paraguaná. La secuencia que sigue procede del relato en primera persona del piloto al mando.
 
-- **19:30 aproximadamente:** despegue desde Barquisimeto. Ascenso a 20.000 pies con rumbo este y combustible para 2 h 30 min.
-- **En ruta:** un gran cumulonimbo sobre Churuguara obliga a rodear la formación por la costa, pasando sobre Mene Mauroa.
-- **Sobre Paraguaná:** la nubosidad impide identificar refinerías y ciudades. Se mantiene rumbo 175° hacia Coro, sin conseguir contacto visual, y se asciende a 30.000 pies. La turbulencia y la elevada carga alar hacen que el casco del piloto golpee repetidamente la cúpula.
-- **Descenso a 5.000 pies:** al buscar la costa aparece un litoral con luces desconocidas. El piloto conjeturó después que se trataba del noroeste de Curazao.
-- **Reorientación:** el navegante sintoniza Radio Paraguaná y la tripulación localiza la península, la refinería y Punto Fijo. El combustible marca 2.000 libras.
-- **Dos pasadas a 1.500 pies** con las luces de aterrizaje encendidas no permiten ver la única pista disponible en Punto Fijo.
-- **Coordinación con la aviación civil:** el capitán contacta con *Coche 4*, un avión de Avensa, que le informa de que Aruba tiene la pista con balizaje operativo y le indica rumbo 015°. El combustible ha bajado a 1.500 libras.
-- **A 4.500 pies:** se apagan las dos turbinas. Los intentos de reencendido fracasan.
-- **Decisión:** el navegante se niega a abandonar el avión. El piloto vira 180° hacia la costa, desciende a velocidad de planeo (160 nudos) y avisa por radio a las tripulaciones de Avensa y Aeropostal de que está en emergencia.
-- **Toma de tierra:** con tren y flaps extendidos, sin tiempo de comprobar el enclavamiento, la aeronave toca a 80 nudos sobre una zona brillante junto a la playa. Al frenar, el pilón subalar se clava en el terreno y el avión capota.
-- **Entre las 22:30 y las 23:00:** el piloto recobra el conocimiento, sale por el hueco de la cúpula y ayuda a salir a su navegante.
-- **24:00:** deja a Bermúdez junto al aparato y camina hacia las luces de un pueblo.
-- **01:30:** llega a Los Taques y encuentra ayuda. Ambos son trasladados al Hospital Familia, en Judibana.
+- **Hacia las 19:30:** despegue desde Barquisimeto con combustible para 2 h 30 min. El piloto rodea un cumulonimbo sobre Churuguara por la costa, vía Mene Mauroa, y asciende desde 20.000 hasta 30.000 pies; la turbulencia dificulta mantener la orientación.
+- **Sobre Paraguaná:** la nubosidad oculta las refinerías y ciudades. El piloto mantiene rumbo 175° hacia Coro, pero no logra contacto visual; al virar al norte y descender a 5.000 pies ve luces que después creyó del noroeste de Curazao. Por Radio Paraguaná, la tripulación reconoce la península y Punto Fijo; dos pasadas a 1.500 pies no permiten localizar la pista. El indicador marca primero 2.000 y luego 1.500 libras de combustible; *Coche 4*, de Avensa, comunica que Aruba tiene balizaje operativo y recomienda rumbo 015°.
+- **A 4.500 pies:** mientras asciende rumbo a Aruba, se apagan ambas turbinas. Los intentos inmediatos de reencendido no tienen éxito y el piloto vira hacia la costa.
+- **A continuación:** el navegante se niega a abandonar el avión. El piloto desciende a velocidad de planeo, avisa a Avensa y Aeropostal y dirige el Canberra hacia una salina junto a Villa Marina. Según la secuencia narrada, extiende tren y flaps, sin tiempo para comprobar su bloqueo; toca a unos 80 nudos, el pilón se clava y el aparato capota.
+- **Entre las 22:30 y las 23:00:** el piloto recupera el conocimiento, sale por el hueco de la cúpula y ayuda a su navegante a salir del fuselaje invertido.
+- **A medianoche y hacia la 01:30 del 28 de enero:** Graterol parte a buscar ayuda y llega a Los Taques. Los dos tripulantes son trasladados al Hospital Familia, en Judibana.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -88,7 +81,7 @@ La prensa dio inicialmente por muertos a los dos tripulantes, lo que amplificó 
 
 La junta investigadora extrajo una enseñanza concreta que se incorporó a los procedimientos: tras bajar el tren con los motores apagados, debía bombearse manualmente para bloquear las dos ruedas principales, ya que el sistema es hidráulico y sin motores pierde presión. Esa recomendación pasó a la libreta de chequeos del sistema. El propio piloto reconoció que no ejecutó ese procedimiento por estar concentrado en la emergencia, y que de haberlo hecho el avión probablemente no habría fracturado su viga central.
 
-El accidente dejó también secuelas personales: un año después, el Capitán Graterol desarrolló una alopecia areata somatizada que se prolongó durante cuatro años, atribuida a la tensión emocional del episodio.
+El accidente dejó también secuelas personales: un año después, el Capitán Graterol desarrolló una alopecia areata somatizada que se prolongó durante cuatro años, atribuida a la tensión emocional del episodio. El propio piloto contó que la experiencia todavía le afectaba y pidió que aviadores militares y civiles la analizaran como caso de emergencia, no como maniobra rutinaria.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -116,14 +109,14 @@ El Canberra prestó servicio en Venezuela durante casi cuatro décadas, uno de l
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> El registro de flota consultado sitúa el accidente en «Sanajaquín/Paraguaná», mientras que el relato del propio piloto precisa una salina a 50 metros de la playa de Villa Marina y a 3 kilómetros de Los Taques. Se adopta esta última localización por proceder del testimonio directo del protagonista. La versión difundida de que la causa fue el agotamiento del combustible no se recoge aquí: según el piloto, las turbinas se apagaron con 1.500 libras indicadas y los motores se recuperaron posteriormente, de modo que la causa del apagado no queda establecida en las fuentes disponibles. Tampoco se han localizado las horas de vuelo de los tripulantes ni el informe de la junta investigadora, del que solo se conoce la recomendación sobre el bloqueo manual del tren.</p>
+  <p><strong>Nota aclaratoria:</strong> El registro de flota consultado sitúa el accidente en «Sanajaquín/Paraguaná», mientras que el relato del propio piloto precisa una salina a 50 metros de la playa de Villa Marina y a 3 kilómetros de Los Taques. Se adopta esta última localización por proceder del testimonio directo del protagonista. La versión difundida de que la causa fue el agotamiento del combustible no se recoge aquí: según el piloto, las turbinas se apagaron con 1.500 libras indicadas y los motores se recuperaron posteriormente, de modo que la causa del apagado no queda establecida en las fuentes disponibles. El mismo relato difiere sobre el tren: en la secuencia el piloto dice haberlo extendido, pero en los corolarios describe el aterrizaje como realizado sin tren; sin el informe de la junta no se puede resolver la discrepancia. Tampoco se han localizado las horas de vuelo de los tripulantes ni el informe de la junta investigadora, del que solo se conoce la recomendación sobre el bloqueo manual del tren.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-28 08:10:16 CST  
+- **Timestamp de verificación:** 2026-12-23 07:14:17 CST  
 - **Fuentes primarias/institucionales consultadas:** relato en primera persona del piloto al mando, General de División (Av.) Fernando Graterol Calles, publicado por FAV-CLUB; registro de flota del Canberra en la Fuerza Aérea Venezolana; ficha del Aviation Heritage Museum (Australia Occidental).
 - **Fuentes secundarias de contraste:** Wikipedia en inglés, «English Electric Canberra».
 - **Discrepancias resueltas:** el apellido del navegante es **Bermúdez Mare**, no «Bermúdez Mares», según la fuente testimonial. El lugar exacto se fija en la salina de Villa Marina, frente a la denominación «Sanajaquín» del registro de flota. Se descarta la atribución del accidente al agotamiento de combustible.
