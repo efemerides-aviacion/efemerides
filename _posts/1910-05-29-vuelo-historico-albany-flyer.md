@@ -114,7 +114,7 @@ La <a href="https://www.efemeridesdeaviacion.com/evento/1911/01/30/amerizaje-res
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-30 11:08:27 CST (TZ=America/Mexico_City)
+- **Timestamp de verificación:** 2026-12-23 13:09:50 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** San Francisco Call (1910); Curtiss Museum; Library of Congress.
 - **Fuentes secundarias de contraste:** No necesarias para el núcleo del relato.
 - **Discrepancias resueltas:** Distancia y horas publicadas: variantes atribuidas; separación entre tiempo de vuelo y transcurrido.
