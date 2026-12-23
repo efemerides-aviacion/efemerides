@@ -48,7 +48,7 @@ Venezuela fue el primer país latinoamericano en operar el English Electric Canb
 
 ### Entorno social
 
-En 1969 el Canberra llevaba ya más de quince años en servicio venezolano. El vuelo del 27 de enero de 1969 era un ejercicio nocturno rutinario del Grupo Aéreo de Bombardeo N.º 13, no una misión de combate. El aparato pertenecía al Escuadrón de Bombardeo N.º 39, integrado en ese Grupo. La prensa dio al principio por muertos a los dos tripulantes; el hallazgo de ambos con vida convirtió el caso en noticia nacional.
+En 1969 el Canberra llevaba ya más de quince años en servicio venezolano. El vuelo del 27 de enero de 1969 era un ejercicio nocturno rutinario del Grupo Aéreo de Bombardeo N.º 13, no una misión de combate. El aparato pertenecía al Escuadrón de Bombardeo N.º 39, integrado en el <a href="https://www.efemeridesdeaviacion.com/fundacion/1961/07/27/creacion-grupo-aereo-bombardeo-13-leones.html" style="color: #315fea; text-decoration: none;">Grupo Aéreo de Bombardeo N.º 13</a>. La prensa dio al principio por muertos a los dos tripulantes; el hallazgo de ambos con vida convirtió el caso en noticia nacional.
 
 ### Entorno tecnológico
 
@@ -116,7 +116,7 @@ El Canberra prestó servicio en Venezuela durante casi cuatro décadas, uno de l
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-23 07:14:17 CST  
+- **Timestamp de verificación:** 2026-12-23 07:37:48 CST  
 - **Fuentes primarias/institucionales consultadas:** relato en primera persona del piloto al mando, General de División (Av.) Fernando Graterol Calles, publicado por FAV-CLUB; registro de flota del Canberra en la Fuerza Aérea Venezolana; ficha del Aviation Heritage Museum (Australia Occidental).
 - **Fuentes secundarias de contraste:** Wikipedia en inglés, «English Electric Canberra».
 - **Discrepancias resueltas:** el apellido del navegante es **Bermúdez Mare**, no «Bermúdez Mares», según la fuente testimonial. El lugar exacto se fija en la salina de Villa Marina, frente a la denominación «Sanajaquín» del registro de flota. Se descarta la atribución del accidente al agotamiento de combustible.
