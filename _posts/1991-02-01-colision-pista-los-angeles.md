@@ -12,104 +12,98 @@ image: 1991-02-01-colision-pista-los-angeles.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1991-02-01-colision-pista-los-angeles.webp" alt="Boeing 737‑300 de USAir (arriba) y Fairchild Swearingen Metroliner de SkyWest (abajo).">
-  <figcaption class="post-caption">Composición con un Boeing 737‑300 de USAir (arriba) y un Fairchild Swearingen Metroliner de SkyWest Airlines (abajo), similares a los aviones involucrados en la colisión en pista de Los Ángeles del 1 de febrero de 1991.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1991-02-01-colision-pista-los-angeles.webp" alt="Composición con el Boeing 737‑3B7 N388US de USAir (arriba) y el Fairchild Metroliner N683AV de SkyWest (abajo), fotografiados antes del accidente">
+  <figcaption class="post-caption">Composición con fotos previas: <a href="https://commons.wikimedia.org/wiki/File:USAir_Boeing_737-3B7_N388US_January_1990_MIA.jpg" style="color: #315fea; text-decoration: none;">N388US</a> (Miami, enero de 1990), Anders Nilsson, <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Orange_County_(before_it_became_John_Wayne),_Skywest_SA227AC_Metroliner_N683AV_operated_on_behalf_of_Delta_Connection.jpg" style="color: #315fea; text-decoration: none;">N683AV</a> (SNA, 26-10-1988), Fergus Abraham, <a href="https://creativecommons.org/licenses/by-sa/2.0/" style="color: #315fea; text-decoration: none;">CC BY-SA 2.0</a>, vía Wikimedia Commons.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>En la noche del 1 de febrero de 1991, a las 18:06:59 hora local (PST), el vuelo 1493 de USAir —un Boeing 737‑3B7 matrícula N388US procedente de Columbus con 89 personas a bordo— aterrizó en la pista 24L del Aeropuerto Internacional de Los Ángeles (LAX) e impactó contra el vuelo 5569 de SkyWest Airlines, un biturbohélice regional Fairchild Swearingen Metroliner III (SA‑227‑AC, matrícula N683AV) que aguardaba detenido y alineado en la intersección de la calle de rodaje 45 tras recibir autorización para entrar y mantener posición en esa misma pista. Ambas aeronaves se deslizaron unidas por el asfalto y chocaron contra una estación de bomberos fuera de servicio, donde se desató un intenso incendio. El accidente causó la muerte de 35 personas —los 12 ocupantes del Metroliner y 23 del Boeing 737— y motivó una profunda reforma de los procedimientos de control de superficie y prevención de incursiones en pista en Estados Unidos.</p>
+<p>En la noche del 1 de febrero de 1991, a las 18:06:59 PST, el vuelo 1493 de USAir —un Boeing 737‑3B7 N388US con 89 ocupantes— aterrizó en la pista 24L de LAX e impactó contra el vuelo 5569 de SkyWest, un Fairchild Metroliner N683AV detenido en la intersección 45 tras la autorización de entrar y mantener posición. Ambas aeronaves se deslizaron hacia una estación de bomberos desocupada y se destruyeron por el impacto y el incendio. La tabla del AAR consigna 34 fallecidos; su nota sobre el fallecimiento a los 31 días permite derivar 35 fallecidos y 29 lesionados no fatales. El informe atribuyó el accidente a deficiencias de redundancia, dirección y supervisión de la FAA.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Datos verificados del evento
-- **Fecha y hora:** viernes 1 de febrero de 1991, a las 18:06:59 PST (02:06:59 UTC del 2 de febrero).  
-- **Lugar:** Aeropuerto Internacional de Los Ángeles (LAX), pista 24L, a la altura de la intersección con la calle de rodaje 45.  
-- **Aeronaves implicadas:**  
-  - Boeing 737‑3B7 de USAir, matrícula N388US (número de serie 23310/1162), vuelo 1493 (Syracuse → Washington-National → Columbus → Los Ángeles → San Francisco), al mando del Capitán Colin Franklin Shaw (48 años) y del Primer Oficial David T. Kelly (32 años).  
-  - Fairchild Swearingen Metroliner III (SA‑227‑AC) de SkyWest Airlines, matrícula N683AV, vuelo 5569 con destino a Palmdale (California), al mando del Capitán Andrew J. Lucas (32 años) y del Primer Oficial Frank C. Prentice (45 años).  
-- **Situación operativa en la colisión:**  
-  - El Boeing 737 tomaba tierra con autorización expresa de aterrizaje en la pista 24L.  
-  - El Metroliner se hallaba detenido en la cabecera de intersección de la calle de rodaje 45 tras haber recibido de la misma controladora local instrucción de entrar en la pista 24L y mantener posición para el despegue.  
-- **Víctimas:**  
-  - 12 fallecidos en el vuelo SkyWest 5569 (la totalidad de sus 10 pasajeros y 2 tripulantes).  
-  - 23 fallecidos en el vuelo USAir 1493 (21 pasajeros —uno de ellos fallecido treinta y un días después por quemaduras— y 2 tripulantes, incluido el Capitán Shaw, de las 89 personas a bordo).  
-  - Total: **35 fallecidos** (34 computados dentro del plazo estadístico de treinta días del NTSB y 1 adicional el 4 de marzo de 1991) y 29 heridos (13 graves y 16 leves).  
-- **Consecuencias inmediatas:** aplastamiento del turbohélice bajo la panza del reactor, salida de pista hacia la izquierda e impacto contra una antigua estación de bomberos desocupada, con incendio total de ambas células.  
+- **Fecha y hora:** viernes 1 de febrero de 1991, 18:06:59 PST (02:06:59 UTC del 2 de febrero).  
+- **Lugar:** LAX, pista 24L, intersección con la calle de rodaje 45.  
+- **Aeronaves:** Boeing 737‑3B7 N388US (MSN 23310/1145), vuelo 1493; Fairchild Swearingen Metroliner III N683AV (SA‑227‑AC), vuelo 5569 a Palmdale.  
+- **Situación:** el Boeing aterrizaba autorizado en 24L; el Metroliner aguardaba detenido en la intersección 45 tras autorización de entrar y mantener posición.  
+- **Víctimas:** El AAR registra 101 personas: 93 pasajeros y 8 tripulantes. En el Boeing había 89 ocupantes (83 pasajeros y 6 tripulantes); en el Metroliner, 12 (10 pasajeros y 2 tripulantes). La tabla consigna 34 fallecidos y 30 lesionados no fatales (13 graves y 17 leves). Si se contabiliza como fatal la muerte ocurrida a los 31 días, el balance eventual derivado es de 35 fallecidos —12 en SkyWest y 23 en USAir (21 pasajeros y 2 tripulantes)— y 29 lesionados no fatales (12 graves y 17 leves).  
+- **Consecuencias:** ambas células quedaron destruidas tras salir de pista hacia la estación de bomberos desocupada.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Contexto Histórico
-A comienzos de la década de 1990, el Aeropuerto Internacional de Los Ángeles era uno de los nudos de tráfico más densos del mundo y operaba con dos complejos paralelos de pistas al norte (24R/24L) y al sur (25R/25L) de las terminales centrales. Aunque catorce años antes la <a href="https://www.efemeridesdeaviacion.com/accidente/1977/03/27/colision-dos-b747-los-rodeos.html" style="color: #315fea; text-decoration: none;">colisión de dos Boeing 747 en Los Rodeos el 27 de marzo de 1977</a> había situado las incursiones y choques en pista en el centro de las prioridades de la seguridad aérea mundial, el rápido crecimiento de los vuelos regionales de conexión tras la desregulación estadounidense multiplicó las operaciones mixtas de grandes reactores y pequeños turbohélices sobre las mismas pistas activas.
+A comienzos de la década de 1990, LAX operaba dos complejos paralelos de pistas: el norte, 24R/24L, y el sur, 25R/25L. El AAR consigna 632.312 operaciones en el último año fiscal registrado, aunque califica la carga de trabajo de la torre esa noche como «ligera a moderada» y señala que siete aeronaves estaban en la frecuencia de la controladora local. La oscuridad también condicionó la operación: el atardecer oficial fue a las 17:23 y el crepúsculo terminó a las 17:48. Catorce años antes, la <a href="https://www.efemeridesdeaviacion.com/accidente/1977/03/27/colision-dos-b747-los-rodeos.html" style="color: #315fea; text-decoration: none;">colisión de dos Boeing 747 en Los Rodeos el 27 de marzo de 1977</a> fue otro antecedente de las incursiones en pista.
 
 ### Entorno social
-El accidente reunió en una misma franja de asfalto los dos extremos del transporte aéreo comercial norteamericano de 1991: por un lado, el pasaje de un vuelo transcontinental de USAir que culminaba su tramo desde Ohio hacia la costa del Pacífico; por otro, diez viajeros de negocios y residentes del valle del Antelope que tomaban el último enlace corto de la tarde hacia Palmdale. En las operaciones nocturnas de alta cadencia, los pasajeros y las tripulaciones dependían por completo de la memoria de trabajo y de la coordinación interna de la torre de control.
+El vuelo 1493 había salido de Syracuse con escalas en Washington y Columbus y tenía como destino final San Francisco; el tramo CMH-LAX lo operaban el Capitán Colin Franklin Shaw y el Primer Oficial David T. Kelly. SkyWest 5569 era un enlace regional con destino a Palmdale y transportaba diez pasajeros y dos pilotos, sin auxiliares de cabina. El AAR no atribuye el accidente a fallas de mantenimiento ni al clima; se concentra en los procedimientos de la torre y en la supervisión de la FAA.
 
 ### Entorno tecnológico
-Sobre la pista 24L convergieron dos aeronaves de porte, visibilidad y energía cinética radicalmente dispares. El Boeing 737‑3B7 pertenecía a la segunda generación («Classic») del bimotor cuyo <a href="https://www.efemeridesdeaviacion.com/evento/1967/04/09/primer-vuelo-prototipo-boeing-737.html" style="color: #315fea; text-decoration: none;">prototipo original había volado el 9 de abril de 1967</a>, y durante la recogida de aterrizaje su morro elevado ocultaba a los pilotos cualquier obstáculo bajo situado delante en el eje de pista. El Fairchild Swearingen Metroliner SA‑227‑AC era un estilizado biturbohélice regional de diecinueve plazas cuya silueta y luces de posición se confundían de noche, vistas desde la torre y desde la senda de planeo, con la hilera de luminarias de borde y eje de la pista 24L. Además, aquella tarde el radar de detección de superficie ASDE‑2 de LAX se encontraba fuera de servicio y un poste de iluminación de la plataforma provocaba deslumbramiento sobre los cristales de la cabaña de control.
+El Boeing 737‑3B7 pertenecía a la serie Classic, cuyo <a href="https://www.efemeridesdeaviacion.com/evento/1967/04/09/primer-vuelo-prototipo-boeing-737.html" style="color: #315fea; text-decoration: none;">prototipo original había volado el 9 de abril de 1967</a>. El Metroliner SA‑227‑AC, biturbohélice regional con capacidad de hasta diecinueve pasajeros, llevaba encendidos solo sus luces de navegación/posición y la baliza roja: el procedimiento de SkyWest activaba las demás luces después de la autorización de despegue, que nunca llegó. El AAR constató que esas luces y las de la pista podían confundirse desde la aproximación final, porque los sistemas exteriores se diseñaron sobre todo para conspicuidad en vuelo. El indicador ASDE norte de la posición LC2 estaba inoperativo y desconectado; el sur de LC1 funcionaba normalmente. Algunas luces del terminal II producían deslumbramiento y dificultaban la visión desde la torre.
 
 ### Entorno cultural
-La investigación del Consejo Nacional de Seguridad en el Transporte (NTSB), plasmada en el informe AAR‑91‑08, puso al descubierto cómo las deficiencias ergonómicas e institucionales —tiras de progreso de vuelo que no llegaban a tiempo al puesto local, sobrecarga de frecuencias y ausencia de redundancia visual— podían inducir a error incluso a controladores experimentados, desplazando el foco desde la culpa individual hacia el diseño sistémico de las torres de control.
+El caso pasó a estudiarse como un ejemplo de fallo sistémico: no solo una decisión individual, sino la ausencia de redundancias, la supervisión insuficiente y las limitaciones de la información disponible en la torre. Ese enfoque orientó recomendaciones sobre fraseología, iluminación, evacuación y sistemas de alerta de incursiones. La evaluación de la controladora seis semanas antes detectó cinco deficiencias de desempeño; se identificaron deficiencias semejantes esa noche y la FAA reiteró que la controladora estaba médicamente cualificada.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Desarrollo Cronológico
-- **1 de febrero de 1991, 18:03:38 PST:** el vuelo 5569 de SkyWest avisa a la controladora local Robin Lee Wascher que se halla en la calle de rodaje 45 listo para despegar desde esa intersección de la pista 24L.
-- **18:04:44 PST:** tras el aterrizaje de un avión precedente y el cruce de otro (Wings West 5006), la controladora autoriza al Metroliner de SkyWest a entrar en la pista 24L en la intersección 45 y mantener posición. La tira impresa de progreso de vuelo del SkyWest 5569 no había llegado aún al atril de la controladora local.
-- **18:05:16–18:05:55 PST:** otro avión regional (Wings West 5072) llama listo para despegar; debido a un cambio de frecuencia y a la falta de la tira del SkyWest 5569, la controladora confunde mentalmente ambos vuelos y a las 18:05:55 autoriza al vuelo 1493 de USAir a aterrizar en la pista 24L sin recordar que el Metroliner aguarda alineado sobre el asfalto.
-- **18:06:59 PST:** el Boeing 737‑3B7 de USAir toma tierra en la pista 24L; al bajar el morro a unos 100 nudos, los pilotos divisan el Metroliner detenido e intentan frenar, pero colisionan. El turbohélice queda encajado bajo el morro del 737 y ambas aeronaves salen por el margen izquierdo hasta chocar e incendiarse contra el edificio en desuso del antiguo cuartel de bomberos.
-- **18:07–18:15 PST:** el Capitán Shaw muere en el impacto contra el muro, mientras el Primer Oficial Kelly escapa por la ventanilla derecha; los bomberos del aeropuerto llegan en menos de dos minutos y rescatan con vida a 66 ocupantes del 737.
-- **22 de octubre de 1991:** el NTSB aprueba su informe final AAR‑91‑08 con recomendaciones urgentes a la FAA.
+- **18:03:38–18:04:49 PST:** SkyWest 5569 pidió desde la intersección 45 entrar en la pista 24L. La controladora le ordenó esperar corto a las 18:03:40 (confirmación 18:03:44) y, a las 18:04:44, lo autorizó a entrar y mantener posición; confirmó a las 18:04:49. Wings West 5006 aguardaba para cruzar porque su tripulación había salido accidentalmente de la frecuencia.
+- **18:05:16–18:05:55 PST:** Wings West 5006 recibió autorización para cruzar a las 18:05:16 y SkyWest 5569 siguió detenido. USAir 1493 volvió a llamar a las 18:05:29; la controladora autorizó el aterrizaje en 24L a las 18:05:53 y el Capitán Shaw confirmó a las 18:05:55.
+- **18:06:08 PST:** Wings West 5072 avisó que estaba listo para despegar. La controladora no tenía su tira de progreso y, tras buscarla, la encontró mal archivada en la posición de entrega de autorizaciones. El informe señala que, ocupada con otra aeronave, confundió su identidad y olvidó el Metroliner en pista.
+- **18:06:59 PST:** el Boeing aterrizó y colisionó con el Metroliner; según el Primer Oficial, el impacto coincidió con el contacto del tren de morro. Ambas aeronaves salieron por la izquierda hasta la estación de bomberos desocupada y fueron destruidas por el impacto y el incendio.
+- **Inmediatamente después:** los bomberos extrajeron al Primer Oficial David T. Kelly por la ventanilla deslizante derecha de la cabina de mando; el Capitán Colin Franklin Shaw quedó atrapado y falleció. El AAR §1.1 documenta 68 evacuados del Boeing —64 pasajeros, 3 auxiliares y el primer oficial—; la FAA resume 67. Los cortes se explican en la nota.
+- **22 de octubre de 1991:** el NTSB aprobó el informe AAR‑91‑08.
 
 ### Causas probables y factores contribuyentes (NTSB AAR‑91‑08)
-- **Causas probables:** pérdida de conciencia situacional de la controladora local; falta de redundancia en el manejo de las tiras de progreso de vuelo en la torre de LAX; y supervisión insuficiente de la FAA.  
-- **Factores contribuyentes:** inoperatividad del radar de superficie ASDE‑2; deslumbramiento nocturno y puntos ciegos hacia la intersección 45; confusión con otro vuelo regional; y ausencia de obligación de encender las luces estroboscópicas y de aterrizaje al ocupar pista.  
+El NTSB determina como causa probable el fallo de la gestión de la instalación ATC de Los Ángeles por no implementar redundancias comparables a las normas nacionales de posiciones operativas, y el fallo de la FAA Air Traffic Service por no proporcionar dirección y supervisión adecuadas a sus gestores de torre. Como factor contribuyente, señala la falta de aseguramiento de calidad del sistema ATC de la FAA. Entre los hallazgos que explican ese entorno constan la tira mal archivada, la falta de redundancia en su flujo, el indicador ASDE norte inoperativo, el deslumbramiento del terminal II y la confusión de las luces del Metroliner con las de la pista. El informe advierte que el ASDE, incluso operativo, probablemente no habría prevenido el accidente.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Consecuencias e Impacto
-- **Segregación de pistas en LAX:** el aeropuerto destinó preferentemente las pistas exteriores (24R y 25L) a los aterrizajes y las interiores (24L y 25R) a los despegues, y suprimió las salidas nocturnas de turbohélices desde la intersección 45.  
-- **Iluminación exterior y radares ASDE‑3:** la FAA recomendó encender todas las luces exteriores al entrar en una pista activa y aceleró el despliegue del radar de superficie ASDE‑3 y del sistema de alerta AMASS.  
-- **Mejoras de evacuación e ignifugación en cabina:** se reforzaron las normas sobre resistencia al fuego de las tuberías de oxígeno y sobre el despeje de las salidas de emergencia sobre los planos.  
+- **Procedimientos y supervisión:** A‑91‑104 y A‑91‑105 pidieron segregar llegadas y salidas, incorporar redundancias y evaluar los despegues desde intersecciones, los «position and hold», los umbrales desplazados, los cruces de pista, el apoyo local y el uso del ASDE. El GENOT de la FAA, implementado a las 07:00 locales del 16 de febrero de 1991 y recogido en el AAR §1.17.1.1, dispuso no autorizar «position and hold» en intersecciones entre el atardecer y el amanecer, ni cuando no fueran visibles desde la torre.  
+- **Visibilidad y alerta:** el AAR respaldó el desarrollo temprano de AMASS, en pruebas y con datos de ASDE‑3 y ARTS para avisar al controlador; no estaba instalado en el accidente. A‑91‑109 ordenó examinar la iluminación de los aeropuertos y A‑91‑110 y A‑91‑111 abordaron las luces anticolisión y otras medidas de conspicuidad, como estroboscopios de alta intensidad y separar la aeronave de la línea central cuando procediera.  
+- **Evacuación e incendio:** A‑91‑116 recomendó prohibir el uso de materiales de cabina que no cumplan 14 CFR 25.853; A‑91‑117 pidió revisar la asignación de salidas de «segunda opción» a los auxiliares de cabina. El informe respaldó el NPRM sobre acceso a salidas tipo III y analizó cómo el oxígeno liberado del sistema dañado aceleró el incendio.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Legado
-Más de tres décadas después, la colisión de los vuelos USAir 1493 y SkyWest 5569 se estudia en los cursos de control de tráfico aéreo y de factores humanos como el caso arquetípico de cómo una sola memoria humana sin respaldo instrumental ni documental puede quedar saturada en cuestión de segundos. Las lecciones de aquella noche impulsaron el desarrollo de las luces de estado de pista automatizadas (<em>Runway Status Lights</em>, RWSL), hoy instaladas en el pavimento de LAX y de otros grandes aeropuertos para advertir directamente a los pilotos cuando una pista está ocupada.
+El accidente se estudia como un caso de fallo sistémico en control de tráfico aéreo y factores humanos: la pérdida de conciencia situacional fue favorecida por la falta de redundancias y por una supervisión deficitaria, no por una sola decisión aislada. Las lecciones sobre fraseología, iluminación, tiras de progreso y alerta de incursiones siguen siendo pertinentes. AMASS fue descrito entonces como un sistema en pruebas; el AAR respaldó su desarrollo temprano, no una defensa ya operativa en LAX. El informe también reiteró las recomendaciones CRM A‑88‑124 y A‑90‑135 para los operadores de las partes 121 y 135. El caso muestra que la seguridad de una torre depende tanto de los procedimientos y la tecnología como de la coordinación entre posiciones y de la atención a las deficiencias detectadas en las evaluaciones profesionales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Referencias Verificadas
 <div class="references">
   <ul>
-    <li><a href="https://es.wikipedia.org/wiki/Vuelo_1493_de_USAir" style="color: #315fea; text-decoration: none;">Wikipedia (ES) – Vuelo 1493 de USAir</a></li>
-    <li><a href="https://en.wikipedia.org/wiki/1991_Los_Angeles_runway_collision" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – 1991 Los Angeles runway collision</a></li>
-    <li><a href="https://skybrary.aero/accidents-and-incidents/b733-sw4-los-angeles-ca-usa-1991" style="color: #315fea; text-decoration: none;">SKYbrary – B733 / SW4, Los Angeles CA USA, 1991</a></li>
     <li><a href="https://www.faa.gov/lessons_learned/transport_airplane/accidents/N388US" style="color: #315fea; text-decoration: none;">FAA – Lessons Learned: Boeing 737-300 and Fairchild Metroliner SA-227-AC</a></li>
     <li><a href="https://www.ntsb.gov/investigations/Pages/DCA91MA018.aspx" style="color: #315fea; text-decoration: none;">NTSB – Accident Overview DCA91MA018</a></li>
     <li><a href="https://www.faa.gov/sites/faa.gov/files/2022-11/aar91-08.pdf" style="color: #315fea; text-decoration: none;">NTSB – Informe final AAR‑91‑08 (PDF)</a></li>
     <li><a href="https://aviation-safety.net/wikibase/325859" style="color: #315fea; text-decoration: none;">Aviation Safety Network – Accident Boeing 737-3B7 N388US</a></li>
-    <li><a href="https://www.baaa-acro.com/crash/crash-boeing-737-3b7-los-angeles-22-killed" style="color: #315fea; text-decoration: none;">BAAA – Crash of a Boeing 737-3B7 in Los Angeles</a></li>
-    <li><a href="https://www.latimes.com/archives/la-xpm-1991-02-03-mn-829-story.html" style="color: #315fea; text-decoration: none;">Los Angeles Times – USAir Jet Down at LAX</a></li>
-    <li><a href="https://www.communicatio-optima.com/en/blog/disaster-at-los-angeles-int-airport-lax-1991/" style="color: #315fea; text-decoration: none;">Communicatio Optima – Disaster at Los Angeles Int. Airport LAX 1991</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/1991_Los_Angeles_runway_collision" style="color: #315fea; text-decoration: none;">Wikipedia (EN) – 1991 Los Angeles runway collision</a></li>
+    <li><a href="https://apnews.com/1d3451d041cec1f7b0df7ee36d3c065c" style="color: #315fea; text-decoration: none;">Associated Press – NTSB: Many Survived Impact in Runway Crash But Failed to Escape Jet (4 de febrero de 1991)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:USAir_Boeing_737-3B7_N388US_January_1990_MIA.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons – Fotografía previa de N388US</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Orange_County_(before_it_became_John_Wayne),_Skywest_SA227AC_Metroliner_N683AV_operated_on_behalf_of_Delta_Connection.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons – Fotografía previa de N683AV</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <div class="note-box">
-  <p><strong>Nota aclaratoria:</strong> El informe oficial del NTSB (AAR‑91‑08) contabiliza formalmente 34 víctimas mortales (12 en el Metroliner y 22 en el Boeing 737) porque en 1991 las estadísticas federales excluían los fallecimientos ocurridos más de treinta días después del siniestro; un pasajero del vuelo 1493 murió por quemaduras el 4 de marzo de 1991 (treinta y un días después), lo que eleva el balance real a <strong>35 fallecidos</strong>.</p>
+  <p><strong>Nota aclaratoria:</strong> La tabla §1.2 del AAR consigna 34 fallecidos (12 en el Metroliner y 22 en el Boeing) y 30 lesionados no fatales (13 graves y 17 leves), con 37 pasajeros del Boeing sin lesiones. Un pasajero evacuado murió a los 3 días y ya está incluido en ese total; otro pasajero murió a los 31 días (4 de marzo de 1991) y el informe lo clasificó como lesionado grave conforme al criterio entonces aplicado a 49 CFR 830.2. Al contabilizar esta última muerte como fatal, se deriva un balance eventual de 35 fallecidos —23 en el Boeing y 12 en el Metroliner— y 29 lesionados no fatales (12 graves y 17 leves); no es una tabla oficial.</p>
+  <p>La narración del AAR dice «89 pasajeros, 4 auxiliares de cabina y 2 pilotos» en el Boeing, una frase incompatible con su propia tabla; de esta última se derivan 89 ocupantes —83 pasajeros y 6 tripulantes—, desglose que reproduce Wikipedia EN. La cronología adopta la narración del AAR: contacto de SkyWest a las 18:03:38, espera corto a las 18:03:40 y confirmación a las 18:03:44; autorización de aterrizaje de USAir a las 18:05:53 y confirmación a las 18:05:55. Las transcripciones de la grabadora de voz y los apéndices difieren en algunos hitos: por ejemplo, la autorización de aterrizaje aparece a las 18:05:51 y la espera corto de SkyWest a las 18:03:41. El resumen redondea el impacto a las 18:07; se adopta 18:06:59 de la cronología y el CVR.</p>
+  <p>El AAR §1.1 suma 68 evacuados, §1.15 menciona 63 pasajeros y 3 auxiliares supervivientes, y la FAA resume 67 evacuados. El balance eventual de 66 supervivientes del Boeing se deriva de 89 ocupantes menos 23 fallecidos; es una cifra derivada, no un tercer recuento de evacuación.</p>
+  <p>El GENOT del 16 de febrero de 1991 es un cambio de procedimiento posterior iniciado por la FAA y recogido en el AAR §1.17.1.1; no debe citarse como una recomendación literal del NTSB ni como una norma CFR.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-28 08:07:37 CST  
-- **Fuentes primarias/institucionales consultadas:** NTSB (Informe AAR‑91‑08); FAA (Lessons Learned); SKYbrary; Aviation Safety Network.  
-- **Fuentes secundarias de contraste:** Bureau of Aircraft Accidents Archives; Los Angeles Times; Wikipedia (ES/EN).  
-- **Discrepancias resueltas:** Se documenta el total histórico de 35 fallecidos junto al cómputo estadístico de 34 víctimas a treinta días del informe AAR‑91‑08.  
+- **Timestamp de verificación:** 2026-12-24 09:44 CST  
+- **Fuentes primarias/institucionales consultadas:** NTSB AAR‑91‑08 y resumen DCA91MA018; FAA Lessons Learned.  
+- **Fuentes secundarias de contraste:** ASN; Wikipedia EN; AP.  
+- **Fuentes de imagen:** Wikimedia Commons (N388US y N683AV).  
+- **Discrepancias resueltas:** Se adopta 83 pasajeros + 6 tripulantes en el Boeing (89 ocupantes); la cronología sigue la narración del AAR y declara las horas divergentes de las transcripciones; 35/29 y 66 supervivientes son balances eventuales derivados, no tablas oficiales.  
 - **Nivel de confianza:** Alto  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
