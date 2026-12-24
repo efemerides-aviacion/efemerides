@@ -47,7 +47,7 @@ Durante las primeras cuatro décadas de existencia de la aeronáutica castrense 
 
 ### Entorno tecnológico
 
-La activación de BALANDA acompañó la transición tecnológica de la institución desde los aparatos de pistón heredados de la posguerra hacia los reactores supersónicos de combate. Entre 1964 y 1971, las plataformas larenses albergaron los bimotores de bombardeo medio y ataque **North American B-25J Mitchell** del Escuadrón B-40. Con la llegada del Grupo Aéreo de Caza N.º 12 en 1971, los hangares debieron adaptarse para sostener turborreactores **North American F-86F y F-86K Sabre** y, a partir de 1972–1974, los cazabombarderos supersónicos canadienses **Canadair CF-5A y CF-5D** (designados localmente **VF-5**), complementados por los birreactores de instrucción avanzada y ataque ligero **Rockwell T-2D Buckeye**, la modernización **NF-5A/B** del programa «Grifo» en la década de 1990 y la incorporación de los **Hongdu K-8W Karakorum** a partir de 2010.
+La activación de BALANDA acompañó la transición tecnológica de la institución desde los aparatos de pistón heredados de la posguerra hacia los reactores supersónicos de combate. Entre 1964 y 1971, las plataformas larenses albergaron los bimotores de bombardeo medio y ataque **North American B-25J Mitchell** del Escuadrón B-40. Con la llegada del Grupo Aéreo de Caza N.º 12 en 1971, los hangares debieron adaptarse para sostener turborreactores **North American F-86F y F-86K Sabre** y, a partir de 1972–1974, los cazabombarderos supersónicos canadienses **Canadair CF-5A y CF-5D** (designados localmente **VF-5**), complementados por los birreactores de instrucción avanzada y ataque ligero **<a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">Rockwell T-2D Buckeye</a>**, la modernización **NF-5A/B** del programa «Grifo» en la década de 1990 y la incorporación de los **Hongdu K-8W Karakorum** a partir de 2010.
 
 ### Entorno cultural
 
@@ -106,7 +106,7 @@ Desde su fundación el **14 de febrero de 1964**, la Base Aérea Teniente Vicent
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 15:10:00 CST
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** Resuelto Ministerial N.º A-184 (1963), Historia de la Aviación Militar Venezolana (Paredes, 1997), Wikipedia (ES/EN), El Nacional.
 - **Discrepancias resueltas:** Confirmación de la fecha de inauguración oficial (14/02/1964) frente a la fecha del resuelto de creación (A-184, 10/12/1963).
 - **Nivel de confianza:** Alto

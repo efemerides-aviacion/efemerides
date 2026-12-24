@@ -62,7 +62,7 @@ El emblema heráldico elegido para el Grupo —el **Grifo**, criatura mitológic
 - **27 de julio de 1961:** el Ministerio de la Defensa crea oficialmente el **Grupo Aéreo de Caza N.º 12 «Grifos»** en la Base Aérea «El Libertador» (Palo Negro, estado Aragua) bajo el mando del Teniente Coronel (Av.) Alberto Vivas Serrano, integrando los tres escuadrones de caza de la FAV.
 - **1965–1966:** Venezuela adquiere a la *Luftwaffe* de Alemania Occidental un lote de setenta y cuatro interceptores todo tiempo **F-86K Sabre** (fabricados bajo licencia por Fiat en Italia), que reequipan a los escuadrones C-34 y C-35 a medida que se retiran del servicio los Vampire y los Venom.
 - **1971–1974:** el Grupo recibe a partir de 1972 veinte cazabombarderos supersónicos **Canadair CF-5A y CF-5D** (denominados `VF-5` en Venezuela, complementados por cuatro ejemplares cedidos por la Real Fuerza Aérea Canadiense) y traslada su sede desde Palo Negro hacia el occidente del país, asentándose en la base militar de **Barquisimeto (`BALANDA`)**, en el estado Lara.
-- **Década de 1980:** con la llegada de los General Dynamics F-16A/B al nuevo Grupo Aéreo de Caza N.º 16 en 1983 y de los Mirage 50EV al Grupo N.º 11, el Grupo 12 en Barquisimeto asume el papel rector de escuela de transición a reactores de combate combinando el Escuadrón C-35 en los **VF-5** con el Escuadrón C-36 dotado de entrenadores avanzados **Rockwell T-2D Buckeye**.
+- **Década de 1980:** con la llegada de los General Dynamics F-16A/B al nuevo Grupo Aéreo de Caza N.º 16 en 1983 y de los Mirage 50EV al Grupo N.º 11, el Grupo 12 en Barquisimeto asume el papel rector de escuela de transición a reactores de combate combinando el Escuadrón C-35 en los **VF-5** con el Escuadrón C-36 dotado de entrenadores avanzados **<a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">Rockwell T-2D Buckeye</a>**.
 - **1991:** el programa de modernización *«Grifo»* actualiza la aviónica de los CF-5 sobrevivientes en Singapur e incorpora siete birreactores **NF-5A/B** procedentes de la Real Fuerza Aérea de los Países Bajos.
 - **Desde 2010 hasta la actualidad:** el Grupo Aéreo de Caza N.º 12 incorpora en Barquisimeto los birreactores de entrenamiento avanzado y ataque ligero **Hongdu K-8W Karakorum**, manteniendo plenamente activa su misión de formación de pilotos de combate y de vigilancia y control del espacio aéreo.
 
@@ -104,7 +104,7 @@ Activado en el marco de la reorganización aérea de julio de 1961, el **Grupo A
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 11:58:00 CST
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** Crónica histórica del Coronel (Av.) Luis Hernán Paredes (*Historia de la Aviación Militar Venezolana*, 3.ª ed., tomo II, 1997) citada por el Coronel (Av.) José Luis Ochoa Vargas.
 - **Fuentes secundarias de contraste:** Aeroflight (`Grupo Aéreo de Caza 12`), Defensa.com y archivo gráfico de FAV Ven.
 - **Discrepancias resueltas:** Se deslinda la antigüedad previa de los escuadrones fundadores C-34, C-35 y C-36 (1952–1955) de su unificación en el Grupo N.º 12 el 27 de julio de 1961 y de su posterior traslado desde Palo Negro a Barquisimeto (`BALANDA`).

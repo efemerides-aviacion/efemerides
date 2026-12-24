@@ -74,7 +74,7 @@ La trayectoria del Hawk se extiende desde un requerimiento de finales de los añ
 - **1980:** Finlandia se convierte en el primer gran cliente extranjero, con un pedido de cincuenta Hawk Mk 51.
 - **1983-1986:** ochenta y ocho T1 se transforman en T1A, capaces de portar dos misiles AIM-9L Sidewinder además del cañón ADEN de 30 mm en góndola ventral, para la defensa de punto en cooperación con los interceptores Tornado F3.
 - **16 de abril de 1988:** vuela en Long Beach el <a href="https://www.efemeridesdeaviacion.com/evento/1988/04/16/primer-vuelo-prototipo-t45-goshawk.html" style="color: #315fea; text-decoration: none;">prototipo del T-45 Goshawk</a>, versión embarcada desarrollada con McDonnell Douglas para la United States Navy (USN) (Armada de los Estados Unidos); reforzado para catapulta y gancho de detención, alcanzará las 221 unidades construidas.
-- **1991:** el T-45 alcanza la capacidad operativa en la USN, en sustitución del T-2C Buckeye y del TA-4J Skyhawk.
+- **1991:** el T-45 alcanza la capacidad operativa en la USN, en sustitución del <a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">T-2C Buckeye</a> y del TA-4J Skyhawk.
 - **2008:** comienza en la India la producción bajo licencia a cargo de Hindustan Aeronautics Limited (HAL).
 - **Diciembre de 2020:** cesa la fabricación de aviones en la planta británica de Brough, tras la última entrega a Qatar y ciento cuatro años de producción aeronáutica en el emplazamiento.
 - **Marzo de 2022:** la RAF retira del servicio operativo sus Hawk T1, salvo los de los Red Arrows; el entrenamiento avanzado queda en manos del Hawk T2.
@@ -124,7 +124,7 @@ El prototipo XX154 voló durante cuarenta y cuatro años. Tras servir en organis
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-08-16 09:40:08 CST
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** Royal Air Force (ficha del Hawk T1); United States Navy (fact file del T-45A Goshawk); Dunsfold Park, titular del aeródromo del primer vuelo; BAE Systems (ficha del Hawk Advanced Jet Trainer)
 - **Fuentes secundarias de contraste:** FLYER, BBC News, Wikipedia en inglés
 - **Discrepancias resueltas:** el número de naciones operadoras difiere entre fuentes publicadas —dieciocho según BAE Systems, diecinueve según Dunsfold Park y el Royal International Air Tattoo, más de veinte en recuentos que incorporan operadores de segunda mano—; se adopta la cifra del fabricante y se explicita la divergencia en nota aclaratoria

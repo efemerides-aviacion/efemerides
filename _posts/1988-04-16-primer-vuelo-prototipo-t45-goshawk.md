@@ -40,7 +40,7 @@ image: 1988-04-16-primer-vuelo-prototipo-t45-goshawk.webp
 
 ## Contexto Histórico
 
-A mediados de la década de 1970, la Armada de los Estados Unidos enfrentaba un problema creciente: sus entrenadores a reacción T-2 Buckeye y TA-4 Skyhawk estaban envejeciendo rápidamente. Ambos aviones, diseñados en la década de 1950, habían superado su vida útil prevista y sus costos de mantenimiento se disparaban. La Armada necesitaba un único avión que pudiera cubrir tanto las fases intermedias como avanzadas del entrenamiento de pilotos para aviones de combate embarcados como el F-14 Tomcat y el <a href="https://www.efemeridesdeaviacion.com/evento/1978/11/18/primer-vuelo-mcdonnell-douglas-fa18-hornet.html" style="color: #315fea; text-decoration: none;">F/A-18 Hornet</a>.
+A mediados de la década de 1970, la Armada de los Estados Unidos enfrentaba un problema creciente: sus entrenadores a reacción <a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">T-2 Buckeye</a> y TA-4 Skyhawk estaban envejeciendo rápidamente. Ambos aviones, diseñados en la década de 1950, habían superado su vida útil prevista y sus costos de mantenimiento se disparaban. La Armada necesitaba un único avión que pudiera cubrir tanto las fases intermedias como avanzadas del entrenamiento de pilotos para aviones de combate embarcados como el F-14 Tomcat y el <a href="https://www.efemeridesdeaviacion.com/evento/1978/11/18/primer-vuelo-mcdonnell-douglas-fa18-hornet.html" style="color: #315fea; text-decoration: none;">F/A-18 Hornet</a>.
 
 ### Entorno social
 
@@ -144,7 +144,7 @@ Con 221 unidades construidas entre 1988 y 2009, el Goshawk ha sido la puerta de 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 08:13:24 CST
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** NAVAIR (ficha del T-45 Goshawk y nota del millón de horas de vuelo); United States Navy (fact file del T-45A)
 - **Fuentes secundarias de contraste:** Jane's All the World's Aircraft, Airforce Technology, Aviation Week, Wikipedia en inglés
 - **Discrepancias resueltas:** la fecha de entrada en servicio difiere entre fuentes publicadas, situada en 1991 por la Armada y NAVAIR y en 1992 por otros recuentos que toman como referencia la entrega de los primeros aviones de serie; se adopta el criterio institucional y se explicita la divergencia en nota aclaratoria

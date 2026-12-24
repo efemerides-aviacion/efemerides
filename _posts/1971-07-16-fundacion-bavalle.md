@@ -48,7 +48,7 @@ La inauguración de BAVALLE debe entenderse dentro del proceso de expansión ter
 El crecimiento urbano, económico y energético del oriente venezolano aumentó la importancia de contar con una infraestructura militar propia en la región. Barcelona y su entorno aparecían como un punto lógico de apoyo para la presencia aérea del Estado, tanto por su cercanía al litoral como por su conexión con un espacio regional en transformación. La base, en esa lógica, no solo cumplía una función militar, sino también simbólica: expresar presencia nacional y capacidad de respuesta en una zona clave del país.
 
 ### Entorno tecnológico
-La época coincidió con una modernización acelerada del material aéreo venezolano. La aviación militar incorporaba y operaba sistemas más complejos, lo que exigía instalaciones permanentes con mejores condiciones de mantenimiento, operación y despliegue. Las fuentes retrospectivas vinculan especialmente a BAVALLE con el sistema Canberra, luego con los T-2D Buckeye y T-27 Tucano, y en tiempos más recientes con los Sukhoi Su-30MK2, lo que sugiere una evolución funcional relevante dentro del dispositivo aéreo nacional.
+La época coincidió con una modernización acelerada del material aéreo venezolano. La aviación militar incorporaba y operaba sistemas más complejos, lo que exigía instalaciones permanentes con mejores condiciones de mantenimiento, operación y despliegue. Las fuentes retrospectivas vinculan especialmente a BAVALLE con el sistema Canberra, luego con los <a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">T-2D Buckeye</a> y T-27 Tucano, y en tiempos más recientes con los Sukhoi Su-30MK2, lo que sugiere una evolución funcional relevante dentro del dispositivo aéreo nacional.
 
 ### Entorno cultural
 Las bases aéreas venezolanas suelen condensar memoria institucional, tradición de unidad y homenajes a aviadores fallecidos. En ese sentido, la denominación “Teniente Luis del Valle García” forma parte de una práctica de conmemoración interna por la cual instalaciones estratégicas reciben el nombre de oficiales considerados referentes de sacrificio y servicio. La persistencia de la fecha del 16 de julio de 1971 en testimonios y publicaciones conmemorativas revela precisamente esa dimensión de memoria colectiva y su importancia dentro de la cultura aeronáutica venezolana.
@@ -111,7 +111,7 @@ Por eso, la efeméride conserva valor histórico e institucional. Se presenta aq
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 16:31:00 CST  
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** Coronel (Av) Luis Hernán Paredes (*Historia de la Aviación Militar Venezolana*, 1997) y publicaciones conmemorativas vinculadas a la FAV.  
 - **Fuentes secundarias de contraste:** ViVe Oriente, Fundación 10 de diciembre, Fav Ven.  
 - **Discrepancias resueltas:** Se privilegió la fecha de inauguración solemne del 16 de julio de 1971 consignada por Paredes y se conservó la denominación institucional «Teniente Luis del Valle García» frente a publicaciones retrospectivas que añaden «López» al nombre del epónimo.  

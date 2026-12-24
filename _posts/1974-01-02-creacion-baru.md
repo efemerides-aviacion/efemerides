@@ -52,7 +52,7 @@ La creación de la guarnición aérea fortaleció el vínculo histórico e insti
 
 ### Entorno tecnológico
 
-A mediados de los años setenta, la FAV incorporaba aeronaves especializadas en observación táctica, apoyo aéreo cercano y reconocimiento armado. En 1973 Venezuela había adquirido dieciséis biturbohélice North American Rockwell OV-10E Bronco, aparatos de doble botalón de cola concebidos para operar desde pistas cortas o semipreparadas con gran autonomía y visibilidad. La nueva base zuliana fue seleccionada como sede permanente de esa flota dentro del Grupo 15 «Furias», unidad a la que décadas más tarde se sumarían aviones de guerra electrónica e instrucción multimotor Cessna T-47A (Citation II), reactores Rockwell T-2D Buckeye y entrenadores de combate a reacción Hongdu K-8W Karakorum.
+A mediados de los años setenta, la FAV incorporaba aeronaves especializadas en observación táctica, apoyo aéreo cercano y reconocimiento armado. En 1973 Venezuela había adquirido dieciséis biturbohélice North American Rockwell OV-10E Bronco, aparatos de doble botalón de cola concebidos para operar desde pistas cortas o semipreparadas con gran autonomía y visibilidad. La nueva base zuliana fue seleccionada como sede permanente de esa flota dentro del Grupo 15 «Furias», unidad a la que décadas más tarde se sumarían aviones de guerra electrónica e instrucción multimotor Cessna T-47A (Citation II), reactores <a href="https://www.efemeridesdeaviacion.com/evento/1958/01/31/primer-vuelo-t2-buckeye.html" style="color: #315fea; text-decoration: none;">Rockwell T-2D Buckeye</a> y entrenadores de combate a reacción Hongdu K-8W Karakorum.
 
 ### Entorno cultural
 
@@ -112,7 +112,7 @@ Desde su creación jurídica en enero de 1974, la Base Aérea «General Rafael U
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-18 08:37:03 CST  
+- **Timestamp de verificación:** 2026-12-24 06:59:47 CST
 - **Fuentes primarias/institucionales consultadas:** Luis Hernán Paredes (*Historia de la Aviación Militar Venezolana*, 1997, p. 74); FAV (*Promociones Egresadas EAM 1921-1970*, p. 28); UMBV / AMAB (*Libro de Promociones 1920-2016*, p. 38).
 - **Fuentes secundarias de contraste:** Museo del Transporte Caracas, La Venciclopedia, Wikipedia (ES), Ejército Bolivariano y Fav Ven (José Luis Ochoa Vargas).
 - **Discrepancias resueltas:** Se adoptó la creación formal del 2 de enero de 1974 por Resolución N.º A-0011 documentada por Paredes frente al año 1971 citado sin fuente en Wikipedia, y se fijó la grafía institucional «Alfonso Lisandro Navarro Villaroel» (una sola erre) de los escalafones de 1970 y 2017 frente a «Villarroel» en crónicas secundarias.
