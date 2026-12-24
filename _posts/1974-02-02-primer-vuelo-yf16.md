@@ -6,95 +6,80 @@ categories: [evento]
 author: Enrique Pomares
 pais: Estados Unidos
 operator: General Dynamics / USAF
-excerpt: "El 2 de febrero de 1974, Phil Oestricher realizó en Edwards el primer vuelo oficial del prototipo YF-16 72-1567: noventa minutos que abrieron el programa del F-16 Fighting Falcon."
+excerpt: "El 2 de febrero de 1974, el YF-16 72-1567 completó en Edwards su primer vuelo oficial, de noventa minutos, dentro de la evaluación que derivó en el F-16 Fighting Falcon."
 image: 1974-02-02-primer-vuelo-yf16.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1974-02-02-primer-vuelo-yf16.webp" alt="Prototipo General Dynamics YF-16 72-1567 en vuelo sobre el desierto de California">
-  <figcaption class="post-caption">General Dynamics YF-16 72-1567 en vuelo. La ficha de la USAF asocia la toma al primer vuelo oficial del 2 de febrero de 1974 sobre Edwards Air Force Base. Fuente: <a href="https://www.af.mil/News/Photos/igphoto/2000414839/" style="color: #315fea; text-decoration: none;">U.S. Air Force</a> (dominio público, VIRIN 071202-F-9999J-029).</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1974-02-02-primer-vuelo-yf16.webp" alt="Prototipo General Dynamics YF-16 72-1567 en vuelo sobre Edwards Air Force Base">
+  <figcaption class="post-caption">YF-16 72-1567 sobre Edwards; fotografía de la Fuerza Aérea de los Estados Unidos, dominio público, VIRIN 071202-F-9999J-029. <a href="https://static.thisdayinaviation.com/wp-content/uploads/tdia/2024/02/071202-F-9999J-029-scaled.jpg" style="color: #315fea; text-decoration: none;">Archivo de origen: This Day in Aviation</a>.</figcaption>
 </figure>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 2 de febrero de 1974, el piloto de pruebas de General Dynamics Philip «Phil» Oestricher despegó desde Edwards Air Force Base, California, el prototipo YF-16 72-1567. Fue el primer vuelo oficial del caza ligero: noventa minutos, sin incidentes, con virajes sostenidos a 3 g y 350 nudos, hasta 30.000 pies de altitud.</p>
-<p>Trece días antes, el 20 de enero, el mismo aparato y el mismo piloto habían despegado sin programa, para salvar un ensayo de rodaje a alta velocidad que se había descontrolado. El vuelo de febrero abrió la evaluación frente al Northrop YF-17 y, un año después, la elección del F-16 como caza de combate de la USAF.</p>
+<p>El 2 de febrero de 1974, el General Dynamics YF-16 72-1567 completó en Edwards Air Force Base, California, su primer vuelo oficial: noventa minutos que formalizaron la evaluación que conduciría al F-16 Fighting Falcon. Trece días antes, Phil Oestricher había despegado de forma accidental durante una prueba de rodaje y aterrizado seis minutos después. El vuelo oficial permitió reanudar las pruebas tras ajustes de control y reparaciones. El programa Lightweight Fighter comparó finalmente los prototipos YF-16 y Northrop YF-17 antes de seleccionar al ganador de 1975. La aeronave era un demostrador de evaluación, no un caza operativo ni todavía el F-16 de serie.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Datos verificados del evento
 
-- **Fecha:** 2 de febrero de 1974.
-- **Carácter:** primer vuelo oficial del prototipo; el 20 de enero había habido un despegue no programado de unos seis minutos.
-- **Lugar:** Edwards Air Force Base (Air Force Flight Test Center), California, Estados Unidos.
-- **Aeronave:** prototipo General Dynamics YF-16, serial 72-1567.
-- **Programa:** Lightweight Fighter (LWF) de la USAF, más tarde Air Combat Fighter.
-- **Piloto:** Philip «Phil» Oestricher, piloto de pruebas de General Dynamics.
-- **Duración:** 90 minutos.
-- **Perfil citado por el fabricante:** virajes a 3 g a 350 nudos (unos 650 km/h) y ascenso hasta 30.000 pies.
-- **Planta motriz:** un turbofan Pratt & Whitney F100.
-- **Sistema de mando:** fly-by-wire analógico, con estabilidad estática relajada; palanca lateral y asiento reclinado 30°.
-- **Competidor en la evaluación:** Northrop YF-17.
-- **Segundo prototipo:** YF-16 72-1568, primer vuelo el 9 de mayo de 1974, a los mandos de Neil Anderson.
+- **Fecha y carácter:** 2 de febrero de 1974; primer vuelo oficial del prototipo.
+- **Lugar:** Edwards Air Force Base, California, Estados Unidos.
+- **Aeronave:** primer prototipo General Dynamics YF-16, número de serie 72-1567; se construyeron dos ejemplares de evaluación.
+- **Piloto del antecedente:** Philip «Phil» Oestricher, piloto de pruebas de General Dynamics.
+- **Duración y altitud:** 90 minutos; 30.000 pies en el perfil documentado.
+- **Programa:** United States Air Force (USAF) (Fuerza Aérea de los Estados Unidos), Lightweight Fighter (LWF) (Caza Ligero), posteriormente Air Combat Fighter (ACF) (Caza de Combate).
+- **Competidor:** Northrop YF-17; inicialmente se evaluaron por separado y después en una competencia directa.
+- **Antecedente:** 20 de enero de 1974; despegue fortuito de seis minutos durante una prueba de rodaje.
+- **Segundo prototipo:** YF-16 72-1568; su primer vuelo fue el 9 de mayo de 1974, con Neil Anderson.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
 
-El YF-16 nació del programa Lightweight Fighter, lanzado en 1972 para ensayar un caza diurno, ligero y muy maniobrable, más barato que el McDonnell Douglas F-15. No era aún un pedido de producción: eran dos prototipos de General Dynamics frente a dos de Northrop, para medir en vuelo una idea.
+El programa Lightweight Fighter se lanzó en enero de 1972 como una demostración tecnológica, no como un compromiso inmediato de producción. La Fuerza Aérea buscaba un caza de superioridad aérea, ligero y muy maniobrable para combate transónico a altitud media. Cinco empresas presentaron seis propuestas; en abril de 1972 se seleccionó a General Dynamics y Northrop para construir dos prototipos cada una. El objetivo de tres millones de dólares por aparato se calculó para una serie hipotética de 300 unidades en tres años, no para una compra ya comprometida.
 
 ### Entorno social
 
-Estados Unidos salía de Vietnam con un inventario caro y con el Congreso atento al coste del F-15. Un grupo de oficiales y analistas —la llamada Lightweight Fighter Mafia, con John Boyd entre sus figuras— sostenía que la superioridad aérea se ganaba con energía específica, radio de viraje y número de aviones, no solo con tamaño y aviónica. El LWF dio cauce institucional a esa tesis.
+La experiencia de Vietnam había mostrado la importancia de la maniobrabilidad en el combate cercano. El F-4 Phantom II, aunque sofisticado para su época, dependía mucho de misiles para atacar a objetivos lejanos y tuvo dificultades ante aviones soviéticos más pequeños. Un grupo de oficiales y analistas, llamado «mafía de cazas ligeros» y con John Boyd entre sus figuras, defendía la teoría de la maniobrabilidad energética: aceleración, energía específica y razón de viraje podían importar tanto como la velocidad máxima. La Fuerza Aérea temía que un caza ligero desviara recursos del F-15, mientras el Congreso presionaba por reducir costes. Esa tensión explica el carácter experimental del programa y su énfasis en demostrar antes de comprar.
 
 ### Entorno tecnológico
 
-El Model 401 de General Dynamics apostó por un fuselaje-ala combinado, tomas de vórtice a ambos lados de la toma ventral, un único F100 —el mismo turbofan del F-15— y un mando electrónico sin cables ni varillas hasta las superficies. El fly-by-wire era analógico y cuádruplemente redundante: permitía volar un avión de estabilidad relajada, más ágil de lo que un piloto podría controlar con mandos mecánicos. El asiento a 30°, la palanca a la derecha y la cubierta de burbuja sin marco buscaban tolerancia a los g y visión en combate. No llevaba radar ni armamento interno: era un prototipo de evaluación.
+El Model 401 de General Dynamics combinó una intersección fuselaje-ala, una entrada de aire ventral y un único turbofan Pratt & Whitney F100. Incorporó un sistema de control electrónico analógico (fly-by-wire) que permitía volar con estabilidad estática relajada; sin él, el prototipo no habría sido volable a velocidades subsónicas porque su centro de gravedad estaba detrás de su centro aerodinámico. La palanca lateral en la consola derecha, el asiento inclinado 30 grados y la cubierta de burbuja de una pieza respondían a la tolerancia a las aceleraciones y a la visibilidad. No llevaba radar, pero sí incorporaba armamento: cañón M61 y dos misiles AIM-9.
 
 ### Entorno cultural
 
-El YF-16 se presentó como el anti-F-15: pequeño, de un solo motor, pensado para el combate cercano. El rodaje del 13 de diciembre de 1973 en Fort Worth, veinte meses después de la selección de finalistas, se leyó como prueba de que un caza podía nacer deprisa. El despegue fortuito de enero, lejos de enterrar el programa, quedó en la memoria del tipo como el día en que el Falcon aprendió a volar a la fuerza.
+El programa atrajo interés técnico y mediático porque aplicaba la idea de volar antes de comprar a una aeronave de combate. Las empresas desarrollaban sus prototipos y el centro de pruebas de la Fuerza Aérea evaluaba sus cualidades de vuelo y su rendimiento. La competencia no se reducía a una comparación de velocidades: buscaba datos sobre aceleración, viraje, resistencia y facilidad de mantenimiento. La presentación pública del YF-16 y la posterior evaluación de ambos diseños mostraron cómo un prototipo podía modificar la decisión de adquisición sin garantizar por sí mismo una producción.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Desarrollo Cronológico
 
-Entre el pliego del LWF y el vuelo oficial mediaron dos años; entre ese vuelo y el pedido de la USAF, uno.
+La secuencia distingue la entrega del prototipo, el despegue fortuito y el vuelo oficial; no confunde el despegue accidental con el vuelo programado ni anticipa las decisiones de 1975.
 
-- **Enero de 1972:** la USAF lanza el esfuerzo tecnológico Lightweight Fighter. Cinco empresas presentan propuestas.
-- **Abril de 1972:** se elige a General Dynamics (Model 401) y a Northrop (P-600) para construir dos prototipos cada una: YF-16 y YF-17.
-- **13 de diciembre de 1973:** rodaje del YF-16 72-1567 en Fort Worth.
-- **8 de enero de 1974:** el prototipo viaja desmontado a Edwards a bordo de un C-5.
-- **20 de enero de 1974:** durante un rodaje a alta velocidad, el avión entra en oscilación de alabeo; Oestricher despega para no perderlo, vuela unos seis minutos y aterriza. Queda dañado el estabilizador derecho.
-- **2 de febrero de 1974:** primer vuelo oficial, de noventa minutos, otra vez con Oestricher.
-- **9 de mayo de 1974:** primer vuelo del segundo prototipo, 72-1568, con Neil Anderson.
-- **1974:** los dos YF-16 acumulan 268 vuelos y 324 horas, más de doce de ellas supersónicas; alcanzan 60.000 pies y Mach 2. No se enfrentan en vuelo al YF-17; sí a F-4, F-106 y a MiG obtenidos por la USAF.
-- **13 de enero de 1975:** el secretario de la Fuerza Aérea, John L. McLucas, anuncia al YF-16 ganador del concurso Air Combat Fighter.
-- **15 de enero de 1975:** la USAF comunica la intención de adquirir al menos 650 aviones.
-- **29 de junio de 1975:** Bélgica, Dinamarca, Noruega y los Países Bajos anuncian la compra de 348 F-16.
-- **Agosto de 1978:** se entrega el primer F-16 de serie.
+- **Enero de 1972:** la Fuerza Aérea lanzó el Lightweight Fighter y solicitó propuestas para demostrar un caza ligero de superioridad aérea. Nueve empresas recibieron la solicitud y cinco presentaron seis propuestas, con énfasis en la maniobrabilidad y el coste.
+- **13 de abril de 1972:** la Fuerza Aérea eligió a General Dynamics y Northrop para desarrollar dos prototipos cada una. La decisión inicial no programó un combate directo entre las aeronaves; cada empresa continuaría su programa de pruebas y la Fuerza Aérea evaluaría sus resultados.
+- **13 de diciembre de 1973:** General Dynamics presentó oficialmente el YF-16 72-1567 en su planta de Fort Worth, Texas. La ceremonia pública de presentación siguió a las pruebas de rodaje realizadas previamente en la misma planta.
+- **8 de enero de 1974:** el primer prototipo viajó desmontado parcialmente desde Fort Worth hasta Edwards a bordo de un C-5 Galaxy. La llegada permitió preparar las pruebas de vuelo en el centro de ensayos de la Fuerza Aérea.
+- **20 de enero de 1974:** durante una prueba de rodaje a alta velocidad, Oestricher experimentó oscilaciones de alabeo y el estabilizador horizontal derecho tocó la pista. Optó por despegar para evitar dañar el avión; voló seis minutos y aterrizó. Fue el primer vuelo no oficial.
+- **2 de febrero de 1974:** después de ajustes del control y de la reparación del estabilizador, el YF-16 completó el primer vuelo oficial. La salida duró 90 minutos y alcanzó 30.000 pies; la historia de la AFLCMC confirma la fecha y la duración.
+- **9 de mayo de 1974:** el segundo prototipo, 72-1568, realizó su primer vuelo con Neil Anderson. El ejemplar había llegado a Edwards el 27 de febrero y amplió la campaña de ensayos antes de la definición del concurso.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
 
-El vuelo del 2 de febrero convirtió un demostrador en candidato creíble. En un año, la USAF cerró el concurso a favor del YF-16 y Europa ató su relevo del F-104 al mismo tipo. El YF-17 no desapareció: la Armada lo tomó como base del <a href="https://www.efemeridesdeaviacion.com/evento/1978/11/18/primer-vuelo-mcdonnell-douglas-fa18-hornet.html" style="color: #315fea; text-decoration: none;">F/A-18 Hornet</a>.
+El 29 de abril de 1974, el Secretario de Defensa James R. Schlesinger ordenó convertir el programa en una competencia directa para elegir el Air Combat Fighter. El 13 de enero de 1975, el Secretario de la Fuerza Aérea, John L. McLucas, anunció la selección del YF-16. En junio de 1975, Bélgica, Dinamarca, Noruega y los Países Bajos firmaron memorandos de comprensión para adquirir el F-16; el GAO de 1977 documenta planes de 650 aparatos para Estados Unidos y 348 para esos cuatro países. La decisión de enero y los acuerdos europeos convirtieron una demostración tecnológica en un programa de desarrollo y producción.
 
-En lo técnico, el primer vuelo oficial confirmó que un caza de producción podía prescindir del mando mecánico. La NASA recuerda que el F-16 fue el primer avión de serie con fly-by-wire; el sistema nació analógico y pasó después a digital. La palanca lateral, el asiento reclinado y la cubierta de burbuja se volvieron marca de la casa.
-
-El incidente de enero quedó como lección de ensayo: la palanca fija, sin recorrido, era más sensible de lo que el simulador había enseñado. Antes del vuelo de febrero se suavizó la respuesta con el tren abajo y se cambió el estabilizador.
+El YF-17 no desapareció: su linaje naval condujo al <a href="https://www.efemeridesdeaviacion.com/evento/1978/11/18/primer-vuelo-mcdonnell-douglas-fa18-hornet.html" style="color: #315fea; text-decoration: none;">F/A-18 Hornet</a>. El F-16 de serie incorporó radar y, en las versiones posteriores, capacidad multirrol; por ello no era idéntico al prototipo de evaluación. La primera entrega operacional del F-16A a la USAF se produjo en enero de 1979, según la ficha de la Fuerza Aérea.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
 
-Con miles de ejemplares fabricados, el F-16 se ha mantenido en producción y en servicio en más de dos docenas de fuerzas aéreas. El prototipo que Oestricher sacó de Edwards el 2 de febrero de 1974, el 72-1567, se exhibe en el Virginia Air & Space Science Center, en Hampton.
-
-Aquella hora y media no fue el primer instante en que las ruedas dejaron el suelo —eso había ocurrido el 20 de enero—, pero sí el vuelo con el que el programa se presentó al mundo. De un caza ligero pensado para el combate diurno salió el Fighting Falcon.
-
-General Dynamics, la casa que construyó este demostrador, integraría después, junto a Lockheed y Boeing, el equipo industrial del <a href="https://www.efemeridesdeaviacion.com/evento/1990/09/29/primer-vuelo-lockheed-yf22.html" style="color: #315fea; text-decoration: none;">YF-22</a>.
+El F-16 se transformó en una familia de cazas multirrol de larga trayectoria, con producción para numerosos clientes y una presencia prolongada en las fuerzas aéreas. La experiencia de los prototipos ayudó a demostrar el valor de evaluar diseños antes de comprometer una flota. General Dynamics integró después, junto a Lockheed y Boeing, el equipo industrial del <a href="https://www.efemeridesdeaviacion.com/evento/1990/09/29/primer-vuelo-lockheed-yf22.html" style="color: #315fea; text-decoration: none;">YF-22</a>. El YF-16 quedó así como el origen de una familia fundamental cuyo desarrollo superó con creces las prestaciones de la configuración experimental de 1974. El YF-22 fue precursor del F-22 Raptor y prolongó aquella tradición de demostración competitiva y adquisición por etapas. Los ensayos del YF-16 aportaron conocimientos sobre maniobra, armamento y control electrónico que continuaron en programas posteriores.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -102,28 +87,37 @@ General Dynamics, la casa que construyó este demostrador, integraría después,
 
 <div class="references">
   <ul>
-    <li>NASA Spinoff. «Fly-by-Wire Systems Enable Safer, More Efficient Flight», 2011. El F-16 nació con fly-by-wire analógico, primer avión de serie con ese mando. <a href="https://spinoff.nasa.gov/Spinoff2011/t_5.html" style="color: #315fea; text-decoration: none;">NASA Spinoff</a></li>
-    <li>Virginia Air & Space Science Center. «Aircraft»: ficha del YF-16 conservado en Hampton; rodaje del 13 de diciembre de 1973 y vuelo de noventa minutos el 2 de febrero de 1974. <a href="https://vasc.org/exhibits/aircraft/" style="color: #315fea; text-decoration: none;">VASC</a></li>
-    <li>Stout, Joe. «What A Wonderful Airplane: YF-16 First Flight (Flight 0)», <em>Code One</em>, 15 de julio de 1992. Despegue del 20 de enero; vuelo oficial de noventa minutos a 3 g y 350 nudos. <a href="https://codeonemagazine.org/u2_article.html?item_id=44" style="color: #315fea; text-decoration: none;">Code One</a></li>
-    <li>Hehs, Eric. «F-16 Milestone History», <em>Code One</em>, 5 de enero de 2010. Cronología de rodaje, C-5, vuelos y selección de enero de 1975. <a href="https://www.codeonemagazine.com/f16_article.html?item_id=141" style="color: #315fea; text-decoration: none;">Code One</a></li>
-    <li>Swopes, Bryan. «2 February 1974», <em>This Day in Aviation</em>. <a href="https://www.thisdayinaviation.com/2-february-1974/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a></li>
-    <li>«YF-16: The Birth of a Fighter», <em>F-16.net</em>. <a href="https://www.f-16.net/f-16_versions_article25.html" style="color: #315fea; text-decoration: none;">F-16.net</a></li>
+    <li>U.S. Air Force. «YF-16 flies in 1974», ficha fotográfica, VIRIN 071202-F-9999J-029; imagen de dominio público. <a href="https://www.af.mil/News/Photos.aspx?igphoto=2000414839" style="color: #315fea; text-decoration: none;">U.S. Air Force</a></li>
+    <li>Air Force Life Cycle Management Center History Office. «This Week in AFLCMC History — January 31–February 4, 2022»: vuelo oficial de 90 minutos y antecedente accidental del 20 de enero. <a href="https://www.aflcmc.af.mil/NEWS/Article-Display/Article/2917851/this-week-in-aflcmc-history-january-31-february-4-2022/" style="color: #315fea; text-decoration: none;">AFLCMC History Office</a></li>
+    <li>Scrogham, Wade A. <em>Combat Relevant Task: The Test & Evaluation of the Lightweight Fighter Prototypes</em>, Air Force Test Center History Office, 2014: programa, configuración, armamento y ensayos. <a href="https://www.aftc.af.mil/Portals/55/Documents/Historian/E-Books/Combat%20Relevant%20Task%20FINAL.pdf" style="color: #315fea; text-decoration: none;">Air Force Test Center</a></li>
+    <li>Simonsen, Erik. «Legacy of the Lightweight Fighter Competition», <em>Air & Space Forces Magazine</em>, 21 de diciembre de 2016: contexto del programa y evaluación de los prototipos. <a href="https://www.airandspaceforces.com/article/legacy-of-the-lightweight-fighter-competition/" style="color: #315fea; text-decoration: none;">Air & Space Forces Magazine</a></li>
+    <li>NASA Spinoff. «Fly-by-Wire Systems Enable Safer, More Efficient Flight», 2011: antecedentes analógicos y digitales del mando electrónico. <a href="https://spinoff.nasa.gov/Spinoff2011/t_5.html" style="color: #315fea; text-decoration: none;">NASA Spinoff</a></li>
+    <li>Tactical Air Command. <em>TAC Attack</em>, agosto de 1975: totales de la campaña, configuración y acuerdos de junio de 1975. <a href="https://www.acc.af.mil/Portals/92/Docs/ACC%20SAFETY/COMBAT%20EDGE/TAC75_08.pdf" style="color: #315fea; text-decoration: none;">Tactical Air Command</a></li>
+    <li>Swopes, Bryan. «YF-16 flies in 1974», <em>This Day in Aviation</em>, 1 de febrero de 2024: reproducción de la fotografía USAF y enlace al archivo de origen. <a href="https://www.thisdayinaviation.com/2-february-1974/yf-16-flies-in-1974-3/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a></li>
+    <li>Swopes, Bryan. «2 February 1974», <em>This Day in Aviation</em>: portada con el perfil que cita «400 knots». <a href="https://www.thisdayinaviation.com/2-february-1974/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a></li>
+    <li>Stout, Joe. «What A Wonderful Airplane: YF-16 First Flight (Flight 0)», <em>Code One</em>, 15 de julio de 1992: relato del antecedente, del vuelo oficial y de las cifras de ensayo. <a href="https://www.codeonemagazine.com/article.html?item_id=44" style="color: #315fea; text-decoration: none;">Code One</a></li>
+    <li>«YF-16 – The Birth of a Fighter», <em>F-16.net</em>: cronología, segundo prototipo y compras europeas. <a href="https://www.f-16.net/f-16_versions_article25.html" style="color: #315fea; text-decoration: none;">F-16.net</a></li>
+    <li>U.S. Government Accountability Office. <em>Status of the F-16 Aircraft Program</em>, PSAD-77-41, 1977: planificación de 650 aparatos para Estados Unidos y 348 para los países europeos. <a href="https://www.gao.gov/products/psad-77-41" style="color: #315fea; text-decoration: none;">U.S. GAO</a></li>
+    <li>U.S. Air Force. «F-16 Fighting Falcon», ficha institucional: primera entrega operacional del F-16A y consorcio inicial de 348 aparatos. <a href="https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/" style="color: #315fea; text-decoration: none;">U.S. Air Force</a></li>
+    <li>Air Force Life Cycle Management Center History Office. «This Week in AFLCMC History — January 15–21, 2024»: atribución del vuelo oficial a Oestricher. <a href="https://www.aflcmc.af.mil/NEWS/Article-Display/Article/3645990/this-week-in-aflcmc-history-january-15-21-2024/" style="color: #315fea; text-decoration: none;">AFLCMC History Office</a></li>
+    <li>Virginia Air & Space Center. «Aircraft»: ficha actual de la colección; no identifica el número de serie 72-1567. <a href="https://vasc.org/exhibits/aircraft/" style="color: #315fea; text-decoration: none;">VASC</a></li>
+    <li>Swopes, Bryan. «General Dynamics YF-16 Fighting Falcon 72-1567, museum», <em>This Day in Aviation</em>: fuente secundaria sobre su exposición en Hampton. <a href="https://www.thisdayinaviation.com/2-february-1974/general-dynamics-yf-16-fighting-falcon-72-1567-museum/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a></li>
   </ul>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <div class="note-box">
-<p><strong>Nota aclaratoria:</strong> esta efeméride conmemora el primer vuelo <em>oficial</em>, el 2 de febrero. El 20 de enero de 1974 Oestricher despegó sin programa durante un rodaje; Code One y This Day in Aviation datan ese incidente el 20, F-16.net el 21. Se adopta el 20. Sobre el perfil del vuelo de febrero, Code One (1992) cita virajes a 3 g y 350 nudos; la cronología de 2010, F-16.net y This Day in Aviation hablan de 400 mph, unos 348 nudos, y de la misma cota de altitud. This Day in Aviation escribe «400 knots»: se trata, con alta probabilidad, de una confusión entre millas por hora y nudos. Se adoptan los 350 nudos del relato de 1992, coherentes con las 400 mph. El traslado a Edwards se data el 8 de enero en la cronología de 2010 y en F-16.net; el artículo de 1992 lo sitúa el 7. El mando del YF-16 era fly-by-wire <em>analógico</em>, no digital: así lo consigna la NASA.</p>
+<p><strong>Nota aclaratoria:</strong> se adopta el 20 de enero de 1974 para el despegue fortuito porque AFTC, AFLCMC y Code One lo fechan así; F-16.net lo data el 21. Las fuentes también difieren en el piloto del vuelo oficial del 2 de febrero: AFLCMC y Code One lo atribuyen a Oestricher, mientras la historia de la AFTC atribuye a James Rider el primer vuelo de la Fuerza Aérea esa fecha; por ello el cuerpo no asigna ese vuelo a un piloto. No se adopta una velocidad única: las fuentes citan 345 mph, 400 mph, 350 nudos y, en una portada de This Day in Aviation, «400 knots». Tampoco se unifican los totales de la campaña porque las fuentes usan cortes temporales y agrupaciones distintos. El traslado en C-5 se fecha el 8 de enero según AFTC y F-16.net; Code One sitúa la carga el 7. Para la compra europea, las fuentes secundarias difieren en el día; se conserva solo junio de 1975. El YF-16 tenía control electrónico analógico (fly-by-wire); NASA documenta desarrollos analógicos y digitales anteriores, por lo que no se le atribuye el primer vuelo con ese sistema. La identificación del 72-1567 como ejemplar en exhibición en Hampton procede de una crónica secundaria de This Day in Aviation; la ficha actual del VASC no confirma el número de serie, por lo que no se presenta como hecho verificado.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-28 08:10:39 CST  
-- **Fuentes primarias/institucionales consultadas:** NASA Spinoff (2011); Virginia Air & Space Science Center; U.S. Air Force (ficha fotográfica VIRIN 071202-F-9999J-029, dominio público)
-- **Fuentes secundarias de contraste:** Code One (Joe Stout, 1992; Eric Hehs, 2010), This Day in Aviation, F-16.net
-- **Discrepancias resueltas:** despegue no programado el 20-ene (Code One, TDiA) frente al 21-ene (F-16.net); 350 nudos / 400 mph frente a los 400 nudos de TDiA; C-5 el 8-ene (cronología 2010, F-16.net) frente al 7-ene (Code One 1992); el vuelo del 2-feb es el oficial, no el primero en dejar el suelo.
-- **Nivel de confianza:** Alto
+- **Timestamp de verificación:** 2026-12-24 14:38:57 CST  
+- **Fuentes primarias/institucionales consultadas:** U.S. Air Force, AFLCMC History Office, Air Force Test Center History Office, Tactical Air Command, NASA, U.S. GAO, VASC  
+- **Fuentes secundarias de contraste:** Air & Space Forces Magazine, This Day in Aviation, Code One, F-16.net  
+- **Discrepancias resueltas:** Véase la nota: piloto, velocidad, totales, traslado, compra y conservación del número de serie difieren entre fuentes.  
+- **Nivel de confianza:** Alto  
 - **Cláusula final:** Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO].
