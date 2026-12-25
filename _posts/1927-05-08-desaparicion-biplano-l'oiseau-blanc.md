@@ -98,7 +98,7 @@ Decenas de miles de personas se congregaron en Battery Park, Manhattan, para pre
 
 ## Consecuencias e Impacto
 
-- **Charles Lindbergh y la historia:** El vuelo de Nungesser y Coli ocurrió doce días antes de que Charles Lindbergh despegara de Roosevelt Field, el 20 de mayo de 1927, para aterrizar en Le Bourget al día siguiente. Si bien Lindbergh se llevó el Premio Orteig y la fama, el misterio de L’Oiseau Blanc ha perdurado como una sombra sobre su récord.
+- **Charles Lindbergh y la historia:** El vuelo de Nungesser y Coli ocurrió doce días antes de que <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Charles Lindbergh</a> despegara de Roosevelt Field, el 20 de mayo de 1927, para aterrizar en Le Bourget al día siguiente. Si bien Lindbergh se llevó el Premio Orteig y la fama, el misterio de L’Oiseau Blanc ha perdurado como una sombra sobre su récord.
 - **El fin de una era de héroes:** Nungesser era un héroe nacional en Francia; su desaparición fue un duro golpe. El "Mystère de l’Oiseau Blanc" es uno de los más duraderos de la aviación.
 - **Legado cultural:** Una calle en París lleva el nombre de los dos aviadores. Se emitió un sello postal conmemorativo en 1967 y una estatua en su honor se encuentra en el aeropuerto de Le Bourget.
 
@@ -157,7 +157,7 @@ El "Pájaro Blanco" es un recordatorio de que, en la conquista del cielo, la his
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 15:52:22 CST  
+- **Timestamp de verificación:** 2026-12-25 09:16:11 CST  
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (EN/ES), National Geographic, WarHistory.org, Chemins de mémoire, Daily Mail
 - **Discrepancias resueltas:** Todas las fuentes coinciden en la fecha del despegue (8 de mayo de 1927) y la hora (5:17 a.m.). La autonomía varía entre 40 y 42 horas. El peso al despegue fue de 5.000 kg. Las versiones sobre la ruta y posibles avistamientos posteriores varían, pero se presentan como teorías no confirmadas.
 - **Nivel de confianza:** Alto

@@ -50,7 +50,7 @@ La década de 1920 había traído avances para los derechos de la mujer en Estad
 El Lockheed Vega 5B era uno de los aviones más avanzados de su época. Construido en madera laminada (un fuselaje moldeado en una sola pieza), era aerodinámico, rápido y robusto. Para el vuelo transatlántico, Earhart realizó modificaciones sustanciales: se eliminaron los asientos traseros para instalar tanques de combustible adicionales, se reforzó el fuselaje y se añadió instrumentación de navegación de largo alcance. El motor Pratt & Whitney Wasp C de 420 CV era conocido por su fiabilidad, aunque el vuelo pondría a prueba sus límites.
 
 ### Entorno cultural
-La figura de Earhart ya era conocida mundialmente desde 1928, cuando cruzó el Atlántico como pasajera —un vuelo que le valió el apodo de «Lady Lindy» por su parecido físico y gesta con Lindbergh. Sin embargo, ella misma consideraba que ese vuelo no la acreditaba como verdadera aviadora. El vuelo de 1932 fue su respuesta personal para demostrar que podía pilotar sola la misma ruta. Su determinación, combinada con su carisma y su defensa de los derechos de la mujer, la convirtieron en un ícono feminista antes de que el término se popularizara.
+La figura de Earhart ya era conocida mundialmente desde 1928, cuando cruzó el Atlántico como pasajera —un vuelo que le valió el apodo de «Lady Lindy» por su parecido físico y gesta con <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Lindbergh</a>. Sin embargo, ella misma consideraba que ese vuelo no la acreditaba como verdadera aviadora. El vuelo de 1932 fue su respuesta personal para demostrar que podía pilotar sola la misma ruta. Su determinación, combinada con su carisma y su defensa de los derechos de la mujer, la convirtieron en un ícono feminista antes de que el término se popularizara.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -102,7 +102,7 @@ El Lockheed Vega 5B de Earhart se exhibe en el Museo Nacional del Aire y el Espa
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 09:35:35 CST  
+- **Timestamp de verificación:** 2026-12-25 09:16:11 CST  
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM (colección y artículo editorial), Wikipedia (ES), Biografías y Vidas, RTVE
 - **Discrepancias resueltas:** Confirmación de la duración del vuelo (14h 56min) frente a fuentes que redondean a 15h. Verificado el lugar exacto de aterrizaje (Culmore, cerca de Derry) y no la ciudad de París como plan original.
 - **Nivel de confianza:** Alto

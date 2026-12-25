@@ -18,7 +18,7 @@ image: 1928-01-29-charles-lindbergh-maracay.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 29 de enero de 1928, Charles A. Lindbergh llegó a Venezuela a bordo del Ryan NYP <i>Spirit of St. Louis</i>, durante su gira de buena voluntad por América Latina y el Caribe. Tras partir de Bogotá y desviarse para rodear una tormenta, aterrizó en Maracay, donde el Presidente Juan Vicente Gómez, autoridades y una multitud lo recibieron. La escala llevó a Sudamérica la celebridad internacional que Lindbergh había ganado en 1927 y convirtió el vuelo en una ocasión de representación pública: el aviador era también un emisario informal de la modernidad aérea estadounidense. Al día siguiente fue homenajeado en Caracas; el 31 reanudó la ruta caribeña. El episodio enlazó la hazaña mundial con la historia de la aviación venezolana y dejó registro de la expectación popular.</p>
+<p>El 29 de enero de 1928, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Charles A. Lindbergh</a> llegó a Venezuela a bordo del Ryan NYP <i>Spirit of St. Louis</i>, durante su gira de buena voluntad por América Latina y el Caribe. Tras partir de Bogotá y desviarse para rodear una tormenta, aterrizó en Maracay, donde el Presidente Juan Vicente Gómez, autoridades y una multitud lo recibieron. La escala llevó a Sudamérica la celebridad internacional que Lindbergh había ganado en 1927 y convirtió el vuelo en una ocasión de representación pública: el aviador era también un emisario informal de la modernidad aérea estadounidense. Al día siguiente fue homenajeado en Caracas; el 31 reanudó la ruta caribeña. El episodio enlazó la hazaña mundial con la historia de la aviación venezolana y dejó registro de la expectación popular.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -103,7 +103,7 @@ El regreso de Lindbergh en 1929, vinculado a Pan American Airways, fue un episod
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-23 09:58:47 CST
+- **Timestamp de verificación:** 2026-12-25 09:16:11 CST
 - **Fuentes primarias/institucionales consultadas:** Charles A. Lindbergh (bitácora); National Air and Space Museum; Cámara de Caracas; Archivo Fotografía Urbana
 - **Fuentes secundarias de contraste:** Prodavinci; The Pull of the Land
 - **Discrepancias resueltas:** hora de llegada y momento de la condecoración, explicados en la nota aclaratoria

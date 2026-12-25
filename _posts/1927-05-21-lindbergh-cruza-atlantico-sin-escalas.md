@@ -19,7 +19,7 @@ image: 1927-05-21-lindbergh-cruza-atlantico-sin-escalas.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 21 de mayo de 1927, Charles Lindbergh completó el primer vuelo en solitario y sin escalas sobre el océano Atlántico. Partió de Roosevelt Field, Nueva York, el 20 de mayo a las 07:52 hora local y aterrizó en el aeropuerto de Le Bourget, París, a las 22:22 del día siguiente. La travesía de 5.810 kilómetros duró 33 horas y 30 minutos. A bordo del <em>Spirit of St. Louis</em>, Lindbergh demostró la viabilidad de la aviación comercial de largo alcance y se convirtió en una de las figuras más célebres del siglo XX.</p>
+<p>El 21 de mayo de 1927, <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Charles Lindbergh</a> completó el primer vuelo en solitario y sin escalas sobre el océano Atlántico. Partió de Roosevelt Field, Nueva York, el 20 de mayo a las 07:52 hora local y aterrizó en el aeropuerto de Le Bourget, París, a las 22:22 del día siguiente. La travesía de 5.810 kilómetros duró 33 horas y 30 minutos. A bordo del <em>Spirit of St. Louis</em>, Lindbergh demostró la viabilidad de la aviación comercial de largo alcance y se convirtió en una de las figuras más célebres del siglo XX.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -107,7 +107,7 @@ La figura del «aviador-heroe» dominaba la cultura popular. Sin embargo, la may
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 09:35:35 CST  
+- **Timestamp de verificación:** 2026-12-25 09:16:11 CST  
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM, Britannica, Wikipedia (ES/EN), IMER
 - **Discrepancias resueltas:** Confirmación de la distancia (5.810 km) y la duración (33h 30min) frente a otras fuentes que citan 33,5h o 33h 29m.
 - **Nivel de confianza:** Alto

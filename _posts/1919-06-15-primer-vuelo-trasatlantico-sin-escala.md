@@ -84,7 +84,7 @@ Llevaron pequeños gatos de juguete como amuletos: “Lucky Jim” pertenecía a
 ## Consecuencias e Impacto
 El premio y el nombramiento real dieron reconocimiento inmediato a los dos tripulantes. Multitudes los recibieron durante el viaje por Irlanda y Gran Bretaña, y unas 250.000 personas acudieron a su llegada a Londres.
 
-La travesía probó la viabilidad de un enlace oceánico directo, aunque no produjo de inmediato una línea regular. El transporte de casi doscientas cartas añadió una dimensión postal a la demostración, y los fallos de generación eléctrica, escape y protección contra hielo ofrecieron lecciones concretas para máquinas posteriores. Su experiencia orientó nuevos proyectos de gran alcance y antecedió al vuelo solitario de Charles Lindbergh entre Nueva York y París en 1927 (<a href="https://www.efemeridesdeaviacion.com/evento/1927/05/21/lindbergh-cruza-atlantico-sin-escalas.html" style="color: #315fea; text-decoration: none;">ver efeméride</a>).
+La travesía probó la viabilidad de un enlace oceánico directo, aunque no produjo de inmediato una línea regular. El transporte de casi doscientas cartas añadió una dimensión postal a la demostración, y los fallos de generación eléctrica, escape y protección contra hielo ofrecieron lecciones concretas para máquinas posteriores. Su experiencia orientó nuevos proyectos de gran alcance y antecedió al vuelo solitario de <a href="https://www.efemeridesdeaviacion.com/nacimiento/1902/02/04/nacimiento-charles-lindbergh.html" style="color: #315fea; text-decoration: none;">Charles Lindbergh</a> entre Nueva York y París en 1927 (<a href="https://www.efemeridesdeaviacion.com/evento/1927/05/21/lindbergh-cruza-atlantico-sin-escalas.html" style="color: #315fea; text-decoration: none;">ver efeméride</a>).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -121,7 +121,7 @@ El vuelo mantiene una identidad propia frente a otros cruces de 1919: el NC-4 ll
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-03 14:08:15 CST
+- **Timestamp de verificación:** 2026-12-25 09:16:11 CST
 - **Fuentes primarias/institucionales consultadas:** RAF Museum Collections, University of Cambridge, HistoryExtra, Science Museum Blog, RTE Century Ireland, The Irish Times, Wikipedia
 - **Discrepancias resueltas:** La duración del vuelo varía entre 15h 57min (RAF Museum) y 16h 12min (HistoryExtra/Cambridge). Se han incluido ambas cifras. La distancia recorrida se ha ajustado a 1.890 millas (3.040 km) según la mayoría de las fuentes. Se ha confirmado que el aterrizaje fue en Derrygimla Bog (no simplemente «Clifden»).
 - **Nivel de confianza:** Alto
