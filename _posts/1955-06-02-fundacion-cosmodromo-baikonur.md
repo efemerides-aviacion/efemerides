@@ -63,7 +63,7 @@ La historia operativa de Baikonur resume buena parte de las primicias de la expl
 - **4 de octubre y 3 de noviembre de 1957:** un R-7 modificado pone en órbita desde la misma rampa el **Sputnik 1** —primer ingenio orbital construido por el hombre—, seguido un mes después por el Sputnik 2 con la perra Laika a bordo.
 - **12 de septiembre de 1959:** despega hacia nuestro satélite natural la sonda automática que al día siguiente protagonizará el impacto de la <a href="https://www.efemeridesdeaviacion.com/espacial/1959/09/13/luna-2-primer-objeto-humano-en-tocar-la-luna.html" style="color: #315fea; text-decoration: none;">Luna 2 como primer objeto humano en tocar otro cuerpo celeste</a>.
 - **12 de abril de 1961:** desde el Sitio 1 despega la nave **Vostok 1** con <a href="https://www.efemeridesdeaviacion.com/espacial/1961/04/12/primer-humano-orbitar-la-tierra.html" style="color: #315fea; text-decoration: none;">Yuri Gagarin en el primer vuelo espacial tripulado de la historia</a>, al que sigue el 16 de junio de 1963 la Vostok 6 con Valentina Tereshkova.
-- **31 de enero de 1966 y 19 de abril de 1971:** parten desde sus instalaciones la sonda Luna 9 —que logra el primer alunizaje suave y transmite fotografías desde la superficie selenita— y la Salyut 1, primera estación orbital de la humanidad.
+- **31 de enero de 1966 y 19 de abril de 1971:** parten desde sus instalaciones la sonda Luna 9 —que logra <a href="https://www.efemeridesdeaviacion.com/espacial/1966/02/03/primer-alunizaje-luna9.html" style="color: #315fea; text-decoration: none;">el primer alunizaje suave y transmite fotografías desde la superficie selenita</a>— y la Salyut 1, primera estación orbital de la humanidad.
 - **15 de noviembre de 1988:** el supercohete Energía impulsa desde el Sitio 110 el único vuelo orbital automático del transbordador espacial soviético *Burán*.
 - **1991, 1994 y 31 de octubre de 2000:** tras la disolución de la URSS, Kazajistán y Rusia suscriben en 1994 el tratado de arrendamiento del complejo (prorrogado posteriormente hasta 2050), desde el cual despega en octubre de 2000 la Soyuz TM-31 con la Expedición 1 hacia la Estación Espacial Internacional (ISS).
 
@@ -106,7 +106,7 @@ Con más de dos mil quinientos despegues acumulados, el Cosmódromo de Baikonur 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 09:25:00 CST  
+- **Timestamp de verificación:** 2026-12-25 05:29:23 CST  
 - **Fuentes primarias/institucionales consultadas:** NASA, European Space Agency (ESA), Smithsonian National Air and Space Museum  
 - **Fuentes de contraste:** Russian Space Web (Anatoly Zak), The Diplomat, Wikipedia (EN)  
 - **Discrepancias resueltas:** se deslinda el decreto gubernamental del 12 de febrero de 1955 de la directiva organizativa del 2 de junio de 1955 (fecha oficial de fundación) y se aclara el origen del nombre en clave *Baikonur* frente al emplazamiento ferroviario de Tyuratam y la ciudad de Leninsk.  
