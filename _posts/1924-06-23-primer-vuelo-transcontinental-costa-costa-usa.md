@@ -83,7 +83,7 @@ La hazaña de Maughan fue una de las primeras en demostrar que el avión podía 
 - **23 de junio de 1924, mediodía:** Realiza paradas para repostar en Saint Joseph, Missouri; North Platte, Nebraska; y Cheyenne, Wyoming.
 - **23 de junio de 1924, 6:30 p.m.:** Llega a Salduro Siding, Utah, cerca de las Salinas de Bonneville, para su última parada.
 - **23 de junio de 1924, 9:46 p.m.:** Aterriza en Crissy Field, San Francisco, justo antes del anochecer, completando el vuelo.
-- **1928:** El récord de Maughan es superado por Arthur Goebel, quien vuela sin escalas de costa a costa en 18 horas y 58 minutos.
+- **1928:** El récord de Maughan es superado por Arthur Goebel, quien vuela sin escalas de costa a costa en 18 horas y 58 minutos; en febrero de 1929, <a href="https://www.efemeridesdeaviacion.com/evento/1929/02/05/hawks-grubb-record-transcontinental.html" style="color: #315fea; text-decoration: none;">Frank Hawks y Oscar Grubb</a> rebajan esa marca en 36 minutos.
 
 ### El vuelo de Maughan: la carrera contra el sol
 
@@ -139,7 +139,7 @@ El término "dawn-to-dusk" se convirtió en sinónimo de velocidad y resistencia
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-09 13:25:36 CST  
+- **Timestamp de verificación:** 2026-12-25 12:25:04 CST  
 - **Fuentes primarias/institucionales consultadas:** Wikipedia, Smithsonian Magazine, This Day in Aviation, Air & Space Forces Magazine, The New York Times, Smithsonian Institution
 - **Discrepancias resueltas:** Algunas fuentes indican que Maughan aterrizó justo antes del anochecer y otras justo después. La mayoría coincide en que el vuelo se considera "de amanecer a anochecer" porque el retraso fue por una avería mecánica, no por decisión del piloto. La distancia exacta varía ligeramente entre 2.670 y 2.700 millas; se ha utilizado la cifra más común.
 - **Nivel de confianza:** Alto

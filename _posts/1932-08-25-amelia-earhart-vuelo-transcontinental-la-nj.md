@@ -47,7 +47,7 @@ En 1932 Earhart ya no era solo una pasajera célebre. El cruce del Atlántico co
 
 ### Entorno social
 
-Las aviadoras estadounidenses competían por marcas de velocidad y distancia que la prensa medía contra los récords masculinos. Ruth Nichols había fijado la marca femenina transcontinental; Frank Hawks sostenía la masculina, en 17 horas, 39 minutos y 59 segundos. Earhart declaró que su objetivo no era batir a Hawks, sino demostrar que una mujer podía unir las dos costas en solitario y sin escalas.
+Las aviadoras estadounidenses competían por marcas de velocidad y distancia que la prensa medía contra los récords masculinos. Ruth Nichols había fijado la marca femenina transcontinental; <a href="https://www.efemeridesdeaviacion.com/evento/1929/02/05/hawks-grubb-record-transcontinental.html" style="color: #315fea; text-decoration: none;">Frank Hawks</a> sostenía la masculina, en 17 horas, 39 minutos y 59 segundos. Earhart declaró que su objetivo no era batir a Hawks, sino demostrar que una mujer podía unir las dos costas en solitario y sin escalas.
 
 ### Entorno tecnológico
 
@@ -111,7 +111,7 @@ En el registro deportivo de la FAI, el 25 de agosto fija la culminación de aque
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-12-19 14:31:24 CST  
+- **Timestamp de verificación:** 2026-12-25 12:25:04 CST  
 - **Fuentes primarias/institucionales consultadas:** FAI, expediente 12342; Smithsonian Institution / National Air and Space Museum, ficha A19670093000 y artículo del 25 de agosto de 2016 (actualizado 2025).
 - **Fuentes secundarias de contraste:** This Day in Aviation; sitio oficial de logros de Amelia Earhart.
 - **Discrepancias resueltas:** destino FAI «New York» frente a Newark; 2.447 frente a 2.477 millas; «tarde» del 24 frente a las 19:26:54 PT; 17 h 7 min en 1932 (artículo NASM) frente a julio de 1933.
