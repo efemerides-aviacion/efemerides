@@ -86,7 +86,7 @@ Durante las décadas siguientes, los sistemas evolucionaron hacia conexiones má
 
 La historia de May, Hawks y Daugherty recuerda una etapa en la que la experimentación aérea podía mezclar espectáculo, habilidad individual y exploración técnica. La maniobra se cita como precedente del reabastecimiento entre aviones, con la precisión de que el combustible viajó en un recipiente llevado por una persona y no por una conducción que uniera ambas aeronaves.
 
-Los hitos posteriores se describen mejor al distinguir el traslado manual, el primer contacto con manguera y la transferencia efectiva por ese sistema. Por ejemplo, el vuelo mundial sin escalas del Lucky Lady II utilizó reabastecimientos en vuelo como parte de una operación de alcance mucho mayor. En 1959, el vuelo de resistencia de Timm y Cook en una Cessna 172 empleó otro método: recibir combustible desde una camioneta en movimiento.
+Los hitos posteriores se describen mejor al distinguir el traslado manual, el primer contacto con manguera y la transferencia efectiva por ese sistema. Por ejemplo, el vuelo mundial sin escalas del Lucky Lady II utilizó reabastecimientos en vuelo como parte de una operación de alcance mucho mayor. En 1959, <a href="https://www.efemeridesdeaviacion.com/evento/1959/02/07/timm-cook-record-cessna172.html" style="color: #315fea; text-decoration: none;">el vuelo de 64 días de Timm y Cook en una Cessna 172</a> empleó otro método: recibir combustible desde una camioneta en movimiento.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -105,7 +105,7 @@ Los hitos posteriores se describen mejor al distinguir el traslado manual, el pr
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-11-30 11:55:22 CST (TZ=America/Mexico_City)
+- **Timestamp de verificación:** 2026-12-26 14:20:00 CST (TZ=America/Mexico_City)
 - **Fuentes primarias/institucionales consultadas:** U.S. Air Force, Air Mobility Command y U.S. Centennial of Flight Commission.
 - **Discrepancias resueltas:** Fecha adoptada con reserva: 12 de noviembre según la Comisión del Centenario del Vuelo; cronología del Air Mobility Command indica 21.
 - **Nivel de confianza:** Medio.

@@ -76,7 +76,7 @@ A casi un siglo de su histórica travesía, el récord establecido por los herma
 
 - **Exposición en el Smithsonian:** El legendario monoplano Curtiss Robin J-1 Deluxe *Ole Miss* fue donado por los hermanos al Museo Nacional del Aire y el Espacio del Smithsonian, en Washington D. C., con exhibición permanente para investigadores y visitantes.
 - **El Key Field de Meridian:** El aeródromo de Meridian, Mississippi, continúa operando con orgullo bajo el nombre de *Key Field*, albergando un museo dedicado a preservar las bitácoras, fotografías y la boquilla original de reabastecimiento que salvó al aeropuerto del cierre en 1935.
-- **Hito de la resistencia de la aviación clásica:** El vuelo de 653 horas y 34 minutos de los hermanos Key se mantuvo como la marca mundial absoluta e imbatible de resistencia aérea para aviones de hélice durante más de veinticuatro años, hasta ser superado en 1959 por el legendario vuelo ininterrumpido de 64 días en un Cessna 172. Consulte la <a href="https://www.efemeridesdeaviacion.com/evento/1959/02/07/timm-cook-record-cessna172.html" style="color: #315fea; text-decoration: none;">efeméride dedicada a Robert Timm, John Cook y su histórico récord de resistencia en un Cessna 172</a> para más detalles.
+- **Hito de la resistencia de la aviación clásica:** El vuelo de 653 horas y 34 minutos de los hermanos Key, con reabastecimiento desde otra aeronave, fue un hito de la época. Las marcas de aeronaves ligeras continuaron después hasta ser superadas en 1959 por <a href="https://www.efemeridesdeaviacion.com/evento/1959/02/07/timm-cook-record-cessna172.html" style="color: #315fea; text-decoration: none;">el vuelo de 64 días de Robert Timm y John Cook en una Cessna 172</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Referencias Verificadas
@@ -97,7 +97,7 @@ A casi un siglo de su histórica travesía, el récord establecido por los herma
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-04 18:29:43 CST
+- **Timestamp de verificación:** 2026-12-26 14:20:01 CST
 - **Fuentes primarias/institucionales consultadas:** certificado de récord NAA (Smithsonian); archivos del aeropuerto Key Field; patentes del acoplamiento de A. D. Hunter (1935); bitácoras del Ole Miss (junio de 1935)
 - **Discrepancias resueltas:** duración unificada en 653 h 34 min según certificado NAA (algunos reportes redondeaban a 653 h 35 min); distancia unificada en la marca oficial de 52.320 millas.
 - **Nivel de confianza:** Alto
