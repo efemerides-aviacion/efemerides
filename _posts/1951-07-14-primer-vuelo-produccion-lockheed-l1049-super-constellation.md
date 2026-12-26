@@ -61,7 +61,7 @@ El Constellation ya se había convertido en un símbolo de elegancia aérea, con
 
 La historia del primer L-1049 de producción solo se entiende al observar la rápida secuencia de decisiones técnicas e industriales que llevó del Constellation original a una célula notablemente más capaz. El vuelo de N6201C fue el punto en que ese proceso dejó de ser experimental y pasó a materializarse en serie.
 
-- **1949-1950:** Lockheed estudia una versión alargada del Constellation para responder a la competencia y a la demanda de mayor capacidad.
+- **1949-1950:** Lockheed estudia una versión alargada del Constellation para responder a la competencia y a la demanda de mayor capacidad. El 5 de febrero de 1949, Eastern Air Lines reclamó el <a href="https://www.efemeridesdeaviacion.com/evento/1949/02/05/eastern-constellation-record.html" style="color: #315fea; text-decoration: none;">récord transcontinental Burbank–LaGuardia</a>.
 - **Mayo de 1950:** la compañía recompra el <a href="https://www.efemeridesdeaviacion.com/evento/1943/01/09/primer-vuelo-lockheed-constellation.html" style="color: #315fea; text-decoration: none;">prototipo original de la familia Constellation</a> a <a href="https://www.efemeridesdeaviacion.com/nacimiento/1905/12/24/nacimiento-howard-hughes.html" style="color: #315fea; text-decoration: none;">Howard Hughes</a> para transformarlo en prototipo del futuro L-1049.
 - **13 de octubre de 1950:** el prototipo del Súper Constellation realiza su primer vuelo tras su conversión.
 - **14 de julio de 1951:** despega N6201C, número de construcción 4001, primer L-1049 construido como aparato de producción.
@@ -115,7 +115,7 @@ Por ello, el primer vuelo de N6201C el 14 de julio de 1951 no solo fue un ensayo
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-08-18 21:15:00 CST  
+- **Timestamp de verificación:** 2026-12-26 08:53:28 CST  
 - **Fuentes primarias/institucionales consultadas:** Smithsonian National Air and Space Museum, Lockheed Martin  
 - **Fuentes secundarias de contraste:** AirHistory.net, Lockheed Constellation Survivors, This Day in Aviation, Wikipedia EN
 - **Discrepancias resueltas:** se separó el hito del primer vuelo del ejemplar de producción N6201C de la entrada en servicio comercial del tipo con Eastern Air Lines, para evitar confundir airframe inaugural y estreno operativo de la serie  
