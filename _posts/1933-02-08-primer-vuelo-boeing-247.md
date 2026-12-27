@@ -11,8 +11,8 @@ image: 1933-02-08-primer-vuelo-boeing-247.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/1933-02-08-primer-vuelo-boeing-247.webp" alt="Prototipo del Boeing Model 247 matrícula NC13300 en vuelo de pruebas con el tren de aterrizaje extendido en 1933">
-  <figcaption class="post-caption">Prototipo Boeing Model 247 (NC13300) en vuelo durante ensayos en 1933, con parabrisas inclinado hacia delante y tren desplegado. Fuente: <a href="https://www.thisdayinaviation.com/8-february-1933/" style="color: #315fea; text-decoration: none;">Archivo Boeing vía This Day in Aviation</a>.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/1933-02-08-primer-vuelo-boeing-247.webp" alt="Boeing 247 temprano, bimotor de diez pasajeros, en una fotografía de archivo de 1933">
+  <figcaption class="post-caption">Boeing 247 temprano, bimotor de diez pasajeros, en 1933. Imagen de archivo representativa del modelo, no del prototipo NX13300. Autor: Peter C. Boisseau; dominio público (NASA). Fuente: <a href="https://commons.wikimedia.org/wiki/File:Boeing_247_1933.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -55,7 +55,7 @@ Exhibido como pieza estelar en la Exposición Universal de Chicago de 1933, el M
 - **8 de febrero de 1933:** El prototipo NX13300 realiza en Boeing Field su vuelo inaugural de unos 40 minutos tripulado por Leslie R. Tower y Louis C. Goldsmith, seguido de una segunda salida satisfactoria esa misma tarde.
 - **Primavera–verano de 1933:** El primer ejemplar de serie (NC13301) se incorpora a United Air Lines dos meses después del estreno, el 22 de mayo arrancan los vuelos regulares y el modelo se presenta en la Feria Mundial de Chicago; en junio un 247 completa el trayecto San Francisco–Nueva York en unas 19 horas y media con escalas, reduciendo en casi ocho horas los horarios vigentes.
 - **10 de octubre de 1933:** Un Boeing 247 de United resulta destruido en vuelo sobre Chesterton (Indiana) por un artefacto explosivo, episodio recordado como el <a href="https://www.efemeridesdeaviacion.com/seguridad/1933/10/10/primer-sabotaje-aereo-comercial-boeing-247-united-trip-23.html" style="color: #315fea; text-decoration: none;">primer sabotaje aéreo comercial probado en Estados Unidos</a>.
-- **Septiembre–octubre de 1934:** Aparece la versión mejorada 247D con hélices de paso variable y motores con reductora; el ejemplar NR257Y, pilotado por Roscoe Turner y Clyde Pangborn, conquista en octubre el tercer puesto general y segundo en categoría de transporte en la carrera internacional MacRobertson entre Inglaterra y Australia.
+- **Septiembre–octubre de 1934:** Aparece la versión mejorada 247D con hélices de paso variable y motores con reductora; el ejemplar NR257Y, pilotado por Roscoe Turner y por <a href="https://www.efemeridesdeaviacion.com/evento/1931/10/05/primer-vuelo-transpacifico-sin-escalas-pangborn-herndon-miss-veedol.html" style="color: #315fea; text-decoration: none;">Clyde Pangborn, que cruzó el Pacífico sin escalas en 1931</a>, conquista en octubre el tercer puesto general y segundo en categoría de transporte en la carrera internacional MacRobertson entre Inglaterra y Australia.
 - **1934–1945:** La Ley del Correo Aéreo de 1934 disuelve el conglomerado que unía a Boeing con United (etapa en que la firma también absorbe diseños como el <a href="https://www.efemeridesdeaviacion.com/evento/1934/11/26/primer-vuelo-boeing-stearman-kaydet.html" style="color: #315fea; text-decoration: none;">Stearman Kaydet</a>); dos unidades se exportan a Deutsche Luft Hansa, el grueso de la flota se actualiza al estándar 247D y durante la Segunda Guerra Mundial varios ejemplares sirven en la USAAF como transportes C-73.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -68,7 +68,7 @@ De aquella respuesta nacieron sucesivamente el DC-1, el DC-2 de catorce plazas y
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Legado
-Aunque superado pronto en ventas por sus rivales de Santa Mónica, el Boeing 247 fijó de una vez y para siempre el patrón del avión de pasajeros moderno: célula metálica aerodinámica, tren retráctil, sistemas antihielo, instrumentos de vuelo a ciegas y redundancia motriz efectiva. Muchos ejemplares continuaron operando en aerolíneas regionales, compañías de América Latina, China y servicios gubernamentales hasta bien entrada la década de 1950.
+Aunque superado pronto en ventas por sus rivales de Santa Mónica, el Boeing 247 fijó de una vez y para siempre el patrón del avión de pasajeros moderno: célula metálica aerodinámica, tren retráctil, sistemas antihielo, instrumentos de vuelo a ciegas y redundancia motriz efectiva. Muchos ejemplares continuaron operando en aerolíneas regionales, compañías de América Latina —entre ellas <a href="https://www.efemeridesdeaviacion.com/fundacion/1934/09/14/fundacion-aeronaves-de-mexico.html" style="color: #315fea; text-decoration: none;">Aeronaves de México, fundada en 1934</a>—, China y servicios gubernamentales hasta bien entrada la década de 1950.
 
 Cuatro unidades sobreviven preservadas en museos de Estados Unidos, Canadá y Reino Unido. Entre ellas destaca el Boeing 247-D (matrícula NR257Y / NC13369) que Roscoe Turner y Clyde Pangborn condujeron en la carrera MacRobertson de 1934, exhibido hoy con doble librea histórica —mitad avión de carreras, mitad bandera de United Air Lines— en la galería *America by Air* del Museo Nacional del Aire y el Espacio del Smithsonian en Washington.
 
@@ -96,9 +96,9 @@ Cuatro unidades sobreviven preservadas en museos de Estados Unidos, Canadá y Re
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-29 11:30:00 CST  
+- **Timestamp de verificación:** 2026-12-27 06:16:53 CST  
 - **Fuentes primarias/institucionales consultadas:** The Boeing Company (*History Chronology* y *Select Products*), Smithsonian National Air and Space Museum (ficha `A19540069000` y ensayo de Bob van der Linden), National Aeronautic Association (registro oficial del Collier Trophy).  
-- **Fuentes secundarias de contraste:** HistoryLink.org (`22859` y `2018`), *This Day in Aviation*.  
+- **Fuentes secundarias de contraste:** HistoryLink.org (`22859` y `2018`), *This Day in Aviation*; ficha de la imagen en Wikimedia Commons (`Boeing_247_1933.jpg`).  
 - **Discrepancias resueltas:** Atribución apócrifa del Trofeo Collier 1934 al 247 frente al registro de la NAA, matrícula experimental NX13300 frente a NC13300 y adopción de hélices de paso variable en el 247D (detalladas en la *Nota aclaratoria*).  
 - **Nivel de confianza:** Alto  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
