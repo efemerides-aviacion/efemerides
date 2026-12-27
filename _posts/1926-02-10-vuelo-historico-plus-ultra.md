@@ -102,9 +102,9 @@ Juan Manuel Durán murió en un accidente aéreo en Barcelona el 19 de julio de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-27 13:48:28 CST  
+- **Timestamp de verificación:** 2026-12-27 14:02:15 CST  
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (ES, EN; «1926 in aviation» y ARA Buenos Aires); ficha de Commons  
 - **Fuentes de contraste (por búsqueda o extracto):** Clarín, Catt69, EPISTEMAI, Tabla Centenaria, ACAMI, España en la Historia, Infobae (EFE)  
-- **Discrepancias:** tiempo de vuelo: 59 h 30 min (Wikipedia ES), 59 h 39 min (Wikipedia EN, Clarín, Infobae/EFE) y 61 h 44 min (Catt69); el texto da el intervalo entre 59 h 30 min y 59 h 39 min; la cifra de Catt69 (61 h 44 min) no se incluye en el texto. Fecha de la orden de regreso no conciliada; omitida.  
+- **Discrepancias:** tiempo de vuelo: 59 h 30 min (Wikipedia ES), 59 h 39 min (Wikipedia EN, Clarín, Infobae/EFE) y 61 h 44 min (Catt69); el texto da el intervalo. Orden de regreso: EPISTEMAI, 21 de febrero; Clarín, en Montevideo, sin fecha; Catt69, sin fecha en la página consultada. Omitida.  
 - **Nivel de confianza:** Medio  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
