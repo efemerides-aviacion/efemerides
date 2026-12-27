@@ -76,7 +76,7 @@ Como representante de Farman, facilitó la llegada de aeronaves que sirvieron pa
 
 Benito Loygorri representa la transición entre la afición aeronáutica y el pilotaje acreditado en España. La Real Academia de la Historia lo identifica como «ingeniero industrial y primer título español de piloto de aeroplano», una síntesis de una carrera que reunió formación técnica, vuelo de exhibición e intermediación industrial.
 
-Su trayectoria recuerda el carácter internacional de aquel pionerismo: se formó en Francia, llevó el Farman a las exhibiciones españolas y prolongó su relación con el vuelo en México. El camino abierto por los primeros pilotos titulados forma parte del trasfondo de figuras y hitos posteriores de la aviación española, como Joaquín García-Morato, Maria Josep Colomer y el vuelo del Plus Ultra (1926). La fecha de su nacimiento evoca la trayectoria fundacional de quien encabezó la primera lista oficial española de pilotos de aeroplano.
+Su trayectoria recuerda el carácter internacional de aquel pionerismo: se formó en Francia, llevó el Farman a las exhibiciones españolas y prolongó su relación con el vuelo en México. El camino abierto por los primeros pilotos titulados forma parte del trasfondo de figuras y hitos posteriores de la aviación española, como Joaquín García-Morato, Maria Josep Colomer y el <a href="https://www.efemeridesdeaviacion.com/evento/1926/02/10/vuelo-historico-plus-ultra.html" style="color: #315fea; text-decoration: none;">vuelo del Plus Ultra (1926)</a>. La fecha de su nacimiento evoca la trayectoria fundacional de quien encabezó la primera lista oficial española de pilotos de aeroplano.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 

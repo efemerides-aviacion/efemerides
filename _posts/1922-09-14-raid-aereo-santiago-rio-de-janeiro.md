@@ -79,7 +79,7 @@ En Chile, la travesía dio prestigio al servicio aéreo militar, convirtió a Ar
 
 La FACh registra la travesía como su primer raid internacional de largo alcance; el museo aeronáutico chileno la presenta como la primera misión internacional de sus aviadores militares. Ubatuba recuerda cada 14 de septiembre la llegada del primer avión a la localidad.
 
-Aracena pasó a la Subsecretaría de Aviación en 1930, fue Comandante en Jefe de la Fuerza Aérea de Chile entre 1932 y 1938 y primer General del Aire; murió en 1972. El edificio principal de El Bosque lleva su nombre. Postales conservadas por la Biblioteca Nacional, «28 Días», de José Núñez Rosseau, y los reportajes de época preservan una gesta vinculada a los grandes raids iberoamericanos, entre ellos el posterior vuelo del Plus Ultra (1926).
+Aracena pasó a la Subsecretaría de Aviación en 1930, fue Comandante en Jefe de la Fuerza Aérea de Chile entre 1932 y 1938 y primer General del Aire; murió en 1972. El edificio principal de El Bosque lleva su nombre. Postales conservadas por la Biblioteca Nacional, «28 Días», de José Núñez Rosseau, y los reportajes de época preservan una gesta vinculada a los grandes raids iberoamericanos, entre ellos el posterior <a href="https://www.efemeridesdeaviacion.com/evento/1926/02/10/vuelo-historico-plus-ultra.html" style="color: #315fea; text-decoration: none;">vuelo del Plus Ultra (1926)</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
