@@ -50,7 +50,7 @@ image: 1994-06-12-primer-vuelo-boeing-777.webp
 
 ## Contexto Histórico
 
-El desarrollo del Boeing 777 respondió a la necesidad del mercado de un avión de fuselaje ancho bimotor de largo alcance que cubriera el espacio entre el Boeing 767 (de menor capacidad) y el Boeing 747 (cuatro motores). A finales de la década de 1980, las aerolíneas demandaban eficiencia operativa sin sacrificar capacidad ni alcance.
+El desarrollo del Boeing 777 respondió a la necesidad del mercado de un avión de fuselaje ancho bimotor de largo alcance que cubriera el espacio entre el Boeing 767 (de menor capacidad) y el <a href="https://www.efemeridesdeaviacion.com/evento/1969/02/09/boeing-747-primer-vuelo.html" style="color: #315fea; text-decoration: none;">Boeing 747</a> (cuatro motores). A finales de la década de 1980, las aerolíneas demandaban eficiencia operativa sin sacrificar capacidad ni alcance.
 
 ### Entorno social
 
@@ -123,7 +123,7 @@ El primer Boeing 777, WA001, se exhibe actualmente en el Pima Air and Space Muse
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-17 18:04:14 CST  
+- **Timestamp de verificación:** 2026-12-27 09:15:55 CST  
 - **Fuentes primarias/institucionales consultadas:** This Day in Aviation, FlightGlobal, Boeing Newsroom, Sun Sentinel (archivo histórico de 1994), Wikipedia
 - **Discrepancias resueltas:** El destino del prototipo WA001 figura como Museum of Flight (Seattle) en unas versiones y como Pima Air and Space Museum (Tucson, Arizona) según múltiples fuentes primarias; se adopta Pima. Se consignan la altitud máxima alcanzada (19.000 pies) y los motores originales (PW4074).
 - **Nivel de confianza:** Alto
