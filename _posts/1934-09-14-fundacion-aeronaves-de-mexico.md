@@ -59,7 +59,7 @@ Del traslado del Stinson al regreso del aparato inaugural, la trayectoria de la 
 - **14 de septiembre de 1934:** fundación de Aeronaves de México y vuelo inaugural Ciudad de México–Acapulco, con Zinser al mando del XB-AJI y dos pasajeros.  
 - **Septiembre a diciembre de 1934:** el Stinson completa 45 vuelos redondos entre la capital y el puerto, y opera servicios especiales a Tehuacán, Puebla, Ometepec y Oaxaca.  
 - **1935:** la flota se complementa con cuatro Bellanca Pacemaker, entre ellos el XB-AAI; en 1936 llegan aeronaves de mayor capacidad y poco después se vende el Stinson.  
-- **1941:** Pan American World Airways toma una participación en el capital social —25 % según una crónica, 40 % según otras— y la flota se moderniza con Douglas DC-2 y Boeing 247.  
+- **1941:** Pan American World Airways toma una participación en el capital social —25 % según una crónica, 40 % según otras— y la flota se moderniza con Douglas DC-2 y <a href="https://www.efemeridesdeaviacion.com/evento/1933/02/08/primer-vuelo-boeing-247.html" style="color: #315fea; text-decoration: none;">Boeing 247</a>.  
 - **1955:** la empresa tiene oficinas en 21 ciudades del país y dos en Estados Unidos y una flota de 15 aviones: doce DC-3, dos DC-4, un C-47 carguero y cuatro Convair 340 en camino.  
 - **1957:** obtiene permisos para Nueva York y Los Ángeles, primeras rutas internacionales, servidas con Britannia 302; ese mismo año los accionistas recuperan las acciones en poder de Pan American.  
 - **1959:** el gobierno federal adquiere por decreto la totalidad de las acciones y bienes de la empresa.  
@@ -118,7 +118,7 @@ La memoria material de ese origen volvió a casa: el Stinson SR-5A Reliant XB-AJ
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-04 18:29:43 CST
+- **Timestamp de verificación:** 2026-12-27 06:55:59 CST
 - **Fuentes primarias/institucionales consultadas:** sitio oficial de Aeroméxico; documental Stinson, el regreso de una leyenda (Aeroméxico, 2017); anuncios de Aeronaves de México en El Universal (1934), originales del Colegio de Pilotos Aviadores.  
 - **Fuentes secundarias de contraste:** Wikipedia (ES/EN), Aeronotas, A21, El Economista, Record, Simple Flying, Ed Coates Aircraft Photographs, Enciclopedia Gro, Turismo y Derecho.  
 - **Discrepancias resueltas:** constitución: 5-09-1934 (Wikipedia ES), 14-09-1934 (infobox, compañía y crónicas, fecha que adopta esta efeméride) o 15-09-1934 (Wikipedia EN); algún testimonio fecha el vuelo inaugural el 13. Fundador: Antonio (mayoría) o Miguel (El Economista, 2024); se adopta Antonio. Pan American en 1941: 25 % o 40 % según la fuente.  

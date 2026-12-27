@@ -38,7 +38,7 @@ image: 1935-12-17-primer-vuelo-douglas-dc3.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
-A comienzos de los años treinta, las aerolíneas estadounidenses dependían todavía de los contratos de correo. Buscaban transportar más pasajeros a menor costo por asiento; el Boeing 247 y el Douglas DC-2 intensificaron la competencia entre los nuevos monoplanos metálicos.
+A comienzos de los años treinta, las aerolíneas estadounidenses dependían todavía de los contratos de correo. Buscaban transportar más pasajeros a menor costo por asiento; el <a href="https://www.efemeridesdeaviacion.com/evento/1933/02/08/primer-vuelo-boeing-247.html" style="color: #315fea; text-decoration: none;">Boeing 247</a> y el Douglas DC-2 intensificaron la competencia entre los nuevos monoplanos metálicos.
 
 American Airlines necesitaba mejorar sus enlaces transcontinentales nocturnos. Sus Curtiss Condor ofrecían literas, pero eran biplanos lentos frente a los monoplanos que empezaban a dominar el mercado. El DC-2 era más moderno, aunque su fuselaje estrecho no permitía instalar de forma cómoda dos hileras de literas. De ahí surgió la petición de Cyrus R. Smith a Douglas: construir un avión mayor que conservara la eficiencia de un transporte moderno y ofreciera comodidad para el viaje nocturno.
 
@@ -102,7 +102,7 @@ En 2023, el Smithsonian informó que, según datos reunidos por entusiastas del 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-10 11:03:52 CST
+- **Timestamp de verificación:** 2026-12-27 06:55:59 CST
 - **Fuentes primarias/institucionales consultadas:** National Air and Space Museum, C.R. Smith Museum, Douglas Aircraft Company (fotografía histórica)
 - **Fuentes secundarias de contraste:** American Aviation Historical Society Journal, This Day in Aviation
 - **Discrepancias resueltas:** NASM data el vuelo el 19-XII; se adopta el 17-XII por la fotografía de Douglas y el estudio de AAHS.

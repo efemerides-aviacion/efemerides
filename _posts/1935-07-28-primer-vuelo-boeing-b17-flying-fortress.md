@@ -44,7 +44,7 @@ image: 1935-07-28-primer-vuelo-boeing-b17-flying-fortress.webp
 
 ## Contexto Histórico
 
-El primer vuelo del Model 299 el 28 de julio de 1935, con Tower y Waite a bordo, respondió a la búsqueda de un bombardero multimotor de largo alcance en una década de rearme: heredaba soluciones del Boeing 247 civil y del XB-15 experimental, y la prensa le puso de inmediato el apodo que sería doctrina, «Flying Fortress».
+El primer vuelo del Model 299 el 28 de julio de 1935, con Tower y Waite a bordo, respondió a la búsqueda de un bombardero multimotor de largo alcance en una década de rearme: heredaba soluciones del <a href="https://www.efemeridesdeaviacion.com/evento/1933/02/08/primer-vuelo-boeing-247.html" style="color: #315fea; text-decoration: none;">Boeing 247 civil</a> y del XB-15 experimental, y la prensa le puso de inmediato el apodo que sería doctrina, «Flying Fortress».
 ### Entorno social
 
 En la década de 1930, las fuerzas aéreas buscaban aeronaves capaces de recorrer grandes distancias y transportar cargas de bombas más pesadas. La modernización militar se desarrollaba en un contexto de tensión internacional, aunque Estados Unidos aún no había entrado en la Segunda Guerra Mundial. Para Boeing el proyecto implicaba un riesgo financiero: la compañía costeó un prototipo que debía superar la comparación con propuestas de sus competidores. La orden de fabricación no estaba garantizada. El alcance prometido interesaba a quienes defendían la capacidad del arma aérea para actuar lejos de sus bases, pero su coste obligaba a justificar cada aparato ante los responsables de las compras.
@@ -110,7 +110,7 @@ La historia del Model 299 también dejó una lección permanente sobre la import
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-04 09:35:11 CST
+- **Timestamp de verificación:** 2026-12-27 06:55:59 CST
 - **Fuentes primarias/institucionales consultadas:** Air University; registro fotográfico de la U.S. Air Force reproducido por Vintage Aviation News.  
 - **Fuentes secundarias de contraste:** HistoryLink.org, This Day in Aviation, Aero Vintage Books, Air & Space Forces Magazine y Vintage Aviation News.  
 - **Discrepancias resueltas:** Se distinguió el Model 299 del B-17 de producción; se identificó la imagen como un Y1B-17 posterior al vuelo inaugural y se evitó presentar como plenamente confirmados los detalles financieros no respaldados por las fuentes institucionales consultadas.  

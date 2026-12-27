@@ -67,7 +67,7 @@ Las fortunas industriales se legitimaban con filantropía: el padre de Boeing, q
 - **1919:** Terminada la guerra, el taller sobrevive fabricando muebles y lanchas; el 3 de marzo Boeing y el piloto Eddie Hubbard unen Vancouver (Canadá) y Seattle con 60 cartas, el primer correo aéreo internacional recibido en Estados Unidos.
 - **1921-1925:** Los encargos militares —200 cazas MB-3 y el PW-9 de 1923— mantienen a flote la empresa hasta que la ley de correo aéreo de 1925 abre el negocio de las aerolíneas.
 - **1927:** Su aerolínea, Boeing Air Transport, gana el contrato entre San Francisco y Chicago con 25 aviones Model 40A, derivados del <a href="https://www.efemeridesdeaviacion.com/evento/1925/07/07/primer-vuelo-boeing-model40.html" style="color: #315fea; text-decoration: none;">Model 40</a>.
-- **1928-1929:** Hacia 1928 retiene el 30% del mercado postal y de pasajeros del país; en 1929 agrupa sus negocios en la United Aircraft and Transport Corporation, de cuyo consejo ocupa la presidencia; la nueva corporación produce el Monomail y el bimotor Boeing 247.
+- **1928-1929:** Hacia 1928 retiene el 30% del mercado postal y de pasajeros del país; en 1929 agrupa sus negocios en la United Aircraft and Transport Corporation, de cuyo consejo ocupa la presidencia; la nueva corporación produce el Monomail y el bimotor <a href="https://www.efemeridesdeaviacion.com/evento/1933/02/08/primer-vuelo-boeing-247.html" style="color: #315fea; text-decoration: none;">Boeing 247</a>.
 - **1934:** La cancelación de los contratos postales ordenada por el presidente Franklin D. Roosevelt parte United en tres compañías; Boeing vende sus acciones, deja la empresa en manos de Claire Egtvedt y recibe la medalla Daniel Guggenheim.
 - **Mayo de 1954:** Ya retirado, asiste entre lágrimas a la presentación del prototipo 367-80 en Renton.
 - **28 de septiembre de 1956:** Muere de un ataque al corazón a bordo de su yate Taconite en Puget Sound, tres días antes de cumplir 75 años.
@@ -112,7 +112,7 @@ Nacido en aquel hogar maderero de Detroit en 1881, el apellido anglicanizado de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-29 16:35:05 CST
+- **Timestamp de verificación:** 2026-12-27 06:55:52 CST
 - **Fuentes primarias/institucionales consultadas:** Museum of Flight Archives; Boeing; National Aviation Hall of Fame; SDASM/Wikimedia Commons.
 - **Fuentes secundarias de contraste:** HistoryLink; German Historical Institute; Encyclopedia.com; Wikipedia (EN).
 - **Discrepancias resueltas:** se adoptan 1903 para el traslado al oeste y «Pacific Aero Products Co.» para la empresa; se omiten fechas biográficas menores que las fuentes no concilian.

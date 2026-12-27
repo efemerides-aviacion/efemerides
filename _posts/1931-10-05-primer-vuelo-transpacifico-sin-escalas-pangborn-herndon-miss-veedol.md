@@ -79,7 +79,7 @@ La llegada a Fancher Field —donde aguardaban Opal y Percy Pangborn, el periodi
 
 ## Legado
 
-- **Trayectoria de los protagonistas:** Pangborn fue tercero absoluto con el Coronel Roscoe Turner en la carrera MacRobertson de 1934 (Londres–Melbourne) en un Boeing 247D, piloto jefe de pruebas de Bellanca y Capitán Sénior del <em>RAF Ferry Command</em> en la Segunda Guerra Mundial —con unos 170 cruces transoceánicos— antes de morir el 29 de marzo de 1958, con más de 24.000 horas, y ser sepultado en Arlington; Herndon dirigió las operaciones de TWA en El Cairo, donde falleció el 5 de abril de 1952.
+- **Trayectoria de los protagonistas:** Pangborn fue tercero absoluto con el Coronel Roscoe Turner en la carrera MacRobertson de 1934 (Londres–Melbourne) en un <a href="https://www.efemeridesdeaviacion.com/evento/1933/02/08/primer-vuelo-boeing-247.html" style="color: #315fea; text-decoration: none;">Boeing 247D</a>, piloto jefe de pruebas de Bellanca y Capitán Sénior del <em>RAF Ferry Command</em> en la Segunda Guerra Mundial —con unos 170 cruces transoceánicos— antes de morir el 29 de marzo de 1958, con más de 24.000 horas, y ser sepultado en Arlington; Herndon dirigió las operaciones de TWA en El Cairo, donde falleció el 5 de abril de 1952.
 - **Memoria material y hermanamiento:** la hélice original —única pieza conservada del avión— se exhibe en el Wenatchee Valley Museum &amp; Cultural Center, y los papeles y planos de Pangborn en la Washington State University. El aeropuerto de East Wenatchee (<em>Pangborn Memorial Airport</em>, EAT), los monumentos de Sabishiro y Fancher Field, el hermanamiento de 1981 entre Misawa y Wenatchee/East Wenatchee y la réplica en vuelo <em>Spirit of Wenatchee</em> conmemoran la travesía.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -107,7 +107,7 @@ La llegada a Fancher Field —donde aguardaban Opal y Percy Pangborn, el periodi
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-29 10:36:20 CST.
+- **Timestamp de verificación:** 2026-12-27 06:55:59 CST.
 - **Fuentes primarias/institucionales consultadas:** Smithsonian NASM (Wall of Honor); Washington State University Libraries, <em>Clyde Edward Pangborn Papers</em> (Cage 112); <em>Washington State Magazine</em>.
 - **Fuentes secundarias de contraste:** HistoryLink.org (ensayos 5400 y 7495); The Spirit of Wenatchee / Wenatchee Valley Museum &amp; Cultural Center; <em>This Day in Aviation</em>.
 - **Discrepancias resueltas:** horas JST/PST explicadas en la nota aclaratoria; conversión J-300 → CH-400 según facturas de WSU; distancia ortodrómica (4.558 mi) frente al recorrido real (4.860–5.500); natalicio el 28 de octubre de 1895 y fallecimiento en 1958 (errata «1955» del NASM).
