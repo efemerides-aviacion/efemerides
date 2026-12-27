@@ -19,7 +19,7 @@ image: 1926-02-10-vuelo-historico-plus-ultra.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 10 de febrero de 1926 el hidroavión Dornier Do J Wal <strong>Plus Ultra</strong> amerizó en el Río de la Plata, frente a Buenos Aires, al término de un raid que había partido de Palos de la Frontera el 22 de enero. Con Ramón Franco como comandante, el aparato recorrió unos 10.270 kilómetros en siete etapas. Durante el vuelo hubo una avería sobre el Atlántico, el viento obligó a una escala no prevista en Fernando de Noronha y uno de los cuatro tripulantes quedó en tierra en Cabo Verde por exceso de peso. Fue el primer vuelo entre España y Sudamérica, y el avión se conserva hoy en Argentina, donde fue donado a la Armada.</p>
+<p>El 10 de febrero de 1926 el hidroavión Dornier Do J Wal <strong>Plus Ultra</strong> amerizó en el Río de la Plata, frente a Buenos Aires, al término de un raid que había partido de Palos de la Frontera el 22 de enero. Con Ramón Franco como comandante, el aparato recorrió unos 10.270 kilómetros en siete etapas. Durante el vuelo hubo una avería sobre el Atlántico, el viento obligó a una escala no prevista en Fernando de Noronha y uno de los cuatro tripulantes quedó en tierra en Cabo Verde por exceso de peso [NO CONFIRMADO]. Fue el primer vuelo entre España y Sudamérica, y el avión se conserva hoy en Argentina, donde fue donado a la Armada.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -32,7 +32,7 @@ image: 1926-02-10-vuelo-historico-plus-ultra.webp
 - **Tripulación:** Ramón Franco (comandante y piloto), Julio Ruiz de Alda (capitán y copiloto), Juan Manuel Durán (teniente de navío) y Pablo Rada (mecánico)  
 - **Tipo de vuelo:** raid de Palos de la Frontera a Buenos Aires, con siete etapas y escalas en Canarias, Cabo Verde, Brasil y Uruguay  
 - **Distancia total:** 10.270 km  
-- **Tiempo de vuelo:** unas 59 horas y media  
+- **Tiempo de vuelo:** entre 59 h 30 min y 59 h 39 min según las fuentes consultadas  
 - **Velocidad media:** 172 km/h  
 - **Etapa más larga:** Porto Praia–Fernando de Noronha, 2.305 km  
 - **Etapa más corta:** Montevideo–Buenos Aires, 220 km  
@@ -41,7 +41,7 @@ image: 1926-02-10-vuelo-historico-plus-ultra.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Contexto Histórico
-El vuelo del Plus Ultra se inscribe en la serie de raids transatlánticos de los años veinte. Un precedente fue <a href="https://www.efemeridesdeaviacion.com/evento/1922/06/17/primera-travesia-aerea-atlantico-sur.html" style="color: #315fea; text-decoration: none;">la primera travesía aérea del Atlántico Sur, de los oficiales portugueses Sacadura Cabral y Gago Coutinho en 1922, entre Lisboa y Río de Janeiro</a>. La salida desde Palos de la Frontera, puerto desde el que partió Colón en 1492, dio al raid una carga simbólica evidente. Según EFE, la misión encajaba en un contexto de recuperación del espíritu de exploración atlántica, que evocaba las gestas de Magallanes, Elcano y Colón.
+El vuelo del Plus Ultra se inscribe en la serie de raids transatlánticos de los años veinte. Un precedente fue <a href="https://www.efemeridesdeaviacion.com/evento/1922/06/17/primera-travesia-aerea-atlantico-sur.html" style="color: #315fea; text-decoration: none;">la primera travesía aérea del Atlántico Sur, de los oficiales portugueses Sacadura Cabral y Gago Coutinho en 1922, entre Lisboa y Río de Janeiro</a>. La salida desde Palos de la Frontera, puerto desde el que partió Colón en 1492, dio al raid una carga simbólica evidente [NO CONFIRMADO]. Según EFE, la misión encajaba en un contexto de recuperación del espíritu de exploración atlántica, que evocaba las gestas de Magallanes, Elcano y Colón.
 
 ### Entorno social
 Ramón Franco había nacido en Ferrol en 1896 y Julio Ruiz de Alda en Estella en 1897; este último ingresó en la Academia de Artillería de Segovia en 1913. Juan Manuel Durán, nacido en Jerez de la Frontera en 1899, era oficial de la aeronáutica naval y en 1924 había batido un récord de altura en hidroavión. Pablo Rada, natural de Caparroso, aprendió el oficio de carpintero y trabajó en la fábrica azucarera de Marcilla antes de ser mecánico de aviación. Ruiz de Alda alcanzó gran popularidad junto a Franco con este vuelo.
@@ -65,7 +65,7 @@ El raid se presentó como un vuelo que buscaba unir España con Sudamérica. Bue
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
-La travesía fue, desde el punto de vista técnico, un éxito rotundo, según la Wikipedia en español. El Gobierno español decidió ofrecer el avión a Argentina, y la tripulación regresó a España a bordo del crucero argentino ARA Buenos Aires. El hidroavión fue donado a la Armada Argentina, donde sirvió como avión correo hasta su retirada del servicio. Argentina regaló a España la figura del Ícaro, que hoy se exhibe junto al Muelle de la Reina, en La Rábida; por iniciativa del Presidente Marcelo T. de Alvear, los argentinos aportaron el dinero para una escultura monumental, coordinada por el diario La Nación.
+La travesía fue, desde el punto de vista técnico, un éxito rotundo, según la Wikipedia en español. El Gobierno español decidió ofrecer el avión a Argentina, y la tripulación regresó a España a bordo del crucero argentino ARA Buenos Aires. El hidroavión fue donado a la Armada Argentina, donde sirvió como avión correo hasta su retirada del servicio. Argentina regaló a España la figura del Ícaro, que hoy se exhibe junto al Muelle de la Reina [NO CONFIRMADO], en La Rábida; por iniciativa del Presidente Marcelo T. de Alvear, los argentinos aportaron el dinero para una escultura monumental, coordinada por el diario La Nación.
 
 De vuelta en España, el 5 de abril de 1926 el rey recibió a la tripulación en Palos de la Frontera. En Huelva, Ramón Franco fue nombrado hijo adoptivo de la ciudad y los aviadores recibieron medallas conmemorativas realizadas por suscripción popular. Pamplona hizo lo propio con Pablo Rada el 8 de abril de ese año.
 
@@ -74,7 +74,7 @@ De vuelta en España, el 5 de abril de 1926 el rey recibió a la tripulación en
 ## Legado
 El Plus Ultra fue enviado a España en 1985 para una restauración que permitiera volver a volarlo. El proyecto se abandonó, y el avión regresó a Argentina en 1988 como pieza estática. Hoy se exhibe en Luján, en el Complejo Museográfico «Enrique Udaondo». Una réplica de 1992 puede verse en el Museo del Aire de Madrid. Carlos Gardel grabó en 1928 el tango «La gloria del águila», en homenaje al vuelo.
 
-Juan Manuel Durán murió en un accidente aéreo en Barcelona el 19 de julio de 1926. Julio Ruiz de Alda, cofundador de Falange Española, fue asesinado el 23 de agosto de 1936 durante la matanza de la Cárcel Modelo de Madrid. Ramón Franco murió en el mar Mediterráneo el 28 de octubre de 1938, cuando volaba desde la base de hidroaviones de Pollensa, en Mallorca. Pablo Rada regresó a España en 1969 y murió en Los Molinos, Madrid, el 18 de mayo de ese año.
+Juan Manuel Durán murió en un accidente aéreo en Barcelona el 19 de julio de 1926. Julio Ruiz de Alda, cofundador de Falange Española, fue asesinado el 23 de agosto de 1936 durante la matanza de la Cárcel Modelo de Madrid. Ramón Franco murió en el mar Mediterráneo el 28 de octubre de 1938, cuando volaba desde la base de hidroaviones de Pollensa [NO CONFIRMADO], en Mallorca. Pablo Rada regresó a España en 1969 y murió en Los Molinos, Madrid, el 18 de mayo de ese año.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -102,9 +102,9 @@ Juan Manuel Durán murió en un accidente aéreo en Barcelona el 19 de julio de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-27 12:09:09 CST  
+- **Timestamp de verificación:** 2026-12-27 13:48:28 CST  
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (ES, EN; «1926 in aviation» y ARA Buenos Aires); ficha de Commons  
 - **Fuentes de contraste (por búsqueda o extracto):** Clarín, Catt69, EPISTEMAI, Tabla Centenaria, ACAMI, España en la Historia, Infobae (EFE)  
-- **Discrepancias:** tiempo de vuelo: 59 h 30 min (Wikipedia ES), 59 h 39 min (Wikipedia EN, Clarín, Infobae/EFE) y 61 h 44 min (Catt69); el texto usa «unas 59 horas y media». Fecha de la orden de regreso no conciliada; omitida.  
+- **Discrepancias:** tiempo de vuelo: 59 h 30 min (Wikipedia ES), 59 h 39 min (Wikipedia EN, Clarín, Infobae/EFE) y 61 h 44 min (Catt69); el texto da el intervalo entre 59 h 30 min y 59 h 39 min; la cifra de Catt69 (61 h 44 min) no se incluye en el texto. Fecha de la orden de regreso no conciliada; omitida.  
 - **Nivel de confianza:** Medio  
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
