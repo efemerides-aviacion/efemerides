@@ -12,16 +12,18 @@ image: 1982-02-19-primer-vuelo-boeing-757.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1982-02-19-primer-vuelo-boeing-757.webp" alt="Prototipo Boeing 757-200 N757A durante su vuelo inaugural en 1982">
-  <figcaption class="post-caption">Prototipo Boeing 757-200 N757A durante su vuelo inaugural, 19 de febrero de 1982, desde Renton Municipal Airport hacia Paine Field. Pilotos: John H. Armstrong y Samuel Lewis ‘Lew’ Wallick Jr. (Foto: Boeing / Archivo histórico).</figcaption>
+  <figcaption class="post-caption">Prototipo Boeing 757-200 N757A en vuelo inaugural (19 de febrero de 1982). Archivo Boeing sin licencia libre confirmada; vía <a href="https://www.thisdayinaviation.com/19-february-1982/" style="color: #315fea; text-decoration: none;">This Day in Aviation</a>.</figcaption>
 </figure>
+
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 19 de febrero de 1982 voló por primera vez el Boeing 757-200 prototipo N757A, despegando de Renton y aterrizando en Paine Field tras 2 h 31 min, con los pilotos de pruebas John H. Armstrong y Lew Wallick. El vuelo incluyó la parada y rearranque en vuelo del motor derecho por baja presión de aceite, pero permitió cumplir todos los objetivos de prueba previstos. Este modelo introdujo una cabina biplaza digital y una notable mejora de eficiencia respecto al 727, convirtiéndose en uno de los birreactores de pasillo único más versátiles de Boeing.</p>
+  <p>El 19 de febrero de 1982 voló por primera vez el prototipo Boeing 757-200 N757A, despegando del Aeropuerto Municipal de Renton y aterrizando en Paine Field (Everett) tras dos horas y treinta y un minutos bajo el mando de los pilotos de pruebas John H. Armstrong y Lew Wallick. La jornada incluyó la parada preventiva y el rearranque en pleno vuelo del motor derecho por baja presión de aceite, pero cumplió todos los objetivos previstos. Este modelo introdujo cabina biplaza digital y una notable eficiencia frente al 727, consolidándose como uno de los birreactores de pasillo único más versátiles fabricados por Boeing.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Datos verificados del evento
 - **Fecha:** viernes 19 de febrero de 1982
 - **Trayecto del vuelo inaugural:** despegue desde el Aeropuerto Municipal de Renton y aterrizaje en Paine Field (Everett), estado de Washington, Estados Unidos
@@ -33,13 +35,14 @@ image: 1982-02-19-primer-vuelo-boeing-757.webp
 - **Clientes de lanzamiento (1978):** Eastern Air Lines y British Airways
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Contexto Histórico
 
 En los últimos años setenta, tras el encarecimiento del barril de petróleo y la desregulación del transporte aéreo estadounidense, las compañías aéreas necesitaban relevar a los veteranos trirreactores <a href="https://www.efemeridesdeaviacion.com/evento/1962/11/27/boeing-727-rollout.html" style="color: #315fea; text-decoration: none;">Boeing 727</a> en las rutas troncales de corto y medio alcance. Los operadores demandaban una aeronave que transportara entre 40 y 50 pasajeros más que el 727-200 manteniendo la capacidad de operar en pistas cortas o cálidas y reduciendo drásticamente el gasto de combustible por asiento.
 
 ### Entorno social
 
-El programa —denominado inicialmente `7N7`— cobró forma definitiva en agosto de 1978 cuando Eastern Air Lines (presidida por el exastronauta Frank Borman) y la estatal británica British Airways anunciaron pedidos conjuntos por 40 ejemplares en firme. Aquella alianza transatlántica resultó histórica para Boeing: por primera vez en su trayectoria de reactores comerciales, el fabricante de Seattle lanzó un nuevo avión con un motor británico —el Rolls-Royce RB211-535— como planta motriz inaugural, decisión que aseguró la participación de proveedores del Reino Unido y abrió las puertas del mercado europeo.
+El programa —denominado inicialmente `7N7`— cobró forma definitiva en agosto de 1978 cuando Eastern Air Lines (presidida por el exastronauta Frank Borman) y la estatal británica British Airways anunciaron pedidos conjuntos por 40 ejemplares en firme. Aquella alianza transatlántica resultó histórica para Boeing: por primera vez en su trayectoria de reactores comerciales, el fabricante de Seattle lanzó un nuevo avión con un motor británico —el Rolls-Royce RB211-535— como planta motriz inaugural, decisión que aseguró la participación de proveedores del Reino Unido y abrió de par en par las puertas del exigente mercado europeo.
 
 ### Entorno tecnológico
 
@@ -47,7 +50,7 @@ Para contener los costes de desarrollo y de operación en las aerolíneas, Boein
 
 ### Entorno cultural
 
-Por su esbelto fuselaje de 47,3 metros de longitud, su alto tren de aterrizaje y su extraordinaria reserva de potencia, los pilotos bautizaron afectuosamente al 757 como el *«lápiz volador»* (*Flying Pencil*) o el *«cohete de bolsillo»*. Durante más de cuatro décadas ha sido considerado entre las tripulaciones comerciales como uno de los reactores de línea más nobles y potentes jamás construidos.
+Por su esbelto fuselaje de 47,3 metros de longitud, su alto tren de aterrizaje y su extraordinaria reserva de potencia, los pilotos bautizaron afectuosamente al 757 como el *«lápiz volador»* (*Flying Pencil*) o el *«cohete de bolsillo»*. Durante más de cuatro décadas ha sido considerado entre las tripulaciones comerciales como uno de los reactores de línea más nobles, equilibrados y potentes jamás construidos por la industria aeronáutica estadounidense.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -62,9 +65,9 @@ Por su esbelto fuselaje de 47,3 metros de longitud, su alto tren de aterrizaje y
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Consecuencias e Impacto
-- **Salto de eficiencia económica:** El 757-200 redujo el consumo de combustible por asiento entre un 20 % y un 40 % respecto al trirreactor 727 al que reemplazó, gracias a la combinación de aerodinámica supercrítica, dos motores turbofán de alta relación de derivación y tripulación de dos pilotos.
-- **Habilitación común con el 767:** La certificación de tipo compartida permitió a las aerolíneas asignar indistintamente a un mismo grupo de pilotos a rutas domésticas en el 757 o intercontinentales en el 767 sin necesidad de doble plantilla.
-- **Puente transatlántico de pasillo único:** Con la certificación ETOPS de 180 minutos, abrió rutas directas entre ciudades secundarias de la costa este de Norteamérica y Europa occidental que no justificaban un avión de doble pasillo.
+- **Salto de eficiencia económica:** el 757-200 redujo el consumo de combustible por asiento entre un 20 % y un 40 % respecto al trirreactor 727 al que reemplazó, gracias a la combinación de aerodinámica supercrítica, dos motores turbofán de alta relación de derivación y tripulación de dos pilotos en cabina digital.
+- **Habilitación común con el 767:** la certificación de tipo compartida permitió a las aerolíneas asignar indistintamente a un mismo grupo de pilotos a rutas domésticas en el 757 o intercontinentales en el 767 sin necesidad de mantener doble plantilla ni cursos de transición prolongados.
+- **Puente transatlántico de pasillo único:** con la certificación ETOPS de 180 minutos concedida a partir de 1986, el birreactor abrió rutas directas entre ciudades secundarias de la costa este de Norteamérica y Europa occidental que no justificaban un avión de doble pasillo, transformando por completo la red comercial de medio y largo alcance.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -72,6 +75,7 @@ Por su esbelto fuselaje de 47,3 metros de longitud, su alto tren de aterrizaje y
 Más de veinte años después del cierre de su línea en Renton, centenares de Boeing 757 continúan volando en líneas de pasajeros y, sobre todo, en las grandes flotas mundiales de carga exprés, sin que la industria haya producido un sustituto idéntico capaz de igualar simultáneamente su carga de pago, su alcance y su empuje en pistas restrictivas. Por su parte, el prototipo inaugural `N757A` permaneció en propiedad de Boeing y fue transformado a finales de los años noventa en el célebre laboratorio volante **«Catfish»**, dotado de un morro de caza y una aleta sensorial sobre la cabina para desarrollar y certificar el radar y la aviónica integrada del caza furtivo <a href="https://www.efemeridesdeaviacion.com/evento/1990/09/29/primer-vuelo-lockheed-yf22.html" style="color: #315fea; text-decoration: none;">Lockheed Martin F-22 Raptor</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Referencias Verificadas
 <div class="references">
   <ul>
@@ -90,8 +94,9 @@ Más de veinte años después del cierre de su línea en Renton, centenares de B
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 17:48:00 CST  
+- **Timestamp de verificación:** 2026-12-28 15:15:10 CST  
 - **Fuentes primarias/institucionales consultadas:** Boeing Historical Archives / Boeing Images.  
 - **Fuentes secundarias de contraste:** *This Day in Aviation*, *Airways Magazine*, *Simple Flying* y Wikipedia (EN).  
 - **Discrepancias resueltas:** Verificación de la duración del vuelo inaugural (`2 h 31 min`), el apagado y reencendido en vuelo del motor derecho Rolls-Royce RB211-535C y el total de `1.050` unidades producidas hasta octubre de 2004.  
