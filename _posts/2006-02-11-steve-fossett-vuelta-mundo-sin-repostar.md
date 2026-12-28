@@ -11,8 +11,8 @@ image: 2006-02-11-steve-fossett-vuelta-mundo-sin-repostar.webp
 ---
 
 <figure>
-  <img class="post-image" src="{{ site.baseurl }}/assets/img/2006-02-11-steve-fossett-vuelta-mundo-sin-repostar.webp" alt="Steve Fossett junto al GlobalFlyer">
-  <figcaption class="post-caption">Steve Fossett posa sonriente junto al Virgin Atlantic GlobalFlyer antes del récord de 2006. Fuente: archivo histórico de aviación.</figcaption>
+  <img class="post-image" src="{{ site.baseurl }}/assets/img/2006-02-11-steve-fossett-vuelta-mundo-sin-repostar.webp" alt="Virgin Atlantic GlobalFlyer (N277SF) en aproximación al Centro Espacial Kennedy el 12 de enero de 2006">
+  <figcaption class="post-caption">Virgin Atlantic GlobalFlyer (N277SF) en aproximación al Centro Espacial Kennedy, 12 de enero de 2006. Foto NASA, dominio público, vía <a href="https://commons.wikimedia.org/wiki/File:Globalflyer_landing_cropped.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -42,7 +42,7 @@ image: 2006-02-11-steve-fossett-vuelta-mundo-sin-repostar.webp
 - **Peso al despegue:** 9,98 toneladas, de las cuales 8 toneladas eran combustible
 - **Combustible perdido por fuga en despegue:** aproximadamente 340 kg (750 libras)
 - **Neumáticos reventados en aterrizaje:** 2
-- **Récord anterior superado:** Rutan Voyager (1986), 40.212 km
+- **Récord anterior superado:** <a href="https://www.efemeridesdeaviacion.com/evento/1986/12/23/primer-vuelo-alrededor-mundo-sin-escala-sin-reabastecimiento.html" style="color: #315fea; text-decoration: none;">Rutan Voyager (1986)</a>, 40.212 km
 - **Récord de globo superado:** Breitling Orbiter 3 (1999), 40.805 km
 - **Validación:** Récord ratificado por la FAI y Guinness World Records
 
@@ -62,6 +62,7 @@ El GlobalFlyer fue diseñado específicamente para vuelos de ultra largo alcance
 Fossett era una celebridad mediática. Sus hazañas eran seguidas por millones de personas a través de cobertura en tiempo real. El vuelo de 2006 fue cubierto por cadenas como BBC, CNN, AP y agencias de todo el mundo. El patrocinio de Virgin Atlantic y la presencia de Richard Branson en el aterrizaje aportaron un componente de espectáculo y relaciones públicas.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 ## Desarrollo Cronológico
 
 - **2002–2004:** Burt Rutan y su empresa Scaled Composites diseñan y construyen el GlobalFlyer para Fossett.
@@ -80,10 +81,10 @@ Fossett era una celebridad mediática. Sus hazañas eran seguidas por millones d
 
 ## Consecuencias e Impacto
 
-- **Récord absoluto de distancia sin repostaje:** La marca de 41.467 km establecida por Fossett en 2006 sigue vigente en 2026 para cualquier tipo de aeronave (avión, globo, etc.), homologada oficialmente por las autoridades aeronáuticas internacionales.
+- **Récord absoluto de distancia sin repostaje:** La marca de 41.467 km establecida por Fossett en 2006 permanece como referencia para cualquier tipo de aeronave (avión, globo, etc.), homologada oficialmente por las autoridades aeronáuticas internacionales.
 - **Demostración de ingeniería extrema:** El GlobalFlyer demostró que era posible construir una aeronave ultraligera de materiales compuestos capaz de transportar más de tres veces su peso en combustible y volar durante más de tres días sin escalas.
 - **Legado de Steve Fossett:** Fossett acumuló más de 100 récords mundiales. Su desaparición en septiembre de 2007 (cuando volaba sobre Nevada) y su muerte declarada legalmente en 2008 no empañaron su legado. En 2013, la FAA y la NAA le otorgaron póstumamente el Premio a la Trayectoria en Aviación.
-- **Inspiración para futuros proyectos supersónicos:** La tecnología del GlobalFlyer influyó en posteriores aviones experimentales de ultra largo alcance, incluidos los diseños de Virgin Galactic y otros proyectos de vuelo alrededor del mundo con energía solar.
+- **Inspiración para futuros proyectos supersónicos:** La tecnología del GlobalFlyer influyó en posteriores aviones experimentales de ultra largo alcance, incluidos los diseños de <a href="https://www.efemeridesdeaviacion.com/espacial/2021/07/11/virgin-galactic-primer-vuelo-espacial-tripulado.html" style="color: #315fea; text-decoration: none;">Virgin Galactic</a> y otros proyectos de vuelo alrededor del mundo con energía solar.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -110,6 +111,7 @@ El récord de Steve Fossett en 2006 sigue siendo el vuelo sin escalas más largo
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
+
 <div class="note-box">
   <p><strong>Nota aclaratoria:</strong> Existen ligeras variaciones en las cifras de distancia según la fuente (FAI/Guinness: 41.467,53 km; Associated Press: 42.467 km; otras fuentes: 41.842 km o 42.458 km). La cifra oficial ratificada por la FAI y Guinness World Records es 41.467,53 km (25.766,72 millas). La cifra de 26.389 millas (42.467 km) reportada por AP corresponde a la distancia total volada, pero incluye la desviación por la emergencia; la FAI ratifica la distancia desde el despegue hasta el punto de récord sobre Shannon (Irlanda). El vuelo no transportó pasajeros; fue un vuelo experimental con un único piloto.</p>
 </div>
@@ -117,7 +119,7 @@ El récord de Steve Fossett en 2006 sigue siendo el vuelo sin escalas más largo
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 09:22:05 CST
+- **Timestamp de verificación:** 2026-12-28 08:25:30 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia (Fossett, GlobalFlyer), Guinness World Records, FAI, NBC News, Los Angeles Times, El Mundo, El País, National Air and Space Museum, Scaled Composites
 - **Discrepancias resueltas:** Se ha adoptado la cifra oficial de 41.467,53 km ratificada por FAI/Guinness, aclarando las variaciones en nota aclaratoria. Se ha confirmado la matrícula N277SF. Se ha detallado el aterrizaje de emergencia y las condiciones extremas del vuelo.
 - **Nivel de confianza:** Alto
