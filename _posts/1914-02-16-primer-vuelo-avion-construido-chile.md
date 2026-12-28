@@ -12,7 +12,7 @@ image: 1914-02-16-primer-vuelo-avion-construido-chile.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1914-02-16-primer-vuelo-avion-construido-chile.webp" alt="Biplano Batuco en tierra durante las pruebas de 1914 con dos ocupantes en la cabina abierta y ayudantes junto a las alas">
-  <figcaption class="post-caption">Biplano Batuco en tierra con Luis Omar Page a los mandos y un acompañante sin identificar, 1914. Archivo reproducido por <a href="https://editorialmanutara.blogspot.com/2016/08/aerodromo-de-batucorescate-de-una.html" style="color: #315fea; text-decoration: none;">Danilo Villarroel Canga (Editorial Manutara)</a>.</figcaption>
+  <figcaption class="post-caption">Biplano Batuco con Luis Omar Page en tierra (1914). Archivo histórico sin licencia libre confirmada; reproducido por <a href="https://editorialmanutara.blogspot.com/2016/08/aerodromo-de-batucorescate-de-una.html" style="color: #315fea; text-decoration: none;">Danilo Villarroel Canga (Editorial Manutara)</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -101,7 +101,7 @@ El Museo Nacional Aeronáutico y del Espacio (MNAE, DGAC Chile) mantiene la memo
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-06 10:23:36 CST
+- **Timestamp de verificación:** 2026-12-28 14:03:26 CST
 - **Fuentes primarias/institucionales consultadas:** MNAE (DGAC Chile), Biblioteca Nacional Digital de Chile (CH0000031), Memoria Chilena, Biblioteca Nacional (*Chile para Niños*).
 - **Fuentes secundarias de contraste:** Asociación de Pilotos Comerciales en Retiro de Chile y LAN (texto de Flores Álvarez, 1950), Archivo Documental Hermanos Copetta, Danilo Villarroel Canga (*Editorial Manutara*).
 - **Discrepancias resueltas:** precedencia frente a *El Burrito* (1912); célula nacional con motor francés Renault (75 frente a 70 hp); nacionalidad francesa y grafía *Brosio*/*Brossio*; periodo 1912–1940 de las cinco aeronaves Copetta; atribución de *Caupolicán* (1913).
