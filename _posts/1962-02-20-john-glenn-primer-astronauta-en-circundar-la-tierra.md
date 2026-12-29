@@ -12,7 +12,7 @@ image: 1962-02-20-john-glenn-primer-astronauta-en-circundar-la-tierra.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1962-02-20-john-glenn-primer-astronauta-en-circundar-la-tierra.webp" alt="John Glenn accede a la cápsula Friendship 7 para el lanzamiento orbital Mercury-Atlas 6, 1962">
-  <figcaption class="post-caption">El astronauta John H. Glenn Jr. entra en su cápsula Mercury, la «Friendship 7», mientras se prepara para el lanzamiento del cohete Mercury-Atlas 6 (MA-6) el 20 de febrero de 1962, convirtiéndose en el primer estadounidense en orbitar la Tierra. Fuente: NASA.</figcaption>
+  <figcaption class="post-caption">John Glenn entra en la cápsula Friendship 7 antes del lanzamiento del Mercury-Atlas 6, el 20 de febrero de 1962. Fuente: <a href="https://images-assets.nasa.gov/image/KSC-S63-01207/KSC-S63-01207~orig.jpg" style="color: #315fea; text-decoration: none;">NASA, KSC-S63-01207</a>; dominio público en Estados Unidos.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
@@ -20,18 +20,18 @@ image: 1962-02-20-john-glenn-primer-astronauta-en-circundar-la-tierra.webp
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
 <p>El <strong>20 de febrero de 1962</strong>, a las 09:47:39 a.m. EST, el Teniente Coronel del Cuerpo de Marines <strong>John Herschel Glenn Jr.</strong> despegó del Complejo de Lanzamiento 14 de Cabo Cañaveral (Florida) a bordo de la cápsula <strong>Friendship 7</strong>, impulsada por un cohete Atlas LV-3B en la misión <strong>Mercury-Atlas 6 (MA-6)</strong>, y se convirtió en el <strong>primer ciudadano estadounidense en orbitar la Tierra</strong>.</p>
-<p>A lo largo de <strong>tres órbitas</strong> completadas en <strong>4 horas, 55 minutos y 23 segundos</strong>, Glenn hubo de asumir el pilotaje manual tras averiarse una tobera del control automático de actitud y afrontó una dramática reentrada con el paquete de retrocohetes sujeto sobre el escudo térmico ante una señal de telemetría que alertaba de su posible desprendimiento, amerizando a salvo en el Atlántico antes de ser izado por el destructor <strong>USS <em>Noa</em></strong> y devolver a Estados Unidos la paridad orbital en la carrera espacial.</p>
+<p>A lo largo de <strong>tres órbitas</strong> en <strong>4 horas, 55 minutos y 23 segundos</strong>, Glenn asumió el pilotaje manual tras averiarse una tobera del control automático y afrontó la reentrada con el paquete de retrocohetes fijado al escudo térmico ante una señal de telemetría que alertaba de su posible desprendimiento, antes de amerizar a salvo en el Atlántico, donde lo izó el destructor <strong>USS <em>Noa</em></strong>.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
 
 ## Datos verificados del evento
 
-- **Fecha y hora de lanzamiento:** martes 20 de febrero de 1962, a las 09:47:39 a.m. EST (14:47:39 UTC).
+- **Fecha y hora de lanzamiento:** martes 20 de febrero de 1962, 09:47:39 a.m. EST (14:47:39 UTC).
 - **Lugar de despegue y de amerizaje:** Complejo de Lanzamiento 14 (`LC-14`) de Cabo Cañaveral (Florida) y amerizaje en el océano Atlántico (`21°20′N 68°40′O`), a unos 640 km al sureste de las Bahamas y 1.290 km al sureste de Cabo Cañaveral.
-- **Misión, nave y lanzador:** **Mercury-Atlas 6 (`MA-6`)**; cápsula espacial McDonnell **Mercury n.º 13**, bautizada ***Friendship 7*** (1.352 kg de masa en órbita), impulsada por un vehículo lanzador **Atlas LV-3B** (número de serie `109-D`, de tres motores Rocketdyne con 360.000 lbf de empuje total).
+- **Misión, nave y lanzador:** **Mercury-Atlas 6 (`MA-6`)**; cápsula espacial McDonnell **Mercury n.º 13**, bautizada ***Friendship 7*** (1.352 kg de masa en órbita), impulsada por un vehículo lanzador **Atlas LV-3B** (serie `109-D`, tres motores Rocketdyne, 360.000 lbf de empuje).
 - **Astronauta:** Teniente Coronel del Cuerpo de Marines de los Estados Unidos (**USMC**) **John Herschel Glenn Jr.** (1921–2016); astronauta de reserva: M. Scott Carpenter.
-- **Parámetros orbitales y duración:** **3 órbitas** terrestres (perigeo de 161,4 km / 100,3 millas, apogeo de 261,2 km / 162,2 millas, inclinación de 32,54° y velocidad máxima de **28.234 km/h** / 17.544 mph); duración total de **4 horas, 55 minutos y 23 segundos** y distancia recorrida de 121.794 km.
+- **Parámetros orbitales y duración:** **3 órbitas** terrestres (perigeo de 161,4 km, apogeo de 261,2 km, inclinación de 32,54° y velocidad máxima de **28.234 km/h**); duración de **4 horas, 55 minutos y 23 segundos** y distancia recorrida de 121.794 km.
 - **Buque de recuperación:** destructor de la US Navy **USS *Noa* (`DD-841`)**, que izó la cápsula con Glenn a bordo veintún minutos después del amerizaje.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #0d47a1, #29b6f6);">
@@ -67,7 +67,7 @@ Cuando Scott Carpenter se despidió por radio en el instante del encendido con l
 
 ## Consecuencias e Impacto
 
-El triunfo de la *Friendship 7* devolvió a los Estados Unidos la confianza en su capacidad espacial: el presidente John F. Kennedy acudió a Cabo Cañaveral el 23 de febrero para condecorar a Glenn, cuatro millones de personas lo aclamaron en Nueva York y el astronauta se dirigió a una sesión conjunta del Congreso en Washington.
+El triunfo de la *Friendship 7* devolvió a los Estados Unidos la confianza en su capacidad espacial: el Presidente John F. Kennedy acudió a Cabo Cañaveral el 23 de febrero de 1962 para imponer a Glenn la Medalla de Servicio Distinguido de la NASA en el Hangar S; el 26 de febrero Glenn pronunció un discurso ante una sesión conjunta del Congreso en Washington, y el 1 de marzo una multitud estimada en cuatro millones de personas —con la mayor lluvia de papel picado registrada hasta entonces en la ciudad— lo aclamó en Nueva York.
 
 Desde el punto de vista técnico, las tres órbitas de `MA-6` demostraron que un piloto humano era indispensable a bordo para suplir fallos del control automático y abrieron el camino a las tres misiones orbitales restantes del programa: `MA-7` (*Aurora 7*), `MA-8` (*Sigma 7*) y el cierre de veintidós órbitas de Gordon Cooper en la <a href="https://www.efemeridesdeaviacion.com/espacial/1963/05/16/mision-espacial-faith-7-mercury-atlas-9.html" style="color: #315fea; text-decoration: none;">misión Faith 7 (Mercury-Atlas 9)</a> en mayo de 1963.
 
@@ -103,7 +103,7 @@ Fallecido el 8 de diciembre de 2016 a los noventa y cinco años —como el últi
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 12:02:00 CST
+- **Timestamp de verificación:** 2026-12-29 06:36:04 CST
 - **Fuentes primarias/institucionales consultadas:** Informe oficial post-vuelo de la NASA (`Results of the First U.S. Manned Orbital Space Flight, 1962`) y Smithsonian National Air and Space Museum (`A19670176000`).
 - **Fuentes secundarias de contraste:** Spaceline (`MA-6 Fact Sheet`), Space Center Houston y Wikipedia (`Mercury-Atlas 6`).
 - **Discrepancias resueltas:** Se precisa la duración exacta de 4 h 55 min 23 s, la distinción entre primer estadounidense en el espacio (Shepard, suborbital) y primero en órbita (Glenn, orbital), y la causa técnica de la falsa alarma del *Segmento 51*.
