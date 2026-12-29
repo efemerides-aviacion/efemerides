@@ -14,7 +14,7 @@ redirect_from:
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/1898-02-24-nacimiento-kurt-tank.webp" alt="Retrato fotográfico de Kurt Waldemar Tank, director técnico de Focke-Wulf, tomado en marzo de 1941">
-  <figcaption class="post-caption">Kurt Waldemar Tank, director técnico de Focke-Wulf y piloto de pruebas, fotografiado en marzo de 1941. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L18396,_Kurt_Tank.jpg" style="color: #315fea; text-decoration: none;">Bundesarchiv vía Wikimedia Commons</a>.</figcaption>
+  <figcaption class="post-caption">Kurt Waldemar Tank, director técnico de Focke-Wulf, en marzo de 1941. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L18396,_Kurt_Tank.jpg" style="color: #315fea; text-decoration: none;">Bundesarchiv, Bild 183-L18396, vía Wikimedia Commons</a> (CC BY-SA 3.0 de).</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -97,7 +97,7 @@ En Bangalore, la oficina de diseño que Tank ayudó a estructurar en 1956 sentó
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-29 11:05:00 CST  
+- **Timestamp de verificación:** 2026-12-29 15:29:15 CST  
 - **Fuentes primarias/institucionales consultadas:** *Neue Deutsche Biographie* (Deutsche Biographie), Smithsonian National Air and Space Museum (fichas `A19600319000`, `A19600318000` y `A19600317000`), Deutsches Museum (Flugwerft Schleißheim), Patrimonio Cultural de la República Argentina.  
 - **Fuentes secundarias de contraste:** *This Day in Aviation*, archivo Bundesarchiv vía Wikimedia Commons.  
 - **Discrepancias resueltas:** Atribución exacta del Pulqui II frente al Pulqui I de Dewoitine, grado académico frente a títulos honoríficos y cómputo total del HF-24 Marut (147 frente a 125 monoplazas), detallados en la *Nota aclaratoria*.  
