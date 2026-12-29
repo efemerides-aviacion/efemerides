@@ -12,21 +12,21 @@ image: 2008-02-21-accidente-vuelo-518-santa-barbara-airlines.webp
 
 <figure>
   <img class="post-image" src="{{ site.baseurl }}/assets/img/2008-02-21-accidente-vuelo-518-santa-barbara-airlines.webp" alt="ATR 42-300 YV1449 de Santa Bárbara Airlines en pista, días antes del accidente">
-  <figcaption class="post-caption">Santa Bárbara Airlines ATR 42-300 YV1449 estacionado en pista, 17 de febrero de 2008, cuatro días antes del accidente del vuelo 518. Fotografía: Orlando Suárez (JetPhotos).</figcaption>
+  <figcaption class="post-caption">ATR 42-300 YV1449 de Santa Bárbara Airlines el 17 de febrero de 2008, cuatro días antes del accidente. Fotografía de Orlando Suárez vía <a href="https://commons.wikimedia.org/wiki/File:Santa_Barbara_Airlines_ATR_42-300_YV1449.jpg" style="color: #315fea; text-decoration: none;">Wikimedia Commons</a>, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" style="color: #315fea; text-decoration: none;">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 21 de febrero de 2008, el vuelo 518 de Santa Bárbara Airlines, un ATR 42-300 con matrícula YV1449, despegó del Aeropuerto Alberto Carnevalli de Mérida (Venezuela) con destino a Caracas. Minutos después, la aeronave se estrelló contra la montaña conocida como La Cara del Indio, a unos 10 km al noroeste de Mérida, a una altitud de 3.810 metros (12.500 pies). Los 46 ocupantes (43 pasajeros y 3 tripulantes) fallecieron. La investigación oficial determinó que los pilotos, con retraso y bajo presión operacional, despegaron sin inicializar correctamente el sistema AHRS (Attitude and Heading Reference System). El sistema necesitaba 3 minutos de estabilización, pero solo recibió 28 segundos. La tripulación omitió listas de chequeo críticas, voló con instrumentos no fiables y, en condiciones de nubosidad, realizó un giro erróneo que los dirigió hacia terreno elevado. El EGPWS (sistema de alerta de proximidad a tierra) estaba operativo pero carecía de funciones avanzadas. El accidente fue documentado en el episodio "28 Seconds to Survive" de la serie Mayday (temporada 12, episodio 12).</p>
+<p>El <strong>21 de febrero de 2008</strong>, el vuelo 518 de Santa Bárbara Airlines, un ATR 42-300 con matrícula YV1449, despegó del Aeropuerto Alberto Carnevalli de Mérida (Venezuela) con destino a Caracas. Minutos después, la aeronave se estrelló contra la montaña conocida como La Cara del Indio, a unos 10 km al noroeste de Mérida, y fallecieron los <strong>46 ocupantes</strong> (43 pasajeros y 3 tripulantes). La investigación oficial determinó que la tripulación, con retraso y bajo presión operacional por la aproximación de otro vuelo, inició el rodaje sin completar la inicialización del sistema AHRS, omitió listas de chequeo críticas y, entre nubes, ejecutó un giro erróneo que la dirigió hacia terreno elevado.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Datos verificados del evento
 - **Fecha del accidente:** 21 de febrero de 2008
-- **Hora del accidente:** 17:05 (hora local) / 21:05 UTC
+- **Hora del accidente:** 17:05 (hora local)
 - **Lugar:** Montaña La Cara del Indio, aproximadamente 10 km al noroeste de Mérida, Venezuela
 - **Coordenadas aproximadas:** 8°41′N 71°15′W
 - **Altitud del impacto:** 3.810 metros (12.500 pies)
@@ -53,7 +53,7 @@ image: 2008-02-21-accidente-vuelo-518-santa-barbara-airlines.webp
 
 ## Contexto Histórico
 
-El Aeropuerto Alberto Carnevalli de Mérida (SVMD) está ubicado en un valle rodeado de montañas, a una altitud de 1.527 metros (5.010 pies). El terreno circundante se eleva desde 1.000 hasta 5.900 metros (19.500 pies). Las operaciones de despegue y aterrizaje requieren un corredor específico: se aterriza por la pista 07 (desde el oeste) y se despega por la pista 25 (hacia el oeste), siguiendo el valle del río Chama.
+El Aeropuerto Alberto Carnevalli de Mérida (SVMD) está ubicado en un valle rodeado de montañas, a una altitud de 1.527 metros (5.010 pies). El terreno circundante se eleva con rapidez hasta cumbres que rondan los 5.000 metros, como el Pico Bolívar (4.978 m), el punto más alto del país. Las operaciones de despegue y aterrizaje requieren un corredor específico: se aterriza por la pista 07 (desde el oeste) y se despega por la pista 25 (hacia el oeste), siguiendo el valle del río Chama.
 
 Sin embargo, Santa Bárbara Airlines utilizaba un procedimiento no publicado (procedimiento propio) que permitía a los aviones salir por un valle al noreste del aeropuerto, ahorrando aproximadamente 15 minutos de vuelo en la ruta a Caracas. Este procedimiento no autorizado fue un factor contribuyente al accidente.
 
@@ -72,16 +72,13 @@ El episodio de Mayday titulado "28 Seconds to Survive" (temporada 12, episodio 1
 
 ## Desarrollo Cronológico
 
-- **21 de febrero de 2008, antes del vuelo:** Los pilotos llegan con retraso a la aeronave (aproximadamente 30 minutos después de que los pasajeros hubieran abordado). En lugar de realizar las listas de chequeo pre-vuelo, se apresuran a encender motores.
+- **21 de febrero de 2008, antes del vuelo:** Los pilotos llegan con retraso a la aeronave (aproximadamente 30 minutos después de que los pasajeros hubieran abordado) y, en lugar de realizar las listas de chequeo pre-vuelo, se apresuran a encender motores solicitando simultáneamente el permiso para hacerlo.
 - **Encendido de batería:** La tripulación enciende la batería, pero solo la mantiene encendida un tiempo insuficiente para la inicialización completa del AHRS.
-- **Rodaje:** Comienzan a rodar 2 minutos y 40 segundos después del encendido, sin completar los 3 minutos necesarios para la estabilización total del sistema.
-- **Presión de control:** Un vuelo de Avior Airlines se aproximaba al aeropuerto. La torre de control insta a la tripulación del vuelo 518 a acelerar la salida o esperar. Optan por despegar inmediatamente.
-- **17:00 (hora local):** Despegue por la pista 25. El vuelo asciende en condiciones de nubosidad (IMC - Instrument Meteorological Conditions).
-- **Minutos después del despegue:** La tripulación inicia un giro de 180° para incorporarse al procedimiento no publicado que utilizaban habitualmente. Debido al AHRS no inicializado, la brújula magnética proporciona información errónea. En lugar de un giro de 180°, realizan un giro de 270°, desviándose del corredor seguro hacia terreno montañoso.
-- **Impacto:** La aeronave impacta contra la ladera de la montaña La Cara del Indio a 3.810 metros de altitud. Los motores tenían potencia en el momento del impacto, según la deformación de los compresores.
-- **Post-accidente:** Los equipos de rescate enfrentaron enormes dificultades para acceder a los restos, esparcidos a más de 3.000 metros de altitud en terreno escarpado.
-- **Investigación:** La JIAAC venezolana publicó el informe final número 11-013/2008 tras analizar el registrador de voz de cabina (CVR).
-- **2014:** Se emite el episodio "28 Seconds to Survive" de la serie Mayday (National Geographic), que reconstruye el accidente.
+- **Rodaje:** Comienzan a rodar 2 minutos y 40 segundos después del encendido, sin completar los 3 minutos necesarios para la estabilización total del sistema; con un vuelo de Avior Airlines aproximándose, la torre insta a acelerar la salida o esperar y optan por despegar de inmediato. El informe apunta a que el capitán quizá contaba con reinicializar el sistema a la altitud de crucero.
+- **17:00 (hora local):** Despegue por la pista 25. El METAR de las 17:00 registraba nubosidad dispersa a 1.300 pies y cubierta a 10.000 pies; el vuelo asciende en condiciones de nubosidad (IMC - Instrument Meteorological Conditions).
+- **Minutos después del despegue:** La tripulación inicia un giro de 180° para incorporarse al procedimiento no publicado que utilizaban habitualmente. Debido al AHRS no inicializado, la brújula magnética proporciona información errónea: en lugar de un giro de 180°, realizan un giro de 270°, desviándose del corredor seguro hacia terreno montañoso. El capitán toma el mando; al recuperar contacto visual, la tripulación comprueba que se dirige hacia las montañas e intenta evitar el terreno ascendente.
+- **Impacto y rescate:** La aeronave impacta contra la ladera de la montaña La Cara del Indio a 3.810 metros de altitud; según la deformación de los compresores, los motores tenían potencia en el momento del impacto. Los equipos de rescate tardaron en alcanzar los restos, esparcidos en terreno escarpado por encima de los 3.000 metros, y fueron localizados al día siguiente sin supervivientes.
+- **Investigación y divulgación:** La JIAAC venezolana publicó el informe final número 11-013/2008 tras analizar el registrador de voz de cabina (CVR), y el suceso llegó a la televisión en el episodio «28 Seconds to Survive» de Mayday (National Geographic).
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -90,7 +87,7 @@ El episodio de Mayday titulado "28 Seconds to Survive" (temporada 12, episodio 1
 - **Seguridad operacional:** El accidente puso de relieve la importancia crítica de las listas de chequeo pre-vuelo y la inicialización correcta de los sistemas de navegación inercial. La presión operacional y la confianza excesiva de pilotos experimentados fueron identificadas como factores de riesgo.
 - **Procedimientos no publicados:** La aerolínea utilizaba un procedimiento de salida no autorizado por las autoridades de aviación civil. Tras el accidente, se prohibió el uso de procedimientos no publicados y se reforzó la supervisión.
 - **Cultura de seguridad:** El siniestro pasó a estudiarse de forma recurrente en cursos de CRM (Crew Resource Management) sobre cómo la familiaridad con una ruta puede llevar a la complacencia y la omisión de procedimientos.
-- **Impacto en la aviación venezolana:** Fue el segundo accidente grave en menos de dos meses (el primero fue el de Transaven el 4 de enero). Esto generó una crisis de confianza en la aviación civil venezolana y llevó a auditorías internacionales.
+- **Impacto en la aviación venezolana:** Fue el segundo accidente grave en menos de dos meses (el primero fue el de Transaven el 4 de enero) y el más letal en el país desde el <a href="https://www.efemeridesdeaviacion.com/accidente/2005/08/16/accidente-vuelo-708-west-caribbean-airways.html" style="color: #315fea; text-decoration: none;">vuelo 708 de West Caribbean Airways de 2005</a>. La sucesión de siniestros generó una crisis de confianza en la aviación civil venezolana y llevó a auditorías internacionales.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
@@ -120,8 +117,9 @@ El accidente del vuelo 518 de Santa Bárbara Airlines fue en su momento el sinie
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-09 14:11:11 CST  
-- **Fuentes primarias/institucionales consultadas:** Aviation Safety Network, Wikipedia (ES), Simple Flying, IMDb, Plex
-- **Discrepancias resueltas:** Categoría corregida (aviacion-accidente); tiempo de inicialización AHRS aclarado (28 segundos vs 3 minutos); altitud de impacto confirmada (3.810 m)
+- **Timestamp de verificación:** 2026-12-29 07:35:16 CST
+- **Fuentes primarias/institucionales consultadas:** Ficha del accidente en Aviation Safety Network, con las conclusiones del informe final 11-013/2008 de la JIAAC de Venezuela.
+- **Fuentes secundarias de contraste:** Wikipedia (ES y EN), Simple Flying, IMDb y Plex.
+- **Discrepancias resueltas:** El tiempo de inicialización del AHRS (20 segundos según el informe; 28 en las reconstrucciones televisivas); la altitud de impacto confirmada (3.810 m) frente a la estimación inicial de 4.700 m; las 37.138 horas de fuselaje según ASN, que Wikipedia (EN) presenta como ciclos; el horario conservado según ASN (impacto a las 17:05 locales) ante el despegue de 17:29 que data Wikipedia (ES).
 - **Nivel de confianza:** Alto
 - **Cláusula final:** “Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]”.
