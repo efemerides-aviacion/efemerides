@@ -51,7 +51,7 @@ La Guaira era a comienzos del siglo XX la salida marítima de Caracas: puerto de
 La radiotelegrafía aeronáutica vivía su primera década de aplicación práctica. Un Breguet 19 de la Aviación Militar Venezolana sirvió el 12 de mayo de 1930 para <a href="https://www.efemeridesdeaviacion.com/evento/1930/05/12/primera-comunicacion-aire-tierra-venezuela.html" style="color: #315fea; text-decoration: none;">establecer la primera comunicación radial aire-tierra del país</a>: Pacanins ocupaba la plaza de radiotelegrafista y años más tarde recordó el episodio en su propio libro. La técnica exigía antenas de arrastre, generadores a bordo y operadores capaces de sostener el código Morse con el motor en marcha. En 1935 amplió esa formación en Francia, con vuelo instrumental en Toussus-le-Noble y navegación en el Aero Club de Francia; dos años después integró la comisión que evaluó en Perú el caza Fiat CR.32 y recomendó contratar una misión aeronáutica italiana. Ese mismo impulso sostenía la Dirección General de Aviación, creada en octubre de 1937 para reunir en un solo departamento, adscrito al Ministerio de Guerra y Marina, las actividades aeronáuticas civiles y militares.
 
 ### Entorno cultural
-El precedente inmediato era francés. La misión de 1920 trajo los Caudron G-3 y el método de instrucción de la aeronáutica militar de posguerra; de aquel ambiente salió <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/01/02/nacimiento-francisco-leonardi-gonzalo-pionero-fav.html" style="color: #315fea; text-decoration: none;">Francisco Leonardi Gonzalo</a>, primer Director General de Aviación. La <a href="https://www.efemeridesdeaviacion.com/evento/1928/01/29/charles-lindbergh-maracay.html" style="color: #315fea; text-decoration: none;">llegada de Charles Lindbergh a Maracay</a>, el 29 de enero de 1928, y el <a href="https://www.efemeridesdeaviacion.com/evento/1929/08/13/bautismo-de-fuego-de-la-aviacion-militar-venezolana.html" style="color: #315fea; text-decoration: none;">bautismo de fuego de la Aviación Militar de Venezuela en Cumaná</a>, el 13 de agosto de 1929, habían convertido al piloto en personaje público antes de que Pacanins vistiera el uniforme. La *Compagnie Générale Aéropostale*, cuyo contrato de 1929 dio origen a la Línea Aeropostal Venezolana, aportó la otra perspectiva: el correo aéreo como servicio regular y no como proeza. Ambos registros se cruzaron en su carrera y explican su presencia en la galería de comandantes y en la crónica de la aerolínea.
+El precedente inmediato era francés. La misión de 1920 trajo los <a href="https://www.efemeridesdeaviacion.com/evento/1920/10/30/primer-vuelo-caudron-g3-maracay.html" style="color: #315fea; text-decoration: none;">Caudron G-3</a> y el método de instrucción de la aeronáutica militar de posguerra; de aquel ambiente salió <a href="https://www.efemeridesdeaviacion.com/nacimiento/1895/01/02/nacimiento-francisco-leonardi-gonzalo-pionero-fav.html" style="color: #315fea; text-decoration: none;">Francisco Leonardi Gonzalo</a>, primer Director General de Aviación. La <a href="https://www.efemeridesdeaviacion.com/evento/1928/01/29/charles-lindbergh-maracay.html" style="color: #315fea; text-decoration: none;">llegada de Charles Lindbergh a Maracay</a>, el 29 de enero de 1928, y el <a href="https://www.efemeridesdeaviacion.com/evento/1929/08/13/bautismo-de-fuego-de-la-aviacion-militar-venezolana.html" style="color: #315fea; text-decoration: none;">bautismo de fuego de la Aviación Militar de Venezuela en Cumaná</a>, el 13 de agosto de 1929, habían convertido al piloto en personaje público antes de que Pacanins vistiera el uniforme. La *Compagnie Générale Aéropostale*, cuyo contrato de 1929 dio origen a la Línea Aeropostal Venezolana, aportó la otra perspectiva: el correo aéreo como servicio regular y no como proeza. Ambos registros se cruzaron en su carrera y explican su presencia en la galería de comandantes y en la crónica de la aerolínea.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -85,7 +85,8 @@ Su retrato figura en la galería institucional de quienes comandaron la aviació
 
 ## Referencias Verificadas
 
-<div class="references"><ul>
+<div class="references">
+  <ul>
   <li><a href="https://web.archive.org/web/20190203010828/http://www.aviacion.mil.ve/?page_id=2033" style="color: #315fea; text-decoration: none;">Aviación Militar Bolivariana – «Galería de excomandantes», ficha «MAY GUILLERMO PACANINS ACEVEDO, 30OCT43-18OCT45», archivo institucional</a></li>
   <li><a href="https://books.google.com/books/about/Nuestra_aviacion.html?id=dAgOAQAAIAAJ" style="color: #315fea; text-decoration: none;">Guillermo Pacanins A., *Nuestra aviación 1920-1970* (Caracas, 1970), obra del propio biografiado, ficha de Google Books</a></li>
   <li><a href="https://catalagobiblioteca.uma.edu.ve/cgi-bin/koha/opac-detail.pl?biblionumber=7566" style="color: #315fea; text-decoration: none;">Universidad Monteávila, Biblioteca – registro de *Nuestra aviación* de Guillermo Pacanins A., 193 páginas</a></li>
@@ -94,7 +95,8 @@ Su retrato figura en la galería institucional de quienes comandaron la aviació
   <li><a href="https://www.wikidata.org/wiki/Q61038837" style="color: #315fea; text-decoration: none;">Wikidata Q61038837 – fecha y lugar de nacimiento, fallecimiento y ocupaciones</a></li>
   <li><a href="https://venezuelaenretrospectiva.wordpress.com/2017/10/05/guillermo-pacanins-acevedo/" style="color: #315fea; text-decoration: none;">Venezuela en Retrospectiva – «Guillermo Pacanins Acevedo», cronología de ascensos y cargos</a></li>
   <li><a href="https://www.anecdotashipicas.com/Personalidades/GuillermoPacanins.htm" style="color: #315fea; text-decoration: none;">Anécdotas Hípicas – «Guillermo Pacanins», trayectoria militar y fecha de nacimiento</a></li>
-</ul></div>
+</ul>
+</div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -105,7 +107,7 @@ Su retrato figura en la galería institucional de quienes comandaron la aviació
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-26 07:58:25 CST  
+- **Timestamp de verificación:** 2026-12-30 10:01:49 CST  
 - **Fuentes primarias/institucionales consultadas:** Aviación Militar Bolivariana; Google Books; Universidad Monteávila; FamilySearch/Geni  
 - **Fuentes secundarias de contraste:** Wikipedia; Wikidata; Venezuela en Retrospectiva; Anécdotas Hípicas  
 - **Discrepancias resueltas:** Denominación del cargo de 1943 y grado en ese momento; véase Nota aclaratoria.  
