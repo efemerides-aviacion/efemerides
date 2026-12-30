@@ -17,7 +17,7 @@ image: 1967-04-09-primer-vuelo-prototipo-boeing-737.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 9 de abril de 1967, el prototipo del Boeing 737, matrícula N73700, despegó del Aeropuerto King County International (Boeing Field) en Seattle, Washington. A los mandos estaban los pilotos de pruebas Brien Wygle y Lew Wallick, realizando un vuelo de aproximadamente dos horas y media que culminó en Paine Field, Everett. El aparato, apodado cariñosamente «Baby Boeing», representó la entrada de la compañía en el mercado de los reactores bimotores de corto y medio alcance, un segmento donde competidores como Douglas con su DC-9 ya llevaban ventaja. Con este vuelo comenzó la historia de la familia de aviones de pasajeros más exitosa y longeva de la industria aeronáutica.</p>
+<p>El 9 de abril de 1967, el prototipo del Boeing 737, matrícula N73700, despegó del Aeropuerto King County International (Boeing Field) en Seattle, Washington. A los mandos estaban los pilotos de pruebas Brien Wygle y Lew Wallick, realizando un vuelo de aproximadamente dos horas y media que culminó en Paine Field, Everett. El aparato, apodado cariñosamente «Baby Boeing», representó la entrada de la compañía en el mercado de los reactores bimotores de corto y medio alcance, un segmento donde competidores como Douglas con su <a href="https://www.efemeridesdeaviacion.com/evento/1965/02/25/primer-vuelo-douglas-dc-9.html" style="color: #315fea; text-decoration: none;">DC-9</a> ya llevaban ventaja. Con este vuelo comenzó la historia de la familia de aviones de pasajeros más exitosa y longeva de la industria aeronáutica.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -100,7 +100,7 @@ El primer vuelo del Boeing 737 el 9 de abril de 1967 marcó el nacimiento del «
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-27 09:15:55 CST  
+- **Timestamp de verificación:** 2026-12-30 07:33:01 CST  
 - **Fuentes primarias/institucionales consultadas:** HistoryLink.org, Boeing Historical Snapshot, Wikipedia (EN/ES)
 - **Discrepancias resueltas:** Se ha verificado la matrícula N73700 y la fecha exacta del primer vuelo. La duración exacta del vuelo (2h 30min) es consistente en todas las fuentes. Se omite la controversia sobre el retraso por fusible por falta de confirmación oficial.
 - **Nivel de confianza:** Alto

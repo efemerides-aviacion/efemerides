@@ -48,7 +48,7 @@ El crecimiento del tráfico en Estados Unidos presionaba a las compañías para 
 
 ### Entorno tecnológico
 
-La solución partió de una base conocida y la reorganizó. Boeing conservó la sección superior de seis plazas y la cabina del <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">707-120 que había volado desde Renton en 1957</a>, pero desplazó toda la propulsión hacia atrás. Con las alas despejadas pudo extender slats y flaps por casi toda la envergadura; el empuje central, tomado mediante un conducto curvado, dejó la deriva libre para un estabilizador horizontal alto. El grupo auxiliar suministraba electricidad y aire acondicionado sin depender de la asistencia exterior, y la escalerilla trasera permitía embarcar donde no hubiera pasarelas ni escaleras motorizadas. Frente al Hawker Siddeley Trident, la Caravelle, el BAC 1-11 y el futuro DC-9, la propuesta estadounidense ofrecía mayor cabina, autonomía de rampa y una capacidad de frenado y sustentación pensada para campos de apenas 1.400 metros.
+La solución partió de una base conocida y la reorganizó. Boeing conservó la sección superior de seis plazas y la cabina del <a href="https://www.efemeridesdeaviacion.com/evento/1957/12/20/primer-vuelo-boeing-707-120.html" style="color: #315fea; text-decoration: none;">707-120 que había volado desde Renton en 1957</a>, pero desplazó toda la propulsión hacia atrás. Con las alas despejadas pudo extender slats y flaps por casi toda la envergadura; el empuje central, tomado mediante un conducto curvado, dejó la deriva libre para un estabilizador horizontal alto. El grupo auxiliar suministraba electricidad y aire acondicionado sin depender de la asistencia exterior, y la escalerilla trasera permitía embarcar donde no hubiera pasarelas ni escaleras motorizadas. Frente al Hawker Siddeley Trident, la Caravelle, el BAC 1-11 y el <a href="https://www.efemeridesdeaviacion.com/evento/1965/02/25/primer-vuelo-douglas-dc-9.html" style="color: #315fea; text-decoration: none;">futuro DC-9</a>, la propuesta estadounidense ofrecía mayor cabina, autonomía de rampa y una capacidad de frenado y sustentación pensada para campos de apenas 1.400 metros.
 
 ### Entorno cultural
 
@@ -105,7 +105,7 @@ El `N7001U` sobrevive como pieza documental y técnica en el Museum of Flight de
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-11-28 08:07:37 CST  
+- **Timestamp de verificación:** 2026-12-30 07:33:01 CST  
 - **Fuentes primarias/institucionales consultadas:** Boeing; Museum of Flight; FAA Registry (identidad registral); American Airlines  
 - **Fuentes secundarias de contraste:** This Day in Aviation (artículo y ficha de imagen); AirlineReporter; Aero-Naves; Wikipedia (EN)  
 - **Discrepancias resueltas:** matrícula N7001U y designación 727-22/727-100; año inicial de producción 1962 o 1963; errata de mes en la ficha de la imagen  

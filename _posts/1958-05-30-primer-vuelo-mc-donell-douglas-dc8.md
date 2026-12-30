@@ -72,7 +72,7 @@ El vuelo inaugural del `N8008D`, celebrado en la festividad del *Memorial Day* a
 
 Aunque el retraso inicial de casi un año en la entrada en servicio respecto al Boeing 707 impidió a Douglas conservar el primer puesto numérico en ventas que había disfrutado en la era de la hélice, el DC-8 demostró una capacidad de crecimiento estructural superior a la de su competidor. Mientras el tren de aterrizaje del 707 limitaba el alargamiento de su fuselaje, la generosa altura sobre el suelo del DC-8 permitió a los ingenieros de Long Beach crear en 1966 la familia **Super Sixty** (`DC-8-61/-62/-63`), que ofreció a las aerolíneas la mayor capacidad de pasaje del mundo (hasta 259 asientos) en los años inmediatamente anteriores a la llegada del Boeing 747.
 
-Por otra parte, el elevado coste financiero del desarrollo simultáneo del DC-8 y del birreactor DC-9 debilitó la tesorería de Douglas a mediados de los años sesenta y condujo en abril de 1967 a su fusión con McDonnell Aircraft para formar **McDonnell Douglas**.
+Por otra parte, el elevado coste financiero del desarrollo simultáneo del DC-8 y del birreactor <a href="https://www.efemeridesdeaviacion.com/evento/1965/02/25/primer-vuelo-douglas-dc-9.html" style="color: #315fea; text-decoration: none;">DC-9</a> debilitó la tesorería de Douglas a mediados de los años sesenta y condujo en abril de 1967 a su fusión con McDonnell Aircraft para formar **McDonnell Douglas**.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -106,7 +106,7 @@ Casi siete décadas después de su despegue en Long Beach, varios ejemplares sob
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 10:30:00 CST
+- **Timestamp de verificación:** 2026-12-30 07:33:01 CST
 - **Fuentes primarias/institucionales consultadas:** Archivo histórico de Douglas / Boeing y Los Angeles Public Library (fotografía del `N8008D`).
 - **Fuentes secundarias de contraste:** This Day in Aviation (`30 May 1958`), Airways Magazine, 1000 Aircraft Photos y Wikipedia (`Douglas DC-8`).
 - **Discrepancias resueltas:** Se precisa el papel de los cuatro ocupantes del vuelo inaugural (Heimerdinger, Magruder, Patten y Raymond como observador), la denominación histórica `Douglas DC-8` previa a la fusión de 1967 y el carácter de ensayo en descenso del Mach 1,012 de 1961.
