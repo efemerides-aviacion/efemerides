@@ -40,7 +40,7 @@ image: 1935-09-17-primer-vuelo-junkers-ju-87-stuka.webp
 
 ## Contexto Histórico
 
-En 1935 la Alemania nazi rompió abiertamente las ataduras aéreas del Tratado de Versalles: en febrero se fundó la Luftwaffe y el rearme pasó del secreto al desafío público. La nueva fuerza aérea necesitaba un avión que la artillería no podía darle: capaz de acompañar a las tropas y de colocar una bomba sobre un objetivo puntual. Esa fue la casilla que el RLM reservó al bombardero en picado.
+En 1935 la Alemania nazi rompió abiertamente las ataduras aéreas del Tratado de Versalles: en febrero <a href="https://www.efemeridesdeaviacion.com/fundacion/1935/02/26/fundacion-luftwaffe.html" style="color: #315fea; text-decoration: none;">se fundó la Luftwaffe</a> y el rearme pasó del secreto al desafío público. La nueva fuerza aérea necesitaba un avión que la artillería no podía darle: capaz de acompañar a las tropas y de colocar una bomba sobre un objetivo puntual. Esa fue la casilla que el RLM reservó al bombardero en picado.
 
 ### Entorno social
 El rearme era a la vez doctrina militar y política industrial: daba trabajo a las fábricas, uniforme a una generación criada en la derrota de 1918 y argumento al régimen. El bombardero en picado encajaba en la promesa de una guerra corta y decidida desde el aire, y encontró en Ernst Udet —as de la Gran Guerra convertido en inspector de cazas y bombarderos en picado— a su valedor dentro del mando.
@@ -113,7 +113,7 @@ El Stuka dejó una lección que los ejércitos no han soltado: que la precisión
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-11 09:57:24 CST
+- **Timestamp de verificación:** 2026-12-30 09:05:52 CST
 - **Fuentes primarias/institucionales consultadas:** Royal Air Force Museum, historial individual del Junkers Ju-87G-2 494083 (78/AF/657); State Aviation Museum de Ucrania, nota del 90.º aniversario del Ju 87  
 - **Fuentes secundarias de contraste:** This Day in Aviation; Wikipedia (EN); Warfare History Network («The Stuka», R. Rule); La Vanguardia / Historia y Vida (J. Armada); Classic Warbirds  
 - **Discrepancias resueltas:** (1) bautismo de fuego: se sigue 1937 (VJ/88, ofensiva de Bilbao) frente a 1936 (llegada del prototipo); (2) producción: se consigna la cifra redonda (5.709–6.000 según fuente); (3) entrada en servicio: se sigue 1937; (4) piloto del primer vuelo: se usa Willi (frente a Willy/Wilhelm Neuenhofen).  
