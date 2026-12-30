@@ -38,7 +38,7 @@ image: 1931-05-10-fundacion-patrouille-d-etampes.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Contexto Histórico
-Antes de 1931, Francia ya era un referente de la acrobacia aérea desde los años de Adolphe Pégoud, quien en noviembre de 1913 realizó maniobras como el looping y el vuelo invertido que marcaron el inicio del vuelo acrobático moderno. La Primera Guerra Mundial demostró el valor táctico de la aviación, y en el período de entreguerras, los pilotos franceses continuaron perfeccionando sus habilidades, a menudo por mero entretenimiento.
+Antes de 1931, Francia ya era un referente de la acrobacia aérea desde los años de <a href="https://www.efemeridesdeaviacion.com/nacimiento/1889/06/13/nacimiento-adolphe-celestin-pegoud-primer-as-aviacion.html" style="color: #315fea; text-decoration: none;">Adolphe Pégoud</a>, quien en noviembre de 1913 realizó maniobras como el looping y el vuelo invertido que marcaron el inicio del vuelo acrobático moderno. La Primera Guerra Mundial demostró el valor táctico de la aviación, y en el período de entreguerras, los pilotos franceses continuaron perfeccionando sus habilidades, a menudo por mero entretenimiento.
 
 ### Entorno social
 La Escuela de Perfeccionamiento de Pilotos (EPP) se creó en Étampes-Mondésir en 1930. Fue la primera escuela de este tipo en Francia y formó a cerca de 2.000 pilotos en el período de entreguerras. Por las tardes, después de las horas de instrucción, los monitores comenzaron a realizar vuelos acrobáticos, primero en solitario y luego en equipo, para entretenerse y demostrar sus habilidades. Entusiasmados por el éxito de sus demostraciones, decidieron formalizar la iniciativa.
@@ -110,7 +110,7 @@ Una curiosidad de la casa: durante sus inicios los aviones volaban literalmente 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-04 17:41:08 CST
+- **Timestamp de verificación:** 2026-12-30 15:09:08 CST
 - **Fuentes primarias/institucionales consultadas:** Actu.fr, AeroTime, Le Télégramme, Le Parisien, Cercle K2, Zone Militaire
 - **Discrepancias resueltas:** La Patrouille d’Étampes fue creada en 1931, siendo la fecha del 10 de mayo de 1931 aquella en que realizó su primera demostración pública en Orly. La fotografía emblemática de la patrulla data de 1935 y muestra los MS.225 posteriores, no los MS.230 originales. La patrulla es oficialmente reconocida como la más antigua del mundo en su categoría.
 - **Nivel de confianza:** Alto
