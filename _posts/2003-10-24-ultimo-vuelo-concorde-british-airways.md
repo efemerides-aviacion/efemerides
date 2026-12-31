@@ -17,7 +17,7 @@ image: 2003-10-24-ultimo-vuelo-concorde-british-airways.webp
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 24 de octubre de 2003 concluyó formalmente la era de los viajes comerciales supersónicos cuando el vuelo BA002 de British Airways, procedente del Aeropuerto Internacional John F. Kennedy (JFK) de Nueva York y operado por el Concorde matrícula G-BOAG, aterrizo en el Aeropuerto de Londres-Heathrow a las 16:05 hora local. El vuelo transatlántico de 3 horas y 20 minutos de duración, comandado por el Capitán Mike Bannister con 100 pasajeros a bordo, clausuró 27 años de servicio regular de transporte de pasajeros a más de Mach 2.</p>
+<p>El 24 de octubre de 2003 concluyó formalmente la era de los viajes comerciales supersónicos cuando el vuelo BA002 de British Airways, procedente del Aeropuerto Internacional John F. Kennedy (JFK) de Nueva York y operado por el <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">Concorde</a> matrícula G-BOAG, aterrizo en el Aeropuerto de Londres-Heathrow a las 16:05 hora local. El vuelo transatlántico de 3 horas y 20 minutos de duración, comandado por el Capitán Mike Bannister con 100 pasajeros a bordo, clausuró 27 años de servicio regular de transporte de pasajeros a más de Mach 2.</p>
 <p>La jornada de despedida se organizó como una magna exhibición aeronáutica en la que tres aparatos Concorde de la aerolínea británica (el G-BOAG procedente de Nueva York, el G-BOAF procedente de un itinerario chárter sobre la Bahía de Vizcaya y el G-BOAE procedente de Edimburgo) aterrizo en secuencia sobre la pista de Heathrow ante miles de espectadores. Con la retirada de la flota ordenada conjuntamente por British Airways y Air France debido a la escalada en los costos de mantenimiento y la contracción del mercado tras el siniestro del año 2000, la aviación comercial internacional cerró el único periodo de transporte de pasajeros a velocidad supersónica de la historia.</p>
 </div>
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -88,7 +88,7 @@ El hito recuerda la era en que la aviación comercial duplicó la velocidad del 
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:03:10 CST
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST
 - **Fuentes primarias/institucionales consultadas:** British Airways Historical Heritage, BBC News Archives, History Channel, Museum of Flight Seattle.
 - **Fuentes secundarias de contraste:** Daily Mail Archives, This Day in Aviation, Simple Flying.
 - **Discrepancias resueltas:** Se identificó la matrícula del avión que operó el vuelo BA002 de Nueva York a Londres (G-BOAG), diferenciándolo de la unidad G-BOAF que operó el vuelo chárter de la Bahía de Vizcaya ese mismo día y realizó el vuelo final de traslado un mes después.

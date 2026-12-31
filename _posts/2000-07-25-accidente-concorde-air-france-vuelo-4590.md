@@ -42,7 +42,7 @@ En el año 2000, volar a bordo del Concorde representaba el símbolo máximo de 
 Desarrollado en la década de 1960 de forma conjunta por Francia y el Reino Unido (Aérospatiale y British Aircraft Corporation), el Concorde utilizaba un ala en ojiva delta de perfil ultrafino y un complejo sistema de trasvase de combustible entre 13 tanques para ajustar el centro de gravedad durante el paso de régimen subsónico a supersónico. Pese a su sofisticada aviónica y motores Rolls-Royce/Snecma Olympus 593 con postcombustión, la estructura de la bahía de los tanques de combustible carecía de recubrimientos flexibles de protección blindada en el intradós alar para contener la proyección de partículas a alta velocidad.
 
 ### Entorno cultural
-Durante casi tres décadas, el Concorde ostentó una reputación impecable de seguridad operacional, sin registrar un solo siniestro fatal entre sus usuarios desde su vuelo inaugural en 1969. La dramática destrucción de la nave destruyó el mito de invulnerabilidad técnica del "Rey de los Cielos", abriendo un periodo de escepticismo sobre la viabilidad comercial y ambiental de los vuelos de pasajeros a velocidad supersónica.
+Durante casi tres décadas, el Concorde ostentó una reputación impecable de seguridad operacional, sin registrar un solo siniestro fatal entre sus usuarios desde su <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">vuelo inaugural</a> en 1969. La dramática destrucción de la nave destruyó el mito de invulnerabilidad técnica del "Rey de los Cielos", abriendo un periodo de escepticismo sobre la viabilidad comercial y ambiental de los vuelos de pasajeros a velocidad supersónica.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 ## Desarrollo Cronológico
@@ -90,7 +90,7 @@ Pese a las costosas modificaciones de seguridad implementadas, la severa contrac
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #b71c1c, #c62828);">
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-09-07 12:03:10 CST
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST
 - **Fuentes primarias/institucionales consultadas:** Bureau d'Enquêtes et d'Analyses pour la sécurité de l'aviation civile (BEA Report f-sc000725a), Direction Générale de l'Aviation Civile (DGAC), Air France Flight Safety Division.
 - **Fuentes secundarias de contraste:** La Nación, The Guardian, BBC News, Wikipedia.
 - **Discrepancias resueltas:** Se confirmó la causa física del choque hidráulico en el tanque 5 a partir del neumático destruido por la lámina de titanio del DC-10 de Continental Airlines y se verificó la cifra final de 113 víctimas fatales (109 a bordo y 4 en tierra).

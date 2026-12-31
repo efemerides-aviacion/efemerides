@@ -79,7 +79,7 @@ Al mismo tiempo, la campaña puso de relieve las limitaciones operativas que lle
 
 ## Legado
 
-Aunque el primer ejemplar (`1500-01`) fue desguazado tras concluir sus ensayos en 1957, el segundo prototipo (**Nord 1500-02 «Griffon II»**) se conserva íntegro en la sala de prototipos del museo aeronáutico de Le Bourget, al norte de París, como testimonio de la inventiva técnica francesa de los años cincuenta. Por su parte, la experiencia adquirida por André Turcat al frente del programa Griffon en el dominio de las altas velocidades y de las alas delta prefiguró su designación años más tarde como director de ensayos en vuelo del transporte supersónico franco-británico <a href="https://www.efemeridesdeaviacion.com/evento/1976/01/21/concorde-primeros-vuelos-comerciales.html" style="color: #315fea; text-decoration: none;">Concorde</a>.
+Aunque el primer ejemplar (`1500-01`) fue desguazado tras concluir sus ensayos en 1957, el segundo prototipo (**Nord 1500-02 «Griffon II»**) se conserva íntegro en la sala de prototipos del museo aeronáutico de Le Bourget, al norte de París, como testimonio de la inventiva técnica francesa de los años cincuenta. Por su parte, la experiencia adquirida por <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">André Turcat</a> al frente del programa Griffon en el dominio de las altas velocidades y de las alas delta prefiguró su designación años más tarde como director de ensayos en vuelo del transporte supersónico franco-británico <a href="https://www.efemeridesdeaviacion.com/evento/1976/01/21/concorde-primeros-vuelos-comerciales.html" style="color: #315fea; text-decoration: none;">Concorde</a>.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
@@ -104,7 +104,7 @@ Aunque el primer ejemplar (`1500-01`) fue desguazado tras concluir sus ensayos e
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-10-07 09:25:00 CST  
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST  
 - **Fuentes primarias/institucionales consultadas:** Musée de l'Air et de l'Espace, IRSEM / CERPA (Ministerio de las Fuerzas Armadas de Francia)  
 - **Fuentes secundarias de contraste:** Aviations Militaires, Aeroplanes.fr, Passion pour l'Aviation, Wikipedia (EN)  
 - **Discrepancias resueltas:** se documenta la fecha del 20 de septiembre de 1955 frente a la mención del 30 de septiembre en el museo, la equivalencia 2.320/2.330 km/h para Mach 2,19 y la doble atribución técnica Galtier/Flamand.  

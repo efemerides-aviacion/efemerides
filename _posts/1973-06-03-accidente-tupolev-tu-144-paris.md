@@ -49,7 +49,7 @@ El accidente del Tu-144 ocurrió en el contexto de la rivalidad supersónica ent
 
 ### Entorno social
 
-El Salón Aeronáutico de París-Le Bourget era (y sigue siendo) el escenario más importante para la exhibición de tecnología aeronáutica mundial. En 1973, la atención se centraba en la carrera por el primer avión de pasajeros supersónico. El Concorde anglo-francés ya había realizado su primer vuelo en 1969 y estaba en fase avanzada de pruebas. La Unión Soviética, que había adelantado al Concorde en el primer vuelo (31 de diciembre de 1968), buscaba demostrar la superioridad de su diseño. La presencia del Tu-144 en París era una declaración de poder tecnológico soviético. El presidente francés Georges Pompidou y el ministro soviético de Aviación Pyotr Dementiev presenciaban el vuelo desde la tribuna de autoridades.
+El Salón Aeronáutico de París-Le Bourget era (y sigue siendo) el escenario más importante para la exhibición de tecnología aeronáutica mundial. En 1973, la atención se centraba en la carrera por el primer avión de pasajeros supersónico. El Concorde anglo-francés ya había realizado su <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">primer vuelo</a> en 1969 y estaba en fase avanzada de pruebas. La Unión Soviética, que había adelantado al Concorde en el primer vuelo (31 de diciembre de 1968), buscaba demostrar la superioridad de su diseño. La presencia del Tu-144 en París era una declaración de poder tecnológico soviético. El presidente francés Georges Pompidou y el ministro soviético de Aviación Pyotr Dementiev presenciaban el vuelo desde la tribuna de autoridades.
 
 ### Entorno tecnológico
 
@@ -147,7 +147,7 @@ El accidente del Tu-144 en París sigue siendo uno de los más trágicos y contr
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-10-07 16:35:00 CST  
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST  
 - **Fuentes primarias/institucionales consultadas:** This Day in Aviation, Wikipedia (EN/ES), Aviation Safety Network, AeroMagazine, BAAA
 - **Discrepancias resueltas:** Confirmación de la fecha (3 de junio de 1973) en todas las fuentes. Verificación del número de víctimas (14 total). Aclaración del papel del Mirage III R en la maniobra evasiva. Inclusión del enlace a la efeméride del primer vuelo del Tu-144 (31 de diciembre de 1968) como contexto histórico.
 - **Nivel de confianza:** Alto

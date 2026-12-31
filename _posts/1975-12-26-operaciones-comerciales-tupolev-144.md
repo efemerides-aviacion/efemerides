@@ -19,7 +19,7 @@ image: 1975-12-26-operaciones-comerciales-tupolev-144.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 26 de diciembre de 1975, Aeroflot abrió una nueva etapa del transporte supersónico al utilizar el Tupolev Tu-144 para llevar correo y carga entre Moscú y Alma-Atá. La primacía comercial soviética tuvo un alcance concreto: todavía no se transportaban pasajeros de pago. El servicio de viajeros llegó después que el del Concorde y tuvo una duración breve, condicionado por dificultades técnicas y económicas. Distinguir esas dos entradas en explotación permite valorar el logro sin confundir una ruta de mercancías con una operación de pasajeros consolidada. El avión pasó de símbolo de competencia tecnológica a convertirse, años después, en una plataforma de investigación internacional.</p>
+<p>El 26 de diciembre de 1975, Aeroflot abrió una nueva etapa del transporte supersónico al utilizar el Tupolev Tu-144 para llevar correo y carga entre Moscú y Alma-Atá. La primacía comercial soviética tuvo un alcance concreto: todavía no se transportaban pasajeros de pago. El servicio de viajeros llegó después que el del <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">Concorde</a> y tuvo una duración breve, condicionado por dificultades técnicas y económicas. Distinguir esas dos entradas en explotación permite valorar el logro sin confundir una ruta de mercancías con una operación de pasajeros consolidada. El avión pasó de símbolo de competencia tecnológica a convertirse, años después, en una plataforma de investigación internacional.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -108,7 +108,7 @@ La investigación posterior tuvo un propósito diferente del servicio de línea.
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2026-12-14 12:25:10 CST
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST
 - **Fuentes primarias/institucionales consultadas:** NASA; Technik Museum Sinsheim.
 - **Fuentes secundarias de contraste:** Bryan R. Swopes; Wikipedia (EN); Radio Free Europe/Radio Liberty; ficha fotográfica de Commons.
 - **Discrepancias resueltas:** 102/103 vuelos, unidad del recuento de pasajeros y fechas de accidentes, detallados en la nota aclaratoria.

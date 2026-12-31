@@ -19,7 +19,7 @@ image: 1961-08-21-primer-avion-comercial-pasajeros-en-volar-supersonico.webp
 
 <!-- ## Resumen Ejecutivo -->
 <div class="highlight-box">
-<p>El 21 de agosto de 1961, el Douglas DC-8-43 N9604Z, destinado a Canadian Pacific Air Lines, subió a 52.000 pies sobre Edwards Air Force Base con el piloto de pruebas William Magruder al mando y, en un picado de medio G, pasó de Mach 0,96 a Mach 1,01 durante unos dieciséis segundos a unos 45.000 pies: el primer vuelo supersónico de un avión comercial de pasajeros y el único intencional de un avión de línea antes del Concorde y del <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">Tu-144</a>. Aquel picado dejó también récords de altitud y de carga para un transporte comercial, un premio Iven Kincheloe para Magruder y un cielo negro que la tripulación no olvidó jamás.</p>
+<p>El 21 de agosto de 1961, el Douglas DC-8-43 N9604Z, destinado a Canadian Pacific Air Lines, subió a 52.000 pies sobre Edwards Air Force Base con el piloto de pruebas William Magruder al mando y, en un picado de medio G, pasó de Mach 0,96 a Mach 1,01 durante unos dieciséis segundos a unos 45.000 pies: el primer vuelo supersónico de un avión comercial de pasajeros y el único intencional de un avión de línea antes del <a href="https://www.efemeridesdeaviacion.com/evento/1969/03/02/primer-vuelo-concorde-001-toulouse.html" style="color: #315fea; text-decoration: none;">Concorde</a> y del <a href="https://www.efemeridesdeaviacion.com/evento/1968/12/31/primer-vuelo-tupolev-tu-144.html" style="color: #315fea; text-decoration: none;">Tu-144</a>. Aquel picado dejó también récords de altitud y de carga para un transporte comercial, un premio Iven Kincheloe para Magruder y un cielo negro que la tripulación no olvidó jamás.</p>
 </div>
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
@@ -93,7 +93,7 @@ En los anales de Edwards, el picado del N9604Z sigue siendo la respuesta cuando 
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-08-20 12:00:00 CST  
+- **Timestamp de verificación:** 2026-12-31 09:15:33 CST  
 - **Fuentes primarias/institucionales consultadas:** testimonio de primera mano del ingeniero de pruebas Richard H. Edwards (proyecto Douglas White Oaks Trust), vía Smithsonian Air & Space Magazine
 - **Fuentes secundarias de contraste:** This Day in Aviation (fotografía N9604Z); Wikipedia (EN) Douglas DC-8 y Sound barrier
 - **Discrepancias resueltas:** ninguna relevante; la duración del tramo supersónico («unos 16 segundos») y las altitudes (52.000/45.000/35.000 pies) se toman del testimonio de Edwards.
