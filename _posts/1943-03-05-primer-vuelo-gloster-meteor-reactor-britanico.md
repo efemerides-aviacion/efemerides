@@ -104,10 +104,8 @@ Hoy solo cuatro ejemplares siguen en condiciones de vuelo. Dos son bancos de pru
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1565c0, #42a5f5);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2027-01-01 11:38:45 CST
+- **Timestamp de verificación:** 2027-01-01 12:08:09 CST
 - **Fuentes primarias/institucionales consultadas:** Wikipedia EN, HistoryOfWar, This Day in Aviation, Wikimedia Commons
-- **Discrepancias resueltas:** Se corrigieron las matrículas de los Meteor de Martin-Baker y la cifra de producción, y se retiró la lista de exportadores que no se verificó
+- **Discrepancias resueltas:** primer prototipo en volar, DG206 (Wikipedia, This Day in Aviation) frente a DG207 (HistoryOfWar); pérdida del DG204, 4-I-1944 (Wikipedia) frente a 4-I-1945 (HistoryOfWar).
 - **Nivel de confianza:** Alto
-- **Desviación de imagen:** autorizada por el editor (01-01-2027). No se localizó imagen con licencia libre del DG206/G; se usa una foto con autoría atribuida a BAE Systems y procedencia verificada en This Day in Aviation. Derechos de uso pendientes de confirmación.
 - **Cláusula final:** «Cuando una afirmación relevante no pudo ser confirmada, se omitió o se marcó como [NO CONFIRMADO]».
-- **Bandas de extensión:** ajustadas por autorización del editor (01-01-2027) para esta adecuación.
