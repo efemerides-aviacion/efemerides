@@ -37,7 +37,7 @@ image: 1970-03-04-primera-aerolinea-carga-europa.webp
 - **Primer presidente y director ejecutivo:** Einar Olafsson, antiguo responsable de operaciones de Loftleiðir en el Atlántico Norte
 - **Sede en 1972:** trasladada al aeropuerto de Luxemburgo
 - **Primera oficina:** una sola sala con una gran mesa de ping-pong que hacía también de mesa de trabajo
-- **Lema de la compañía:** «You name it, we fly it!», surgido de la búsqueda de carga de los primeros años
+- **Lema de la compañía:** «You name it, we fly it!» («Tú lo nombras, nosotros lo volamos»), surgido de la búsqueda de carga de los primeros años
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
@@ -65,7 +65,7 @@ La empresa empezó con vuelos chárter y de ayuda humanitaria antes de contar co
 - **10 y 11 de mayo de 1970:** la aerolínea recibe su certificado de explotación (Air Operator Certificate) y, al día siguiente, realiza su primer vuelo: un ferry de Estocolmo a Nueva York (JFK) para recoger lechuga iceberg y fresas.
 - **Segundo semestre de 1970:** se inicia el servicio regular Luxemburgo–Hong Kong, que pasa a ser la ruta central de los primeros años.
 - **2 de diciembre de 1970:** se pierde un CL-44 en Dacca (Pakistán Oriental) durante un puente aéreo de la Cruz Roja para víctimas de inundaciones; mueren cuatro tripulantes y cuatro personas en tierra.
-- **1972 y 1973:** la flota de CL-44 llega a cinco aparatos, los vuelos de ayuda a Hong Kong dan paso a servicios regulares y, en octubre de 1973, llega el primer DC-8 de carga, más rápido y con mayor carga útil que el CL-44, capaz de alcanzar Hong Kong en menos de 32 horas.
+- **1972 y 1973:** la flota de CL-44 llega a cinco aparatos, los vuelos de ayuda a Hong Kong dan paso a servicios regulares y, en octubre de 1973, llega el primer DC-8 de carga, un reactor <a href="https://www.efemeridesdeaviacion.com/evento/1958/05/30/primer-vuelo-mc-donell-douglas-dc8.html" style="color: #315fea; text-decoration: none;">cuyo primer vuelo tuvo lugar en 1958</a>, más rápido y con mayor carga útil que el CL-44, capaz de alcanzar Hong Kong en menos de 32 horas.
 - **1975 y 1977:** el 28 de abril de 1975 se inaugura en el aeropuerto de Luxemburgo el complejo de hangar y oficinas, con 9.405 metros cuadrados, y el mantenimiento, que hasta entonces se hacía en Nueva York, pasa a Luxemburgo. En 1977 la compañía compra su primer Boeing 747-200 y se convierte en la primera compañía europea de carga en operarlo.
 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
@@ -104,7 +104,7 @@ El paso del CL-44 al 747 resume la evolución de la compañía: de un avión de 
 <hr style="margin: 2rem 0; border: none; height: 2px; background: linear-gradient(to right, #1b5e20, #2e7d32);">
 
 ## Metadatos de Control
-- **Timestamp de verificación:** 2027-01-01 06:40:14 CST
+- **Timestamp de verificación:** 2027-01-01 07:01:13 CST
 - **Fuentes primarias/institucionales consultadas:** Cargolux, Luxembourg American Chamber of Commerce
 - **Fuentes secundarias de contraste:** RTL Today, The Chronicle, Key.aero (lectura parcial), Wikimedia Commons (imagen)
 - **Discrepancias resueltas:** primer vuelo el 10 o el 11 de mayo de 1970 según la fuente; inicio del servicio a Hong Kong en el segundo semestre o a finales de 1970.
