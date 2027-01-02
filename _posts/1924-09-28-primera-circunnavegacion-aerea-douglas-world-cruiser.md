@@ -81,7 +81,7 @@ La expedición validó una red mundial de permisos, depósitos, repuestos y apoy
 
 ## Legado
 
-El <em>Chicago</em> se exhibe en el National Air and Space Museum y el <em>New Orleans</em> permanece preservado en Santa Mónica. Réplicas y actos en Seattle, Dayton y California recordaron el centenario en 2024.
+El <em>Chicago</em> se conserva en el National Air and Space Museum y el <em>New Orleans</em> permanece preservado en Santa Mónica. Réplicas y actos en Seattle, Dayton y California recordaron el centenario en 2024.
 
 La marca de 175 días descendió a 91 horas con <a href="https://www.efemeridesdeaviacion.com/evento/1938/07/14/vuelta-al-mundo-howard-hughes.html" style="color: #315fea; text-decoration: none;">Howard Hughes en 1938</a>. Sin embargo, la vuelta de 1924 sigue siendo fundacional por haber conectado continentes con biplanos abiertos, navegación elemental y una infraestructura global creada para la misión.
 
@@ -110,7 +110,7 @@ La marca de 175 días descendió a 91 horas con <a href="https://www.efemeridesd
 
 ## Metadatos de Control
 
-- **Timestamp de verificación:** 2026-09-22 05:11:15 CST
+- **Timestamp de verificación:** 2027-01-02 05:53:58 CST
 - **Fuentes primarias/institucionales consultadas:** Smithsonian; National Park Service; ICAO.
 - **Fuentes secundarias de contraste:** Museum of Flying; This Day in Aviation; Simple Flying.
 - **Discrepancias resueltas:** Se adopta 27.553 mi y 371 h 11 min; otros cómputos excluyen traslados. El número de países depende del criterio y la fecha administrativa puede figurar como día 29.
